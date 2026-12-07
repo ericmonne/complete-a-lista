@@ -1,0 +1,533 @@
+{
+  "slug": "es-mamiferos",
+  "title": "Mamíferos (ES)",
+  "category": "Natureza",
+  "language": "es",
+  "description": "Mamíferos terrestres, acuáticos y voladores del mundo en español.",
+  "tags": [
+    "espanhol",
+    "español",
+    "mamíferos",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Aguará guazú",
+      "aliases": [
+        "Lobo de crin"
+      ],
+      "translation": "Lobo-guará"
+    },
+    {
+      "name": "Alce",
+      "translation": "Alce"
+    },
+    {
+      "name": "Alpaca",
+      "translation": "Alpaca"
+    },
+    {
+      "name": "Antílope",
+      "translation": "Antílope"
+    },
+    {
+      "name": "Ardilla",
+      "translation": "Esquilo"
+    },
+    {
+      "name": "Armadillo",
+      "aliases": [
+        "Tatú"
+      ],
+      "translation": "Tatu"
+    },
+    {
+      "name": "Babuino",
+      "aliases": [
+        "Papión"
+      ],
+      "translation": "Babuíno"
+    },
+    {
+      "name": "Ballena",
+      "translation": "Baleia"
+    },
+    {
+      "name": "Ballena azul",
+      "translation": "Baleia-azul"
+    },
+    {
+      "name": "Ballena franca",
+      "translation": "Baleia-franca"
+    },
+    {
+      "name": "Ballena jorobada",
+      "translation": "Baleia-jubarte"
+    },
+    {
+      "name": "Beluga",
+      "translation": "Beluga"
+    },
+    {
+      "name": "Bisonte",
+      "translation": "Bisão"
+    },
+    {
+      "name": "Buey",
+      "translation": "Boi"
+    },
+    {
+      "name": "Búfalo",
+      "translation": "Búfalo"
+    },
+    {
+      "name": "Burro",
+      "aliases": [
+        "Asno"
+      ],
+      "translation": "Burro / Asno"
+    },
+    {
+      "name": "Caballo",
+      "translation": "Cavalo"
+    },
+    {
+      "name": "Cabra",
+      "translation": "Cabra"
+    },
+    {
+      "name": "Camello",
+      "translation": "Camelo"
+    },
+    {
+      "name": "Canguro",
+      "translation": "Canguru"
+    },
+    {
+      "name": "Capibara",
+      "aliases": [
+        "Carpincho",
+        "Chigüiro"
+      ],
+      "translation": "Capivara"
+    },
+    {
+      "name": "Carnero",
+      "translation": "Carneiro"
+    },
+    {
+      "name": "Castor",
+      "translation": "Castor"
+    },
+    {
+      "name": "Cebra",
+      "translation": "Zebra"
+    },
+    {
+      "name": "Cerdo",
+      "aliases": [
+        "Chancho",
+        "Puerco"
+      ],
+      "translation": "Porco"
+    },
+    {
+      "name": "Chacal",
+      "translation": "Chacal"
+    },
+    {
+      "name": "Chimpancé",
+      "translation": "Chimpanzé"
+    },
+    {
+      "name": "Chinchilla",
+      "translation": "Chinchila"
+    },
+    {
+      "name": "Ciervo",
+      "aliases": [
+        "Venado"
+      ],
+      "translation": "Cervo / Veado"
+    },
+    {
+      "name": "Coatí",
+      "translation": "Quati"
+    },
+    {
+      "name": "Cobaya",
+      "aliases": [
+        "Cuy",
+        "Conejillo de Indias"
+      ],
+      "translation": "Porquinho-da-índia"
+    },
+    {
+      "name": "Conejo",
+      "translation": "Coelho"
+    },
+    {
+      "name": "Coyote",
+      "translation": "Coiote"
+    },
+    {
+      "name": "Delfín",
+      "translation": "Golfinho"
+    },
+    {
+      "name": "Delfín rosado",
+      "aliases": [
+        "Boto"
+      ],
+      "translation": "Boto-cor-de-rosa"
+    },
+    {
+      "name": "Demonio de Tasmania",
+      "translation": "Diabo-da-tasmânia"
+    },
+    {
+      "name": "Dingo",
+      "translation": "Dingo"
+    },
+    {
+      "name": "Dromedario",
+      "translation": "Dromedário"
+    },
+    {
+      "name": "Elefante",
+      "translation": "Elefante"
+    },
+    {
+      "name": "Elefante marino",
+      "translation": "Elefante-marinho"
+    },
+    {
+      "name": "Equidna",
+      "translation": "Equidna"
+    },
+    {
+      "name": "Erizo",
+      "translation": "Ouriço"
+    },
+    {
+      "name": "Foca",
+      "translation": "Foca"
+    },
+    {
+      "name": "Gacela",
+      "translation": "Gazela"
+    },
+    {
+      "name": "Gato",
+      "translation": "Gato"
+    },
+    {
+      "name": "Gibón",
+      "translation": "Gibão"
+    },
+    {
+      "name": "Gorila",
+      "translation": "Gorila"
+    },
+    {
+      "name": "Guepardo",
+      "aliases": [
+        "Chita"
+      ],
+      "translation": "Guepardo"
+    },
+    {
+      "name": "Hámster",
+      "translation": "Hamster"
+    },
+    {
+      "name": "Hiena",
+      "translation": "Hiena"
+    },
+    {
+      "name": "Hipopótamo",
+      "translation": "Hipopótamo"
+    },
+    {
+      "name": "Hurón",
+      "translation": "Furão"
+    },
+    {
+      "name": "Jabalí",
+      "translation": "Javali"
+    },
+    {
+      "name": "Jaguar",
+      "aliases": [
+        "Yaguareté"
+      ],
+      "translation": "Onça-pintada / Jaguar"
+    },
+    {
+      "name": "Jirafa",
+      "translation": "Girafa"
+    },
+    {
+      "name": "Koala",
+      "translation": "Coala"
+    },
+    {
+      "name": "Lémur",
+      "translation": "Lêmure"
+    },
+    {
+      "name": "León",
+      "translation": "Leão"
+    },
+    {
+      "name": "León marino",
+      "aliases": [
+        "Lobo marino"
+      ],
+      "translation": "Leão-marinho"
+    },
+    {
+      "name": "Leopardo",
+      "translation": "Leopardo"
+    },
+    {
+      "name": "Liebre",
+      "translation": "Lebre"
+    },
+    {
+      "name": "Lince",
+      "translation": "Lince"
+    },
+    {
+      "name": "Llama",
+      "translation": "Lhama"
+    },
+    {
+      "name": "Lobo",
+      "translation": "Lobo"
+    },
+    {
+      "name": "Manatí",
+      "translation": "Peixe-boi"
+    },
+    {
+      "name": "Mandril",
+      "translation": "Mandril"
+    },
+    {
+      "name": "Mangosta",
+      "translation": "Mangusto"
+    },
+    {
+      "name": "Mapache",
+      "translation": "Guaxinim"
+    },
+    {
+      "name": "Marmota",
+      "translation": "Marmota"
+    },
+    {
+      "name": "Mofeta",
+      "aliases": [
+        "Zorrillo"
+      ],
+      "translation": "Cangambá / Gambá-listrado"
+    },
+    {
+      "name": "Mono",
+      "aliases": [
+        "Chango"
+      ],
+      "translation": "Macaco"
+    },
+    {
+      "name": "Mono araña",
+      "translation": "Macaco-aranha"
+    },
+    {
+      "name": "Mono capuchino",
+      "translation": "Macaco-prego"
+    },
+    {
+      "name": "Morsa",
+      "translation": "Morsa"
+    },
+    {
+      "name": "Mula",
+      "translation": "Mula"
+    },
+    {
+      "name": "Murciélago",
+      "translation": "Morcego"
+    },
+    {
+      "name": "Musaraña",
+      "translation": "Musaranho"
+    },
+    {
+      "name": "Narval",
+      "translation": "Narval"
+    },
+    {
+      "name": "Ñu",
+      "translation": "Gnu"
+    },
+    {
+      "name": "Nutria",
+      "translation": "Lontra"
+    },
+    {
+      "name": "Nutria gigante",
+      "translation": "Ariranha"
+    },
+    {
+      "name": "Ocelote",
+      "translation": "Jaguatirica"
+    },
+    {
+      "name": "Orangután",
+      "translation": "Orangotango"
+    },
+    {
+      "name": "Orca",
+      "translation": "Orca"
+    },
+    {
+      "name": "Ornitorrinco",
+      "translation": "Ornitorrinco"
+    },
+    {
+      "name": "Oso",
+      "translation": "Urso"
+    },
+    {
+      "name": "Oso hormiguero",
+      "translation": "Tamanduá"
+    },
+    {
+      "name": "Oso hormiguero gigante",
+      "translation": "Tamanduá-bandeira"
+    },
+    {
+      "name": "Oso negro",
+      "translation": "Urso-negro"
+    },
+    {
+      "name": "Oso pardo",
+      "translation": "Urso-pardo"
+    },
+    {
+      "name": "Oso polar",
+      "translation": "Urso-polar"
+    },
+    {
+      "name": "Oveja",
+      "translation": "Ovelha"
+    },
+    {
+      "name": "Panda",
+      "aliases": [
+        "Oso panda"
+      ],
+      "translation": "Panda"
+    },
+    {
+      "name": "Panda rojo",
+      "translation": "Panda-vermelho"
+    },
+    {
+      "name": "Pangolín",
+      "translation": "Pangolim"
+    },
+    {
+      "name": "Perezoso",
+      "translation": "Preguiça"
+    },
+    {
+      "name": "Perro",
+      "translation": "Cachorro"
+    },
+    {
+      "name": "Puercoespín",
+      "translation": "Porco-espinho"
+    },
+    {
+      "name": "Puma",
+      "aliases": [
+        "León de montaña"
+      ],
+      "translation": "Puma / Onça-parda"
+    },
+    {
+      "name": "Rata",
+      "translation": "Rato / Ratazana"
+    },
+    {
+      "name": "Ratón",
+      "translation": "Camundongo"
+    },
+    {
+      "name": "Reno",
+      "translation": "Rena"
+    },
+    {
+      "name": "Rinoceronte",
+      "translation": "Rinoceronte"
+    },
+    {
+      "name": "Suricata",
+      "translation": "Suricato"
+    },
+    {
+      "name": "Tapir",
+      "aliases": [
+        "Danta"
+      ],
+      "translation": "Anta"
+    },
+    {
+      "name": "Tejón",
+      "translation": "Texugo"
+    },
+    {
+      "name": "Tigre",
+      "translation": "Tigre"
+    },
+    {
+      "name": "Tití",
+      "translation": "Sagui"
+    },
+    {
+      "name": "Tití león dorado",
+      "translation": "Mico-leão-dourado"
+    },
+    {
+      "name": "Topo",
+      "translation": "Toupeira"
+    },
+    {
+      "name": "Toro",
+      "translation": "Touro"
+    },
+    {
+      "name": "Vaca",
+      "translation": "Vaca"
+    },
+    {
+      "name": "Wombat",
+      "translation": "Vombate"
+    },
+    {
+      "name": "Yak",
+      "translation": "Iaque"
+    },
+    {
+      "name": "Zarigüeya",
+      "translation": "Gambá"
+    },
+    {
+      "name": "Zorro",
+      "translation": "Raposa"
+    }
+  ]
+}

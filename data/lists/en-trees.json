@@ -1,0 +1,444 @@
+{
+  "slug": "en-trees",
+  "title": "Trees",
+  "category": "Natureza",
+  "language": "en",
+  "description": "Common native, fruit and ornamental trees around the world in English.",
+  "tags": [
+    "inglês",
+    "english",
+    "trees",
+    "árvores",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Acacia",
+      "translation": "Acácia"
+    },
+    {
+      "name": "Alder",
+      "translation": "Amieiro"
+    },
+    {
+      "name": "Almond tree",
+      "translation": "Amendoeira"
+    },
+    {
+      "name": "Apple tree",
+      "translation": "Macieira"
+    },
+    {
+      "name": "Apricot tree",
+      "translation": "Damasqueiro"
+    },
+    {
+      "name": "Araucaria",
+      "aliases": [
+        "Monkey puzzle tree"
+      ],
+      "translation": "Araucária"
+    },
+    {
+      "name": "Ash",
+      "aliases": [
+        "Ash tree"
+      ],
+      "translation": "Freixo"
+    },
+    {
+      "name": "Aspen",
+      "translation": "Álamo-tremor"
+    },
+    {
+      "name": "Avocado tree",
+      "translation": "Abacateiro"
+    },
+    {
+      "name": "Banana tree",
+      "translation": "Bananeira"
+    },
+    {
+      "name": "Banyan",
+      "translation": "Baniano / Figueira-de-bengala"
+    },
+    {
+      "name": "Baobab",
+      "translation": "Baobá"
+    },
+    {
+      "name": "Beech",
+      "aliases": [
+        "Beech tree"
+      ],
+      "translation": "Faia"
+    },
+    {
+      "name": "Birch",
+      "aliases": [
+        "Birch tree"
+      ],
+      "translation": "Bétula / Vidoeiro"
+    },
+    {
+      "name": "Brazil nut tree",
+      "translation": "Castanheira-do-brasil"
+    },
+    {
+      "name": "Brazilwood",
+      "translation": "Pau-brasil"
+    },
+    {
+      "name": "Cacao tree",
+      "aliases": [
+        "Cocoa tree"
+      ],
+      "translation": "Cacaueiro"
+    },
+    {
+      "name": "Cashew tree",
+      "translation": "Cajueiro"
+    },
+    {
+      "name": "Cedar",
+      "aliases": [
+        "Cedar tree"
+      ],
+      "translation": "Cedro"
+    },
+    {
+      "name": "Cherry tree",
+      "translation": "Cerejeira"
+    },
+    {
+      "name": "Chestnut tree",
+      "aliases": [
+        "Chestnut"
+      ],
+      "translation": "Castanheira"
+    },
+    {
+      "name": "Cinnamon tree",
+      "translation": "Caneleira"
+    },
+    {
+      "name": "Coconut palm",
+      "aliases": [
+        "Coconut tree"
+      ],
+      "translation": "Coqueiro"
+    },
+    {
+      "name": "Coffee tree",
+      "aliases": [
+        "Coffee plant"
+      ],
+      "translation": "Cafeeiro"
+    },
+    {
+      "name": "Cork oak",
+      "translation": "Sobreiro"
+    },
+    {
+      "name": "Cottonwood",
+      "translation": "Álamo-algodoeiro"
+    },
+    {
+      "name": "Cypress",
+      "aliases": [
+        "Cypress tree"
+      ],
+      "translation": "Cipreste"
+    },
+    {
+      "name": "Date palm",
+      "translation": "Tamareira"
+    },
+    {
+      "name": "Dogwood",
+      "translation": "Corniso"
+    },
+    {
+      "name": "Ebony",
+      "aliases": [
+        "Ebony tree"
+      ],
+      "translation": "Ébano"
+    },
+    {
+      "name": "Elderberry tree",
+      "aliases": [
+        "Elder tree"
+      ],
+      "translation": "Sabugueiro"
+    },
+    {
+      "name": "Elm",
+      "aliases": [
+        "Elm tree"
+      ],
+      "translation": "Olmo"
+    },
+    {
+      "name": "Eucalyptus",
+      "translation": "Eucalipto"
+    },
+    {
+      "name": "Fig tree",
+      "translation": "Figueira"
+    },
+    {
+      "name": "Fir",
+      "aliases": [
+        "Fir tree"
+      ],
+      "translation": "Abeto"
+    },
+    {
+      "name": "Flamboyant",
+      "aliases": [
+        "Royal poinciana",
+        "Flame tree"
+      ],
+      "translation": "Flamboyant"
+    },
+    {
+      "name": "Ginkgo",
+      "aliases": [
+        "Ginkgo biloba",
+        "Maidenhair tree"
+      ],
+      "translation": "Ginkgo"
+    },
+    {
+      "name": "Guava tree",
+      "translation": "Goiabeira"
+    },
+    {
+      "name": "Hawthorn",
+      "translation": "Espinheiro"
+    },
+    {
+      "name": "Hazel",
+      "aliases": [
+        "Hazelnut tree"
+      ],
+      "translation": "Aveleira"
+    },
+    {
+      "name": "Holly",
+      "translation": "Azevinho"
+    },
+    {
+      "name": "Holm oak",
+      "translation": "Azinheira"
+    },
+    {
+      "name": "Jacaranda",
+      "translation": "Jacarandá"
+    },
+    {
+      "name": "Jackfruit tree",
+      "translation": "Jaqueira"
+    },
+    {
+      "name": "Juniper",
+      "translation": "Zimbro"
+    },
+    {
+      "name": "Larch",
+      "translation": "Larício"
+    },
+    {
+      "name": "Laurel",
+      "aliases": [
+        "Bay tree",
+        "Bay laurel"
+      ],
+      "translation": "Loureiro"
+    },
+    {
+      "name": "Lemon tree",
+      "translation": "Limoeiro"
+    },
+    {
+      "name": "Lime tree",
+      "translation": "Limeira"
+    },
+    {
+      "name": "Linden",
+      "aliases": [
+        "Basswood"
+      ],
+      "translation": "Tília"
+    },
+    {
+      "name": "Magnolia",
+      "translation": "Magnólia"
+    },
+    {
+      "name": "Mahogany",
+      "translation": "Mogno"
+    },
+    {
+      "name": "Mango tree",
+      "translation": "Mangueira"
+    },
+    {
+      "name": "Mangrove",
+      "translation": "Mangue"
+    },
+    {
+      "name": "Maple",
+      "aliases": [
+        "Maple tree"
+      ],
+      "translation": "Bordo / Ácer"
+    },
+    {
+      "name": "Mimosa",
+      "translation": "Mimosa"
+    },
+    {
+      "name": "Mulberry tree",
+      "aliases": [
+        "Mulberry"
+      ],
+      "translation": "Amoreira"
+    },
+    {
+      "name": "Oak",
+      "aliases": [
+        "Oak tree"
+      ],
+      "translation": "Carvalho"
+    },
+    {
+      "name": "Oil palm",
+      "translation": "Dendezeiro"
+    },
+    {
+      "name": "Olive tree",
+      "translation": "Oliveira"
+    },
+    {
+      "name": "Orange tree",
+      "translation": "Laranjeira"
+    },
+    {
+      "name": "Palm tree",
+      "translation": "Palmeira"
+    },
+    {
+      "name": "Papaya tree",
+      "translation": "Mamoeiro"
+    },
+    {
+      "name": "Peach tree",
+      "translation": "Pessegueiro"
+    },
+    {
+      "name": "Pear tree",
+      "translation": "Pereira"
+    },
+    {
+      "name": "Pecan tree",
+      "translation": "Nogueira-pecã"
+    },
+    {
+      "name": "Persimmon tree",
+      "translation": "Caquizeiro"
+    },
+    {
+      "name": "Pine",
+      "aliases": [
+        "Pine tree"
+      ],
+      "translation": "Pinheiro"
+    },
+    {
+      "name": "Plane tree",
+      "translation": "Plátano"
+    },
+    {
+      "name": "Plum tree",
+      "translation": "Ameixeira"
+    },
+    {
+      "name": "Pomegranate tree",
+      "translation": "Romãzeira"
+    },
+    {
+      "name": "Poplar",
+      "translation": "Álamo / Choupo"
+    },
+    {
+      "name": "Rubber tree",
+      "translation": "Seringueira"
+    },
+    {
+      "name": "Sandalwood",
+      "translation": "Sândalo"
+    },
+    {
+      "name": "Sequoia",
+      "aliases": [
+        "Redwood"
+      ],
+      "translation": "Sequoia"
+    },
+    {
+      "name": "Silk floss tree",
+      "translation": "Paineira"
+    },
+    {
+      "name": "Soursop tree",
+      "translation": "Gravioleira"
+    },
+    {
+      "name": "Spruce",
+      "translation": "Espruce / Pícea"
+    },
+    {
+      "name": "Starfruit tree",
+      "aliases": [
+        "Carambola tree"
+      ],
+      "translation": "Caramboleira"
+    },
+    {
+      "name": "Sycamore",
+      "translation": "Sicômoro"
+    },
+    {
+      "name": "Tamarind tree",
+      "translation": "Tamarindeiro"
+    },
+    {
+      "name": "Teak",
+      "translation": "Teca"
+    },
+    {
+      "name": "Walnut tree",
+      "aliases": [
+        "Walnut"
+      ],
+      "translation": "Nogueira"
+    },
+    {
+      "name": "Weeping willow",
+      "translation": "Salgueiro-chorão"
+    },
+    {
+      "name": "Willow",
+      "aliases": [
+        "Willow tree"
+      ],
+      "translation": "Salgueiro"
+    },
+    {
+      "name": "Yew",
+      "translation": "Teixo"
+    }
+  ]
+}

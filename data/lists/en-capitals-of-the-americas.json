@@ -1,0 +1,179 @@
+{
+  "slug": "en-capitals-of-the-americas",
+  "title": "Capitals of the Americas",
+  "category": "Geografia",
+  "language": "en",
+  "description": "National capitals of the 35 sovereign countries of the Americas in English with Portuguese translation.",
+  "tags": [
+    "inglês",
+    "english",
+    "capitals",
+    "capitais",
+    "americas",
+    "américa",
+    "geografia"
+  ],
+  "items": [
+    {
+      "name": "Asuncion",
+      "translation": "Assunção (Paraguai)"
+    },
+    {
+      "name": "Basseterre",
+      "translation": "Basseterre (São Cristóvão e Neves)"
+    },
+    {
+      "name": "Belmopan",
+      "translation": "Belmopan (Belize)"
+    },
+    {
+      "name": "Bogota",
+      "translation": "Bogotá (Colômbia)"
+    },
+    {
+      "name": "Brasilia",
+      "translation": "Brasília (Brasil)"
+    },
+    {
+      "name": "Bridgetown",
+      "translation": "Bridgetown (Barbados)"
+    },
+    {
+      "name": "Buenos Aires",
+      "translation": "Buenos Aires (Argentina)"
+    },
+    {
+      "name": "Caracas",
+      "translation": "Caracas (Venezuela)"
+    },
+    {
+      "name": "Castries",
+      "translation": "Castries (Santa Lúcia)"
+    },
+    {
+      "name": "Georgetown",
+      "translation": "Georgetown (Guiana)"
+    },
+    {
+      "name": "Guatemala City",
+      "aliases": [
+        "Guatemala"
+      ],
+      "translation": "Cidade da Guatemala (Guatemala)"
+    },
+    {
+      "name": "Havana",
+      "translation": "Havana (Cuba)"
+    },
+    {
+      "name": "Kingston",
+      "translation": "Kingston (Jamaica)"
+    },
+    {
+      "name": "Kingstown",
+      "translation": "Kingstown (São Vicente e Granadinas)"
+    },
+    {
+      "name": "La Paz",
+      "aliases": [
+        "Sucre"
+      ],
+      "translation": "La Paz (Bolívia)"
+    },
+    {
+      "name": "Lima",
+      "translation": "Lima (Peru)"
+    },
+    {
+      "name": "Managua",
+      "translation": "Manágua (Nicarágua)"
+    },
+    {
+      "name": "Mexico City",
+      "aliases": [
+        "Mexico"
+      ],
+      "translation": "Cidade do México (México)"
+    },
+    {
+      "name": "Montevideo",
+      "translation": "Montevidéu (Uruguai)"
+    },
+    {
+      "name": "Nassau",
+      "translation": "Nassau (Bahamas)"
+    },
+    {
+      "name": "Ottawa",
+      "translation": "Ottawa (Canadá)"
+    },
+    {
+      "name": "Panama City",
+      "aliases": [
+        "Panama"
+      ],
+      "translation": "Cidade do Panamá (Panamá)"
+    },
+    {
+      "name": "Paramaribo",
+      "translation": "Paramaribo (Suriname)"
+    },
+    {
+      "name": "Port of Spain",
+      "translation": "Port of Spain (Trinidad e Tobago)"
+    },
+    {
+      "name": "Port-au-Prince",
+      "translation": "Porto Príncipe (Haiti)"
+    },
+    {
+      "name": "Quito",
+      "translation": "Quito (Equador)"
+    },
+    {
+      "name": "Roseau",
+      "translation": "Roseau (Dominica)"
+    },
+    {
+      "name": "Saint George's",
+      "aliases": [
+        "St. George's"
+      ],
+      "translation": "Saint George's (Granada)"
+    },
+    {
+      "name": "Saint John's",
+      "aliases": [
+        "St. John's"
+      ],
+      "translation": "Saint John's (Antígua e Barbuda)"
+    },
+    {
+      "name": "San Jose",
+      "translation": "San José (Costa Rica)"
+    },
+    {
+      "name": "San Salvador",
+      "translation": "San Salvador (El Salvador)"
+    },
+    {
+      "name": "Santiago",
+      "translation": "Santiago (Chile)"
+    },
+    {
+      "name": "Santo Domingo",
+      "translation": "Santo Domingo (República Dominicana)"
+    },
+    {
+      "name": "Tegucigalpa",
+      "translation": "Tegucigalpa (Honduras)"
+    },
+    {
+      "name": "Washington, D.C.",
+      "aliases": [
+        "Washington"
+      ],
+      "translation": "Washington, D.C. (Estados Unidos)"
+    }
+  ]
+}

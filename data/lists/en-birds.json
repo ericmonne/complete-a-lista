@@ -1,0 +1,360 @@
+{
+  "slug": "en-birds",
+  "title": "Birds",
+  "category": "Natureza",
+  "language": "en",
+  "description": "Common birds of prey, songbirds, waterfowl, tropical and domestic birds in English.",
+  "tags": [
+    "inglês",
+    "english",
+    "birds",
+    "aves",
+    "pássaros",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Albatross",
+      "translation": "Albatroz"
+    },
+    {
+      "name": "Bald eagle",
+      "translation": "Águia-careca"
+    },
+    {
+      "name": "Barn owl",
+      "translation": "Coruja-das-torres / Suindara"
+    },
+    {
+      "name": "Blackbird",
+      "translation": "Melro"
+    },
+    {
+      "name": "Blue jay",
+      "translation": "Gralha-azul"
+    },
+    {
+      "name": "Canary",
+      "translation": "Canário"
+    },
+    {
+      "name": "Cardinal",
+      "translation": "Cardeal"
+    },
+    {
+      "name": "Cassowary",
+      "translation": "Casuar"
+    },
+    {
+      "name": "Chicken",
+      "aliases": [
+        "Hen"
+      ],
+      "translation": "Galinha"
+    },
+    {
+      "name": "Cockatiel",
+      "translation": "Calopsita"
+    },
+    {
+      "name": "Cockatoo",
+      "translation": "Cacatua"
+    },
+    {
+      "name": "Condor",
+      "translation": "Condor"
+    },
+    {
+      "name": "Cormorant",
+      "translation": "Cormorão / Biguá"
+    },
+    {
+      "name": "Crane",
+      "translation": "Grou"
+    },
+    {
+      "name": "Crow",
+      "translation": "Corvo"
+    },
+    {
+      "name": "Cuckoo",
+      "translation": "Cuco"
+    },
+    {
+      "name": "Dodo",
+      "translation": "Dodô"
+    },
+    {
+      "name": "Dove",
+      "translation": "Pomba / Rola"
+    },
+    {
+      "name": "Duck",
+      "translation": "Pato"
+    },
+    {
+      "name": "Eagle",
+      "translation": "Águia"
+    },
+    {
+      "name": "Egret",
+      "translation": "Garça-branca"
+    },
+    {
+      "name": "Emu",
+      "translation": "Emu"
+    },
+    {
+      "name": "Falcon",
+      "translation": "Falcão"
+    },
+    {
+      "name": "Finch",
+      "translation": "Tentilhão"
+    },
+    {
+      "name": "Flamingo",
+      "translation": "Flamingo"
+    },
+    {
+      "name": "Frigatebird",
+      "translation": "Fragata"
+    },
+    {
+      "name": "Goldfinch",
+      "translation": "Pintassilgo"
+    },
+    {
+      "name": "Goose",
+      "translation": "Ganso"
+    },
+    {
+      "name": "Grebe",
+      "translation": "Mergulhão"
+    },
+    {
+      "name": "Guineafowl",
+      "aliases": [
+        "Guinea fowl"
+      ],
+      "translation": "Galinha-d'angola"
+    },
+    {
+      "name": "Harpy eagle",
+      "translation": "Harpia / Gavião-real"
+    },
+    {
+      "name": "Hawk",
+      "translation": "Gavião"
+    },
+    {
+      "name": "Heron",
+      "translation": "Garça"
+    },
+    {
+      "name": "Hummingbird",
+      "translation": "Beija-flor / Colibri"
+    },
+    {
+      "name": "Ibis",
+      "translation": "Íbis / Guará"
+    },
+    {
+      "name": "Jay",
+      "translation": "Gralha"
+    },
+    {
+      "name": "Kestrel",
+      "translation": "Peneireiro"
+    },
+    {
+      "name": "Kingfisher",
+      "translation": "Martim-pescador"
+    },
+    {
+      "name": "Kiwi",
+      "translation": "Quivi / Kiwi"
+    },
+    {
+      "name": "Lark",
+      "translation": "Cotovia"
+    },
+    {
+      "name": "Loon",
+      "translation": "Mobelha"
+    },
+    {
+      "name": "Macaw",
+      "translation": "Arara"
+    },
+    {
+      "name": "Magpie",
+      "translation": "Pega"
+    },
+    {
+      "name": "Mallard",
+      "translation": "Pato-real / Marreco"
+    },
+    {
+      "name": "Mockingbird",
+      "translation": "Tordo-imitador"
+    },
+    {
+      "name": "Nightingale",
+      "translation": "Rouxinol"
+    },
+    {
+      "name": "Osprey",
+      "translation": "Águia-pescadora"
+    },
+    {
+      "name": "Ostrich",
+      "translation": "Avestruz"
+    },
+    {
+      "name": "Owl",
+      "translation": "Coruja"
+    },
+    {
+      "name": "Parakeet",
+      "aliases": [
+        "Budgie",
+        "Budgerigar"
+      ],
+      "translation": "Periquito"
+    },
+    {
+      "name": "Parrot",
+      "translation": "Papagaio"
+    },
+    {
+      "name": "Partridge",
+      "translation": "Perdiz"
+    },
+    {
+      "name": "Peacock",
+      "aliases": [
+        "Peafowl"
+      ],
+      "translation": "Pavão"
+    },
+    {
+      "name": "Pelican",
+      "translation": "Pelicano"
+    },
+    {
+      "name": "Penguin",
+      "translation": "Pinguim"
+    },
+    {
+      "name": "Pheasant",
+      "translation": "Faisão"
+    },
+    {
+      "name": "Pigeon",
+      "translation": "Pombo"
+    },
+    {
+      "name": "Puffin",
+      "translation": "Papagaio-do-mar"
+    },
+    {
+      "name": "Quail",
+      "translation": "Codorna"
+    },
+    {
+      "name": "Quetzal",
+      "translation": "Quetzal"
+    },
+    {
+      "name": "Raven",
+      "translation": "Corvo-comum"
+    },
+    {
+      "name": "Rhea",
+      "translation": "Ema"
+    },
+    {
+      "name": "Roadrunner",
+      "translation": "Papa-léguas"
+    },
+    {
+      "name": "Robin",
+      "translation": "Pisco-de-peito-ruivo"
+    },
+    {
+      "name": "Rooster",
+      "aliases": [
+        "Cock"
+      ],
+      "translation": "Galo"
+    },
+    {
+      "name": "Sandpiper",
+      "translation": "Maçarico"
+    },
+    {
+      "name": "Scarlet macaw",
+      "translation": "Arara-vermelha"
+    },
+    {
+      "name": "Seagull",
+      "aliases": [
+        "Gull"
+      ],
+      "translation": "Gaivota"
+    },
+    {
+      "name": "Sparrow",
+      "translation": "Pardal"
+    },
+    {
+      "name": "Starling",
+      "translation": "Estorninho"
+    },
+    {
+      "name": "Stork",
+      "translation": "Cegonha"
+    },
+    {
+      "name": "Swallow",
+      "translation": "Andorinha"
+    },
+    {
+      "name": "Swan",
+      "translation": "Cisne"
+    },
+    {
+      "name": "Swift",
+      "translation": "Andorinhão"
+    },
+    {
+      "name": "Thrush",
+      "translation": "Tordo / Sabiá"
+    },
+    {
+      "name": "Toucan",
+      "translation": "Tucano"
+    },
+    {
+      "name": "Turkey",
+      "translation": "Peru"
+    },
+    {
+      "name": "Turtle dove",
+      "translation": "Rolinha / Rola"
+    },
+    {
+      "name": "Vulture",
+      "translation": "Abutre / Urubu"
+    },
+    {
+      "name": "Woodpecker",
+      "translation": "Pica-pau"
+    },
+    {
+      "name": "Wren",
+      "translation": "Carriça"
+    }
+  ]
+}

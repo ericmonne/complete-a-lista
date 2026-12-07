@@ -1,0 +1,395 @@
+{
+  "slug": "es-deportes-olimpicos-de-verano",
+  "title": "Deportes Olímpicos de Verano",
+  "category": "Esportes",
+  "language": "es",
+  "description": "Modalidades y disciplinas olímpicas de verano actuales, próximas e históricas en español.",
+  "tags": [
+    "espanhol",
+    "español",
+    "olimpíadas",
+    "juegos olímpicos",
+    "deportes",
+    "esportes",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Atletismo",
+      "translation": "Atletismo"
+    },
+    {
+      "name": "Bádminton",
+      "translation": "Badminton"
+    },
+    {
+      "name": "Baloncesto",
+      "aliases": [
+        "Básquet",
+        "Básquetbol"
+      ],
+      "translation": "Basquete"
+    },
+    {
+      "name": "Baloncesto 3x3",
+      "aliases": [
+        "Básquet 3x3",
+        "3x3"
+      ],
+      "translation": "Basquete 3x3"
+    },
+    {
+      "name": "Balonmano",
+      "aliases": [
+        "Handball"
+      ],
+      "translation": "Handebol"
+    },
+    {
+      "name": "Béisbol",
+      "translation": "Beisebol"
+    },
+    {
+      "name": "Boxeo",
+      "translation": "Boxe"
+    },
+    {
+      "name": "Breaking",
+      "aliases": [
+        "Breakdance"
+      ],
+      "translation": "Breaking"
+    },
+    {
+      "name": "Ciclismo BMX Freestyle",
+      "aliases": [
+        "BMX Freestyle"
+      ],
+      "translation": "Ciclismo BMX Freestyle"
+    },
+    {
+      "name": "Ciclismo BMX Racing",
+      "aliases": [
+        "BMX Racing",
+        "Ciclismo BMX"
+      ],
+      "translation": "Ciclismo BMX Racing"
+    },
+    {
+      "name": "Ciclismo de montaña",
+      "aliases": [
+        "Mountain Bike",
+        "MTB"
+      ],
+      "translation": "Ciclismo Mountain Bike"
+    },
+    {
+      "name": "Ciclismo en pista",
+      "aliases": [
+        "Ciclismo de pista"
+      ],
+      "translation": "Ciclismo de Pista"
+    },
+    {
+      "name": "Ciclismo en ruta",
+      "aliases": [
+        "Ciclismo de ruta"
+      ],
+      "translation": "Ciclismo de Estrada"
+    },
+    {
+      "name": "Competiciones de arte",
+      "aliases": [
+        "Competencias artísticas"
+      ],
+      "translation": "Competições de Arte"
+    },
+    {
+      "name": "Concurso completo",
+      "aliases": [
+        "Concurso completo de equitación",
+        "Hípica concurso completo"
+      ],
+      "translation": "Hipismo CCE"
+    },
+    {
+      "name": "Críquet",
+      "translation": "Críquete"
+    },
+    {
+      "name": "Croquet",
+      "translation": "Croquet"
+    },
+    {
+      "name": "Doma clásica",
+      "aliases": [
+        "Adiestramiento ecuestre",
+        "Hípica doma"
+      ],
+      "translation": "Hipismo Adestramento"
+    },
+    {
+      "name": "Escalada deportiva",
+      "aliases": [
+        "Escalada"
+      ],
+      "translation": "Escalada Esportiva"
+    },
+    {
+      "name": "Esgrima",
+      "translation": "Esgrima"
+    },
+    {
+      "name": "Flag football",
+      "aliases": [
+        "Fútbol bandera",
+        "Tocho bandera"
+      ],
+      "translation": "Flag Football"
+    },
+    {
+      "name": "Fútbol",
+      "translation": "Futebol"
+    },
+    {
+      "name": "Gimnasia artística",
+      "translation": "Ginástica Artística"
+    },
+    {
+      "name": "Gimnasia en trampolín",
+      "aliases": [
+        "Trampolín"
+      ],
+      "translation": "Ginástica de Trampolim"
+    },
+    {
+      "name": "Gimnasia rítmica",
+      "translation": "Ginástica Rítmica"
+    },
+    {
+      "name": "Golf",
+      "translation": "Golfe"
+    },
+    {
+      "name": "Halterofilia",
+      "aliases": [
+        "Levantamiento de pesas"
+      ],
+      "translation": "Levantamento de Peso"
+    },
+    {
+      "name": "Hockey sobre césped",
+      "aliases": [
+        "Hockey sobre hierba"
+      ],
+      "translation": "Hóquei sobre Grama"
+    },
+    {
+      "name": "Jeu de paume",
+      "translation": "Jeu de Paume"
+    },
+    {
+      "name": "Judo",
+      "aliases": [
+        "Yudo"
+      ],
+      "translation": "Judô"
+    },
+    {
+      "name": "Juego de la soga",
+      "aliases": [
+        "Tira y afloja",
+        "Sogatira"
+      ],
+      "translation": "Cabo de Guerra"
+    },
+    {
+      "name": "Karate",
+      "aliases": [
+        "Kárate"
+      ],
+      "translation": "Caratê"
+    },
+    {
+      "name": "Lacrosse",
+      "translation": "Lacrosse"
+    },
+    {
+      "name": "Lucha olímpica",
+      "aliases": [
+        "Lucha libre",
+        "Lucha grecorromana",
+        "Lucha"
+      ],
+      "translation": "Luta Olímpica"
+    },
+    {
+      "name": "Motonáutica",
+      "translation": "Motonáutica"
+    },
+    {
+      "name": "Natación",
+      "translation": "Natação"
+    },
+    {
+      "name": "Natación artística",
+      "aliases": [
+        "Nado sincronizado",
+        "Natación sincronizada"
+      ],
+      "translation": "Nado Artístico"
+    },
+    {
+      "name": "Natación en aguas abiertas",
+      "aliases": [
+        "Maratón acuático"
+      ],
+      "translation": "Maratona Aquática"
+    },
+    {
+      "name": "Pelota vasca",
+      "translation": "Pelota Basca"
+    },
+    {
+      "name": "Pentatlón moderno",
+      "translation": "Pentatlo Moderno"
+    },
+    {
+      "name": "Piragüismo en eslalon",
+      "aliases": [
+        "Canotaje eslalon",
+        "Piragüismo slalom"
+      ],
+      "translation": "Canoagem Slalom"
+    },
+    {
+      "name": "Piragüismo en esprint",
+      "aliases": [
+        "Canotaje de velocidad",
+        "Piragüismo en aguas tranquilas"
+      ],
+      "translation": "Canoagem Velocidade"
+    },
+    {
+      "name": "Polo",
+      "translation": "Polo"
+    },
+    {
+      "name": "Raquetas",
+      "aliases": [
+        "Rackets"
+      ],
+      "translation": "Rackets"
+    },
+    {
+      "name": "Remo",
+      "translation": "Remo"
+    },
+    {
+      "name": "Roque",
+      "translation": "Roque"
+    },
+    {
+      "name": "Rugby",
+      "aliases": [
+        "Rugby 7",
+        "Rugby sevens"
+      ],
+      "translation": "Rugby"
+    },
+    {
+      "name": "Saltos",
+      "aliases": [
+        "Clavados"
+      ],
+      "translation": "Saltos Ornamentais"
+    },
+    {
+      "name": "Saltos ecuestres",
+      "aliases": [
+        "Salto ecuestre",
+        "Hípica saltos"
+      ],
+      "translation": "Hipismo Saltos"
+    },
+    {
+      "name": "Skateboarding",
+      "aliases": [
+        "Skate",
+        "Monopatín"
+      ],
+      "translation": "Skate"
+    },
+    {
+      "name": "Sóftbol",
+      "aliases": [
+        "Softbol"
+      ],
+      "translation": "Softbol"
+    },
+    {
+      "name": "Squash",
+      "translation": "Squash"
+    },
+    {
+      "name": "Surf",
+      "translation": "Surfe"
+    },
+    {
+      "name": "Taekwondo",
+      "translation": "Taekwondo"
+    },
+    {
+      "name": "Tenis",
+      "translation": "Tênis"
+    },
+    {
+      "name": "Tenis de mesa",
+      "aliases": [
+        "Ping-pong"
+      ],
+      "translation": "Tênis de Mesa"
+    },
+    {
+      "name": "Tiro con arco",
+      "translation": "Tiro com Arco"
+    },
+    {
+      "name": "Tiro deportivo",
+      "aliases": [
+        "Tiro olímpico"
+      ],
+      "translation": "Tiro Esportivo"
+    },
+    {
+      "name": "Triatlón",
+      "translation": "Triatlo"
+    },
+    {
+      "name": "Vela",
+      "translation": "Vela"
+    },
+    {
+      "name": "Voleibol",
+      "aliases": [
+        "Vóley",
+        "Vóleibol"
+      ],
+      "translation": "Vôlei"
+    },
+    {
+      "name": "Vóley playa",
+      "aliases": [
+        "Voleibol de playa"
+      ],
+      "translation": "Vôlei de Praia"
+    },
+    {
+      "name": "Waterpolo",
+      "aliases": [
+        "Polo acuático"
+      ],
+      "translation": "Polo Aquático"
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "slug": "es-en-el-hospital",
+  "title": "En el Hospital",
+  "category": "Cotidiano",
+  "language": "es",
+  "description": "Áreas, profesionales, equipos e insumos médicos que se encuentran en un hospital.",
+  "tags": [
+    "espanhol",
+    "español",
+    "hospital",
+    "salud",
+    "saúde",
+    "medicina",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Aguja",
+      "translation": "Agulha"
+    },
+    {
+      "name": "Alcohol antiséptico",
+      "aliases": [
+        "Alcohol 70",
+        "Alcohol etílico"
+      ],
+      "translation": "Álcool 70"
+    },
+    {
+      "name": "Algodón",
+      "translation": "Algodão"
+    },
+    {
+      "name": "Ambulancia",
+      "translation": "Ambulância"
+    },
+    {
+      "name": "Analgésico",
+      "translation": "Analgésico"
+    },
+    {
+      "name": "Análisis de sangre",
+      "aliases": [
+        "Examen de sangre"
+      ],
+      "translation": "Exame de sangue"
+    },
+    {
+      "name": "Anestesia",
+      "translation": "Anestesia"
+    },
+    {
+      "name": "Anestesiólogo",
+      "aliases": [
+        "Anestesista"
+      ],
+      "translation": "Anestesista"
+    },
+    {
+      "name": "Antibiótico",
+      "translation": "Antibiótico"
+    },
+    {
+      "name": "Ascensor",
+      "aliases": [
+        "Elevador"
+      ],
+      "translation": "Elevador"
+    },
+    {
+      "name": "Auxiliar de enfermería",
+      "aliases": [
+        "Técnico de enfermería"
+      ],
+      "translation": "Técnico de enfermagem"
+    },
+    {
+      "name": "Banco de sangre",
+      "translation": "Banco de sangue"
+    },
+    {
+      "name": "Báscula",
+      "aliases": [
+        "Balanza"
+      ],
+      "translation": "Balança"
+    },
+    {
+      "name": "Bata hospitalaria",
+      "aliases": [
+        "Bata de paciente"
+      ],
+      "translation": "Avental hospitalar"
+    },
+    {
+      "name": "Bata médica",
+      "aliases": [
+        "Bata blanca",
+        "Mandil"
+      ],
+      "translation": "Jaleco"
+    },
+    {
+      "name": "Bisturí",
+      "translation": "Bisturi"
+    },
+    {
+      "name": "Cama hospitalaria",
+      "translation": "Leito"
+    },
+    {
+      "name": "Camilla",
+      "translation": "Maca"
+    },
+    {
+      "name": "Carro de paro",
+      "aliases": [
+        "Carro de emergencia"
+      ],
+      "translation": "Carrinho de emergência"
+    },
+    {
+      "name": "Catéter",
+      "translation": "Cateter"
+    },
+    {
+      "name": "Certificado médico",
+      "aliases": [
+        "Justificante médico"
+      ],
+      "translation": "Atestado médico"
+    },
+    {
+      "name": "Cirujano",
+      "translation": "Cirurgião"
+    },
+    {
+      "name": "Collarín cervical",
+      "aliases": [
+        "Cuello ortopédico"
+      ],
+      "translation": "Colar cervical"
+    },
+    {
+      "name": "Compresa",
+      "translation": "Compressa"
+    },
+    {
+      "name": "Consultorio",
+      "aliases": [
+        "Consulta"
+      ],
+      "translation": "Consultório"
+    },
+    {
+      "name": "Credencial",
+      "aliases": [
+        "Gafete",
+        "Identificación"
+      ],
+      "translation": "Crachá"
+    },
+    {
+      "name": "Curita",
+      "aliases": [
+        "Tirita",
+        "Apósito"
+      ],
+      "translation": "Curativo"
+    },
+    {
+      "name": "Desfibrilador",
+      "translation": "Desfibrilador"
+    },
+    {
+      "name": "Ecografía",
+      "aliases": [
+        "Ultrasonido"
+      ],
+      "translation": "Ultrassom"
+    },
+    {
+      "name": "Electrocardiograma",
+      "translation": "Eletrocardiograma"
+    },
+    {
+      "name": "Enfermería",
+      "aliases": [
+        "Sala de hospitalización"
+      ],
+      "translation": "Enfermaria"
+    },
+    {
+      "name": "Enfermero",
+      "aliases": [
+        "Enfermera"
+      ],
+      "translation": "Enfermeiro"
+    },
+    {
+      "name": "Esparadrapo",
+      "aliases": [
+        "Cinta médica"
+      ],
+      "translation": "Esparadrapo"
+    },
+    {
+      "name": "Estetoscopio",
+      "translation": "Estetoscópio"
+    },
+    {
+      "name": "Farmacia",
+      "translation": "Farmácia"
+    },
+    {
+      "name": "Férula",
+      "translation": "Tala"
+    },
+    {
+      "name": "Ficha médica",
+      "translation": "Ficha médica"
+    },
+    {
+      "name": "Fisioterapeuta",
+      "translation": "Fisioterapeuta"
+    },
+    {
+      "name": "Gasa",
+      "translation": "Gaze"
+    },
+    {
+      "name": "Gorro quirúrgico",
+      "aliases": [
+        "Gorro desechable"
+      ],
+      "translation": "Touca descartável"
+    },
+    {
+      "name": "Guantes quirúrgicos",
+      "aliases": [
+        "Guantes médicos",
+        "Guantes desechables"
+      ],
+      "translation": "Luva cirúrgica"
+    },
+    {
+      "name": "Guardia de seguridad",
+      "aliases": [
+        "Vigilante",
+        "Seguridad"
+      ],
+      "translation": "Segurança"
+    },
+    {
+      "name": "Habitación",
+      "aliases": [
+        "Cuarto de hospital"
+      ],
+      "translation": "Quarto"
+    },
+    {
+      "name": "Hemograma",
+      "translation": "Hemograma"
+    },
+    {
+      "name": "Historial médico",
+      "aliases": [
+        "Historia clínica",
+        "Expediente médico"
+      ],
+      "translation": "Prontuário"
+    },
+    {
+      "name": "Incubadora",
+      "translation": "Incubadora"
+    },
+    {
+      "name": "Inyección",
+      "translation": "Injeção"
+    },
+    {
+      "name": "Jeringa",
+      "aliases": [
+        "Jeringuilla"
+      ],
+      "translation": "Seringa"
+    },
+    {
+      "name": "Laboratorio",
+      "translation": "Laboratório"
+    },
+    {
+      "name": "Máquina de diálisis",
+      "aliases": [
+        "Máquina de hemodiálisis"
+      ],
+      "translation": "Máquina de hemodiálise"
+    },
+    {
+      "name": "Mascarilla",
+      "aliases": [
+        "Cubrebocas",
+        "Barbijo",
+        "Mascarilla quirúrgica"
+      ],
+      "translation": "Máscara cirúrgica"
+    },
+    {
+      "name": "Medicamento",
+      "aliases": [
+        "Medicina",
+        "Remedio"
+      ],
+      "translation": "Medicamento"
+    },
+    {
+      "name": "Médico",
+      "aliases": [
+        "Doctor"
+      ],
+      "translation": "Médico"
+    },
+    {
+      "name": "Médico de guardia",
+      "aliases": [
+        "Médico de turno"
+      ],
+      "translation": "Plantonista"
+    },
+    {
+      "name": "Monitor cardíaco",
+      "translation": "Monitor cardíaco"
+    },
+    {
+      "name": "Muleta",
+      "aliases": [
+        "Muletas"
+      ],
+      "translation": "Muleta"
+    },
+    {
+      "name": "Nebulizador",
+      "aliases": [
+        "Inhalador"
+      ],
+      "translation": "Nebulizador"
+    },
+    {
+      "name": "Nutricionista",
+      "aliases": [
+        "Nutriólogo"
+      ],
+      "translation": "Nutricionista"
+    },
+    {
+      "name": "Oxígeno",
+      "aliases": [
+        "Tanque de oxígeno"
+      ],
+      "translation": "Oxigênio"
+    },
+    {
+      "name": "Oxímetro",
+      "aliases": [
+        "Pulsioxímetro"
+      ],
+      "translation": "Oxímetro"
+    },
+    {
+      "name": "Paciente",
+      "translation": "Paciente"
+    },
+    {
+      "name": "Pediatra",
+      "translation": "Pediatra"
+    },
+    {
+      "name": "Pinzas",
+      "aliases": [
+        "Pinza"
+      ],
+      "translation": "Pinça"
+    },
+    {
+      "name": "Portasueros",
+      "aliases": [
+        "Soporte de suero",
+        "Atril"
+      ],
+      "translation": "Suporte de soro"
+    },
+    {
+      "name": "Psicólogo",
+      "translation": "Psicólogo"
+    },
+    {
+      "name": "Pulsera de identificación",
+      "aliases": [
+        "Brazalete de identificación"
+      ],
+      "translation": "Pulseira de identificação"
+    },
+    {
+      "name": "Quirófano",
+      "aliases": [
+        "Sala de operaciones"
+      ],
+      "translation": "Centro cirúrgico"
+    },
+    {
+      "name": "Radiografía",
+      "aliases": [
+        "Rayos X"
+      ],
+      "translation": "Raio-X"
+    },
+    {
+      "name": "Recepción",
+      "translation": "Recepção"
+    },
+    {
+      "name": "Receta médica",
+      "translation": "Receita médica"
+    },
+    {
+      "name": "Resonancia magnética",
+      "translation": "Ressonância magnética"
+    },
+    {
+      "name": "Respirador",
+      "aliases": [
+        "Ventilador mecánico"
+      ],
+      "translation": "Respirador"
+    },
+    {
+      "name": "Sala de emergencias",
+      "aliases": [
+        "Urgencias",
+        "Guardia"
+      ],
+      "translation": "Pronto-socorro"
+    },
+    {
+      "name": "Sala de espera",
+      "translation": "Sala de espera"
+    },
+    {
+      "name": "Sangre",
+      "aliases": [
+        "Bolsa de sangre"
+      ],
+      "translation": "Sangue"
+    },
+    {
+      "name": "Silla de ruedas",
+      "translation": "Cadeira de rodas"
+    },
+    {
+      "name": "Suero",
+      "aliases": [
+        "Suero fisiológico"
+      ],
+      "translation": "Soro"
+    },
+    {
+      "name": "Tensiómetro",
+      "aliases": [
+        "Baumanómetro",
+        "Esfigmomanómetro"
+      ],
+      "translation": "Aparelho de pressão"
+    },
+    {
+      "name": "Termómetro",
+      "translation": "Termômetro"
+    },
+    {
+      "name": "Tijeras quirúrgicas",
+      "translation": "Tesoura cirúrgica"
+    },
+    {
+      "name": "Tomógrafo",
+      "aliases": [
+        "Escáner"
+      ],
+      "translation": "Tomógrafo"
+    },
+    {
+      "name": "Triaje",
+      "translation": "Triagem"
+    },
+    {
+      "name": "UCI",
+      "aliases": [
+        "Unidad de cuidados intensivos",
+        "UTI"
+      ],
+      "translation": "UTI"
+    },
+    {
+      "name": "Uniforme quirúrgico",
+      "aliases": [
+        "Pijama quirúrgico",
+        "Filipina médica"
+      ],
+      "translation": "Pijama cirúrgico"
+    },
+    {
+      "name": "Vacuna",
+      "translation": "Vacina"
+    },
+    {
+      "name": "Venda",
+      "aliases": [
+        "Vendaje"
+      ],
+      "translation": "Atadura / Bandagem"
+    },
+    {
+      "name": "Visitante",
+      "translation": "Visitante"
+    },
+    {
+      "name": "Yeso",
+      "aliases": [
+        "Escayola"
+      ],
+      "translation": "Gesso"
+    }
+  ]
+}

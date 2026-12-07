@@ -1,0 +1,409 @@
+{
+  "slug": "es-flores",
+  "title": "Flores (ES)",
+  "category": "Natureza",
+  "language": "es",
+  "description": "Flores ornamentales, tropicales y silvestres populares en español.",
+  "tags": [
+    "espanhol",
+    "español",
+    "flores",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Aciano",
+      "translation": "Centáurea"
+    },
+    {
+      "name": "Alamanda",
+      "translation": "Alamanda"
+    },
+    {
+      "name": "Alegría del hogar",
+      "aliases": [
+        "Balsamina"
+      ],
+      "translation": "Beijo-turco / Maria-sem-vergonha"
+    },
+    {
+      "name": "Alstroemeria",
+      "aliases": [
+        "Astromelia",
+        "Lirio de los incas"
+      ],
+      "translation": "Astromélia / Lírio-dos-incas"
+    },
+    {
+      "name": "Amapola",
+      "translation": "Papoula"
+    },
+    {
+      "name": "Amarilis",
+      "translation": "Amarílis / Açucena"
+    },
+    {
+      "name": "Anémona",
+      "translation": "Anêmona"
+    },
+    {
+      "name": "Anturio",
+      "translation": "Antúrio"
+    },
+    {
+      "name": "Áster",
+      "translation": "Áster"
+    },
+    {
+      "name": "Ave del paraíso",
+      "aliases": [
+        "Estrelitzia"
+      ],
+      "translation": "Estrelítzia / Ave-do-paraíso"
+    },
+    {
+      "name": "Azafrán",
+      "translation": "Açafrão / Croco"
+    },
+    {
+      "name": "Azahar",
+      "aliases": [
+        "Flor de naranjo"
+      ],
+      "translation": "Flor-de-laranjeira"
+    },
+    {
+      "name": "Azalea",
+      "translation": "Azaleia"
+    },
+    {
+      "name": "Begonia",
+      "translation": "Begônia"
+    },
+    {
+      "name": "Boca de dragón",
+      "aliases": [
+        "Antirrino"
+      ],
+      "translation": "Boca-de-leão"
+    },
+    {
+      "name": "Brezo",
+      "translation": "Urze"
+    },
+    {
+      "name": "Bromelia",
+      "translation": "Bromélia"
+    },
+    {
+      "name": "Buganvilla",
+      "aliases": [
+        "Bugambilia",
+        "Santa Rita",
+        "Veranera"
+      ],
+      "translation": "Primavera / Buganvília"
+    },
+    {
+      "name": "Cala",
+      "aliases": [
+        "Cartucho"
+      ],
+      "translation": "Copo-de-leite"
+    },
+    {
+      "name": "Caléndula",
+      "translation": "Calêndula"
+    },
+    {
+      "name": "Camelia",
+      "translation": "Camélia"
+    },
+    {
+      "name": "Campanilla",
+      "translation": "Campânula"
+    },
+    {
+      "name": "Capuchina",
+      "translation": "Capuchinha"
+    },
+    {
+      "name": "Celosía",
+      "aliases": [
+        "Cresta de gallo"
+      ],
+      "translation": "Celósia / Crista-de-galo"
+    },
+    {
+      "name": "Cempasúchil",
+      "aliases": [
+        "Tagete",
+        "Clavel chino"
+      ],
+      "translation": "Tagetes / Cravo-de-defunto"
+    },
+    {
+      "name": "Clavel",
+      "translation": "Cravo"
+    },
+    {
+      "name": "Clavelina",
+      "translation": "Cravina"
+    },
+    {
+      "name": "Cosmos",
+      "translation": "Cosmos"
+    },
+    {
+      "name": "Crisantemo",
+      "translation": "Crisântemo"
+    },
+    {
+      "name": "Dalia",
+      "translation": "Dália"
+    },
+    {
+      "name": "Dedalera",
+      "translation": "Dedaleira"
+    },
+    {
+      "name": "Diente de león",
+      "translation": "Dente-de-leão"
+    },
+    {
+      "name": "Edelweiss",
+      "aliases": [
+        "Flor de las nieves"
+      ],
+      "translation": "Edelweiss / Flor-das-neves"
+    },
+    {
+      "name": "Flor de cera",
+      "translation": "Flor-de-cera"
+    },
+    {
+      "name": "Flor de cerezo",
+      "aliases": [
+        "Sakura"
+      ],
+      "translation": "Flor-de-cerejeira"
+    },
+    {
+      "name": "Flor de loto",
+      "aliases": [
+        "Loto"
+      ],
+      "translation": "Flor-de-lótus"
+    },
+    {
+      "name": "Frangipani",
+      "aliases": [
+        "Plumeria"
+      ],
+      "translation": "Jasmim-manga"
+    },
+    {
+      "name": "Fresia",
+      "translation": "Frésia"
+    },
+    {
+      "name": "Fucsia",
+      "translation": "Fúcsia / Brinco-de-princesa"
+    },
+    {
+      "name": "Gardenia",
+      "translation": "Gardênia"
+    },
+    {
+      "name": "Gazania",
+      "translation": "Gazânia"
+    },
+    {
+      "name": "Geranio",
+      "translation": "Gerânio"
+    },
+    {
+      "name": "Gerbera",
+      "translation": "Gérbera"
+    },
+    {
+      "name": "Gipsófila",
+      "aliases": [
+        "Velo de novia",
+        "Nube"
+      ],
+      "translation": "Mosquitinho / Véu-de-noiva"
+    },
+    {
+      "name": "Girasol",
+      "translation": "Girassol"
+    },
+    {
+      "name": "Gladiolo",
+      "translation": "Gladíolo"
+    },
+    {
+      "name": "Glicinia",
+      "aliases": [
+        "Wisteria"
+      ],
+      "translation": "Glicínia"
+    },
+    {
+      "name": "Gloria de la mañana",
+      "translation": "Ipomeia / Glória-da-manhã"
+    },
+    {
+      "name": "Heliconia",
+      "translation": "Helicônia"
+    },
+    {
+      "name": "Hibisco",
+      "translation": "Hibisco"
+    },
+    {
+      "name": "Hortensia",
+      "translation": "Hortênsia"
+    },
+    {
+      "name": "Iris",
+      "translation": "Íris"
+    },
+    {
+      "name": "Jacinto",
+      "translation": "Jacinto"
+    },
+    {
+      "name": "Jazmín",
+      "translation": "Jasmim"
+    },
+    {
+      "name": "Kalanchoe",
+      "translation": "Kalanchoe / Flor-da-fortuna"
+    },
+    {
+      "name": "Lavanda",
+      "aliases": [
+        "Espliego"
+      ],
+      "translation": "Lavanda / Alfazema"
+    },
+    {
+      "name": "Lila",
+      "translation": "Lilás"
+    },
+    {
+      "name": "Lirio",
+      "aliases": [
+        "Azucena"
+      ],
+      "translation": "Lírio"
+    },
+    {
+      "name": "Lirio de la paz",
+      "aliases": [
+        "Cuna de Moisés",
+        "Espatifilo"
+      ],
+      "translation": "Lírio-da-paz"
+    },
+    {
+      "name": "Lisianthus",
+      "translation": "Lisianthus"
+    },
+    {
+      "name": "Madreselva",
+      "translation": "Madressilva"
+    },
+    {
+      "name": "Magnolia",
+      "translation": "Magnólia"
+    },
+    {
+      "name": "Margarita",
+      "translation": "Margarida"
+    },
+    {
+      "name": "Narciso",
+      "translation": "Narciso"
+    },
+    {
+      "name": "Nenúfar",
+      "translation": "Nenúfar"
+    },
+    {
+      "name": "Nomeolvides",
+      "aliases": [
+        "Miosotis"
+      ],
+      "translation": "Miosótis / Não-me-esqueças"
+    },
+    {
+      "name": "Orquídea",
+      "translation": "Orquídea"
+    },
+    {
+      "name": "Pensamiento",
+      "translation": "Amor-perfeito"
+    },
+    {
+      "name": "Peonía",
+      "translation": "Peônia"
+    },
+    {
+      "name": "Petunia",
+      "translation": "Petúnia"
+    },
+    {
+      "name": "Prímula",
+      "translation": "Prímula"
+    },
+    {
+      "name": "Ranúnculo",
+      "translation": "Ranúnculo"
+    },
+    {
+      "name": "Rododendro",
+      "translation": "Rododendro"
+    },
+    {
+      "name": "Rosa",
+      "translation": "Rosa"
+    },
+    {
+      "name": "Rosa del desierto",
+      "translation": "Rosa-do-deserto"
+    },
+    {
+      "name": "Siempreviva",
+      "translation": "Sempre-viva"
+    },
+    {
+      "name": "Trébol",
+      "translation": "Trevo"
+    },
+    {
+      "name": "Tulipán",
+      "translation": "Tulipa"
+    },
+    {
+      "name": "Verbena",
+      "translation": "Verbena"
+    },
+    {
+      "name": "Victoria regia",
+      "aliases": [
+        "Victoria amazónica"
+      ],
+      "translation": "Vitória-régia"
+    },
+    {
+      "name": "Violeta",
+      "translation": "Violeta"
+    },
+    {
+      "name": "Zinnia",
+      "translation": "Zínia"
+    }
+  ]
+}

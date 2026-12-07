@@ -1,0 +1,76 @@
+{
+  "slug": "en-capitals-of-oceania",
+  "title": "Capitals of Oceania",
+  "category": "Geografia",
+  "language": "en",
+  "description": "National capitals of the 14 sovereign countries of Oceania in English with Portuguese translation.",
+  "tags": [
+    "inglês",
+    "english",
+    "capitals",
+    "capitais",
+    "oceania",
+    "geografia"
+  ],
+  "items": [
+    {
+      "name": "Apia",
+      "translation": "Apia (Samoa)"
+    },
+    {
+      "name": "Canberra",
+      "translation": "Canberra (Austrália)"
+    },
+    {
+      "name": "Funafuti",
+      "translation": "Funafuti (Tuvalu)"
+    },
+    {
+      "name": "Honiara",
+      "translation": "Honiara (Ilhas Salomão)"
+    },
+    {
+      "name": "Majuro",
+      "translation": "Majuro (Ilhas Marshall)"
+    },
+    {
+      "name": "Ngerulmud",
+      "translation": "Ngerulmud (Palau)"
+    },
+    {
+      "name": "Nuku'alofa",
+      "translation": "Nuku'alofa (Tonga)"
+    },
+    {
+      "name": "Palikir",
+      "translation": "Palikir (Micronésia)"
+    },
+    {
+      "name": "Port Moresby",
+      "translation": "Port Moresby (Papua-Nova Guiné)"
+    },
+    {
+      "name": "Port Vila",
+      "translation": "Port Vila (Vanuatu)"
+    },
+    {
+      "name": "South Tarawa",
+      "aliases": [
+        "Tarawa"
+      ],
+      "translation": "Tarawa do Sul (Kiribati)"
+    },
+    {
+      "name": "Suva",
+      "translation": "Suva (Fiji)"
+    },
+    {
+      "name": "Wellington",
+      "translation": "Wellington (Nova Zelândia)"
+    },
+    {
+      "name": "Yaren",
+      "translation": "Yaren (Nauru)"
+    }
+  ]
+}

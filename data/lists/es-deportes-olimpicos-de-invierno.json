@@ -1,0 +1,111 @@
+{
+  "slug": "es-deportes-olimpicos-de-invierno",
+  "title": "Deportes Olímpicos de Invierno",
+  "category": "Esportes",
+  "language": "es",
+  "description": "Modalidades olímpicas de invierno, incluido el esquí de montaña y la patrulla militar, en español.",
+  "tags": [
+    "espanhol",
+    "español",
+    "juegos olímpicos de invierno",
+    "deportes",
+    "esportes",
+    "inverno",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Biatlón",
+      "translation": "Biatlo"
+    },
+    {
+      "name": "Bobsleigh",
+      "aliases": [
+        "Bobsled"
+      ],
+      "translation": "Bobsled"
+    },
+    {
+      "name": "Combinada nórdica",
+      "translation": "Combinado Nórdico"
+    },
+    {
+      "name": "Curling",
+      "translation": "Curling"
+    },
+    {
+      "name": "Esquí acrobático",
+      "aliases": [
+        "Esquí estilo libre"
+      ],
+      "translation": "Esqui Estilo Livre"
+    },
+    {
+      "name": "Esquí alpino",
+      "translation": "Esqui Alpino"
+    },
+    {
+      "name": "Esquí de fondo",
+      "aliases": [
+        "Esquí cross-country"
+      ],
+      "translation": "Esqui Cross-Country"
+    },
+    {
+      "name": "Esquí de montaña",
+      "aliases": [
+        "Esquí alpinismo"
+      ],
+      "translation": "Esqui de Montanha"
+    },
+    {
+      "name": "Hockey sobre hielo",
+      "translation": "Hóquei no Gelo"
+    },
+    {
+      "name": "Luge",
+      "translation": "Luge"
+    },
+    {
+      "name": "Patinaje artístico",
+      "aliases": [
+        "Patinaje artístico sobre hielo"
+      ],
+      "translation": "Patinação Artística"
+    },
+    {
+      "name": "Patinaje de velocidad",
+      "translation": "Patinação de Velocidade"
+    },
+    {
+      "name": "Patinaje de velocidad sobre pista corta",
+      "aliases": [
+        "Short track",
+        "Patinaje en pista corta"
+      ],
+      "translation": "Patinação de Velocidade em Pista Curta"
+    },
+    {
+      "name": "Patrulla militar",
+      "translation": "Patrulha Militar"
+    },
+    {
+      "name": "Salto de esquí",
+      "aliases": [
+        "Saltos de esquí"
+      ],
+      "translation": "Salto de Esqui"
+    },
+    {
+      "name": "Skeleton",
+      "translation": "Skeleton"
+    },
+    {
+      "name": "Snowboard",
+      "aliases": [
+        "Snowboarding"
+      ],
+      "translation": "Snowboard"
+    }
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "slug": "en-in-a-womans-purse",
+  "title": "In a Woman's Purse",
+  "category": "Cotidiano",
+  "language": "en",
+  "description": "Cosmetics, documents, accessories and everyday essentials carried in a purse.",
+  "tags": [
+    "inglês",
+    "english",
+    "purse",
+    "handbag",
+    "bolsa",
+    "cotidiano",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Adhesive bandage",
+      "aliases": [
+        "Band-Aid",
+        "Plaster"
+      ],
+      "translation": "Band-aid"
+    },
+    {
+      "name": "Bank statement",
+      "translation": "Extrato bancário"
+    },
+    {
+      "name": "Birth control pills",
+      "aliases": [
+        "Contraceptive pills"
+      ],
+      "translation": "Anticoncepcional"
+    },
+    {
+      "name": "Blush",
+      "aliases": [
+        "Rouge"
+      ],
+      "translation": "Blush"
+    },
+    {
+      "name": "Bobby pin",
+      "aliases": [
+        "Hairpin"
+      ],
+      "translation": "Grampo de cabelo"
+    },
+    {
+      "name": "Book",
+      "translation": "Livro"
+    },
+    {
+      "name": "Bracelet",
+      "translation": "Pulseira"
+    },
+    {
+      "name": "Business card",
+      "translation": "Cartão de visita"
+    },
+    {
+      "name": "Button",
+      "translation": "Botão"
+    },
+    {
+      "name": "Calculator",
+      "translation": "Calculadora"
+    },
+    {
+      "name": "Cap",
+      "translation": "Boné"
+    },
+    {
+      "name": "Cash",
+      "aliases": [
+        "Money"
+      ],
+      "translation": "Dinheiro"
+    },
+    {
+      "name": "Cell phone",
+      "aliases": [
+        "Mobile phone",
+        "Smartphone"
+      ],
+      "translation": "Celular"
+    },
+    {
+      "name": "Checkbook",
+      "aliases": [
+        "Chequebook"
+      ],
+      "translation": "Talão de cheque"
+    },
+    {
+      "name": "Chewing gum",
+      "aliases": [
+        "Gum"
+      ],
+      "translation": "Chiclete"
+    },
+    {
+      "name": "Chocolate",
+      "translation": "Chocolate"
+    },
+    {
+      "name": "Coins",
+      "aliases": [
+        "Coin",
+        "Change"
+      ],
+      "translation": "Moeda"
+    },
+    {
+      "name": "Comb",
+      "translation": "Pente"
+    },
+    {
+      "name": "Compact mirror",
+      "aliases": [
+        "Mirror"
+      ],
+      "translation": "Espelho"
+    },
+    {
+      "name": "Compact powder",
+      "aliases": [
+        "Pressed powder",
+        "Face powder"
+      ],
+      "translation": "Pó compacto"
+    },
+    {
+      "name": "Concealer",
+      "translation": "Corretivo"
+    },
+    {
+      "name": "Condom",
+      "translation": "Preservativo"
+    },
+    {
+      "name": "Contact lenses",
+      "aliases": [
+        "Contacts"
+      ],
+      "translation": "Lente de contato"
+    },
+    {
+      "name": "Costume jewelry",
+      "aliases": [
+        "Jewelry"
+      ],
+      "translation": "Bijuteria"
+    },
+    {
+      "name": "Cotton pad",
+      "aliases": [
+        "Cotton ball",
+        "Cotton"
+      ],
+      "translation": "Algodão"
+    },
+    {
+      "name": "Cotton swabs",
+      "aliases": [
+        "Q-tips",
+        "Cotton buds"
+      ],
+      "translation": "Cotonete"
+    },
+    {
+      "name": "Credit card",
+      "translation": "Cartão de crédito"
+    },
+    {
+      "name": "Cuticle nipper",
+      "aliases": [
+        "Nail clippers"
+      ],
+      "translation": "Alicate de unha"
+    },
+    {
+      "name": "Debit card",
+      "translation": "Cartão de débito"
+    },
+    {
+      "name": "Dental floss",
+      "aliases": [
+        "Floss"
+      ],
+      "translation": "Fio dental"
+    },
+    {
+      "name": "Deodorant",
+      "translation": "Desodorante"
+    },
+    {
+      "name": "Documents",
+      "aliases": [
+        "Paperwork"
+      ],
+      "translation": "Documento"
+    },
+    {
+      "name": "Driver's license",
+      "aliases": [
+        "Driving licence"
+      ],
+      "translation": "CNH / Carteira de motorista"
+    },
+    {
+      "name": "Earrings",
+      "aliases": [
+        "Earring"
+      ],
+      "translation": "Brinco"
+    },
+    {
+      "name": "Eye drops",
+      "translation": "Colírio"
+    },
+    {
+      "name": "Eye pencil",
+      "aliases": [
+        "Kohl pencil"
+      ],
+      "translation": "Lápis de olho"
+    },
+    {
+      "name": "Eyeglasses",
+      "aliases": [
+        "Glasses",
+        "Prescription glasses"
+      ],
+      "translation": "Óculos de grau"
+    },
+    {
+      "name": "Eyeliner",
+      "aliases": [
+        "Liquid eyeliner"
+      ],
+      "translation": "Delineador"
+    },
+    {
+      "name": "Eyeshadow",
+      "translation": "Sombra"
+    },
+    {
+      "name": "Face mask",
+      "aliases": [
+        "Mask"
+      ],
+      "translation": "Máscara facial"
+    },
+    {
+      "name": "Flash drive",
+      "aliases": [
+        "USB drive",
+        "Thumb drive"
+      ],
+      "translation": "Pen drive"
+    },
+    {
+      "name": "Flashlight",
+      "aliases": [
+        "Torch"
+      ],
+      "translation": "Lanterna"
+    },
+    {
+      "name": "Foundation",
+      "translation": "Base"
+    },
+    {
+      "name": "Gloves",
+      "aliases": [
+        "Glove"
+      ],
+      "translation": "Luva"
+    },
+    {
+      "name": "Granola bar",
+      "aliases": [
+        "Cereal bar"
+      ],
+      "translation": "Barra de cereal"
+    },
+    {
+      "name": "Hair clip",
+      "aliases": [
+        "Barrette"
+      ],
+      "translation": "Presilha de cabelo"
+    },
+    {
+      "name": "Hair tie",
+      "aliases": [
+        "Hair elastic"
+      ],
+      "translation": "Elástico de cabelo"
+    },
+    {
+      "name": "Hairbrush",
+      "translation": "Escova de cabelo"
+    },
+    {
+      "name": "Hand cream",
+      "aliases": [
+        "Hand lotion"
+      ],
+      "translation": "Creme para as mãos"
+    },
+    {
+      "name": "Hand sanitizer",
+      "translation": "Álcool em gel"
+    },
+    {
+      "name": "Headband",
+      "translation": "Tiara"
+    },
+    {
+      "name": "Headphones",
+      "aliases": [
+        "Earphones",
+        "Earbuds"
+      ],
+      "translation": "Fone de ouvido"
+    },
+    {
+      "name": "Highlighter",
+      "translation": "Iluminador"
+    },
+    {
+      "name": "ID card",
+      "aliases": [
+        "ID",
+        "Identity card"
+      ],
+      "translation": "Identidade / RG"
+    },
+    {
+      "name": "Keychain",
+      "aliases": [
+        "Key ring"
+      ],
+      "translation": "Chaveiro"
+    },
+    {
+      "name": "Keys",
+      "aliases": [
+        "Key"
+      ],
+      "translation": "Chave"
+    },
+    {
+      "name": "Lip balm",
+      "aliases": [
+        "Chapstick"
+      ],
+      "translation": "Protetor labial / Manteiga de cacau"
+    },
+    {
+      "name": "Lip gloss",
+      "aliases": [
+        "Gloss"
+      ],
+      "translation": "Gloss"
+    },
+    {
+      "name": "Lip liner",
+      "aliases": [
+        "Lip pencil"
+      ],
+      "translation": "Lápis de boca"
+    },
+    {
+      "name": "Lipstick",
+      "translation": "Batom"
+    },
+    {
+      "name": "Makeup bag",
+      "aliases": [
+        "Cosmetic bag",
+        "Toiletry bag"
+      ],
+      "translation": "Nécessaire"
+    },
+    {
+      "name": "Makeup brush",
+      "translation": "Pincel de maquiagem"
+    },
+    {
+      "name": "Mascara",
+      "translation": "Rímel"
+    },
+    {
+      "name": "Medicine",
+      "aliases": [
+        "Medication"
+      ],
+      "translation": "Remédio"
+    },
+    {
+      "name": "Mints",
+      "aliases": [
+        "Candy",
+        "Drops"
+      ],
+      "translation": "Bala"
+    },
+    {
+      "name": "Moisturizer",
+      "aliases": [
+        "Lotion"
+      ],
+      "translation": "Creme hidratante"
+    },
+    {
+      "name": "Nail file",
+      "aliases": [
+        "Emery board"
+      ],
+      "translation": "Lixa de unha"
+    },
+    {
+      "name": "Nail polish",
+      "translation": "Esmalte"
+    },
+    {
+      "name": "Nail polish remover",
+      "aliases": [
+        "Acetone"
+      ],
+      "translation": "Acetona / Removedor de esmalte"
+    },
+    {
+      "name": "Notebook",
+      "translation": "Caderno"
+    },
+    {
+      "name": "Notepad",
+      "aliases": [
+        "Memo pad"
+      ],
+      "translation": "Bloco de anotações"
+    },
+    {
+      "name": "Painkiller",
+      "aliases": [
+        "Pain reliever"
+      ],
+      "translation": "Analgésico"
+    },
+    {
+      "name": "Passport",
+      "translation": "Passaporte"
+    },
+    {
+      "name": "Pen",
+      "translation": "Caneta"
+    },
+    {
+      "name": "Pencil",
+      "translation": "Lápis"
+    },
+    {
+      "name": "Pencil case",
+      "aliases": [
+        "Pouch"
+      ],
+      "translation": "Estojo"
+    },
+    {
+      "name": "Perfume",
+      "translation": "Perfume"
+    },
+    {
+      "name": "Phone charger",
+      "aliases": [
+        "Charger"
+      ],
+      "translation": "Carregador de celular"
+    },
+    {
+      "name": "Photo",
+      "aliases": [
+        "Photograph"
+      ],
+      "translation": "Foto"
+    },
+    {
+      "name": "Pill",
+      "aliases": [
+        "Pills"
+      ],
+      "translation": "Comprimido"
+    },
+    {
+      "name": "Planner",
+      "aliases": [
+        "Day planner",
+        "Agenda"
+      ],
+      "translation": "Agenda"
+    },
+    {
+      "name": "Pocket knife",
+      "aliases": [
+        "Swiss Army knife"
+      ],
+      "translation": "Canivete"
+    },
+    {
+      "name": "Pocket notebook",
+      "aliases": [
+        "Small notebook"
+      ],
+      "translation": "Caderneta"
+    },
+    {
+      "name": "Power bank",
+      "aliases": [
+        "Portable charger"
+      ],
+      "translation": "Power bank / Carregador portátil"
+    },
+    {
+      "name": "Receipt",
+      "translation": "Cupom fiscal"
+    },
+    {
+      "name": "Ring",
+      "translation": "Anel"
+    },
+    {
+      "name": "Safety pin",
+      "aliases": [
+        "Pin"
+      ],
+      "translation": "Alfinete"
+    },
+    {
+      "name": "Sanitary pad",
+      "aliases": [
+        "Pad",
+        "Menstrual pad"
+      ],
+      "translation": "Absorvente"
+    },
+    {
+      "name": "Scarf",
+      "translation": "Cachecol"
+    },
+    {
+      "name": "Scissors",
+      "translation": "Tesoura"
+    },
+    {
+      "name": "Scrunchie",
+      "translation": "Xuxinha"
+    },
+    {
+      "name": "Sewing needle",
+      "aliases": [
+        "Needle"
+      ],
+      "translation": "Agulha"
+    },
+    {
+      "name": "Sunglasses",
+      "aliases": [
+        "Shades"
+      ],
+      "translation": "Óculos de sol"
+    },
+    {
+      "name": "Sunscreen",
+      "aliases": [
+        "Sunblock"
+      ],
+      "translation": "Protetor solar"
+    },
+    {
+      "name": "Tablet",
+      "aliases": [
+        "iPad"
+      ],
+      "translation": "Tablet"
+    },
+    {
+      "name": "Tissues",
+      "aliases": [
+        "Kleenex",
+        "Pocket tissues"
+      ],
+      "translation": "Lenço de papel"
+    },
+    {
+      "name": "Toilet paper",
+      "translation": "Papel higiênico"
+    },
+    {
+      "name": "Toothbrush",
+      "translation": "Escova de dente"
+    },
+    {
+      "name": "Toothpaste",
+      "translation": "Pasta de dente"
+    },
+    {
+      "name": "Transit card",
+      "aliases": [
+        "Metro card",
+        "Bus pass"
+      ],
+      "translation": "Cartão de transporte"
+    },
+    {
+      "name": "Tweezers",
+      "translation": "Pinça"
+    },
+    {
+      "name": "Umbrella",
+      "translation": "Guarda-chuva"
+    },
+    {
+      "name": "Wallet",
+      "translation": "Carteira"
+    },
+    {
+      "name": "Watch",
+      "aliases": [
+        "Wristwatch"
+      ],
+      "translation": "Relógio"
+    },
+    {
+      "name": "Water bottle",
+      "aliases": [
+        "Bottle of water"
+      ],
+      "translation": "Garrafa de água"
+    },
+    {
+      "name": "Wet wipes",
+      "aliases": [
+        "Wipes",
+        "Baby wipes"
+      ],
+      "translation": "Lenço umedecido"
+    }
+  ]
+}

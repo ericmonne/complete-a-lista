@@ -1,0 +1,241 @@
+{
+  "slug": "en-capitals-of-asia",
+  "title": "Capitals of Asia",
+  "category": "Geografia",
+  "language": "en",
+  "description": "National capitals of the sovereign countries of Asia in English with Portuguese translation.",
+  "tags": [
+    "inglês",
+    "english",
+    "capitals",
+    "capitais",
+    "asia",
+    "ásia",
+    "geografia"
+  ],
+  "items": [
+    {
+      "name": "Abu Dhabi",
+      "translation": "Abu Dhabi (Emirados Árabes Unidos)"
+    },
+    {
+      "name": "Amman",
+      "translation": "Amã (Jordânia)"
+    },
+    {
+      "name": "Ankara",
+      "translation": "Ancara (Turquia)"
+    },
+    {
+      "name": "Ashgabat",
+      "translation": "Asgabate (Turcomenistão)"
+    },
+    {
+      "name": "Astana",
+      "aliases": [
+        "Nur-Sultan"
+      ],
+      "translation": "Astana (Cazaquistão)"
+    },
+    {
+      "name": "Baghdad",
+      "translation": "Bagdá (Iraque)"
+    },
+    {
+      "name": "Baku",
+      "translation": "Baku (Azerbaijão)"
+    },
+    {
+      "name": "Bandar Seri Begawan",
+      "translation": "Bandar Seri Begawan (Brunei)"
+    },
+    {
+      "name": "Bangkok",
+      "translation": "Bangcoc (Tailândia)"
+    },
+    {
+      "name": "Beijing",
+      "aliases": [
+        "Peking"
+      ],
+      "translation": "Pequim (China)"
+    },
+    {
+      "name": "Beirut",
+      "translation": "Beirute (Líbano)"
+    },
+    {
+      "name": "Bishkek",
+      "translation": "Bishkek (Quirguistão)"
+    },
+    {
+      "name": "Colombo",
+      "aliases": [
+        "Sri Jayawardenepura Kotte"
+      ],
+      "translation": "Colombo (Sri Lanka)"
+    },
+    {
+      "name": "Damascus",
+      "translation": "Damasco (Síria)"
+    },
+    {
+      "name": "Dhaka",
+      "aliases": [
+        "Dacca"
+      ],
+      "translation": "Daca (Bangladesh)"
+    },
+    {
+      "name": "Dili",
+      "translation": "Díli (Timor-Leste)"
+    },
+    {
+      "name": "Doha",
+      "translation": "Doha (Catar)"
+    },
+    {
+      "name": "Dushanbe",
+      "translation": "Dushanbe (Tajiquistão)"
+    },
+    {
+      "name": "Hanoi",
+      "translation": "Hanói (Vietnã)"
+    },
+    {
+      "name": "Islamabad",
+      "translation": "Islamabad (Paquistão)"
+    },
+    {
+      "name": "Jakarta",
+      "translation": "Jacarta (Indonésia)"
+    },
+    {
+      "name": "Jerusalem",
+      "aliases": [
+        "Tel Aviv"
+      ],
+      "translation": "Jerusalém (Israel)"
+    },
+    {
+      "name": "Kabul",
+      "translation": "Cabul (Afeganistão)"
+    },
+    {
+      "name": "Kathmandu",
+      "translation": "Catmandu (Nepal)"
+    },
+    {
+      "name": "Kuala Lumpur",
+      "translation": "Kuala Lumpur (Malásia)"
+    },
+    {
+      "name": "Kuwait City",
+      "aliases": [
+        "Kuwait"
+      ],
+      "translation": "Kuwait (Kuwait)"
+    },
+    {
+      "name": "Male",
+      "translation": "Malé (Maldivas)"
+    },
+    {
+      "name": "Manama",
+      "translation": "Manama (Bahrein)"
+    },
+    {
+      "name": "Manila",
+      "translation": "Manila (Filipinas)"
+    },
+    {
+      "name": "Muscat",
+      "translation": "Mascate (Omã)"
+    },
+    {
+      "name": "Naypyidaw",
+      "aliases": [
+        "Nay Pyi Taw"
+      ],
+      "translation": "Naypyidaw (Mianmar)"
+    },
+    {
+      "name": "New Delhi",
+      "translation": "Nova Délhi (Índia)"
+    },
+    {
+      "name": "Nicosia",
+      "translation": "Nicósia (Chipre)"
+    },
+    {
+      "name": "Phnom Penh",
+      "translation": "Phnom Penh (Camboja)"
+    },
+    {
+      "name": "Pyongyang",
+      "translation": "Pyongyang (Coreia do Norte)"
+    },
+    {
+      "name": "Ramallah",
+      "translation": "Ramallah (Palestina)"
+    },
+    {
+      "name": "Riyadh",
+      "translation": "Riade (Arábia Saudita)"
+    },
+    {
+      "name": "Sanaa",
+      "aliases": [
+        "Sana'a"
+      ],
+      "translation": "Sanaa (Iêmen)"
+    },
+    {
+      "name": "Seoul",
+      "translation": "Seul (Coreia do Sul)"
+    },
+    {
+      "name": "Singapore",
+      "translation": "Singapura (Singapura)"
+    },
+    {
+      "name": "Taipei",
+      "translation": "Taipé (Taiwan)"
+    },
+    {
+      "name": "Tashkent",
+      "translation": "Tashkent (Uzbequistão)"
+    },
+    {
+      "name": "Tbilisi",
+      "translation": "Tbilisi (Geórgia)"
+    },
+    {
+      "name": "Tehran",
+      "translation": "Teerã (Irã)"
+    },
+    {
+      "name": "Thimphu",
+      "translation": "Thimphu (Butão)"
+    },
+    {
+      "name": "Tokyo",
+      "translation": "Tóquio (Japão)"
+    },
+    {
+      "name": "Ulaanbaatar",
+      "aliases": [
+        "Ulan Bator"
+      ],
+      "translation": "Ulaanbaatar (Mongólia)"
+    },
+    {
+      "name": "Vientiane",
+      "translation": "Vientiane (Laos)"
+    },
+    {
+      "name": "Yerevan",
+      "translation": "Erevan (Armênia)"
+    }
+  ]
+}

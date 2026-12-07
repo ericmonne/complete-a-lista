@@ -1,0 +1,387 @@
+{
+  "slug": "en-insects-and-arthropods",
+  "title": "Insects & Arthropods",
+  "category": "Natureza",
+  "language": "en",
+  "description": "Common insects, arachnids, crustaceans and myriapods in English.",
+  "tags": [
+    "inglês",
+    "english",
+    "insects",
+    "arthropods",
+    "insetos",
+    "artrópodes",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Ant",
+      "translation": "Formiga"
+    },
+    {
+      "name": "Antlion",
+      "translation": "Formiga-leão"
+    },
+    {
+      "name": "Aphid",
+      "translation": "Pulgão"
+    },
+    {
+      "name": "Barnacle",
+      "translation": "Craca"
+    },
+    {
+      "name": "Bedbug",
+      "translation": "Percevejo-de-cama"
+    },
+    {
+      "name": "Bee",
+      "aliases": [
+        "Honeybee"
+      ],
+      "translation": "Abelha"
+    },
+    {
+      "name": "Beetle",
+      "translation": "Besouro"
+    },
+    {
+      "name": "Black widow",
+      "translation": "Viúva-negra"
+    },
+    {
+      "name": "Blue crab",
+      "translation": "Siri-azul / Siri"
+    },
+    {
+      "name": "Brown recluse",
+      "aliases": [
+        "Recluse spider"
+      ],
+      "translation": "Aranha-marrom"
+    },
+    {
+      "name": "Bumblebee",
+      "translation": "Mamangava / Abelha-mamangava"
+    },
+    {
+      "name": "Butterfly",
+      "translation": "Borboleta"
+    },
+    {
+      "name": "Carpenter bee",
+      "translation": "Abelha-carpinteira"
+    },
+    {
+      "name": "Caterpillar",
+      "translation": "Lagarta"
+    },
+    {
+      "name": "Centipede",
+      "translation": "Centopeia / Lacraia"
+    },
+    {
+      "name": "Cicada",
+      "translation": "Cigarra"
+    },
+    {
+      "name": "Cockroach",
+      "aliases": [
+        "Roach"
+      ],
+      "translation": "Barata"
+    },
+    {
+      "name": "Crab",
+      "translation": "Caranguejo"
+    },
+    {
+      "name": "Crayfish",
+      "aliases": [
+        "Crawfish",
+        "Crawdad"
+      ],
+      "translation": "Lagostim"
+    },
+    {
+      "name": "Cricket",
+      "translation": "Grilo"
+    },
+    {
+      "name": "Damselfly",
+      "translation": "Libelinha"
+    },
+    {
+      "name": "Dragonfly",
+      "translation": "Libélula"
+    },
+    {
+      "name": "Dung beetle",
+      "translation": "Rola-bosta"
+    },
+    {
+      "name": "Earwig",
+      "translation": "Tesourinha"
+    },
+    {
+      "name": "Firefly",
+      "aliases": [
+        "Lightning bug"
+      ],
+      "translation": "Vaga-lume / Pirilampo"
+    },
+    {
+      "name": "Flea",
+      "translation": "Pulga"
+    },
+    {
+      "name": "Fly",
+      "aliases": [
+        "Housefly"
+      ],
+      "translation": "Mosca"
+    },
+    {
+      "name": "Fruit fly",
+      "translation": "Mosca-da-fruta"
+    },
+    {
+      "name": "Gnat",
+      "translation": "Mosquito-pólvora / Pernilongo"
+    },
+    {
+      "name": "Grasshopper",
+      "translation": "Gafanhoto"
+    },
+    {
+      "name": "Harvestman",
+      "aliases": [
+        "Daddy longlegs"
+      ],
+      "translation": "Opilião"
+    },
+    {
+      "name": "Hermit crab",
+      "translation": "Ermitão / Caranguejo-eremita"
+    },
+    {
+      "name": "Hornet",
+      "translation": "Vespa-grande / Marimbondo"
+    },
+    {
+      "name": "Horsefly",
+      "aliases": [
+        "Deer fly"
+      ],
+      "translation": "Mutuca"
+    },
+    {
+      "name": "Horseshoe crab",
+      "translation": "Límulo / Caranguejo-ferradura"
+    },
+    {
+      "name": "Jumping spider",
+      "translation": "Aranha-papa-moscas"
+    },
+    {
+      "name": "Katydid",
+      "aliases": [
+        "Bush cricket"
+      ],
+      "translation": "Esperança"
+    },
+    {
+      "name": "King crab",
+      "translation": "Caranguejo-real"
+    },
+    {
+      "name": "Kissing bug",
+      "translation": "Barbeiro"
+    },
+    {
+      "name": "Krill",
+      "translation": "Krill"
+    },
+    {
+      "name": "Ladybug",
+      "aliases": [
+        "Ladybird"
+      ],
+      "translation": "Joaninha"
+    },
+    {
+      "name": "Leaf insect",
+      "translation": "Bicho-folha"
+    },
+    {
+      "name": "Lobster",
+      "translation": "Lagosta"
+    },
+    {
+      "name": "Locust",
+      "translation": "Gafanhoto-migrador"
+    },
+    {
+      "name": "Louse",
+      "translation": "Piolho"
+    },
+    {
+      "name": "Mantis shrimp",
+      "translation": "Tamarutaca / Lagosta-boxeadora"
+    },
+    {
+      "name": "Mayfly",
+      "translation": "Efêmera"
+    },
+    {
+      "name": "Millipede",
+      "translation": "Piolho-de-cobra / Milípede"
+    },
+    {
+      "name": "Mite",
+      "aliases": [
+        "Dust mite"
+      ],
+      "translation": "Ácaro"
+    },
+    {
+      "name": "Mole cricket",
+      "translation": "Paquinha"
+    },
+    {
+      "name": "Monarch butterfly",
+      "translation": "Borboleta-monarca"
+    },
+    {
+      "name": "Mosquito",
+      "translation": "Mosquito"
+    },
+    {
+      "name": "Moth",
+      "translation": "Mariposa"
+    },
+    {
+      "name": "Peacock spider",
+      "translation": "Aranha-pavão"
+    },
+    {
+      "name": "Pill bug",
+      "aliases": [
+        "Roly-poly",
+        "Woodlouse",
+        "Sow bug"
+      ],
+      "translation": "Tatuzinho-de-jardim"
+    },
+    {
+      "name": "Praying mantis",
+      "aliases": [
+        "Mantis"
+      ],
+      "translation": "Louva-a-deus"
+    },
+    {
+      "name": "Rhinoceros beetle",
+      "translation": "Besouro-rinoceronte"
+    },
+    {
+      "name": "Scale insect",
+      "translation": "Cochonilha"
+    },
+    {
+      "name": "Scarab",
+      "aliases": [
+        "Scarab beetle"
+      ],
+      "translation": "Escaravelho"
+    },
+    {
+      "name": "Scorpion",
+      "translation": "Escorpião"
+    },
+    {
+      "name": "Shrimp",
+      "aliases": [
+        "Prawn"
+      ],
+      "translation": "Camarão"
+    },
+    {
+      "name": "Silkworm",
+      "translation": "Bicho-da-seda"
+    },
+    {
+      "name": "Silverfish",
+      "translation": "Traça / Peixinho-de-prata"
+    },
+    {
+      "name": "Spider",
+      "translation": "Aranha"
+    },
+    {
+      "name": "Spider crab",
+      "translation": "Santola"
+    },
+    {
+      "name": "Stag beetle",
+      "translation": "Besouro-cervo"
+    },
+    {
+      "name": "Stick insect",
+      "aliases": [
+        "Walking stick"
+      ],
+      "translation": "Bicho-pau"
+    },
+    {
+      "name": "Stink bug",
+      "translation": "Maria-fedida / Percevejo"
+    },
+    {
+      "name": "Tarantula",
+      "translation": "Tarântula / Caranguejeira"
+    },
+    {
+      "name": "Termite",
+      "translation": "Cupim"
+    },
+    {
+      "name": "Tick",
+      "translation": "Carrapato"
+    },
+    {
+      "name": "Vinegaroon",
+      "aliases": [
+        "Whip scorpion"
+      ],
+      "translation": "Escorpião-vinagre"
+    },
+    {
+      "name": "Wasp",
+      "translation": "Vespa"
+    },
+    {
+      "name": "Water flea",
+      "aliases": [
+        "Daphnia"
+      ],
+      "translation": "Pulga-d'água"
+    },
+    {
+      "name": "Water strider",
+      "translation": "Alfaiate / Percevejo-d'água"
+    },
+    {
+      "name": "Weevil",
+      "translation": "Gorgulho / Caruncho"
+    },
+    {
+      "name": "Wolf spider",
+      "translation": "Aranha-lobo"
+    },
+    {
+      "name": "Yellowjacket",
+      "translation": "Vespa-amarela"
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "slug": "es-arboles",
+  "title": "Árboles",
+  "category": "Natureza",
+  "language": "es",
+  "description": "Árboles nativos, frutales y ornamentales comunes en español.",
+  "tags": [
+    "espanhol",
+    "español",
+    "árboles",
+    "árvores",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Abedul",
+      "translation": "Bétula / Vidoeiro"
+    },
+    {
+      "name": "Abeto",
+      "translation": "Abeto"
+    },
+    {
+      "name": "Acacia",
+      "translation": "Acácia"
+    },
+    {
+      "name": "Acebo",
+      "translation": "Azevinho"
+    },
+    {
+      "name": "Aguacatero",
+      "aliases": [
+        "Palto"
+      ],
+      "translation": "Abacateiro"
+    },
+    {
+      "name": "Álamo",
+      "aliases": [
+        "Chopo"
+      ],
+      "translation": "Álamo / Choupo"
+    },
+    {
+      "name": "Albaricoquero",
+      "translation": "Damasqueiro"
+    },
+    {
+      "name": "Alcornoque",
+      "translation": "Sobreiro"
+    },
+    {
+      "name": "Alerce",
+      "translation": "Larício"
+    },
+    {
+      "name": "Aliso",
+      "translation": "Amieiro"
+    },
+    {
+      "name": "Almendro",
+      "translation": "Amendoeira"
+    },
+    {
+      "name": "Araucaria",
+      "translation": "Araucária"
+    },
+    {
+      "name": "Árbol de anacardo",
+      "aliases": [
+        "Marañón",
+        "Merey"
+      ],
+      "translation": "Cajueiro"
+    },
+    {
+      "name": "Árbol del caucho",
+      "aliases": [
+        "Caucho"
+      ],
+      "translation": "Seringueira"
+    },
+    {
+      "name": "Arce",
+      "translation": "Bordo / Ácer"
+    },
+    {
+      "name": "Avellano",
+      "translation": "Aveleira"
+    },
+    {
+      "name": "Baniano",
+      "translation": "Baniano / Figueira-de-bengala"
+    },
+    {
+      "name": "Baobab",
+      "translation": "Baobá"
+    },
+    {
+      "name": "Cacaotero",
+      "aliases": [
+        "Árbol del cacao"
+      ],
+      "translation": "Cacaueiro"
+    },
+    {
+      "name": "Cafeto",
+      "translation": "Cafeeiro"
+    },
+    {
+      "name": "Canelo",
+      "translation": "Caneleira"
+    },
+    {
+      "name": "Caoba",
+      "translation": "Mogno"
+    },
+    {
+      "name": "Caqui",
+      "translation": "Caquizeiro"
+    },
+    {
+      "name": "Carambolo",
+      "translation": "Caramboleira"
+    },
+    {
+      "name": "Castaño",
+      "translation": "Castanheira"
+    },
+    {
+      "name": "Cedro",
+      "translation": "Cedro"
+    },
+    {
+      "name": "Cerezo",
+      "translation": "Cerejeira"
+    },
+    {
+      "name": "Ciprés",
+      "translation": "Cipreste"
+    },
+    {
+      "name": "Ciruelo",
+      "translation": "Ameixeira"
+    },
+    {
+      "name": "Cocotero",
+      "translation": "Coqueiro"
+    },
+    {
+      "name": "Ébano",
+      "translation": "Ébano"
+    },
+    {
+      "name": "Encina",
+      "translation": "Azinheira"
+    },
+    {
+      "name": "Enebro",
+      "translation": "Zimbro"
+    },
+    {
+      "name": "Espino",
+      "translation": "Espinheiro"
+    },
+    {
+      "name": "Eucalipto",
+      "translation": "Eucalipto"
+    },
+    {
+      "name": "Flamboyán",
+      "aliases": [
+        "Árbol de fuego"
+      ],
+      "translation": "Flamboyant"
+    },
+    {
+      "name": "Fresno",
+      "translation": "Freixo"
+    },
+    {
+      "name": "Ginkgo",
+      "aliases": [
+        "Ginkgo biloba"
+      ],
+      "translation": "Ginkgo"
+    },
+    {
+      "name": "Granado",
+      "translation": "Romãzeira"
+    },
+    {
+      "name": "Guanábano",
+      "translation": "Gravioleira"
+    },
+    {
+      "name": "Guayabo",
+      "translation": "Goiabeira"
+    },
+    {
+      "name": "Haya",
+      "translation": "Faia"
+    },
+    {
+      "name": "Higuera",
+      "translation": "Figueira"
+    },
+    {
+      "name": "Jacarandá",
+      "translation": "Jacarandá"
+    },
+    {
+      "name": "Lapacho",
+      "translation": "Ipê"
+    },
+    {
+      "name": "Laurel",
+      "translation": "Loureiro"
+    },
+    {
+      "name": "Limero",
+      "translation": "Limeira"
+    },
+    {
+      "name": "Limonero",
+      "translation": "Limoeiro"
+    },
+    {
+      "name": "Magnolio",
+      "translation": "Magnólia"
+    },
+    {
+      "name": "Mandarino",
+      "translation": "Tangerineira / Mexeriqueira"
+    },
+    {
+      "name": "Mangle",
+      "translation": "Mangue"
+    },
+    {
+      "name": "Mango",
+      "aliases": [
+        "Árbol de mango"
+      ],
+      "translation": "Mangueira"
+    },
+    {
+      "name": "Manzano",
+      "translation": "Macieira"
+    },
+    {
+      "name": "Melocotonero",
+      "aliases": [
+        "Duraznero"
+      ],
+      "translation": "Pessegueiro"
+    },
+    {
+      "name": "Mimosa",
+      "translation": "Mimosa"
+    },
+    {
+      "name": "Morera",
+      "translation": "Amoreira"
+    },
+    {
+      "name": "Naranjo",
+      "translation": "Laranjeira"
+    },
+    {
+      "name": "Nogal",
+      "translation": "Nogueira"
+    },
+    {
+      "name": "Olivo",
+      "translation": "Oliveira"
+    },
+    {
+      "name": "Olmo",
+      "translation": "Olmo"
+    },
+    {
+      "name": "Palma aceitera",
+      "aliases": [
+        "Palmera de aceite"
+      ],
+      "translation": "Dendezeiro"
+    },
+    {
+      "name": "Palmera",
+      "aliases": [
+        "Palma"
+      ],
+      "translation": "Palmeira"
+    },
+    {
+      "name": "Palmera datilera",
+      "translation": "Tamareira"
+    },
+    {
+      "name": "Palo borracho",
+      "aliases": [
+        "Ceibo"
+      ],
+      "translation": "Paineira"
+    },
+    {
+      "name": "Palo de Brasil",
+      "aliases": [
+        "Palo brasil"
+      ],
+      "translation": "Pau-brasil"
+    },
+    {
+      "name": "Papayo",
+      "translation": "Mamoeiro"
+    },
+    {
+      "name": "Peral",
+      "translation": "Pereira"
+    },
+    {
+      "name": "Pícea",
+      "translation": "Espruce / Pícea"
+    },
+    {
+      "name": "Pino",
+      "translation": "Pinheiro"
+    },
+    {
+      "name": "Platanero",
+      "aliases": [
+        "Banano"
+      ],
+      "translation": "Bananeira"
+    },
+    {
+      "name": "Plátano de sombra",
+      "translation": "Plátano"
+    },
+    {
+      "name": "Roble",
+      "translation": "Carvalho"
+    },
+    {
+      "name": "Sándalo",
+      "translation": "Sândalo"
+    },
+    {
+      "name": "Sauce",
+      "translation": "Salgueiro"
+    },
+    {
+      "name": "Sauce llorón",
+      "translation": "Salgueiro-chorão"
+    },
+    {
+      "name": "Saúco",
+      "translation": "Sabugueiro"
+    },
+    {
+      "name": "Secuoya",
+      "translation": "Sequoia"
+    },
+    {
+      "name": "Tamarindo",
+      "translation": "Tamarindeiro"
+    },
+    {
+      "name": "Teca",
+      "translation": "Teca"
+    },
+    {
+      "name": "Tejo",
+      "translation": "Teixo"
+    },
+    {
+      "name": "Tilo",
+      "translation": "Tília"
+    }
+  ]
+}

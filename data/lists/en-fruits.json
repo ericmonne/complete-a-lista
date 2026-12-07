@@ -1,0 +1,267 @@
+{
+  "slug": "en-fruits",
+  "title": "Fruits",
+  "category": "Natureza",
+  "language": "en",
+  "description": "Common, temperate and tropical fruits in English.",
+  "tags": [
+    "inglês",
+    "english",
+    "fruits",
+    "frutas",
+    "natureza",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Açaí",
+      "aliases": [
+        "Acai"
+      ],
+      "translation": "Açaí"
+    },
+    {
+      "name": "Acerola",
+      "translation": "Acerola"
+    },
+    {
+      "name": "Apple",
+      "translation": "Maçã"
+    },
+    {
+      "name": "Apricot",
+      "translation": "Damasco"
+    },
+    {
+      "name": "Avocado",
+      "translation": "Abacate"
+    },
+    {
+      "name": "Banana",
+      "translation": "Banana"
+    },
+    {
+      "name": "Blackberry",
+      "translation": "Amora"
+    },
+    {
+      "name": "Blueberry",
+      "translation": "Mirtilo"
+    },
+    {
+      "name": "Cacao",
+      "aliases": [
+        "Cocoa"
+      ],
+      "translation": "Cacau"
+    },
+    {
+      "name": "Cantaloupe",
+      "translation": "Melão-cantalupo"
+    },
+    {
+      "name": "Cashew",
+      "aliases": [
+        "Cashew apple"
+      ],
+      "translation": "Caju"
+    },
+    {
+      "name": "Cherry",
+      "translation": "Cereja"
+    },
+    {
+      "name": "Coconut",
+      "translation": "Coco"
+    },
+    {
+      "name": "Cranberry",
+      "translation": "Oxicoco / Cranberry"
+    },
+    {
+      "name": "Date",
+      "translation": "Tâmara"
+    },
+    {
+      "name": "Dragon fruit",
+      "aliases": [
+        "Pitaya",
+        "Pitahaya"
+      ],
+      "translation": "Pitaya"
+    },
+    {
+      "name": "Durian",
+      "translation": "Durião"
+    },
+    {
+      "name": "Fig",
+      "translation": "Figo"
+    },
+    {
+      "name": "Grape",
+      "translation": "Uva"
+    },
+    {
+      "name": "Grapefruit",
+      "aliases": [
+        "Pomelo"
+      ],
+      "translation": "Toranja"
+    },
+    {
+      "name": "Guava",
+      "translation": "Goiaba"
+    },
+    {
+      "name": "Jabuticaba",
+      "aliases": [
+        "Jaboticaba"
+      ],
+      "translation": "Jabuticaba"
+    },
+    {
+      "name": "Jackfruit",
+      "translation": "Jaca"
+    },
+    {
+      "name": "Kiwi",
+      "aliases": [
+        "Kiwifruit"
+      ],
+      "translation": "Kiwi"
+    },
+    {
+      "name": "Lemon",
+      "translation": "Limão-siciliano / Limão"
+    },
+    {
+      "name": "Lime",
+      "translation": "Limão-taiti / Lima"
+    },
+    {
+      "name": "Loquat",
+      "translation": "Nêspera"
+    },
+    {
+      "name": "Lychee",
+      "aliases": [
+        "Litchi"
+      ],
+      "translation": "Lichia"
+    },
+    {
+      "name": "Mango",
+      "translation": "Manga"
+    },
+    {
+      "name": "Mangosteen",
+      "translation": "Mangostão"
+    },
+    {
+      "name": "Melon",
+      "aliases": [
+        "Honeydew"
+      ],
+      "translation": "Melão"
+    },
+    {
+      "name": "Mulberry",
+      "translation": "Amora-silvestre"
+    },
+    {
+      "name": "Nectarine",
+      "translation": "Nectarina"
+    },
+    {
+      "name": "Orange",
+      "translation": "Laranja"
+    },
+    {
+      "name": "Papaya",
+      "aliases": [
+        "Pawpaw"
+      ],
+      "translation": "Mamão / Papaia"
+    },
+    {
+      "name": "Passion fruit",
+      "aliases": [
+        "Passionfruit"
+      ],
+      "translation": "Maracujá"
+    },
+    {
+      "name": "Peach",
+      "translation": "Pêssego"
+    },
+    {
+      "name": "Pear",
+      "translation": "Pera"
+    },
+    {
+      "name": "Persimmon",
+      "translation": "Caqui"
+    },
+    {
+      "name": "Pineapple",
+      "translation": "Abacaxi"
+    },
+    {
+      "name": "Plantain",
+      "translation": "Banana-da-terra"
+    },
+    {
+      "name": "Plum",
+      "translation": "Ameixa"
+    },
+    {
+      "name": "Pomegranate",
+      "translation": "Romã"
+    },
+    {
+      "name": "Quince",
+      "translation": "Marmelo"
+    },
+    {
+      "name": "Rambutan",
+      "translation": "Rambutão"
+    },
+    {
+      "name": "Raspberry",
+      "translation": "Framboesa"
+    },
+    {
+      "name": "Soursop",
+      "translation": "Graviola"
+    },
+    {
+      "name": "Star fruit",
+      "aliases": [
+        "Starfruit",
+        "Carambola"
+      ],
+      "translation": "Carambola"
+    },
+    {
+      "name": "Strawberry",
+      "translation": "Morango"
+    },
+    {
+      "name": "Tamarind",
+      "translation": "Tamarindo"
+    },
+    {
+      "name": "Tangerine",
+      "aliases": [
+        "Mandarin",
+        "Clementine"
+      ],
+      "translation": "Mexerica / Tangerina"
+    },
+    {
+      "name": "Watermelon",
+      "translation": "Melancia"
+    }
+  ]
+}

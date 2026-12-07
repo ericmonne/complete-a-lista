@@ -1,0 +1,415 @@
+{
+  "slug": "es-especias-y-hierbas",
+  "title": "Especias y Hierbas",
+  "category": "Comidas e Bebidas",
+  "language": "es",
+  "description": "Especias, hierbas aromáticas, chiles y condimentos comunes en español.",
+  "tags": [
+    "espanhol",
+    "español",
+    "especias",
+    "hierbas",
+    "temperos",
+    "condimentos",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Aceite de oliva",
+      "translation": "Azeite de oliva"
+    },
+    {
+      "name": "Achiote",
+      "aliases": [
+        "Onoto",
+        "Bija"
+      ],
+      "translation": "Colorau / Urucum"
+    },
+    {
+      "name": "Ajo",
+      "translation": "Alho"
+    },
+    {
+      "name": "Ajo en polvo",
+      "translation": "Alho em pó"
+    },
+    {
+      "name": "Albahaca",
+      "translation": "Manjericão"
+    },
+    {
+      "name": "Alcaparra",
+      "aliases": [
+        "Alcaparras"
+      ],
+      "translation": "Alcaparra"
+    },
+    {
+      "name": "Alcaravea",
+      "translation": "Alcaravia"
+    },
+    {
+      "name": "Anís",
+      "translation": "Erva-doce / Anis"
+    },
+    {
+      "name": "Anís estrellado",
+      "translation": "Anis-estrelado"
+    },
+    {
+      "name": "Azafrán",
+      "translation": "Açafrão"
+    },
+    {
+      "name": "Azúcar",
+      "translation": "Açúcar"
+    },
+    {
+      "name": "Canela",
+      "translation": "Canela"
+    },
+    {
+      "name": "Cardamomo",
+      "translation": "Cardamomo"
+    },
+    {
+      "name": "Cebolla",
+      "translation": "Cebola"
+    },
+    {
+      "name": "Cebolla en polvo",
+      "translation": "Cebola em pó"
+    },
+    {
+      "name": "Cebollino",
+      "aliases": [
+        "Cebollín",
+        "Ciboulette"
+      ],
+      "translation": "Cebolinha"
+    },
+    {
+      "name": "Chile",
+      "aliases": [
+        "Ají",
+        "Guindilla"
+      ],
+      "translation": "Pimenta"
+    },
+    {
+      "name": "Chile en polvo",
+      "aliases": [
+        "Ají en polvo"
+      ],
+      "translation": "Pimenta em pó / Chili em pó"
+    },
+    {
+      "name": "Chimichurri",
+      "translation": "Chimichurri"
+    },
+    {
+      "name": "Cilantro",
+      "aliases": [
+        "Culantro"
+      ],
+      "translation": "Coentro"
+    },
+    {
+      "name": "Clavo",
+      "aliases": [
+        "Clavo de olor",
+        "Clavos"
+      ],
+      "translation": "Cravo-da-índia"
+    },
+    {
+      "name": "Comino",
+      "translation": "Cominho"
+    },
+    {
+      "name": "Cúrcuma",
+      "translation": "Cúrcuma / Açafrão-da-terra"
+    },
+    {
+      "name": "Curry",
+      "translation": "Curry"
+    },
+    {
+      "name": "Enebro",
+      "aliases": [
+        "Bayas de enebro"
+      ],
+      "translation": "Zimbro"
+    },
+    {
+      "name": "Eneldo",
+      "translation": "Endro / Dill"
+    },
+    {
+      "name": "Estragón",
+      "translation": "Estragão"
+    },
+    {
+      "name": "Fenogreco",
+      "aliases": [
+        "Alholva"
+      ],
+      "translation": "Feno-grego"
+    },
+    {
+      "name": "Finas hierbas",
+      "translation": "Ervas finas"
+    },
+    {
+      "name": "Flor de sal",
+      "translation": "Flor de sal"
+    },
+    {
+      "name": "Garam masala",
+      "translation": "Garam masala"
+    },
+    {
+      "name": "Glutamato monosódico",
+      "aliases": [
+        "Ajinomoto"
+      ],
+      "translation": "Glutamato monossódico / Ajinomoto"
+    },
+    {
+      "name": "Hierba limón",
+      "aliases": [
+        "Limoncillo",
+        "Zacate limón",
+        "Caña santa"
+      ],
+      "translation": "Capim-limão / Capim-santo"
+    },
+    {
+      "name": "Hierbas provenzales",
+      "aliases": [
+        "Hierbas de Provenza"
+      ],
+      "translation": "Ervas de Provence"
+    },
+    {
+      "name": "Hinojo",
+      "translation": "Funcho"
+    },
+    {
+      "name": "Hojuelas de chile",
+      "aliases": [
+        "Chile quebrado",
+        "Ají molido"
+      ],
+      "translation": "Pimenta-calabresa"
+    },
+    {
+      "name": "Jengibre",
+      "translation": "Gengibre"
+    },
+    {
+      "name": "Laurel",
+      "aliases": [
+        "Hoja de laurel"
+      ],
+      "translation": "Louro"
+    },
+    {
+      "name": "Lavanda",
+      "translation": "Lavanda"
+    },
+    {
+      "name": "Lima",
+      "translation": "Limão-taiti / Lima"
+    },
+    {
+      "name": "Limón",
+      "translation": "Limão-siciliano / Limão"
+    },
+    {
+      "name": "Mejorana",
+      "translation": "Manjerona"
+    },
+    {
+      "name": "Menta",
+      "aliases": [
+        "Hierbabuena"
+      ],
+      "translation": "Hortelã / Menta"
+    },
+    {
+      "name": "Miel",
+      "translation": "Mel"
+    },
+    {
+      "name": "Miso",
+      "translation": "Missô"
+    },
+    {
+      "name": "Mostaza",
+      "translation": "Mostarda"
+    },
+    {
+      "name": "Nuez moscada",
+      "translation": "Noz-moscada"
+    },
+    {
+      "name": "Orégano",
+      "translation": "Orégano"
+    },
+    {
+      "name": "Perejil",
+      "translation": "Salsinha / Salsa"
+    },
+    {
+      "name": "Pimienta blanca",
+      "translation": "Pimenta-branca"
+    },
+    {
+      "name": "Pimienta de cayena",
+      "aliases": [
+        "Cayena"
+      ],
+      "translation": "Pimenta-caiena"
+    },
+    {
+      "name": "Pimienta de Jamaica",
+      "translation": "Pimenta-da-jamaica"
+    },
+    {
+      "name": "Pimienta limón",
+      "translation": "Lemon pepper"
+    },
+    {
+      "name": "Pimienta negra",
+      "aliases": [
+        "Pimienta"
+      ],
+      "translation": "Pimenta-do-reino"
+    },
+    {
+      "name": "Pimienta rosa",
+      "translation": "Pimenta-rosa"
+    },
+    {
+      "name": "Pimentón",
+      "aliases": [
+        "Páprika"
+      ],
+      "translation": "Páprica"
+    },
+    {
+      "name": "Puerro",
+      "aliases": [
+        "Poro"
+      ],
+      "translation": "Alho-poró"
+    },
+    {
+      "name": "Rábano picante",
+      "translation": "Raiz-forte"
+    },
+    {
+      "name": "Romero",
+      "translation": "Alecrim"
+    },
+    {
+      "name": "Sal",
+      "translation": "Sal"
+    },
+    {
+      "name": "Sal gruesa",
+      "aliases": [
+        "Sal gorda"
+      ],
+      "translation": "Sal grosso"
+    },
+    {
+      "name": "Sal marina",
+      "translation": "Sal marinho"
+    },
+    {
+      "name": "Salsa de soja",
+      "aliases": [
+        "Salsa soya",
+        "Sillao"
+      ],
+      "translation": "Shoyu / Molho de soja"
+    },
+    {
+      "name": "Salsa inglesa",
+      "aliases": [
+        "Salsa Worcestershire"
+      ],
+      "translation": "Molho inglês"
+    },
+    {
+      "name": "Salsa picante",
+      "translation": "Molho de pimenta"
+    },
+    {
+      "name": "Salvia",
+      "translation": "Sálvia"
+    },
+    {
+      "name": "Semilla de amapola",
+      "aliases": [
+        "Semillas de amapola"
+      ],
+      "translation": "Semente de papoula"
+    },
+    {
+      "name": "Semilla de cilantro",
+      "aliases": [
+        "Semillas de cilantro"
+      ],
+      "translation": "Semente de coentro"
+    },
+    {
+      "name": "Sésamo",
+      "aliases": [
+        "Ajonjolí"
+      ],
+      "translation": "Gergelim"
+    },
+    {
+      "name": "Tamarindo",
+      "translation": "Tamarindo"
+    },
+    {
+      "name": "Tomillo",
+      "translation": "Tomilho"
+    },
+    {
+      "name": "Vainilla",
+      "translation": "Baunilha"
+    },
+    {
+      "name": "Vinagre",
+      "translation": "Vinagre"
+    },
+    {
+      "name": "Vinagre balsámico",
+      "aliases": [
+        "Aceto balsámico"
+      ],
+      "translation": "Aceto balsâmico / Vinagre balsâmico"
+    },
+    {
+      "name": "Wasabi",
+      "translation": "Wasabi"
+    },
+    {
+      "name": "Zatar",
+      "aliases": [
+        "Zaatar"
+      ],
+      "translation": "Zaatar"
+    },
+    {
+      "name": "Zumaque",
+      "translation": "Sumagre"
+    }
+  ]
+}

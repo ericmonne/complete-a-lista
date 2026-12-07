@@ -1,0 +1,421 @@
+{
+  "slug": "en-spices-and-herbs",
+  "title": "Spices & Herbs",
+  "category": "Comidas e Bebidas",
+  "language": "en",
+  "description": "Common spices, culinary herbs, peppers and seasonings in English.",
+  "tags": [
+    "inglês",
+    "english",
+    "spices",
+    "herbs",
+    "temperos",
+    "especiarias",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Allspice",
+      "translation": "Pimenta-da-jamaica"
+    },
+    {
+      "name": "Anise",
+      "aliases": [
+        "Aniseed"
+      ],
+      "translation": "Erva-doce / Anis"
+    },
+    {
+      "name": "Annatto",
+      "aliases": [
+        "Achiote"
+      ],
+      "translation": "Colorau / Urucum"
+    },
+    {
+      "name": "Balsamic vinegar",
+      "translation": "Aceto balsâmico / Vinagre balsâmico"
+    },
+    {
+      "name": "Basil",
+      "translation": "Manjericão"
+    },
+    {
+      "name": "Bay leaf",
+      "aliases": [
+        "Laurel"
+      ],
+      "translation": "Louro"
+    },
+    {
+      "name": "Black pepper",
+      "aliases": [
+        "Pepper",
+        "Peppercorn"
+      ],
+      "translation": "Pimenta-do-reino"
+    },
+    {
+      "name": "Caper",
+      "aliases": [
+        "Capers"
+      ],
+      "translation": "Alcaparra"
+    },
+    {
+      "name": "Caraway",
+      "translation": "Alcaravia"
+    },
+    {
+      "name": "Cardamom",
+      "translation": "Cardamomo"
+    },
+    {
+      "name": "Cayenne pepper",
+      "aliases": [
+        "Cayenne"
+      ],
+      "translation": "Pimenta-caiena"
+    },
+    {
+      "name": "Chili pepper",
+      "aliases": [
+        "Chilli pepper",
+        "Chili",
+        "Chilli"
+      ],
+      "translation": "Pimenta"
+    },
+    {
+      "name": "Chili powder",
+      "aliases": [
+        "Chilli powder"
+      ],
+      "translation": "Pimenta em pó / Chili em pó"
+    },
+    {
+      "name": "Chimichurri",
+      "translation": "Chimichurri"
+    },
+    {
+      "name": "Chives",
+      "translation": "Cebolinha"
+    },
+    {
+      "name": "Cilantro",
+      "aliases": [
+        "Coriander"
+      ],
+      "translation": "Coentro"
+    },
+    {
+      "name": "Cinnamon",
+      "translation": "Canela"
+    },
+    {
+      "name": "Clove",
+      "aliases": [
+        "Cloves"
+      ],
+      "translation": "Cravo-da-índia"
+    },
+    {
+      "name": "Coarse salt",
+      "aliases": [
+        "Rock salt"
+      ],
+      "translation": "Sal grosso"
+    },
+    {
+      "name": "Coriander seed",
+      "aliases": [
+        "Coriander seeds"
+      ],
+      "translation": "Semente de coentro"
+    },
+    {
+      "name": "Cumin",
+      "translation": "Cominho"
+    },
+    {
+      "name": "Curry powder",
+      "aliases": [
+        "Curry"
+      ],
+      "translation": "Curry"
+    },
+    {
+      "name": "Dill",
+      "translation": "Endro / Dill"
+    },
+    {
+      "name": "Fennel",
+      "aliases": [
+        "Fennel seed",
+        "Fennel seeds"
+      ],
+      "translation": "Funcho"
+    },
+    {
+      "name": "Fenugreek",
+      "translation": "Feno-grego"
+    },
+    {
+      "name": "Fines herbes",
+      "translation": "Ervas finas"
+    },
+    {
+      "name": "Fleur de sel",
+      "translation": "Flor de sal"
+    },
+    {
+      "name": "Garam masala",
+      "translation": "Garam masala"
+    },
+    {
+      "name": "Garlic",
+      "translation": "Alho"
+    },
+    {
+      "name": "Garlic chives",
+      "translation": "Nirá"
+    },
+    {
+      "name": "Garlic powder",
+      "translation": "Alho em pó"
+    },
+    {
+      "name": "Ginger",
+      "translation": "Gengibre"
+    },
+    {
+      "name": "Green onion",
+      "aliases": [
+        "Scallion",
+        "Spring onion"
+      ],
+      "translation": "Cebolinha-verde"
+    },
+    {
+      "name": "Herbes de Provence",
+      "translation": "Ervas de Provence"
+    },
+    {
+      "name": "Honey",
+      "translation": "Mel"
+    },
+    {
+      "name": "Horseradish",
+      "translation": "Raiz-forte"
+    },
+    {
+      "name": "Hot sauce",
+      "aliases": [
+        "Chili sauce",
+        "Chilli sauce"
+      ],
+      "translation": "Molho de pimenta"
+    },
+    {
+      "name": "Juniper berry",
+      "aliases": [
+        "Juniper",
+        "Juniper berries"
+      ],
+      "translation": "Zimbro"
+    },
+    {
+      "name": "Kosher salt",
+      "translation": "Sal kosher"
+    },
+    {
+      "name": "Lavender",
+      "translation": "Lavanda"
+    },
+    {
+      "name": "Leek",
+      "translation": "Alho-poró"
+    },
+    {
+      "name": "Lemon",
+      "translation": "Limão-siciliano / Limão"
+    },
+    {
+      "name": "Lemon pepper",
+      "translation": "Lemon pepper"
+    },
+    {
+      "name": "Lemongrass",
+      "translation": "Capim-limão / Capim-santo"
+    },
+    {
+      "name": "Lime",
+      "translation": "Limão-taiti / Lima"
+    },
+    {
+      "name": "Marjoram",
+      "translation": "Manjerona"
+    },
+    {
+      "name": "Mint",
+      "aliases": [
+        "Peppermint",
+        "Spearmint"
+      ],
+      "translation": "Hortelã / Menta"
+    },
+    {
+      "name": "Miso",
+      "translation": "Missô"
+    },
+    {
+      "name": "MSG",
+      "aliases": [
+        "Monosodium glutamate"
+      ],
+      "translation": "Glutamato monossódico / Ajinomoto"
+    },
+    {
+      "name": "Mustard",
+      "aliases": [
+        "Mustard seed"
+      ],
+      "translation": "Mostarda"
+    },
+    {
+      "name": "Nutmeg",
+      "translation": "Noz-moscada"
+    },
+    {
+      "name": "Olive oil",
+      "translation": "Azeite de oliva"
+    },
+    {
+      "name": "Onion",
+      "translation": "Cebola"
+    },
+    {
+      "name": "Onion powder",
+      "translation": "Cebola em pó"
+    },
+    {
+      "name": "Oregano",
+      "translation": "Orégano"
+    },
+    {
+      "name": "Paprika",
+      "translation": "Páprica"
+    },
+    {
+      "name": "Parsley",
+      "translation": "Salsinha / Salsa"
+    },
+    {
+      "name": "Pink peppercorn",
+      "translation": "Pimenta-rosa"
+    },
+    {
+      "name": "Poppy seed",
+      "aliases": [
+        "Poppy seeds"
+      ],
+      "translation": "Semente de papoula"
+    },
+    {
+      "name": "Red pepper flakes",
+      "aliases": [
+        "Chili flakes",
+        "Chilli flakes",
+        "Crushed red pepper"
+      ],
+      "translation": "Pimenta-calabresa"
+    },
+    {
+      "name": "Rosemary",
+      "translation": "Alecrim"
+    },
+    {
+      "name": "Saffron",
+      "translation": "Açafrão"
+    },
+    {
+      "name": "Sage",
+      "translation": "Sálvia"
+    },
+    {
+      "name": "Salt",
+      "translation": "Sal"
+    },
+    {
+      "name": "Sea salt",
+      "translation": "Sal marinho"
+    },
+    {
+      "name": "Sesame",
+      "aliases": [
+        "Sesame seed",
+        "Sesame seeds"
+      ],
+      "translation": "Gergelim"
+    },
+    {
+      "name": "Soy sauce",
+      "translation": "Shoyu / Molho de soja"
+    },
+    {
+      "name": "Star anise",
+      "translation": "Anis-estrelado"
+    },
+    {
+      "name": "Sugar",
+      "translation": "Açúcar"
+    },
+    {
+      "name": "Sumac",
+      "translation": "Sumagre"
+    },
+    {
+      "name": "Tamarind",
+      "translation": "Tamarindo"
+    },
+    {
+      "name": "Tarragon",
+      "translation": "Estragão"
+    },
+    {
+      "name": "Thyme",
+      "translation": "Tomilho"
+    },
+    {
+      "name": "Turmeric",
+      "translation": "Cúrcuma / Açafrão-da-terra"
+    },
+    {
+      "name": "Vanilla",
+      "translation": "Baunilha"
+    },
+    {
+      "name": "Vinegar",
+      "translation": "Vinagre"
+    },
+    {
+      "name": "Wasabi",
+      "translation": "Wasabi"
+    },
+    {
+      "name": "White pepper",
+      "translation": "Pimenta-branca"
+    },
+    {
+      "name": "Worcestershire sauce",
+      "translation": "Molho inglês"
+    },
+    {
+      "name": "Za'atar",
+      "aliases": [
+        "Zaatar"
+      ],
+      "translation": "Zaatar"
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "slug": "es-peces",
+  "title": "Peces",
+  "category": "Natureza",
+  "language": "es",
+  "description": "Peces de agua dulce y salada en español (solo peces, sin mamíferos marinos ni invertebrados).",
+  "tags": [
+    "espanhol",
+    "español",
+    "peces",
+    "peixes",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Anchoa",
+      "aliases": [
+        "Boquerón"
+      ],
+      "translation": "Anchova / Biqueirão"
+    },
+    {
+      "name": "Anguila",
+      "translation": "Enguia"
+    },
+    {
+      "name": "Anguila eléctrica",
+      "translation": "Poraquê / Peixe-elétrico"
+    },
+    {
+      "name": "Arenque",
+      "translation": "Arenque"
+    },
+    {
+      "name": "Atún",
+      "translation": "Atum"
+    },
+    {
+      "name": "Bacalao",
+      "translation": "Bacalhau"
+    },
+    {
+      "name": "Bagre",
+      "aliases": [
+        "Pez gato"
+      ],
+      "translation": "Bagre / Peixe-gato"
+    },
+    {
+      "name": "Barracuda",
+      "translation": "Barracuda"
+    },
+    {
+      "name": "Besugo",
+      "translation": "Goraz / Besugo"
+    },
+    {
+      "name": "Bonito",
+      "translation": "Bonito"
+    },
+    {
+      "name": "Caballa",
+      "translation": "Cavala / Cavalinha"
+    },
+    {
+      "name": "Caballito de mar",
+      "translation": "Cavalo-marinho"
+    },
+    {
+      "name": "Carpa",
+      "translation": "Carpa"
+    },
+    {
+      "name": "Cazón",
+      "translation": "Cação"
+    },
+    {
+      "name": "Celacanto",
+      "translation": "Celacanto"
+    },
+    {
+      "name": "Cherna",
+      "translation": "Cherne"
+    },
+    {
+      "name": "Congrio",
+      "translation": "Congro"
+    },
+    {
+      "name": "Corvina",
+      "translation": "Corvina"
+    },
+    {
+      "name": "Dorada",
+      "translation": "Dourada"
+    },
+    {
+      "name": "Dorado",
+      "translation": "Dourado"
+    },
+    {
+      "name": "Esturión",
+      "translation": "Esturjão"
+    },
+    {
+      "name": "Guppy",
+      "translation": "Guppy / Lebiste"
+    },
+    {
+      "name": "Lamprea",
+      "translation": "Lampreia"
+    },
+    {
+      "name": "Lenguado",
+      "translation": "Linguado"
+    },
+    {
+      "name": "Lucio",
+      "translation": "Lúcio"
+    },
+    {
+      "name": "Mahi-mahi",
+      "aliases": [
+        "Lampuga"
+      ],
+      "translation": "Dourado-do-mar"
+    },
+    {
+      "name": "Mantarraya",
+      "aliases": [
+        "Manta raya"
+      ],
+      "translation": "Jamanta / Raia-manta"
+    },
+    {
+      "name": "Marlín",
+      "aliases": [
+        "Pez aguja"
+      ],
+      "translation": "Agulhão / Marlim"
+    },
+    {
+      "name": "Merluza",
+      "translation": "Merluza"
+    },
+    {
+      "name": "Mero",
+      "translation": "Mero / Garoupa"
+    },
+    {
+      "name": "Morena",
+      "translation": "Moreia"
+    },
+    {
+      "name": "Mújol",
+      "aliases": [
+        "Lisa"
+      ],
+      "translation": "Tainha"
+    },
+    {
+      "name": "Pacú",
+      "translation": "Pacu"
+    },
+    {
+      "name": "Paiche",
+      "aliases": [
+        "Pirarucú",
+        "Arapaima"
+      ],
+      "translation": "Pirarucu"
+    },
+    {
+      "name": "Pámpano",
+      "translation": "Pampo"
+    },
+    {
+      "name": "Pargo",
+      "translation": "Pargo / Vermelho"
+    },
+    {
+      "name": "Perca",
+      "translation": "Perca"
+    },
+    {
+      "name": "Pescadilla",
+      "aliases": [
+        "Pescada"
+      ],
+      "translation": "Pescada"
+    },
+    {
+      "name": "Pez ángel",
+      "translation": "Acará-bandeira / Peixe-anjo"
+    },
+    {
+      "name": "Pez betta",
+      "translation": "Peixe-betta"
+    },
+    {
+      "name": "Pez cirujano",
+      "translation": "Peixe-cirurgião"
+    },
+    {
+      "name": "Pez dorado",
+      "aliases": [
+        "Carpa dorada"
+      ],
+      "translation": "Peixe-dourado / Kinguio"
+    },
+    {
+      "name": "Pez espada",
+      "translation": "Espadarte / Peixe-espada"
+    },
+    {
+      "name": "Pez globo",
+      "translation": "Baiacu"
+    },
+    {
+      "name": "Pez león",
+      "translation": "Peixe-leão"
+    },
+    {
+      "name": "Pez limón",
+      "translation": "Olho-de-boi"
+    },
+    {
+      "name": "Pez loro",
+      "translation": "Peixe-papagaio"
+    },
+    {
+      "name": "Pez luna",
+      "translation": "Peixe-lua"
+    },
+    {
+      "name": "Pez payaso",
+      "translation": "Peixe-palhaço"
+    },
+    {
+      "name": "Pez piedra",
+      "translation": "Peixe-pedra"
+    },
+    {
+      "name": "Pez pulmonado",
+      "translation": "Piramboia / Peixe-pulmonado"
+    },
+    {
+      "name": "Pez sierra",
+      "translation": "Peixe-serra"
+    },
+    {
+      "name": "Pez vela",
+      "translation": "Peixe-vela"
+    },
+    {
+      "name": "Pez volador",
+      "translation": "Peixe-voador"
+    },
+    {
+      "name": "Piraña",
+      "translation": "Piranha"
+    },
+    {
+      "name": "Platija",
+      "aliases": [
+        "Solla"
+      ],
+      "translation": "Solha"
+    },
+    {
+      "name": "Rape",
+      "translation": "Tamboril"
+    },
+    {
+      "name": "Raya",
+      "translation": "Arraia / Raia"
+    },
+    {
+      "name": "Róbalo",
+      "aliases": [
+        "Lubina"
+      ],
+      "translation": "Robalo"
+    },
+    {
+      "name": "Rodaballo",
+      "translation": "Pregado / Rodovalho"
+    },
+    {
+      "name": "Salmón",
+      "translation": "Salmão"
+    },
+    {
+      "name": "Sardina",
+      "translation": "Sardinha"
+    },
+    {
+      "name": "Tiburón",
+      "translation": "Tubarão"
+    },
+    {
+      "name": "Tiburón ballena",
+      "translation": "Tubarão-baleia"
+    },
+    {
+      "name": "Tiburón blanco",
+      "translation": "Tubarão-branco"
+    },
+    {
+      "name": "Tiburón martillo",
+      "translation": "Tubarão-martelo"
+    },
+    {
+      "name": "Tiburón nodriza",
+      "translation": "Tubarão-lixa"
+    },
+    {
+      "name": "Tiburón tigre",
+      "translation": "Tubarão-tigre"
+    },
+    {
+      "name": "Tiburón toro",
+      "translation": "Tubarão-touro"
+    },
+    {
+      "name": "Tilapia",
+      "translation": "Tilápia"
+    },
+    {
+      "name": "Trucha",
+      "translation": "Truta"
+    },
+    {
+      "name": "Trucha arcoíris",
+      "translation": "Truta-arco-íris"
+    },
+    {
+      "name": "Tucunaré",
+      "aliases": [
+        "Pavón"
+      ],
+      "translation": "Tucunaré"
+    }
+  ]
+}

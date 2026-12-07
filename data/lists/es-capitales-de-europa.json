@@ -1,0 +1,230 @@
+{
+  "slug": "es-capitales-de-europa",
+  "title": "Capitales de Europa",
+  "category": "Geografia",
+  "language": "es",
+  "description": "Las capitales nacionales de los países soberanos de Europa en español con traducción al portugués.",
+  "tags": [
+    "espanhol",
+    "español",
+    "capitales",
+    "capitais",
+    "europa",
+    "geografia"
+  ],
+  "items": [
+    {
+      "name": "Ámsterdam",
+      "translation": "Amsterdã (Países Baixos)"
+    },
+    {
+      "name": "Andorra la Vieja",
+      "aliases": [
+        "Andorra la Vella"
+      ],
+      "translation": "Andorra-a-Velha (Andorra)"
+    },
+    {
+      "name": "Atenas",
+      "translation": "Atenas (Grécia)"
+    },
+    {
+      "name": "Belgrado",
+      "translation": "Belgrado (Sérvia)"
+    },
+    {
+      "name": "Berlín",
+      "translation": "Berlim (Alemanha)"
+    },
+    {
+      "name": "Berna",
+      "translation": "Berna (Suíça)"
+    },
+    {
+      "name": "Bratislava",
+      "translation": "Bratislava (Eslováquia)"
+    },
+    {
+      "name": "Bruselas",
+      "translation": "Bruxelas (Bélgica)"
+    },
+    {
+      "name": "Bucarest",
+      "translation": "Bucareste (Romênia)"
+    },
+    {
+      "name": "Budapest",
+      "translation": "Budapeste (Hungria)"
+    },
+    {
+      "name": "Chisináu",
+      "aliases": [
+        "Kishinev"
+      ],
+      "translation": "Chisinau (Moldávia)"
+    },
+    {
+      "name": "Ciudad del Vaticano",
+      "aliases": [
+        "Vaticano"
+      ],
+      "translation": "Cidade do Vaticano (Vaticano)"
+    },
+    {
+      "name": "Copenhague",
+      "translation": "Copenhague (Dinamarca)"
+    },
+    {
+      "name": "Dublín",
+      "translation": "Dublin (Irlanda)"
+    },
+    {
+      "name": "Estocolmo",
+      "translation": "Estocolmo (Suécia)"
+    },
+    {
+      "name": "Helsinki",
+      "translation": "Helsinque (Finlândia)"
+    },
+    {
+      "name": "Kiev",
+      "aliases": [
+        "Kyiv"
+      ],
+      "translation": "Kiev (Ucrânia)"
+    },
+    {
+      "name": "La Valeta",
+      "aliases": [
+        "Valletta"
+      ],
+      "translation": "Valletta (Malta)"
+    },
+    {
+      "name": "Lisboa",
+      "translation": "Lisboa (Portugal)"
+    },
+    {
+      "name": "Liubliana",
+      "aliases": [
+        "Ljubljana"
+      ],
+      "translation": "Liubliana (Eslovênia)"
+    },
+    {
+      "name": "Londres",
+      "translation": "Londres (Reino Unido)"
+    },
+    {
+      "name": "Luxemburgo",
+      "aliases": [
+        "Ciudad de Luxemburgo"
+      ],
+      "translation": "Luxemburgo (Luxemburgo)"
+    },
+    {
+      "name": "Madrid",
+      "translation": "Madri (Espanha)"
+    },
+    {
+      "name": "Minsk",
+      "translation": "Minsk (Bielorrússia)"
+    },
+    {
+      "name": "Mónaco",
+      "translation": "Mônaco (Mônaco)"
+    },
+    {
+      "name": "Moscú",
+      "translation": "Moscou (Rússia)"
+    },
+    {
+      "name": "Oslo",
+      "translation": "Oslo (Noruega)"
+    },
+    {
+      "name": "París",
+      "translation": "Paris (França)"
+    },
+    {
+      "name": "Podgorica",
+      "translation": "Podgorica (Montenegro)"
+    },
+    {
+      "name": "Praga",
+      "translation": "Praga (República Tcheca)"
+    },
+    {
+      "name": "Pristina",
+      "translation": "Pristina (Kosovo)"
+    },
+    {
+      "name": "Reikiavik",
+      "aliases": [
+        "Reykjavik"
+      ],
+      "translation": "Reykjavík (Islândia)"
+    },
+    {
+      "name": "Riga",
+      "translation": "Riga (Letônia)"
+    },
+    {
+      "name": "Roma",
+      "translation": "Roma (Itália)"
+    },
+    {
+      "name": "San Marino",
+      "translation": "San Marino (San Marino)"
+    },
+    {
+      "name": "Sarajevo",
+      "translation": "Sarajevo (Bósnia e Herzegovina)"
+    },
+    {
+      "name": "Skopie",
+      "aliases": [
+        "Skopje"
+      ],
+      "translation": "Escópia (Macedônia do Norte)"
+    },
+    {
+      "name": "Sofía",
+      "translation": "Sófia (Bulgária)"
+    },
+    {
+      "name": "Tallin",
+      "aliases": [
+        "Tallinn"
+      ],
+      "translation": "Tallinn (Estônia)"
+    },
+    {
+      "name": "Tirana",
+      "translation": "Tirana (Albânia)"
+    },
+    {
+      "name": "Vaduz",
+      "translation": "Vaduz (Liechtenstein)"
+    },
+    {
+      "name": "Varsovia",
+      "translation": "Varsóvia (Polônia)"
+    },
+    {
+      "name": "Viena",
+      "translation": "Viena (Áustria)"
+    },
+    {
+      "name": "Vilna",
+      "aliases": [
+        "Vilnius"
+      ],
+      "translation": "Vilnius (Lituânia)"
+    },
+    {
+      "name": "Zagreb",
+      "translation": "Zagreb (Croácia)"
+    }
+  ]
+}

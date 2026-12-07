@@ -1,0 +1,298 @@
+{
+  "slug": "en-gemstones",
+  "title": "Gemstones",
+  "category": "Natureza",
+  "language": "en",
+  "description": "Precious and semi-precious stones, gems and minerals in English.",
+  "tags": [
+    "inglês",
+    "english",
+    "gemstones",
+    "pedras preciosas",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Agate",
+      "translation": "Ágata"
+    },
+    {
+      "name": "Alexandrite",
+      "translation": "Alexandrita"
+    },
+    {
+      "name": "Amazonite",
+      "translation": "Amazonita"
+    },
+    {
+      "name": "Amber",
+      "translation": "Âmbar"
+    },
+    {
+      "name": "Amethyst",
+      "translation": "Ametista"
+    },
+    {
+      "name": "Ametrine",
+      "translation": "Ametrino"
+    },
+    {
+      "name": "Apatite",
+      "translation": "Apatita"
+    },
+    {
+      "name": "Aquamarine",
+      "translation": "Água-marinha"
+    },
+    {
+      "name": "Aventurine",
+      "translation": "Aventurina"
+    },
+    {
+      "name": "Azurite",
+      "translation": "Azurita"
+    },
+    {
+      "name": "Beryl",
+      "translation": "Berilo"
+    },
+    {
+      "name": "Bloodstone",
+      "translation": "Heliotrópio / Pedra-de-sangue"
+    },
+    {
+      "name": "Calcite",
+      "translation": "Calcita"
+    },
+    {
+      "name": "Carnelian",
+      "translation": "Cornalina"
+    },
+    {
+      "name": "Chalcedony",
+      "translation": "Calcedônia"
+    },
+    {
+      "name": "Chrysoberyl",
+      "translation": "Crisoberilo"
+    },
+    {
+      "name": "Chrysocolla",
+      "translation": "Crisocola"
+    },
+    {
+      "name": "Chrysoprase",
+      "translation": "Crisoprásio"
+    },
+    {
+      "name": "Citrine",
+      "translation": "Citrino"
+    },
+    {
+      "name": "Coral",
+      "aliases": [
+        "Red coral"
+      ],
+      "translation": "Coral"
+    },
+    {
+      "name": "Diamond",
+      "translation": "Diamante"
+    },
+    {
+      "name": "Emerald",
+      "translation": "Esmeralda"
+    },
+    {
+      "name": "Fluorite",
+      "translation": "Fluorita"
+    },
+    {
+      "name": "Garnet",
+      "translation": "Granada"
+    },
+    {
+      "name": "Heliodor",
+      "translation": "Heliodoro"
+    },
+    {
+      "name": "Hematite",
+      "translation": "Hematita"
+    },
+    {
+      "name": "Iolite",
+      "aliases": [
+        "Cordierite"
+      ],
+      "translation": "Iolita"
+    },
+    {
+      "name": "Jade",
+      "translation": "Jade"
+    },
+    {
+      "name": "Jasper",
+      "translation": "Jaspe"
+    },
+    {
+      "name": "Jet",
+      "translation": "Azeviche"
+    },
+    {
+      "name": "Kunzite",
+      "translation": "Kunzita"
+    },
+    {
+      "name": "Labradorite",
+      "translation": "Labradorita"
+    },
+    {
+      "name": "Lapis lazuli",
+      "translation": "Lápis-lazúli"
+    },
+    {
+      "name": "Larimar",
+      "translation": "Larimar"
+    },
+    {
+      "name": "Malachite",
+      "translation": "Malaquita"
+    },
+    {
+      "name": "Moissanite",
+      "translation": "Moissanita"
+    },
+    {
+      "name": "Moonstone",
+      "translation": "Pedra-da-lua"
+    },
+    {
+      "name": "Morganite",
+      "translation": "Morganita"
+    },
+    {
+      "name": "Obsidian",
+      "translation": "Obsidiana"
+    },
+    {
+      "name": "Onyx",
+      "translation": "Ônix"
+    },
+    {
+      "name": "Opal",
+      "translation": "Opala"
+    },
+    {
+      "name": "Paraiba tourmaline",
+      "translation": "Turmalina-paraíba"
+    },
+    {
+      "name": "Pearl",
+      "translation": "Pérola"
+    },
+    {
+      "name": "Peridot",
+      "aliases": [
+        "Olivine"
+      ],
+      "translation": "Peridoto"
+    },
+    {
+      "name": "Pyrite",
+      "aliases": [
+        "Fool's gold"
+      ],
+      "translation": "Pirita"
+    },
+    {
+      "name": "Quartz",
+      "translation": "Quartzo"
+    },
+    {
+      "name": "Rhodochrosite",
+      "translation": "Rodocrosita"
+    },
+    {
+      "name": "Rhodonite",
+      "translation": "Rodonita"
+    },
+    {
+      "name": "Rock crystal",
+      "aliases": [
+        "Clear quartz"
+      ],
+      "translation": "Cristal de rocha"
+    },
+    {
+      "name": "Rose quartz",
+      "translation": "Quartzo-rosa"
+    },
+    {
+      "name": "Ruby",
+      "translation": "Rubi"
+    },
+    {
+      "name": "Sapphire",
+      "translation": "Safira"
+    },
+    {
+      "name": "Selenite",
+      "translation": "Selenita"
+    },
+    {
+      "name": "Smoky quartz",
+      "translation": "Quartzo-fumê"
+    },
+    {
+      "name": "Sodalite",
+      "translation": "Sodalita"
+    },
+    {
+      "name": "Spinel",
+      "translation": "Espinélio"
+    },
+    {
+      "name": "Sugilite",
+      "translation": "Sugilita"
+    },
+    {
+      "name": "Sunstone",
+      "translation": "Pedra-do-sol"
+    },
+    {
+      "name": "Tanzanite",
+      "translation": "Tanzanita"
+    },
+    {
+      "name": "Tiger's eye",
+      "aliases": [
+        "Tiger eye"
+      ],
+      "translation": "Olho-de-tigre"
+    },
+    {
+      "name": "Topaz",
+      "translation": "Topázio"
+    },
+    {
+      "name": "Tourmaline",
+      "translation": "Turmalina"
+    },
+    {
+      "name": "Tsavorite",
+      "translation": "Tsavorita"
+    },
+    {
+      "name": "Turquoise",
+      "translation": "Turquesa"
+    },
+    {
+      "name": "Unakite",
+      "translation": "Unakita"
+    },
+    {
+      "name": "Zircon",
+      "translation": "Zircão"
+    }
+  ]
+}

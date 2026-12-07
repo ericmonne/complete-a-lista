@@ -1,0 +1,301 @@
+{
+  "slug": "es-capitales-de-africa",
+  "title": "Capitales de África",
+  "category": "Geografia",
+  "language": "es",
+  "description": "Las capitales nacionales de los países soberanos de África en español con traducción al portugués.",
+  "tags": [
+    "espanhol",
+    "español",
+    "capitales",
+    "capitais",
+    "áfrica",
+    "africa",
+    "geografia"
+  ],
+  "items": [
+    {
+      "name": "Abuya",
+      "aliases": [
+        "Abuja"
+      ],
+      "translation": "Abuja (Nigéria)"
+    },
+    {
+      "name": "Acra",
+      "aliases": [
+        "Accra"
+      ],
+      "translation": "Acra (Gana)"
+    },
+    {
+      "name": "Adís Abeba",
+      "translation": "Adis Abeba (Etiópia)"
+    },
+    {
+      "name": "Antananarivo",
+      "translation": "Antananarivo (Madagascar)"
+    },
+    {
+      "name": "Argel",
+      "translation": "Argel (Argélia)"
+    },
+    {
+      "name": "Asmara",
+      "translation": "Asmara (Eritreia)"
+    },
+    {
+      "name": "Bamako",
+      "translation": "Bamaco (Mali)"
+    },
+    {
+      "name": "Bangui",
+      "translation": "Bangui (República Centro-Africana)"
+    },
+    {
+      "name": "Banjul",
+      "translation": "Banjul (Gâmbia)"
+    },
+    {
+      "name": "Bisáu",
+      "aliases": [
+        "Bissau"
+      ],
+      "translation": "Bissau (Guiné-Bissau)"
+    },
+    {
+      "name": "Brazzaville",
+      "translation": "Brazzaville (Congo)"
+    },
+    {
+      "name": "Conakri",
+      "aliases": [
+        "Conakry"
+      ],
+      "translation": "Conacri (Guiné)"
+    },
+    {
+      "name": "Dakar",
+      "translation": "Dacar (Senegal)"
+    },
+    {
+      "name": "Dodoma",
+      "translation": "Dodoma (Tanzânia)"
+    },
+    {
+      "name": "El Cairo",
+      "aliases": [
+        "Cairo"
+      ],
+      "translation": "Cairo (Egito)"
+    },
+    {
+      "name": "Freetown",
+      "translation": "Freetown (Serra Leoa)"
+    },
+    {
+      "name": "Gaborone",
+      "translation": "Gaborone (Botsuana)"
+    },
+    {
+      "name": "Gitega",
+      "translation": "Gitega (Burundi)"
+    },
+    {
+      "name": "Harare",
+      "translation": "Harare (Zimbábue)"
+    },
+    {
+      "name": "Jartum",
+      "aliases": [
+        "Khartoum"
+      ],
+      "translation": "Cartum (Sudão)"
+    },
+    {
+      "name": "Kampala",
+      "translation": "Kampala (Uganda)"
+    },
+    {
+      "name": "Kigali",
+      "translation": "Kigali (Ruanda)"
+    },
+    {
+      "name": "Kinsasa",
+      "aliases": [
+        "Kinshasa"
+      ],
+      "translation": "Kinshasa (República Democrática do Congo)"
+    },
+    {
+      "name": "Libreville",
+      "translation": "Libreville (Gabão)"
+    },
+    {
+      "name": "Lilongüe",
+      "aliases": [
+        "Lilongwe"
+      ],
+      "translation": "Lilongwe (Malaui)"
+    },
+    {
+      "name": "Lomé",
+      "translation": "Lomé (Togo)"
+    },
+    {
+      "name": "Luanda",
+      "translation": "Luanda (Angola)"
+    },
+    {
+      "name": "Lusaka",
+      "translation": "Lusaka (Zâmbia)"
+    },
+    {
+      "name": "Malabo",
+      "translation": "Malabo (Guiné Equatorial)"
+    },
+    {
+      "name": "Maputo",
+      "translation": "Maputo (Moçambique)"
+    },
+    {
+      "name": "Maseru",
+      "translation": "Maseru (Lesoto)"
+    },
+    {
+      "name": "Mbabane",
+      "aliases": [
+        "Lobamba"
+      ],
+      "translation": "Mbabane (Essuatíni)"
+    },
+    {
+      "name": "Mogadiscio",
+      "translation": "Mogadíscio (Somália)"
+    },
+    {
+      "name": "Monrovia",
+      "translation": "Monróvia (Libéria)"
+    },
+    {
+      "name": "Moroni",
+      "translation": "Moroni (Comores)"
+    },
+    {
+      "name": "Nairobi",
+      "translation": "Nairóbi (Quênia)"
+    },
+    {
+      "name": "Niamey",
+      "translation": "Niamey (Níger)"
+    },
+    {
+      "name": "Nuakchot",
+      "aliases": [
+        "Nouakchott"
+      ],
+      "translation": "Nouakchott (Mauritânia)"
+    },
+    {
+      "name": "Port Louis",
+      "aliases": [
+        "Puerto Luis"
+      ],
+      "translation": "Port Louis (Maurício)"
+    },
+    {
+      "name": "Porto Novo",
+      "aliases": [
+        "Cotonú",
+        "Cotonou"
+      ],
+      "translation": "Porto-Novo (Benim)"
+    },
+    {
+      "name": "Praia",
+      "translation": "Praia (Cabo Verde)"
+    },
+    {
+      "name": "Pretoria",
+      "aliases": [
+        "Ciudad del Cabo",
+        "Bloemfontein"
+      ],
+      "translation": "Pretória (África do Sul)"
+    },
+    {
+      "name": "Rabat",
+      "translation": "Rabat (Marrocos)"
+    },
+    {
+      "name": "Santo Tomé",
+      "aliases": [
+        "São Tomé",
+        "Sao Tome"
+      ],
+      "translation": "São Tomé (São Tomé e Príncipe)"
+    },
+    {
+      "name": "Trípoli",
+      "translation": "Trípoli (Líbia)"
+    },
+    {
+      "name": "Túnez",
+      "aliases": [
+        "Tunis"
+      ],
+      "translation": "Túnis (Tunísia)"
+    },
+    {
+      "name": "Uagadugú",
+      "aliases": [
+        "Ouagadougou"
+      ],
+      "translation": "Ouagadougou (Burkina Faso)"
+    },
+    {
+      "name": "Victoria",
+      "translation": "Victoria (Seychelles)"
+    },
+    {
+      "name": "Windhoek",
+      "translation": "Windhoek (Namíbia)"
+    },
+    {
+      "name": "Yamena",
+      "aliases": [
+        "N'Djamena"
+      ],
+      "translation": "N'Djamena (Chade)"
+    },
+    {
+      "name": "Yamusukro",
+      "aliases": [
+        "Yamoussoukro"
+      ],
+      "translation": "Yamoussoukro (Costa do Marfim)"
+    },
+    {
+      "name": "Yaundé",
+      "aliases": [
+        "Yaoundé"
+      ],
+      "translation": "Yaoundé (Camarões)"
+    },
+    {
+      "name": "Yibuti",
+      "aliases": [
+        "Ciudad de Yibuti",
+        "Djibouti"
+      ],
+      "translation": "Djibuti (Djibuti)"
+    },
+    {
+      "name": "Yuba",
+      "aliases": [
+        "Juba"
+      ],
+      "translation": "Juba (Sudão do Sul)"
+    }
+  ]
+}

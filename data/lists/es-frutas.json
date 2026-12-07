@@ -1,0 +1,289 @@
+{
+  "slug": "es-frutas",
+  "title": "Frutas (ES)",
+  "category": "Natureza",
+  "language": "es",
+  "description": "Frutas comunes, templadas y tropicales en español.",
+  "tags": [
+    "espanhol",
+    "español",
+    "frutas",
+    "natureza",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Açaí",
+      "aliases": [
+        "Asaí"
+      ],
+      "translation": "Açaí"
+    },
+    {
+      "name": "Acerola",
+      "translation": "Acerola"
+    },
+    {
+      "name": "Aguacate",
+      "aliases": [
+        "Palta"
+      ],
+      "translation": "Abacate"
+    },
+    {
+      "name": "Albaricoque",
+      "aliases": [
+        "Damasco",
+        "Chabacano"
+      ],
+      "translation": "Damasco"
+    },
+    {
+      "name": "Arándano",
+      "aliases": [
+        "Arándano azul"
+      ],
+      "translation": "Mirtilo"
+    },
+    {
+      "name": "Arándano rojo",
+      "translation": "Oxicoco / Cranberry"
+    },
+    {
+      "name": "Cacao",
+      "translation": "Cacau"
+    },
+    {
+      "name": "Caqui",
+      "aliases": [
+        "Kaki",
+        "Palosanto"
+      ],
+      "translation": "Caqui"
+    },
+    {
+      "name": "Carambola",
+      "aliases": [
+        "Fruta estrella"
+      ],
+      "translation": "Carambola"
+    },
+    {
+      "name": "Cereza",
+      "translation": "Cereja"
+    },
+    {
+      "name": "Ciruela",
+      "translation": "Ameixa"
+    },
+    {
+      "name": "Coco",
+      "translation": "Coco"
+    },
+    {
+      "name": "Dátil",
+      "translation": "Tâmara"
+    },
+    {
+      "name": "Durazno",
+      "aliases": [
+        "Melocotón"
+      ],
+      "translation": "Pêssego"
+    },
+    {
+      "name": "Durián",
+      "translation": "Durião"
+    },
+    {
+      "name": "Frambuesa",
+      "translation": "Framboesa"
+    },
+    {
+      "name": "Fresa",
+      "aliases": [
+        "Frutilla"
+      ],
+      "translation": "Morango"
+    },
+    {
+      "name": "Granada",
+      "translation": "Romã"
+    },
+    {
+      "name": "Guanábana",
+      "translation": "Graviola"
+    },
+    {
+      "name": "Guayaba",
+      "translation": "Goiaba"
+    },
+    {
+      "name": "Higo",
+      "translation": "Figo"
+    },
+    {
+      "name": "Jabuticaba",
+      "aliases": [
+        "Yabuticaba"
+      ],
+      "translation": "Jabuticaba"
+    },
+    {
+      "name": "Kiwi",
+      "translation": "Kiwi"
+    },
+    {
+      "name": "Lichi",
+      "aliases": [
+        "Litchi"
+      ],
+      "translation": "Lichia"
+    },
+    {
+      "name": "Lima",
+      "translation": "Limão-taiti / Lima"
+    },
+    {
+      "name": "Limón",
+      "translation": "Limão-siciliano / Limão"
+    },
+    {
+      "name": "Mandarina",
+      "aliases": [
+        "Tangerina"
+      ],
+      "translation": "Mexerica / Tangerina"
+    },
+    {
+      "name": "Mango",
+      "translation": "Manga"
+    },
+    {
+      "name": "Mangostán",
+      "translation": "Mangostão"
+    },
+    {
+      "name": "Manzana",
+      "translation": "Maçã"
+    },
+    {
+      "name": "Maracuyá",
+      "aliases": [
+        "Parchita",
+        "Chinola",
+        "Fruta de la pasión"
+      ],
+      "translation": "Maracujá"
+    },
+    {
+      "name": "Marañón",
+      "aliases": [
+        "Anacardo",
+        "Cajú"
+      ],
+      "translation": "Caju"
+    },
+    {
+      "name": "Melón",
+      "translation": "Melão"
+    },
+    {
+      "name": "Membrillo",
+      "translation": "Marmelo"
+    },
+    {
+      "name": "Mora",
+      "aliases": [
+        "Zarzamora"
+      ],
+      "translation": "Amora"
+    },
+    {
+      "name": "Naranja",
+      "translation": "Laranja"
+    },
+    {
+      "name": "Nectarina",
+      "translation": "Nectarina"
+    },
+    {
+      "name": "Níspero",
+      "translation": "Nêspera"
+    },
+    {
+      "name": "Papaya",
+      "aliases": [
+        "Lechosa",
+        "Fruta bomba"
+      ],
+      "translation": "Mamão / Papaia"
+    },
+    {
+      "name": "Pera",
+      "translation": "Pera"
+    },
+    {
+      "name": "Piña",
+      "aliases": [
+        "Ananá"
+      ],
+      "translation": "Abacaxi"
+    },
+    {
+      "name": "Pitahaya",
+      "aliases": [
+        "Pitaya",
+        "Fruta del dragón"
+      ],
+      "translation": "Pitaya"
+    },
+    {
+      "name": "Plátano",
+      "aliases": [
+        "Banana",
+        "Banano",
+        "Guineo",
+        "Cambur"
+      ],
+      "translation": "Banana"
+    },
+    {
+      "name": "Plátano macho",
+      "translation": "Banana-da-terra"
+    },
+    {
+      "name": "Pomelo",
+      "aliases": [
+        "Toronja"
+      ],
+      "translation": "Toranja"
+    },
+    {
+      "name": "Rambután",
+      "translation": "Rambutão"
+    },
+    {
+      "name": "Sandía",
+      "aliases": [
+        "Patilla"
+      ],
+      "translation": "Melancia"
+    },
+    {
+      "name": "Tamarindo",
+      "translation": "Tamarindo"
+    },
+    {
+      "name": "Uva",
+      "translation": "Uva"
+    },
+    {
+      "name": "Yaca",
+      "aliases": [
+        "Jaca"
+      ],
+      "translation": "Jaca"
+    }
+  ]
+}

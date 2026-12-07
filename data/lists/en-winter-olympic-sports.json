@@ -1,0 +1,98 @@
+{
+  "slug": "en-winter-olympic-sports",
+  "title": "Winter Olympic Sports",
+  "category": "Esportes",
+  "language": "en",
+  "description": "Winter Olympic sports including ski mountaineering and historical military patrol in English.",
+  "tags": [
+    "inglês",
+    "english",
+    "winter olympics",
+    "sports",
+    "esportes",
+    "inverno",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Alpine Skiing",
+      "translation": "Esqui Alpino"
+    },
+    {
+      "name": "Biathlon",
+      "translation": "Biatlo"
+    },
+    {
+      "name": "Bobsleigh",
+      "aliases": [
+        "Bobsled"
+      ],
+      "translation": "Bobsled"
+    },
+    {
+      "name": "Cross-Country Skiing",
+      "translation": "Esqui Cross-Country"
+    },
+    {
+      "name": "Curling",
+      "translation": "Curling"
+    },
+    {
+      "name": "Figure Skating",
+      "translation": "Patinação Artística"
+    },
+    {
+      "name": "Freestyle Skiing",
+      "translation": "Esqui Estilo Livre"
+    },
+    {
+      "name": "Ice Hockey",
+      "translation": "Hóquei no Gelo"
+    },
+    {
+      "name": "Luge",
+      "translation": "Luge"
+    },
+    {
+      "name": "Military Patrol",
+      "translation": "Patrulha Militar"
+    },
+    {
+      "name": "Nordic Combined",
+      "translation": "Combinado Nórdico"
+    },
+    {
+      "name": "Short Track Speed Skating",
+      "aliases": [
+        "Short Track"
+      ],
+      "translation": "Patinação de Velocidade em Pista Curta"
+    },
+    {
+      "name": "Skeleton",
+      "translation": "Skeleton"
+    },
+    {
+      "name": "Ski Jumping",
+      "translation": "Salto de Esqui"
+    },
+    {
+      "name": "Ski Mountaineering",
+      "aliases": [
+        "Skimo"
+      ],
+      "translation": "Esqui de Montanha"
+    },
+    {
+      "name": "Snowboarding",
+      "aliases": [
+        "Snowboard"
+      ],
+      "translation": "Snowboard"
+    },
+    {
+      "name": "Speed Skating",
+      "translation": "Patinação de Velocidade"
+    }
+  ]
+}

@@ -1,0 +1,1093 @@
+{
+  "slug": "en-at-the-supermarket",
+  "title": "At the Supermarket",
+  "category": "Cotidiano",
+  "language": "en",
+  "description": "Aisles, equipment, staff, groceries, cleaning supplies and everyday items at the supermarket.",
+  "tags": [
+    "inglês",
+    "english",
+    "supermarket",
+    "groceries",
+    "supermercado",
+    "compras",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Aisle",
+      "translation": "Corredor"
+    },
+    {
+      "name": "All-purpose cleaner",
+      "aliases": [
+        "Multipurpose cleaner"
+      ],
+      "translation": "Limpador multiuso"
+    },
+    {
+      "name": "Aluminum foil",
+      "aliases": [
+        "Aluminium foil",
+        "Tin foil"
+      ],
+      "translation": "Papel-alumínio"
+    },
+    {
+      "name": "Apple",
+      "translation": "Maçã"
+    },
+    {
+      "name": "Automatic door",
+      "aliases": [
+        "Sliding door"
+      ],
+      "translation": "Porta automática"
+    },
+    {
+      "name": "Bacon",
+      "translation": "Bacon"
+    },
+    {
+      "name": "Bagger",
+      "aliases": [
+        "Packer"
+      ],
+      "translation": "Empacotador"
+    },
+    {
+      "name": "Baker",
+      "translation": "Padeiro"
+    },
+    {
+      "name": "Bakery",
+      "translation": "Padaria"
+    },
+    {
+      "name": "Baking powder",
+      "aliases": [
+        "Yeast"
+      ],
+      "translation": "Fermento"
+    },
+    {
+      "name": "Banana",
+      "translation": "Banana"
+    },
+    {
+      "name": "Bar soap",
+      "aliases": [
+        "Soap"
+      ],
+      "translation": "Sabonete"
+    },
+    {
+      "name": "Barcode",
+      "translation": "Código de barras"
+    },
+    {
+      "name": "Barcode scanner",
+      "aliases": [
+        "Scanner"
+      ],
+      "translation": "Leitor de código de barras"
+    },
+    {
+      "name": "Batteries",
+      "aliases": [
+        "Battery"
+      ],
+      "translation": "Pilha"
+    },
+    {
+      "name": "Beans",
+      "aliases": [
+        "Black beans"
+      ],
+      "translation": "Feijão"
+    },
+    {
+      "name": "Beef",
+      "translation": "Carne bovina"
+    },
+    {
+      "name": "Beer",
+      "translation": "Cerveja"
+    },
+    {
+      "name": "Beverages",
+      "aliases": [
+        "Drinks"
+      ],
+      "translation": "Bebidas"
+    },
+    {
+      "name": "Bleach",
+      "translation": "Água sanitária"
+    },
+    {
+      "name": "Bread roll",
+      "aliases": [
+        "French roll"
+      ],
+      "translation": "Pão francês"
+    },
+    {
+      "name": "Breakfast cereal",
+      "aliases": [
+        "Cereal"
+      ],
+      "translation": "Cereal matinal"
+    },
+    {
+      "name": "Broom",
+      "translation": "Vassoura"
+    },
+    {
+      "name": "Butcher",
+      "translation": "Açougueiro"
+    },
+    {
+      "name": "Butcher counter",
+      "aliases": [
+        "Meat department"
+      ],
+      "translation": "Açougue"
+    },
+    {
+      "name": "Butter",
+      "translation": "Manteiga"
+    },
+    {
+      "name": "Candle",
+      "translation": "Vela"
+    },
+    {
+      "name": "Candy",
+      "aliases": [
+        "Sweets"
+      ],
+      "translation": "Doces"
+    },
+    {
+      "name": "Candy aisle",
+      "translation": "Bomboniere"
+    },
+    {
+      "name": "Canned goods",
+      "aliases": [
+        "Tinned goods"
+      ],
+      "translation": "Enlatados"
+    },
+    {
+      "name": "Canned sardines",
+      "aliases": [
+        "Tinned sardines"
+      ],
+      "translation": "Sardinha em lata"
+    },
+    {
+      "name": "Canned tuna",
+      "aliases": [
+        "Tinned tuna"
+      ],
+      "translation": "Atum em lata"
+    },
+    {
+      "name": "Card reader",
+      "aliases": [
+        "Payment terminal",
+        "POS terminal"
+      ],
+      "translation": "Maquininha de cartão"
+    },
+    {
+      "name": "Carrot",
+      "translation": "Cenoura"
+    },
+    {
+      "name": "Cash register",
+      "aliases": [
+        "Checkout counter"
+      ],
+      "translation": "Caixa"
+    },
+    {
+      "name": "Cashier",
+      "translation": "Operador de caixa"
+    },
+    {
+      "name": "Cassava flour",
+      "aliases": [
+        "Yuca flour"
+      ],
+      "translation": "Farinha de mandioca"
+    },
+    {
+      "name": "Checkout line",
+      "aliases": [
+        "Queue",
+        "Line"
+      ],
+      "translation": "Fila"
+    },
+    {
+      "name": "Checkout supervisor",
+      "aliases": [
+        "Head cashier"
+      ],
+      "translation": "Fiscal de caixa"
+    },
+    {
+      "name": "Cheese",
+      "translation": "Queijo"
+    },
+    {
+      "name": "Chicken",
+      "translation": "Frango"
+    },
+    {
+      "name": "Chocolate milk powder",
+      "aliases": [
+        "Cocoa mix"
+      ],
+      "translation": "Achocolatado"
+    },
+    {
+      "name": "Cleaning supplies",
+      "aliases": [
+        "Cleaning products"
+      ],
+      "translation": "Limpeza"
+    },
+    {
+      "name": "Coffee",
+      "translation": "Café"
+    },
+    {
+      "name": "Coffee filter",
+      "translation": "Coador de café"
+    },
+    {
+      "name": "Condensed milk",
+      "aliases": [
+        "Sweetened condensed milk"
+      ],
+      "translation": "Leite condensado"
+    },
+    {
+      "name": "Condiments",
+      "translation": "Condimentos"
+    },
+    {
+      "name": "Conditioner",
+      "aliases": [
+        "Hair conditioner"
+      ],
+      "translation": "Condicionador"
+    },
+    {
+      "name": "Conveyor belt",
+      "aliases": [
+        "Checkout belt"
+      ],
+      "translation": "Esteira do caixa"
+    },
+    {
+      "name": "Cookies",
+      "aliases": [
+        "Biscuits",
+        "Crackers"
+      ],
+      "translation": "Biscoito / Bolacha"
+    },
+    {
+      "name": "Cornmeal",
+      "translation": "Fubá"
+    },
+    {
+      "name": "Cosmetics",
+      "aliases": [
+        "Beauty aisle"
+      ],
+      "translation": "Perfumaria"
+    },
+    {
+      "name": "Cotton swabs",
+      "aliases": [
+        "Q-tips",
+        "Cotton buds"
+      ],
+      "translation": "Cotonete"
+    },
+    {
+      "name": "Dairy",
+      "aliases": [
+        "Dairy products"
+      ],
+      "translation": "Laticínios"
+    },
+    {
+      "name": "Deli",
+      "aliases": [
+        "Cold cuts",
+        "Deli counter"
+      ],
+      "translation": "Frios"
+    },
+    {
+      "name": "Deli slicer",
+      "aliases": [
+        "Meat slicer"
+      ],
+      "translation": "Fatiador de frios"
+    },
+    {
+      "name": "Dental floss",
+      "aliases": [
+        "Floss"
+      ],
+      "translation": "Fio dental"
+    },
+    {
+      "name": "Deodorant",
+      "translation": "Desodorante"
+    },
+    {
+      "name": "Dish soap",
+      "aliases": [
+        "Dishwashing liquid"
+      ],
+      "translation": "Detergente"
+    },
+    {
+      "name": "Disinfectant",
+      "translation": "Desinfetante"
+    },
+    {
+      "name": "Display shelf",
+      "aliases": [
+        "Gondola shelf"
+      ],
+      "translation": "Gôndola"
+    },
+    {
+      "name": "Disposables",
+      "aliases": [
+        "Paper goods"
+      ],
+      "translation": "Descartáveis"
+    },
+    {
+      "name": "Egg",
+      "aliases": [
+        "Eggs"
+      ],
+      "translation": "Ovo"
+    },
+    {
+      "name": "Entrance",
+      "translation": "Entrada"
+    },
+    {
+      "name": "Escalator",
+      "translation": "Escada rolante"
+    },
+    {
+      "name": "Exit",
+      "translation": "Saída"
+    },
+    {
+      "name": "Express lane",
+      "aliases": [
+        "Express checkout"
+      ],
+      "translation": "Caixa rápido"
+    },
+    {
+      "name": "Fabric softener",
+      "translation": "Amaciante"
+    },
+    {
+      "name": "Fish",
+      "translation": "Peixe"
+    },
+    {
+      "name": "Floor",
+      "translation": "Piso"
+    },
+    {
+      "name": "Floor cloth",
+      "aliases": [
+        "Mop cloth"
+      ],
+      "translation": "Pano de chão"
+    },
+    {
+      "name": "Floor squeegee",
+      "aliases": [
+        "Squeegee"
+      ],
+      "translation": "Rodo"
+    },
+    {
+      "name": "Floral department",
+      "aliases": [
+        "Flower shop"
+      ],
+      "translation": "Floricultura"
+    },
+    {
+      "name": "Freezer",
+      "translation": "Freezer"
+    },
+    {
+      "name": "Frozen foods",
+      "aliases": [
+        "Frozen food"
+      ],
+      "translation": "Congelados"
+    },
+    {
+      "name": "Fruit",
+      "aliases": [
+        "Fruits"
+      ],
+      "translation": "Frutas"
+    },
+    {
+      "name": "Garlic",
+      "translation": "Alho"
+    },
+    {
+      "name": "Gelatin",
+      "aliases": [
+        "Jello"
+      ],
+      "translation": "Gelatina"
+    },
+    {
+      "name": "Grains",
+      "aliases": [
+        "Beans and grains"
+      ],
+      "translation": "Grãos"
+    },
+    {
+      "name": "Granola",
+      "translation": "Granola"
+    },
+    {
+      "name": "Grapes",
+      "aliases": [
+        "Grape"
+      ],
+      "translation": "Uva"
+    },
+    {
+      "name": "Grocery aisle",
+      "aliases": [
+        "Dry goods"
+      ],
+      "translation": "Mercearia"
+    },
+    {
+      "name": "Ham",
+      "translation": "Presunto"
+    },
+    {
+      "name": "Heavy cream",
+      "aliases": [
+        "Table cream",
+        "Cream"
+      ],
+      "translation": "Creme de leite"
+    },
+    {
+      "name": "Honey",
+      "translation": "Mel"
+    },
+    {
+      "name": "Hot dog",
+      "aliases": [
+        "Frankfurter"
+      ],
+      "translation": "Salsicha"
+    },
+    {
+      "name": "Housewares",
+      "aliases": [
+        "Household goods"
+      ],
+      "translation": "Utilidades domésticas"
+    },
+    {
+      "name": "Ice cream",
+      "translation": "Sorvetes"
+    },
+    {
+      "name": "Juice",
+      "translation": "Suco"
+    },
+    {
+      "name": "Ketchup",
+      "aliases": [
+        "Catsup"
+      ],
+      "translation": "Ketchup"
+    },
+    {
+      "name": "Label",
+      "aliases": [
+        "Product label"
+      ],
+      "translation": "Rótulo"
+    },
+    {
+      "name": "Laundry powder",
+      "aliases": [
+        "Washing powder"
+      ],
+      "translation": "Sabão em pó"
+    },
+    {
+      "name": "Lettuce",
+      "translation": "Alface"
+    },
+    {
+      "name": "Lime",
+      "aliases": [
+        "Lemon"
+      ],
+      "translation": "Limão"
+    },
+    {
+      "name": "Liquid laundry detergent",
+      "aliases": [
+        "Laundry detergent"
+      ],
+      "translation": "Sabão líquido"
+    },
+    {
+      "name": "Margarine",
+      "translation": "Margarina"
+    },
+    {
+      "name": "Matches",
+      "translation": "Fósforo"
+    },
+    {
+      "name": "Mayonnaise",
+      "aliases": [
+        "Mayo"
+      ],
+      "translation": "Maionese"
+    },
+    {
+      "name": "Meat",
+      "aliases": [
+        "Meats"
+      ],
+      "translation": "Carnes"
+    },
+    {
+      "name": "Milk",
+      "translation": "Leite"
+    },
+    {
+      "name": "Mineral water",
+      "aliases": [
+        "Bottled water"
+      ],
+      "translation": "Água mineral"
+    },
+    {
+      "name": "Mustard",
+      "translation": "Mostarda"
+    },
+    {
+      "name": "Napkin",
+      "aliases": [
+        "Paper napkin",
+        "Serviette"
+      ],
+      "translation": "Guardanapo"
+    },
+    {
+      "name": "Oats",
+      "aliases": [
+        "Oatmeal"
+      ],
+      "translation": "Aveia"
+    },
+    {
+      "name": "Olive oil",
+      "translation": "Azeite"
+    },
+    {
+      "name": "Olives",
+      "aliases": [
+        "Olive"
+      ],
+      "translation": "Azeitona"
+    },
+    {
+      "name": "Onion",
+      "translation": "Cebola"
+    },
+    {
+      "name": "Orange",
+      "translation": "Laranja"
+    },
+    {
+      "name": "Papaya",
+      "translation": "Mamão"
+    },
+    {
+      "name": "Paper towels",
+      "aliases": [
+        "Kitchen roll"
+      ],
+      "translation": "Papel-toalha"
+    },
+    {
+      "name": "Parking lot",
+      "aliases": [
+        "Car park"
+      ],
+      "translation": "Estacionamento"
+    },
+    {
+      "name": "Pasta",
+      "translation": "Macarrão / Massas"
+    },
+    {
+      "name": "Peas",
+      "aliases": [
+        "Green peas"
+      ],
+      "translation": "Ervilha"
+    },
+    {
+      "name": "Personal care",
+      "aliases": [
+        "Toiletries"
+      ],
+      "translation": "Higiene pessoal"
+    },
+    {
+      "name": "Pet supplies",
+      "aliases": [
+        "Pet food"
+      ],
+      "translation": "Pet shop / Ração"
+    },
+    {
+      "name": "Plastic bag",
+      "aliases": [
+        "Grocery bag"
+      ],
+      "translation": "Sacola plástica"
+    },
+    {
+      "name": "Plastic wrap",
+      "aliases": [
+        "Cling film",
+        "Saran wrap"
+      ],
+      "translation": "Filme plástico"
+    },
+    {
+      "name": "Popcorn kernels",
+      "aliases": [
+        "Popcorn"
+      ],
+      "translation": "Milho de pipoca"
+    },
+    {
+      "name": "Pork",
+      "translation": "Carne suína"
+    },
+    {
+      "name": "Potato",
+      "aliases": [
+        "Potatoes"
+      ],
+      "translation": "Batata"
+    },
+    {
+      "name": "Prepared foods",
+      "aliases": [
+        "Hot food bar"
+      ],
+      "translation": "Rotisseria"
+    },
+    {
+      "name": "Preserves",
+      "aliases": [
+        "Jarred goods"
+      ],
+      "translation": "Conservas"
+    },
+    {
+      "name": "Price",
+      "translation": "Preço"
+    },
+    {
+      "name": "Price tag",
+      "aliases": [
+        "Price label"
+      ],
+      "translation": "Etiqueta de preço"
+    },
+    {
+      "name": "Produce section",
+      "aliases": [
+        "Produce"
+      ],
+      "translation": "Hortifrúti"
+    },
+    {
+      "name": "Promotional display",
+      "aliases": [
+        "Endcap display"
+      ],
+      "translation": "Ilha de promoções"
+    },
+    {
+      "name": "Razor",
+      "aliases": [
+        "Razor blade"
+      ],
+      "translation": "Lâmina de barbear"
+    },
+    {
+      "name": "Receipt",
+      "translation": "Cupom fiscal"
+    },
+    {
+      "name": "Refrigerated case",
+      "aliases": [
+        "Chilled display"
+      ],
+      "translation": "Balcão refrigerado"
+    },
+    {
+      "name": "Refrigerator",
+      "aliases": [
+        "Fridge"
+      ],
+      "translation": "Geladeira / Refrigerador"
+    },
+    {
+      "name": "Restroom",
+      "aliases": [
+        "Bathroom",
+        "Toilet"
+      ],
+      "translation": "Banheiro"
+    },
+    {
+      "name": "Reusable bag",
+      "aliases": [
+        "Tote bag",
+        "Eco bag"
+      ],
+      "translation": "Sacola ecológica"
+    },
+    {
+      "name": "Rice",
+      "translation": "Arroz"
+    },
+    {
+      "name": "Rubbing alcohol",
+      "aliases": [
+        "Alcohol"
+      ],
+      "translation": "Álcool"
+    },
+    {
+      "name": "Sale",
+      "aliases": [
+        "Special offer",
+        "Discount"
+      ],
+      "translation": "Promoção"
+    },
+    {
+      "name": "Sale sign",
+      "aliases": [
+        "Promo sign"
+      ],
+      "translation": "Cartaz de promoção"
+    },
+    {
+      "name": "Salt",
+      "translation": "Sal"
+    },
+    {
+      "name": "Sanitary pads",
+      "aliases": [
+        "Pads"
+      ],
+      "translation": "Absorvente"
+    },
+    {
+      "name": "Sausage",
+      "aliases": [
+        "Pork sausage"
+      ],
+      "translation": "Linguiça"
+    },
+    {
+      "name": "Scale",
+      "aliases": [
+        "Produce scale"
+      ],
+      "translation": "Balança"
+    },
+    {
+      "name": "Seafood counter",
+      "aliases": [
+        "Fish market",
+        "Fishmonger"
+      ],
+      "translation": "Peixaria"
+    },
+    {
+      "name": "Seasonings",
+      "aliases": [
+        "Spices"
+      ],
+      "translation": "Temperos"
+    },
+    {
+      "name": "Security gate",
+      "aliases": [
+        "Anti-theft alarm"
+      ],
+      "translation": "Alarme antifurto"
+    },
+    {
+      "name": "Security guard",
+      "aliases": [
+        "Security"
+      ],
+      "translation": "Segurança"
+    },
+    {
+      "name": "Self-checkout",
+      "translation": "Autoatendimento"
+    },
+    {
+      "name": "Service counter",
+      "aliases": [
+        "Customer service desk"
+      ],
+      "translation": "Balcão de atendimento"
+    },
+    {
+      "name": "Shampoo",
+      "translation": "Xampu"
+    },
+    {
+      "name": "Shelf",
+      "translation": "Prateleira"
+    },
+    {
+      "name": "Shopping basket",
+      "aliases": [
+        "Basket"
+      ],
+      "translation": "Cestinha"
+    },
+    {
+      "name": "Shopping cart",
+      "aliases": [
+        "Trolley",
+        "Cart"
+      ],
+      "translation": "Carrinho de compras"
+    },
+    {
+      "name": "Shopping list",
+      "aliases": [
+        "Grocery list"
+      ],
+      "translation": "Lista de compras"
+    },
+    {
+      "name": "Sliced bread",
+      "aliases": [
+        "Sandwich bread"
+      ],
+      "translation": "Pão de forma"
+    },
+    {
+      "name": "Soda",
+      "aliases": [
+        "Soft drink",
+        "Pop"
+      ],
+      "translation": "Refrigerante"
+    },
+    {
+      "name": "Sponge",
+      "aliases": [
+        "Dish sponge"
+      ],
+      "translation": "Esponja"
+    },
+    {
+      "name": "Stationery",
+      "aliases": [
+        "Office supplies"
+      ],
+      "translation": "Papelaria"
+    },
+    {
+      "name": "Stocker",
+      "aliases": [
+        "Stock clerk"
+      ],
+      "translation": "Repositor"
+    },
+    {
+      "name": "Stockroom",
+      "aliases": [
+        "Storage room"
+      ],
+      "translation": "Depósito"
+    },
+    {
+      "name": "Store manager",
+      "aliases": [
+        "Manager"
+      ],
+      "translation": "Gerente"
+    },
+    {
+      "name": "Sugar",
+      "translation": "Açúcar"
+    },
+    {
+      "name": "Sweet corn",
+      "aliases": [
+        "Corn"
+      ],
+      "translation": "Milho verde"
+    },
+    {
+      "name": "Tea",
+      "translation": "Chá"
+    },
+    {
+      "name": "Toilet paper",
+      "translation": "Papel higiênico"
+    },
+    {
+      "name": "Tomato",
+      "translation": "Tomate"
+    },
+    {
+      "name": "Tomato paste",
+      "translation": "Extrato de tomate"
+    },
+    {
+      "name": "Tomato sauce",
+      "aliases": [
+        "Marinara sauce"
+      ],
+      "translation": "Molho de tomate"
+    },
+    {
+      "name": "Toothbrush",
+      "translation": "Escova de dentes"
+    },
+    {
+      "name": "Toothpaste",
+      "translation": "Pasta de dente"
+    },
+    {
+      "name": "Toothpicks",
+      "aliases": [
+        "Toothpick"
+      ],
+      "translation": "Palito de dente"
+    },
+    {
+      "name": "Trash bags",
+      "aliases": [
+        "Garbage bags",
+        "Bin bags"
+      ],
+      "translation": "Saco de lixo"
+    },
+    {
+      "name": "Vegetable oil",
+      "aliases": [
+        "Cooking oil",
+        "Soybean oil"
+      ],
+      "translation": "Óleo de soja"
+    },
+    {
+      "name": "Vegetables",
+      "aliases": [
+        "Veggies",
+        "Greens"
+      ],
+      "translation": "Legumes / Verduras"
+    },
+    {
+      "name": "Vinegar",
+      "translation": "Vinagre"
+    },
+    {
+      "name": "Water jug",
+      "aliases": [
+        "Water bottle gallon"
+      ],
+      "translation": "Garrafão de água"
+    },
+    {
+      "name": "Watermelon",
+      "translation": "Melancia"
+    },
+    {
+      "name": "Weekly circular",
+      "aliases": [
+        "Store flyer",
+        "Flyer"
+      ],
+      "translation": "Folheto de ofertas"
+    },
+    {
+      "name": "Wheat flour",
+      "aliases": [
+        "All-purpose flour",
+        "Flour"
+      ],
+      "translation": "Farinha de trigo"
+    },
+    {
+      "name": "Wine",
+      "translation": "Vinho"
+    },
+    {
+      "name": "Wine aisle",
+      "aliases": [
+        "Wine section"
+      ],
+      "translation": "Adega"
+    },
+    {
+      "name": "Yogurt",
+      "aliases": [
+        "Yoghurt"
+      ],
+      "translation": "Iogurte"
+    }
+  ]
+}

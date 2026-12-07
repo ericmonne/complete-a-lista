@@ -1,0 +1,544 @@
+{
+  "slug": "en-in-the-bedroom",
+  "title": "In the Bedroom",
+  "category": "Cotidiano",
+  "language": "en",
+  "description": "Furniture, clothes, electronics and everyday objects found in a bedroom.",
+  "tags": [
+    "inglês",
+    "english",
+    "bedroom",
+    "quarto",
+    "casa",
+    "cotidiano",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Acoustic guitar",
+      "aliases": [
+        "Guitar"
+      ],
+      "translation": "Violão"
+    },
+    {
+      "name": "Air conditioner",
+      "aliases": [
+        "AC"
+      ],
+      "translation": "Ar-condicionado"
+    },
+    {
+      "name": "Alarm clock",
+      "translation": "Despertador"
+    },
+    {
+      "name": "Backpack",
+      "aliases": [
+        "Rucksack"
+      ],
+      "translation": "Mochila"
+    },
+    {
+      "name": "Bag",
+      "aliases": [
+        "Purse",
+        "Handbag"
+      ],
+      "translation": "Bolsa"
+    },
+    {
+      "name": "Bathrobe",
+      "aliases": [
+        "Robe"
+      ],
+      "translation": "Roupão"
+    },
+    {
+      "name": "Bed",
+      "translation": "Cama"
+    },
+    {
+      "name": "Bed sheet",
+      "aliases": [
+        "Sheet"
+      ],
+      "translation": "Lençol"
+    },
+    {
+      "name": "Bedding",
+      "aliases": [
+        "Bed linen"
+      ],
+      "translation": "Roupa de cama"
+    },
+    {
+      "name": "Bedspread",
+      "aliases": [
+        "Quilt"
+      ],
+      "translation": "Colcha"
+    },
+    {
+      "name": "Blanket",
+      "translation": "Cobertor"
+    },
+    {
+      "name": "Blinds",
+      "aliases": [
+        "Window blinds"
+      ],
+      "translation": "Persiana"
+    },
+    {
+      "name": "Blouse",
+      "translation": "Blusa"
+    },
+    {
+      "name": "Book",
+      "translation": "Livro"
+    },
+    {
+      "name": "Bookcase",
+      "aliases": [
+        "Bookshelf"
+      ],
+      "translation": "Estante"
+    },
+    {
+      "name": "Bunk bed",
+      "translation": "Beliche"
+    },
+    {
+      "name": "Cabinet",
+      "aliases": [
+        "Cupboard"
+      ],
+      "translation": "Armário"
+    },
+    {
+      "name": "Cap",
+      "aliases": [
+        "Baseball cap"
+      ],
+      "translation": "Boné"
+    },
+    {
+      "name": "Cell phone",
+      "aliases": [
+        "Mobile phone",
+        "Smartphone"
+      ],
+      "translation": "Celular"
+    },
+    {
+      "name": "Chair",
+      "translation": "Cadeira"
+    },
+    {
+      "name": "Charger",
+      "aliases": [
+        "Phone charger"
+      ],
+      "translation": "Carregador"
+    },
+    {
+      "name": "Clock",
+      "aliases": [
+        "Wall clock"
+      ],
+      "translation": "Relógio"
+    },
+    {
+      "name": "Clock radio",
+      "translation": "Rádio-relógio"
+    },
+    {
+      "name": "Clothes",
+      "aliases": [
+        "Clothing"
+      ],
+      "translation": "Roupa"
+    },
+    {
+      "name": "Comforter",
+      "aliases": [
+        "Duvet"
+      ],
+      "translation": "Edredom"
+    },
+    {
+      "name": "Computer",
+      "aliases": [
+        "Desktop",
+        "PC"
+      ],
+      "translation": "Computador"
+    },
+    {
+      "name": "Computer mouse",
+      "aliases": [
+        "Mouse"
+      ],
+      "translation": "Mouse"
+    },
+    {
+      "name": "Curtain",
+      "aliases": [
+        "Curtains",
+        "Drapes"
+      ],
+      "translation": "Cortina"
+    },
+    {
+      "name": "Cushion",
+      "aliases": [
+        "Throw pillow"
+      ],
+      "translation": "Almofada"
+    },
+    {
+      "name": "Desk",
+      "translation": "Escrivaninha"
+    },
+    {
+      "name": "Diary",
+      "aliases": [
+        "Journal"
+      ],
+      "translation": "Diário"
+    },
+    {
+      "name": "Door",
+      "translation": "Porta"
+    },
+    {
+      "name": "Dress",
+      "translation": "Vestido"
+    },
+    {
+      "name": "Dresser",
+      "aliases": [
+        "Chest of drawers"
+      ],
+      "translation": "Cômoda"
+    },
+    {
+      "name": "Fan",
+      "translation": "Ventilador"
+    },
+    {
+      "name": "Flip-flops",
+      "aliases": [
+        "Slides"
+      ],
+      "translation": "Chinelo"
+    },
+    {
+      "name": "Game console",
+      "aliases": [
+        "Video game console"
+      ],
+      "translation": "Console / Videogame"
+    },
+    {
+      "name": "Glasses",
+      "aliases": [
+        "Eyeglasses"
+      ],
+      "translation": "Óculos"
+    },
+    {
+      "name": "Hanger",
+      "aliases": [
+        "Coat hanger"
+      ],
+      "translation": "Cabide"
+    },
+    {
+      "name": "Headboard",
+      "translation": "Cabeceira"
+    },
+    {
+      "name": "Headphones",
+      "aliases": [
+        "Earphones",
+        "Earbuds"
+      ],
+      "translation": "Fone de ouvido"
+    },
+    {
+      "name": "Humidifier",
+      "translation": "Umidificador"
+    },
+    {
+      "name": "Jacket",
+      "aliases": [
+        "Coat"
+      ],
+      "translation": "Casaco"
+    },
+    {
+      "name": "Keyboard",
+      "translation": "Teclado"
+    },
+    {
+      "name": "Lamp",
+      "aliases": [
+        "Light fixture"
+      ],
+      "translation": "Luminária"
+    },
+    {
+      "name": "Laptop",
+      "translation": "Notebook"
+    },
+    {
+      "name": "Laundry basket",
+      "aliases": [
+        "Hamper"
+      ],
+      "translation": "Cesto de roupa"
+    },
+    {
+      "name": "Light bulb",
+      "aliases": [
+        "Bulb"
+      ],
+      "translation": "Lâmpada"
+    },
+    {
+      "name": "Light switch",
+      "aliases": [
+        "Switch"
+      ],
+      "translation": "Interruptor"
+    },
+    {
+      "name": "Mattress",
+      "translation": "Colchão"
+    },
+    {
+      "name": "Mattress protector",
+      "aliases": [
+        "Mattress pad"
+      ],
+      "translation": "Protetor de colchão"
+    },
+    {
+      "name": "Mirror",
+      "translation": "Espelho"
+    },
+    {
+      "name": "Nightstand",
+      "aliases": [
+        "Bedside table"
+      ],
+      "translation": "Criado-mudo"
+    },
+    {
+      "name": "Notebook",
+      "translation": "Caderno"
+    },
+    {
+      "name": "Ottoman",
+      "aliases": [
+        "Pouf",
+        "Bean bag"
+      ],
+      "translation": "Pufe"
+    },
+    {
+      "name": "Outlet",
+      "aliases": [
+        "Power outlet",
+        "Socket"
+      ],
+      "translation": "Tomada"
+    },
+    {
+      "name": "Painting",
+      "aliases": [
+        "Wall art"
+      ],
+      "translation": "Quadro"
+    },
+    {
+      "name": "Pajamas",
+      "aliases": [
+        "Pyjamas"
+      ],
+      "translation": "Pijama"
+    },
+    {
+      "name": "Pants",
+      "aliases": [
+        "Trousers"
+      ],
+      "translation": "Calça"
+    },
+    {
+      "name": "Pen",
+      "translation": "Caneta"
+    },
+    {
+      "name": "Perfume",
+      "aliases": [
+        "Cologne"
+      ],
+      "translation": "Perfume"
+    },
+    {
+      "name": "Picture frame",
+      "aliases": [
+        "Photo frame"
+      ],
+      "translation": "Porta-retrato"
+    },
+    {
+      "name": "Pillow",
+      "translation": "Travesseiro"
+    },
+    {
+      "name": "Pillowcase",
+      "translation": "Fronha"
+    },
+    {
+      "name": "Poster",
+      "translation": "Pôster"
+    },
+    {
+      "name": "Remote control",
+      "aliases": [
+        "Remote"
+      ],
+      "translation": "Controle remoto"
+    },
+    {
+      "name": "Rug",
+      "aliases": [
+        "Carpet"
+      ],
+      "translation": "Tapete"
+    },
+    {
+      "name": "Shelf",
+      "translation": "Prateleira"
+    },
+    {
+      "name": "Shoe rack",
+      "translation": "Sapateira"
+    },
+    {
+      "name": "Shoes",
+      "aliases": [
+        "Shoe"
+      ],
+      "translation": "Sapato"
+    },
+    {
+      "name": "Shorts",
+      "translation": "Short"
+    },
+    {
+      "name": "Slippers",
+      "aliases": [
+        "House slippers"
+      ],
+      "translation": "Pantufa"
+    },
+    {
+      "name": "Sneakers",
+      "aliases": [
+        "Trainers",
+        "Tennis shoes"
+      ],
+      "translation": "Tênis"
+    },
+    {
+      "name": "Socks",
+      "aliases": [
+        "Sock"
+      ],
+      "translation": "Meia"
+    },
+    {
+      "name": "Storage box",
+      "aliases": [
+        "Organizer box"
+      ],
+      "translation": "Caixa organizadora"
+    },
+    {
+      "name": "Storage trunk",
+      "aliases": [
+        "Chest",
+        "Trunk"
+      ],
+      "translation": "Baú"
+    },
+    {
+      "name": "Stuffed animal",
+      "aliases": [
+        "Plushie",
+        "Teddy bear"
+      ],
+      "translation": "Pelúcia"
+    },
+    {
+      "name": "T-shirt",
+      "aliases": [
+        "Tee"
+      ],
+      "translation": "Camiseta"
+    },
+    {
+      "name": "Table lamp",
+      "aliases": [
+        "Bedside lamp"
+      ],
+      "translation": "Abajur"
+    },
+    {
+      "name": "Television",
+      "aliases": [
+        "TV"
+      ],
+      "translation": "Televisão"
+    },
+    {
+      "name": "Throw blanket",
+      "translation": "Manta"
+    },
+    {
+      "name": "Toy",
+      "translation": "Brinquedo"
+    },
+    {
+      "name": "Trundle bed",
+      "translation": "Bicama"
+    },
+    {
+      "name": "Vanity",
+      "aliases": [
+        "Dressing table"
+      ],
+      "translation": "Penteadeira"
+    },
+    {
+      "name": "Wallpaper",
+      "translation": "Papel de parede"
+    },
+    {
+      "name": "Wardrobe",
+      "aliases": [
+        "Closet"
+      ],
+      "translation": "Guarda-roupa"
+    },
+    {
+      "name": "Window",
+      "translation": "Janela"
+    }
+  ]
+}

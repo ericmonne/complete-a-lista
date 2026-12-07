@@ -1,0 +1,546 @@
+{
+  "slug": "en-mammals",
+  "title": "Mammals",
+  "category": "Natureza",
+  "language": "en",
+  "description": "Land, aquatic and flying mammals from around the world in English.",
+  "tags": [
+    "inglês",
+    "english",
+    "mammals",
+    "mamíferos",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Alpaca",
+      "translation": "Alpaca"
+    },
+    {
+      "name": "Amazon river dolphin",
+      "aliases": [
+        "Pink river dolphin",
+        "Boto"
+      ],
+      "translation": "Boto-cor-de-rosa"
+    },
+    {
+      "name": "Anteater",
+      "translation": "Tamanduá"
+    },
+    {
+      "name": "Antelope",
+      "translation": "Antílope"
+    },
+    {
+      "name": "Armadillo",
+      "translation": "Tatu"
+    },
+    {
+      "name": "Baboon",
+      "translation": "Babuíno"
+    },
+    {
+      "name": "Badger",
+      "translation": "Texugo"
+    },
+    {
+      "name": "Bat",
+      "translation": "Morcego"
+    },
+    {
+      "name": "Bear",
+      "translation": "Urso"
+    },
+    {
+      "name": "Beaver",
+      "translation": "Castor"
+    },
+    {
+      "name": "Beluga whale",
+      "aliases": [
+        "Beluga"
+      ],
+      "translation": "Beluga"
+    },
+    {
+      "name": "Bison",
+      "translation": "Bisão"
+    },
+    {
+      "name": "Black bear",
+      "translation": "Urso-negro"
+    },
+    {
+      "name": "Blue whale",
+      "translation": "Baleia-azul"
+    },
+    {
+      "name": "Brown bear",
+      "aliases": [
+        "Grizzly bear"
+      ],
+      "translation": "Urso-pardo"
+    },
+    {
+      "name": "Buffalo",
+      "aliases": [
+        "Water buffalo"
+      ],
+      "translation": "Búfalo"
+    },
+    {
+      "name": "Bull",
+      "translation": "Touro"
+    },
+    {
+      "name": "Camel",
+      "translation": "Camelo"
+    },
+    {
+      "name": "Capuchin monkey",
+      "translation": "Macaco-prego"
+    },
+    {
+      "name": "Capybara",
+      "translation": "Capivara"
+    },
+    {
+      "name": "Cat",
+      "translation": "Gato"
+    },
+    {
+      "name": "Cheetah",
+      "translation": "Guepardo / Chita"
+    },
+    {
+      "name": "Chimpanzee",
+      "aliases": [
+        "Chimp"
+      ],
+      "translation": "Chimpanzé"
+    },
+    {
+      "name": "Chinchilla",
+      "translation": "Chinchila"
+    },
+    {
+      "name": "Chipmunk",
+      "translation": "Esquilo-listrado / Tâmia"
+    },
+    {
+      "name": "Coati",
+      "translation": "Quati"
+    },
+    {
+      "name": "Cougar",
+      "aliases": [
+        "Puma",
+        "Mountain lion"
+      ],
+      "translation": "Puma / Onça-parda"
+    },
+    {
+      "name": "Cow",
+      "translation": "Vaca"
+    },
+    {
+      "name": "Coyote",
+      "translation": "Coiote"
+    },
+    {
+      "name": "Deer",
+      "translation": "Cervo / Veado"
+    },
+    {
+      "name": "Dingo",
+      "translation": "Dingo"
+    },
+    {
+      "name": "Dog",
+      "translation": "Cachorro / Cão"
+    },
+    {
+      "name": "Dolphin",
+      "translation": "Golfinho"
+    },
+    {
+      "name": "Donkey",
+      "translation": "Asno / Burro"
+    },
+    {
+      "name": "Dromedary",
+      "translation": "Dromedário"
+    },
+    {
+      "name": "Echidna",
+      "translation": "Equidna"
+    },
+    {
+      "name": "Elephant",
+      "translation": "Elefante"
+    },
+    {
+      "name": "Elephant seal",
+      "translation": "Elefante-marinho"
+    },
+    {
+      "name": "Elk",
+      "translation": "Uapiti / Alce-americano"
+    },
+    {
+      "name": "Ferret",
+      "translation": "Furão"
+    },
+    {
+      "name": "Fox",
+      "translation": "Raposa"
+    },
+    {
+      "name": "Gazelle",
+      "translation": "Gazela"
+    },
+    {
+      "name": "Giant anteater",
+      "translation": "Tamanduá-bandeira"
+    },
+    {
+      "name": "Giant otter",
+      "translation": "Ariranha"
+    },
+    {
+      "name": "Gibbon",
+      "translation": "Gibão"
+    },
+    {
+      "name": "Giraffe",
+      "translation": "Girafa"
+    },
+    {
+      "name": "Goat",
+      "translation": "Cabra / Bode"
+    },
+    {
+      "name": "Golden lion tamarin",
+      "translation": "Mico-leão-dourado"
+    },
+    {
+      "name": "Gorilla",
+      "translation": "Gorila"
+    },
+    {
+      "name": "Guinea pig",
+      "translation": "Porquinho-da-índia"
+    },
+    {
+      "name": "Hamster",
+      "translation": "Hamster"
+    },
+    {
+      "name": "Hare",
+      "translation": "Lebre"
+    },
+    {
+      "name": "Hedgehog",
+      "translation": "Ouriço"
+    },
+    {
+      "name": "Hippopotamus",
+      "aliases": [
+        "Hippo"
+      ],
+      "translation": "Hipopótamo"
+    },
+    {
+      "name": "Horse",
+      "translation": "Cavalo"
+    },
+    {
+      "name": "Humpback whale",
+      "translation": "Baleia-jubarte"
+    },
+    {
+      "name": "Hyena",
+      "translation": "Hiena"
+    },
+    {
+      "name": "Jackal",
+      "translation": "Chacal"
+    },
+    {
+      "name": "Jaguar",
+      "translation": "Onça-pintada / Jaguar"
+    },
+    {
+      "name": "Kangaroo",
+      "translation": "Canguru"
+    },
+    {
+      "name": "Koala",
+      "translation": "Coala"
+    },
+    {
+      "name": "Lemur",
+      "translation": "Lêmure"
+    },
+    {
+      "name": "Leopard",
+      "translation": "Leopardo"
+    },
+    {
+      "name": "Lesser anteater",
+      "aliases": [
+        "Tamandua"
+      ],
+      "translation": "Tamanduá-mirim"
+    },
+    {
+      "name": "Lion",
+      "translation": "Leão"
+    },
+    {
+      "name": "Llama",
+      "translation": "Lhama"
+    },
+    {
+      "name": "Lynx",
+      "translation": "Lince"
+    },
+    {
+      "name": "Manatee",
+      "translation": "Peixe-boi"
+    },
+    {
+      "name": "Mandrill",
+      "translation": "Mandril"
+    },
+    {
+      "name": "Maned wolf",
+      "translation": "Lobo-guará"
+    },
+    {
+      "name": "Marmoset",
+      "translation": "Sagui"
+    },
+    {
+      "name": "Marmot",
+      "aliases": [
+        "Groundhog",
+        "Woodchuck"
+      ],
+      "translation": "Marmota"
+    },
+    {
+      "name": "Meerkat",
+      "translation": "Suricato"
+    },
+    {
+      "name": "Mole",
+      "translation": "Toupeira"
+    },
+    {
+      "name": "Mongoose",
+      "translation": "Mangusto"
+    },
+    {
+      "name": "Monkey",
+      "translation": "Macaco"
+    },
+    {
+      "name": "Moose",
+      "translation": "Alce"
+    },
+    {
+      "name": "Mouse",
+      "translation": "Camundongo"
+    },
+    {
+      "name": "Mule",
+      "translation": "Mula"
+    },
+    {
+      "name": "Narwhal",
+      "translation": "Narval"
+    },
+    {
+      "name": "Ocelot",
+      "translation": "Jaguatirica"
+    },
+    {
+      "name": "Opossum",
+      "aliases": [
+        "Possum"
+      ],
+      "translation": "Gambá"
+    },
+    {
+      "name": "Orangutan",
+      "translation": "Orangotango"
+    },
+    {
+      "name": "Orca",
+      "aliases": [
+        "Killer whale"
+      ],
+      "translation": "Orca"
+    },
+    {
+      "name": "Otter",
+      "translation": "Lontra"
+    },
+    {
+      "name": "Ox",
+      "translation": "Boi"
+    },
+    {
+      "name": "Panda",
+      "aliases": [
+        "Giant panda"
+      ],
+      "translation": "Panda"
+    },
+    {
+      "name": "Pangolin",
+      "translation": "Pangolim"
+    },
+    {
+      "name": "Pig",
+      "translation": "Porco"
+    },
+    {
+      "name": "Platypus",
+      "translation": "Ornitorrinco"
+    },
+    {
+      "name": "Polar bear",
+      "translation": "Urso-polar"
+    },
+    {
+      "name": "Porcupine",
+      "translation": "Porco-espinho"
+    },
+    {
+      "name": "Rabbit",
+      "aliases": [
+        "Bunny"
+      ],
+      "translation": "Coelho"
+    },
+    {
+      "name": "Raccoon",
+      "translation": "Guaxinim"
+    },
+    {
+      "name": "Ram",
+      "translation": "Carneiro"
+    },
+    {
+      "name": "Rat",
+      "translation": "Rato / Ratazana"
+    },
+    {
+      "name": "Red panda",
+      "translation": "Panda-vermelho"
+    },
+    {
+      "name": "Reindeer",
+      "aliases": [
+        "Caribou"
+      ],
+      "translation": "Rena"
+    },
+    {
+      "name": "Rhinoceros",
+      "aliases": [
+        "Rhino"
+      ],
+      "translation": "Rinoceronte"
+    },
+    {
+      "name": "Right whale",
+      "translation": "Baleia-franca"
+    },
+    {
+      "name": "Sea lion",
+      "translation": "Leão-marinho"
+    },
+    {
+      "name": "Seal",
+      "translation": "Foca"
+    },
+    {
+      "name": "Sheep",
+      "translation": "Ovelha"
+    },
+    {
+      "name": "Shrew",
+      "translation": "Musaranho"
+    },
+    {
+      "name": "Skunk",
+      "translation": "Cangambá / Gambá-listrado"
+    },
+    {
+      "name": "Sloth",
+      "translation": "Preguiça"
+    },
+    {
+      "name": "Spider monkey",
+      "translation": "Macaco-aranha"
+    },
+    {
+      "name": "Squirrel",
+      "translation": "Esquilo"
+    },
+    {
+      "name": "Tapir",
+      "translation": "Anta"
+    },
+    {
+      "name": "Tasmanian devil",
+      "translation": "Diabo-da-tasmânia"
+    },
+    {
+      "name": "Tiger",
+      "translation": "Tigre"
+    },
+    {
+      "name": "Walrus",
+      "translation": "Morsa"
+    },
+    {
+      "name": "Whale",
+      "translation": "Baleia"
+    },
+    {
+      "name": "Wild boar",
+      "aliases": [
+        "Boar"
+      ],
+      "translation": "Javali"
+    },
+    {
+      "name": "Wildebeest",
+      "aliases": [
+        "Gnu"
+      ],
+      "translation": "Gnu"
+    },
+    {
+      "name": "Wolf",
+      "translation": "Lobo"
+    },
+    {
+      "name": "Wombat",
+      "translation": "Vombate"
+    },
+    {
+      "name": "Yak",
+      "translation": "Iaque"
+    },
+    {
+      "name": "Zebra",
+      "translation": "Zebra"
+    }
+  ]
+}

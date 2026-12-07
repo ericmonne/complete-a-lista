@@ -1,0 +1,310 @@
+{
+  "slug": "es-piedras-preciosas",
+  "title": "Piedras Preciosas",
+  "category": "Natureza",
+  "language": "es",
+  "description": "Gemas, minerales y piedras preciosas y semipreciosas en español.",
+  "tags": [
+    "espanhol",
+    "español",
+    "piedras preciosas",
+    "pedras preciosas",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Ágata",
+      "translation": "Ágata"
+    },
+    {
+      "name": "Aguamarina",
+      "translation": "Água-marinha"
+    },
+    {
+      "name": "Alejandrita",
+      "translation": "Alexandrita"
+    },
+    {
+      "name": "Amatista",
+      "translation": "Ametista"
+    },
+    {
+      "name": "Amazonita",
+      "translation": "Amazonita"
+    },
+    {
+      "name": "Ámbar",
+      "translation": "Âmbar"
+    },
+    {
+      "name": "Ametrino",
+      "translation": "Ametrino"
+    },
+    {
+      "name": "Apatito",
+      "aliases": [
+        "Apatita"
+      ],
+      "translation": "Apatita"
+    },
+    {
+      "name": "Aventurina",
+      "translation": "Aventurina"
+    },
+    {
+      "name": "Azabache",
+      "translation": "Azeviche"
+    },
+    {
+      "name": "Azurita",
+      "translation": "Azurita"
+    },
+    {
+      "name": "Berilo",
+      "translation": "Berilo"
+    },
+    {
+      "name": "Calcedonia",
+      "translation": "Calcedônia"
+    },
+    {
+      "name": "Calcita",
+      "translation": "Calcita"
+    },
+    {
+      "name": "Circón",
+      "aliases": [
+        "Zircón"
+      ],
+      "translation": "Zircão"
+    },
+    {
+      "name": "Citrino",
+      "translation": "Citrino"
+    },
+    {
+      "name": "Coral",
+      "aliases": [
+        "Coral rojo"
+      ],
+      "translation": "Coral"
+    },
+    {
+      "name": "Cornalina",
+      "translation": "Cornalina"
+    },
+    {
+      "name": "Crisoberilo",
+      "translation": "Crisoberilo"
+    },
+    {
+      "name": "Crisocola",
+      "translation": "Crisocola"
+    },
+    {
+      "name": "Crisoprasa",
+      "translation": "Crisoprásio"
+    },
+    {
+      "name": "Cristal de roca",
+      "aliases": [
+        "Cuarzo hialino"
+      ],
+      "translation": "Cristal de rocha"
+    },
+    {
+      "name": "Cuarzo",
+      "translation": "Quartzo"
+    },
+    {
+      "name": "Cuarzo ahumado",
+      "translation": "Quartzo-fumê"
+    },
+    {
+      "name": "Cuarzo rosa",
+      "translation": "Quartzo-rosa"
+    },
+    {
+      "name": "Diamante",
+      "translation": "Diamante"
+    },
+    {
+      "name": "Esmeralda",
+      "translation": "Esmeralda"
+    },
+    {
+      "name": "Espinela",
+      "translation": "Espinélio"
+    },
+    {
+      "name": "Fluorita",
+      "translation": "Fluorita"
+    },
+    {
+      "name": "Granate",
+      "translation": "Granada"
+    },
+    {
+      "name": "Heliodoro",
+      "translation": "Heliodoro"
+    },
+    {
+      "name": "Heliotropo",
+      "aliases": [
+        "Piedra de sangre"
+      ],
+      "translation": "Heliotrópio / Pedra-de-sangue"
+    },
+    {
+      "name": "Hematites",
+      "aliases": [
+        "Hematita"
+      ],
+      "translation": "Hematita"
+    },
+    {
+      "name": "Iolita",
+      "aliases": [
+        "Cordierita"
+      ],
+      "translation": "Iolita"
+    },
+    {
+      "name": "Jade",
+      "translation": "Jade"
+    },
+    {
+      "name": "Jaspe",
+      "translation": "Jaspe"
+    },
+    {
+      "name": "Kunzita",
+      "translation": "Kunzita"
+    },
+    {
+      "name": "Labradorita",
+      "translation": "Labradorita"
+    },
+    {
+      "name": "Lapislázuli",
+      "translation": "Lápis-lazúli"
+    },
+    {
+      "name": "Larimar",
+      "translation": "Larimar"
+    },
+    {
+      "name": "Malaquita",
+      "translation": "Malaquita"
+    },
+    {
+      "name": "Moissanita",
+      "translation": "Moissanita"
+    },
+    {
+      "name": "Morganita",
+      "translation": "Morganita"
+    },
+    {
+      "name": "Obsidiana",
+      "translation": "Obsidiana"
+    },
+    {
+      "name": "Ojo de tigre",
+      "translation": "Olho-de-tigre"
+    },
+    {
+      "name": "Ónix",
+      "aliases": [
+        "Ónice"
+      ],
+      "translation": "Ônix"
+    },
+    {
+      "name": "Ópalo",
+      "translation": "Opala"
+    },
+    {
+      "name": "Peridoto",
+      "aliases": [
+        "Olivino"
+      ],
+      "translation": "Peridoto"
+    },
+    {
+      "name": "Perla",
+      "translation": "Pérola"
+    },
+    {
+      "name": "Piedra de luna",
+      "translation": "Pedra-da-lua"
+    },
+    {
+      "name": "Piedra del sol",
+      "translation": "Pedra-do-sol"
+    },
+    {
+      "name": "Pirita",
+      "translation": "Pirita"
+    },
+    {
+      "name": "Rodocrosita",
+      "translation": "Rodocrosita"
+    },
+    {
+      "name": "Rodonita",
+      "translation": "Rodonita"
+    },
+    {
+      "name": "Rubí",
+      "translation": "Rubi"
+    },
+    {
+      "name": "Selenita",
+      "translation": "Selenita"
+    },
+    {
+      "name": "Sodalita",
+      "translation": "Sodalita"
+    },
+    {
+      "name": "Sugilita",
+      "translation": "Sugilita"
+    },
+    {
+      "name": "Tanzanita",
+      "translation": "Tanzanita"
+    },
+    {
+      "name": "Topacio",
+      "translation": "Topázio"
+    },
+    {
+      "name": "Tsavorita",
+      "translation": "Tsavorita"
+    },
+    {
+      "name": "Turmalina",
+      "translation": "Turmalina"
+    },
+    {
+      "name": "Turmalina Paraiba",
+      "aliases": [
+        "Turmalina de Paraíba"
+      ],
+      "translation": "Turmalina-paraíba"
+    },
+    {
+      "name": "Turquesa",
+      "translation": "Turquesa"
+    },
+    {
+      "name": "Unakita",
+      "translation": "Unakita"
+    },
+    {
+      "name": "Zafiro",
+      "translation": "Safira"
+    }
+  ]
+}

@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 138 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 178 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 138, 'Should load all 138 lists (114 PT + 12 EN + 12 ES)');
+  assert.equal(lists.length, 178, 'Should load all 178 lists (114 PT + 32 EN + 32 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -358,8 +358,8 @@ test('searchLists matches partial and accent-insensitive queries', () => {
   const lists = loadAllLists(LISTS_DIR);
 
   const bolsaMatches = searchLists(lists, 'bolsa');
-  assert.equal(bolsaMatches.length, 1);
-  assert.equal(bolsaMatches[0].slug, 'tem-na-bolsa-de-mulher');
+  assert.equal(bolsaMatches.length, 3);
+  assert.ok(bolsaMatches.some((l) => l.slug === 'tem-na-bolsa-de-mulher'));
 
   const noAccentMatches = searchLists(lists, 'acessorios');
   assert.ok(noAccentMatches.some((l) => l.slug === 'tem-na-bolsa-de-mulher'));
@@ -391,8 +391,8 @@ test('HTTP server serves API endpoints, SPA routes, and 404 responses', async ()
     const searchRes = await fetch(`${baseUrl}/api/lists?q=bolsa`);
     assert.equal(searchRes.status, 200);
     const searchJson = await searchRes.json();
-    assert.equal(searchJson.total, 1);
-    assert.equal(searchJson.lists[0].slug, 'tem-na-bolsa-de-mulher');
+    assert.equal(searchJson.total, 3);
+    assert.ok(searchJson.lists.some((l) => l.slug === 'tem-na-bolsa-de-mulher'));
 
     // GET /api/lists/tem-na-bolsa-de-mulher
     const detailRes = await fetch(`${baseUrl}/api/lists/tem-na-bolsa-de-mulher`);
@@ -416,12 +416,12 @@ test('HTTP server serves API endpoints, SPA routes, and 404 responses', async ()
     const enRes = await fetch(`${baseUrl}/api/lists?lang=en`);
     assert.equal(enRes.status, 200);
     const enJson = await enRes.json();
-    assert.equal(enJson.total, 12);
+    assert.equal(enJson.total, 32);
 
     const esRes = await fetch(`${baseUrl}/api/lists?lang=es`);
     assert.equal(esRes.status, 200);
     const esJson = await esRes.json();
-    assert.equal(esJson.total, 12);
+    assert.equal(esJson.total, 32);
 
     // SPA routes
     for (const route of ['/', '/listas', '/idiomas', '/jogo/tem-na-bolsa-de-mulher', '/jogo/en-animals']) {
@@ -457,7 +457,27 @@ test('language practice lists include English and Spanish with Portuguese transl
     'en-countries',
     'en-common-verbs',
     'en-common-adjectives',
-    'en-most-read-books'
+    'en-most-read-books',
+    'en-in-the-bedroom',
+    'en-at-the-hospital',
+    'en-at-the-supermarket',
+    'en-in-a-womans-purse',
+    'en-spices-and-herbs',
+    'en-fruits',
+    'en-summer-olympic-sports',
+    'en-winter-olympic-sports',
+    'en-birds',
+    'en-fish',
+    'en-insects-and-arthropods',
+    'en-mammals',
+    'en-trees',
+    'en-flowers',
+    'en-gemstones',
+    'en-capitals-of-africa',
+    'en-capitals-of-the-americas',
+    'en-capitals-of-asia',
+    'en-capitals-of-europe',
+    'en-capitals-of-oceania'
   ];
   const expectedEsSlugs = [
     'es-animales',
@@ -471,10 +491,44 @@ test('language practice lists include English and Spanish with Portuguese transl
     'es-paises',
     'es-verbos-comunes',
     'es-adjetivos-comunes',
-    'es-libros-mas-leidos'
+    'es-libros-mas-leidos',
+    'es-en-el-dormitorio',
+    'es-en-el-hospital',
+    'es-en-el-supermercado',
+    'es-en-el-bolso-de-mujer',
+    'es-especias-y-hierbas',
+    'es-frutas',
+    'es-deportes-olimpicos-de-verano',
+    'es-deportes-olimpicos-de-invierno',
+    'es-aves',
+    'es-peces',
+    'es-insectos-y-artropodos',
+    'es-mamiferos',
+    'es-arboles',
+    'es-flores',
+    'es-piedras-preciosas',
+    'es-capitales-de-africa',
+    'es-capitales-de-america',
+    'es-capitales-de-asia',
+    'es-capitales-de-europa',
+    'es-capitales-de-oceania'
   ];
 
   const bySlug = new Map(lists.map((l) => [l.slug, l]));
+  assert.equal(bySlug.get('en-summer-olympic-sports')?.itemCount, 63);
+  assert.equal(bySlug.get('es-deportes-olimpicos-de-verano')?.itemCount, 63);
+  assert.equal(bySlug.get('en-winter-olympic-sports')?.itemCount, 17);
+  assert.equal(bySlug.get('es-deportes-olimpicos-de-invierno')?.itemCount, 17);
+  assert.equal(bySlug.get('en-capitals-of-africa')?.itemCount, 54);
+  assert.equal(bySlug.get('es-capitales-de-africa')?.itemCount, 54);
+  assert.equal(bySlug.get('en-capitals-of-the-americas')?.itemCount, 35);
+  assert.equal(bySlug.get('es-capitales-de-america')?.itemCount, 35);
+  assert.equal(bySlug.get('en-capitals-of-asia')?.itemCount, 49);
+  assert.equal(bySlug.get('es-capitales-de-asia')?.itemCount, 49);
+  assert.equal(bySlug.get('en-capitals-of-europe')?.itemCount, 45);
+  assert.equal(bySlug.get('es-capitales-de-europa')?.itemCount, 45);
+  assert.equal(bySlug.get('en-capitals-of-oceania')?.itemCount, 14);
+  assert.equal(bySlug.get('es-capitales-de-oceania')?.itemCount, 14);
   for (const slug of [...expectedEnSlugs, ...expectedEsSlugs]) {
     const list = bySlug.get(slug);
     assert.ok(list, `Missing language list: ${slug}`);
@@ -632,7 +686,7 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 138);
+    assert.equal(result.totalLists, 178);
     assert.ok(result.totalCategories >= 16);
     assert.equal(result.totalLanguages, 2);
 
@@ -649,8 +703,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 138);
-    assert.equal(listsJson.lists.length, 138);
+    assert.equal(listsJson.total, 178);
+    assert.equal(listsJson.lists.length, 178);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);

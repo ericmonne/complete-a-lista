@@ -1,0 +1,351 @@
+{
+  "slug": "es-insectos-y-artropodos",
+  "title": "Insectos y Artrópodos",
+  "category": "Natureza",
+  "language": "es",
+  "description": "Insectos, arácnidos, crustáceos y miriápodos comunes en español.",
+  "tags": [
+    "espanhol",
+    "español",
+    "insectos",
+    "artrópodos",
+    "insetos",
+    "artrópodes",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Abeja",
+      "translation": "Abelha"
+    },
+    {
+      "name": "Abejorro",
+      "translation": "Mamangava"
+    },
+    {
+      "name": "Ácaro",
+      "translation": "Ácaro"
+    },
+    {
+      "name": "Araña",
+      "translation": "Aranha"
+    },
+    {
+      "name": "Araña lobo",
+      "translation": "Aranha-lobo"
+    },
+    {
+      "name": "Araña pavo real",
+      "translation": "Aranha-pavão"
+    },
+    {
+      "name": "Araña saltarina",
+      "translation": "Aranha-papa-moscas"
+    },
+    {
+      "name": "Araña violinista",
+      "aliases": [
+        "Araña de rincón"
+      ],
+      "translation": "Aranha-marrom"
+    },
+    {
+      "name": "Avispa",
+      "translation": "Vespa"
+    },
+    {
+      "name": "Avispón",
+      "translation": "Marimbondo / Vespa-grande"
+    },
+    {
+      "name": "Caballito del diablo",
+      "translation": "Libelinha"
+    },
+    {
+      "name": "Camarón",
+      "aliases": [
+        "Gamba",
+        "Langostino"
+      ],
+      "translation": "Camarão"
+    },
+    {
+      "name": "Cangrejo",
+      "translation": "Caranguejo"
+    },
+    {
+      "name": "Cangrejo de río",
+      "aliases": [
+        "Cigala"
+      ],
+      "translation": "Lagostim"
+    },
+    {
+      "name": "Cangrejo ermitaño",
+      "translation": "Ermitão / Caranguejo-eremita"
+    },
+    {
+      "name": "Cangrejo herradura",
+      "translation": "Límulo / Caranguejo-ferradura"
+    },
+    {
+      "name": "Cangrejo real",
+      "translation": "Caranguejo-real"
+    },
+    {
+      "name": "Centollo",
+      "translation": "Santola"
+    },
+    {
+      "name": "Chinche",
+      "translation": "Maria-fedida / Percevejo"
+    },
+    {
+      "name": "Chinche de cama",
+      "translation": "Percevejo-de-cama"
+    },
+    {
+      "name": "Ciempiés",
+      "translation": "Centopeia / Lacraia"
+    },
+    {
+      "name": "Ciervo volante",
+      "translation": "Besouro-cervo"
+    },
+    {
+      "name": "Cigarra",
+      "aliases": [
+        "Chicharra"
+      ],
+      "translation": "Cigarra"
+    },
+    {
+      "name": "Cochinilla",
+      "translation": "Cochonilha"
+    },
+    {
+      "name": "Cochinilla de la humedad",
+      "aliases": [
+        "Bicho bolita"
+      ],
+      "translation": "Tatuzinho-de-jardim"
+    },
+    {
+      "name": "Cucaracha",
+      "translation": "Barata"
+    },
+    {
+      "name": "Efímera",
+      "translation": "Efêmera"
+    },
+    {
+      "name": "Escarabajo",
+      "translation": "Besouro"
+    },
+    {
+      "name": "Escarabajo pelotero",
+      "translation": "Rola-bosta"
+    },
+    {
+      "name": "Escarabajo rinoceronte",
+      "translation": "Besouro-rinoceronte"
+    },
+    {
+      "name": "Escorpión",
+      "aliases": [
+        "Alacrán"
+      ],
+      "translation": "Escorpião"
+    },
+    {
+      "name": "Esperanza",
+      "translation": "Esperança"
+    },
+    {
+      "name": "Galera",
+      "aliases": [
+        "Camarón mantis"
+      ],
+      "translation": "Tamarutaca / Lagosta-boxeadora"
+    },
+    {
+      "name": "Garrapata",
+      "translation": "Carrapato"
+    },
+    {
+      "name": "Gorgojo",
+      "translation": "Gorgulho / Caruncho"
+    },
+    {
+      "name": "Grillo",
+      "translation": "Grilo"
+    },
+    {
+      "name": "Grillo topo",
+      "translation": "Paquinha"
+    },
+    {
+      "name": "Gusano de seda",
+      "translation": "Bicho-da-seda"
+    },
+    {
+      "name": "Hormiga",
+      "translation": "Formiga"
+    },
+    {
+      "name": "Hormiga león",
+      "translation": "Formiga-leão"
+    },
+    {
+      "name": "Insecto hoja",
+      "translation": "Bicho-folha"
+    },
+    {
+      "name": "Insecto palo",
+      "translation": "Bicho-pau"
+    },
+    {
+      "name": "Jaiba",
+      "translation": "Siri"
+    },
+    {
+      "name": "Kril",
+      "translation": "Krill"
+    },
+    {
+      "name": "Langosta",
+      "translation": "Lagosta"
+    },
+    {
+      "name": "Libélula",
+      "translation": "Libélula"
+    },
+    {
+      "name": "Luciérnaga",
+      "translation": "Vaga-lume / Pirilampo"
+    },
+    {
+      "name": "Mantis religiosa",
+      "aliases": [
+        "Mantis"
+      ],
+      "translation": "Louva-a-deus"
+    },
+    {
+      "name": "Mariposa",
+      "translation": "Borboleta"
+    },
+    {
+      "name": "Mariposa monarca",
+      "translation": "Borboleta-monarca"
+    },
+    {
+      "name": "Mariquita",
+      "aliases": [
+        "Catarina",
+        "Vaquita de San Antonio"
+      ],
+      "translation": "Joaninha"
+    },
+    {
+      "name": "Milpiés",
+      "translation": "Piolho-de-cobra / Milípede"
+    },
+    {
+      "name": "Mosca",
+      "translation": "Mosca"
+    },
+    {
+      "name": "Mosca de la fruta",
+      "translation": "Mosca-da-fruta"
+    },
+    {
+      "name": "Mosquito",
+      "aliases": [
+        "Zancudo"
+      ],
+      "translation": "Mosquito"
+    },
+    {
+      "name": "Opilión",
+      "translation": "Opilião"
+    },
+    {
+      "name": "Oruga",
+      "translation": "Lagarta"
+    },
+    {
+      "name": "Pececillo de plata",
+      "translation": "Traça / Peixinho-de-prata"
+    },
+    {
+      "name": "Percebe",
+      "translation": "Craca"
+    },
+    {
+      "name": "Piojo",
+      "translation": "Piolho"
+    },
+    {
+      "name": "Polilla",
+      "translation": "Mariposa"
+    },
+    {
+      "name": "Pulga",
+      "translation": "Pulga"
+    },
+    {
+      "name": "Pulga de agua",
+      "translation": "Pulga-d'água"
+    },
+    {
+      "name": "Pulgón",
+      "translation": "Pulgão"
+    },
+    {
+      "name": "Saltamontes",
+      "aliases": [
+        "Chapulín"
+      ],
+      "translation": "Gafanhoto"
+    },
+    {
+      "name": "Tábano",
+      "translation": "Mutuca"
+    },
+    {
+      "name": "Tarántula",
+      "translation": "Tarântula / Caranguejeira"
+    },
+    {
+      "name": "Termita",
+      "aliases": [
+        "Comején"
+      ],
+      "translation": "Cupim"
+    },
+    {
+      "name": "Tijereta",
+      "translation": "Tesourinha"
+    },
+    {
+      "name": "Vinagrillo",
+      "translation": "Escorpião-vinagre"
+    },
+    {
+      "name": "Vinchuca",
+      "aliases": [
+        "Chinche besucona"
+      ],
+      "translation": "Barbeiro"
+    },
+    {
+      "name": "Viuda negra",
+      "translation": "Viúva-negra"
+    },
+    {
+      "name": "Zapatero",
+      "translation": "Alfaiate / Percevejo-d'água"
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "slug": "en-at-the-hospital",
+  "title": "At the Hospital",
+  "category": "Cotidiano",
+  "language": "en",
+  "description": "Hospital departments, medical staff, equipment and supplies.",
+  "tags": [
+    "inglês",
+    "english",
+    "hospital",
+    "health",
+    "saúde",
+    "medicina",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Adhesive bandage",
+      "aliases": [
+        "Band-Aid",
+        "Plaster"
+      ],
+      "translation": "Curativo"
+    },
+    {
+      "name": "Ambulance",
+      "translation": "Ambulância"
+    },
+    {
+      "name": "Anesthesia",
+      "aliases": [
+        "Anaesthesia"
+      ],
+      "translation": "Anestesia"
+    },
+    {
+      "name": "Anesthesiologist",
+      "aliases": [
+        "Anaesthetist"
+      ],
+      "translation": "Anestesista"
+    },
+    {
+      "name": "Antibiotic",
+      "translation": "Antibiótico"
+    },
+    {
+      "name": "Bandage",
+      "aliases": [
+        "Elastic bandage",
+        "Gauze wrap"
+      ],
+      "translation": "Atadura / Bandagem"
+    },
+    {
+      "name": "Blood",
+      "aliases": [
+        "Blood bag"
+      ],
+      "translation": "Sangue"
+    },
+    {
+      "name": "Blood bank",
+      "translation": "Banco de sangue"
+    },
+    {
+      "name": "Blood pressure monitor",
+      "aliases": [
+        "Sphygmomanometer"
+      ],
+      "translation": "Aparelho de pressão"
+    },
+    {
+      "name": "Blood test",
+      "translation": "Exame de sangue"
+    },
+    {
+      "name": "Cast",
+      "aliases": [
+        "Plaster cast"
+      ],
+      "translation": "Gesso"
+    },
+    {
+      "name": "Catheter",
+      "translation": "Cateter"
+    },
+    {
+      "name": "Complete blood count",
+      "aliases": [
+        "CBC",
+        "Blood count"
+      ],
+      "translation": "Hemograma"
+    },
+    {
+      "name": "Compress",
+      "aliases": [
+        "Gauze pad"
+      ],
+      "translation": "Compressa"
+    },
+    {
+      "name": "Cotton",
+      "aliases": [
+        "Cotton ball",
+        "Cotton wool"
+      ],
+      "translation": "Algodão"
+    },
+    {
+      "name": "Crash cart",
+      "aliases": [
+        "Emergency cart"
+      ],
+      "translation": "Carrinho de emergência"
+    },
+    {
+      "name": "Crutch",
+      "aliases": [
+        "Crutches"
+      ],
+      "translation": "Muleta"
+    },
+    {
+      "name": "CT scanner",
+      "aliases": [
+        "CAT scanner"
+      ],
+      "translation": "Tomógrafo"
+    },
+    {
+      "name": "Defibrillator",
+      "translation": "Desfibrilador"
+    },
+    {
+      "name": "Dialysis machine",
+      "aliases": [
+        "Hemodialysis machine"
+      ],
+      "translation": "Máquina de hemodiálise"
+    },
+    {
+      "name": "Doctor",
+      "aliases": [
+        "Physician"
+      ],
+      "translation": "Médico"
+    },
+    {
+      "name": "Doctor's office",
+      "aliases": [
+        "Examination room",
+        "Clinic"
+      ],
+      "translation": "Consultório"
+    },
+    {
+      "name": "Electrocardiogram",
+      "aliases": [
+        "ECG",
+        "EKG"
+      ],
+      "translation": "Eletrocardiograma"
+    },
+    {
+      "name": "Elevator",
+      "aliases": [
+        "Lift"
+      ],
+      "translation": "Elevador"
+    },
+    {
+      "name": "Emergency room",
+      "aliases": [
+        "ER",
+        "A&E"
+      ],
+      "translation": "Pronto-socorro"
+    },
+    {
+      "name": "Gauze",
+      "translation": "Gaze"
+    },
+    {
+      "name": "Heart monitor",
+      "aliases": [
+        "Cardiac monitor"
+      ],
+      "translation": "Monitor cardíaco"
+    },
+    {
+      "name": "Hospital bed",
+      "translation": "Leito"
+    },
+    {
+      "name": "Hospital gown",
+      "aliases": [
+        "Patient gown"
+      ],
+      "translation": "Avental hospitalar"
+    },
+    {
+      "name": "Hospital room",
+      "translation": "Quarto"
+    },
+    {
+      "name": "Hospital ward",
+      "aliases": [
+        "Ward",
+        "Infirmary"
+      ],
+      "translation": "Enfermaria"
+    },
+    {
+      "name": "Hospital wristband",
+      "aliases": [
+        "ID bracelet",
+        "Patient wristband"
+      ],
+      "translation": "Pulseira de identificação"
+    },
+    {
+      "name": "ICU",
+      "aliases": [
+        "Intensive care unit"
+      ],
+      "translation": "UTI"
+    },
+    {
+      "name": "ID badge",
+      "aliases": [
+        "Badge",
+        "Name tag"
+      ],
+      "translation": "Crachá"
+    },
+    {
+      "name": "Incubator",
+      "translation": "Incubadora"
+    },
+    {
+      "name": "Injection",
+      "aliases": [
+        "Shot"
+      ],
+      "translation": "Injeção"
+    },
+    {
+      "name": "IV drip",
+      "aliases": [
+        "Saline solution",
+        "IV fluid"
+      ],
+      "translation": "Soro"
+    },
+    {
+      "name": "IV stand",
+      "aliases": [
+        "IV pole"
+      ],
+      "translation": "Suporte de soro"
+    },
+    {
+      "name": "Lab coat",
+      "aliases": [
+        "White coat"
+      ],
+      "translation": "Jaleco"
+    },
+    {
+      "name": "Laboratory",
+      "aliases": [
+        "Lab"
+      ],
+      "translation": "Laboratório"
+    },
+    {
+      "name": "Medical certificate",
+      "aliases": [
+        "Doctor's note",
+        "Sick note"
+      ],
+      "translation": "Atestado médico"
+    },
+    {
+      "name": "Medical form",
+      "aliases": [
+        "Intake form"
+      ],
+      "translation": "Ficha médica"
+    },
+    {
+      "name": "Medical record",
+      "aliases": [
+        "Patient chart",
+        "Medical chart"
+      ],
+      "translation": "Prontuário"
+    },
+    {
+      "name": "Medical tape",
+      "aliases": [
+        "Surgical tape"
+      ],
+      "translation": "Esparadrapo"
+    },
+    {
+      "name": "Medication",
+      "aliases": [
+        "Medicine",
+        "Drug"
+      ],
+      "translation": "Medicamento"
+    },
+    {
+      "name": "MRI",
+      "aliases": [
+        "Magnetic resonance imaging"
+      ],
+      "translation": "Ressonância magnética"
+    },
+    {
+      "name": "Nebulizer",
+      "aliases": [
+        "Inhaler"
+      ],
+      "translation": "Nebulizador"
+    },
+    {
+      "name": "Neck brace",
+      "aliases": [
+        "Cervical collar"
+      ],
+      "translation": "Colar cervical"
+    },
+    {
+      "name": "Needle",
+      "translation": "Agulha"
+    },
+    {
+      "name": "Nurse",
+      "translation": "Enfermeiro"
+    },
+    {
+      "name": "Nursing assistant",
+      "aliases": [
+        "Licensed practical nurse",
+        "Nursing technician"
+      ],
+      "translation": "Técnico de enfermagem"
+    },
+    {
+      "name": "Nutritionist",
+      "aliases": [
+        "Dietitian"
+      ],
+      "translation": "Nutricionista"
+    },
+    {
+      "name": "On-call doctor",
+      "aliases": [
+        "Duty doctor"
+      ],
+      "translation": "Plantonista"
+    },
+    {
+      "name": "Operating room",
+      "aliases": [
+        "OR",
+        "Operating theater"
+      ],
+      "translation": "Centro cirúrgico"
+    },
+    {
+      "name": "Oximeter",
+      "aliases": [
+        "Pulse oximeter"
+      ],
+      "translation": "Oxímetro"
+    },
+    {
+      "name": "Oxygen",
+      "aliases": [
+        "Oxygen tank"
+      ],
+      "translation": "Oxigênio"
+    },
+    {
+      "name": "Painkiller",
+      "aliases": [
+        "Analgesic",
+        "Pain reliever"
+      ],
+      "translation": "Analgésico"
+    },
+    {
+      "name": "Patient",
+      "translation": "Paciente"
+    },
+    {
+      "name": "Pediatrician",
+      "aliases": [
+        "Paediatrician"
+      ],
+      "translation": "Pediatra"
+    },
+    {
+      "name": "Pharmacy",
+      "translation": "Farmácia"
+    },
+    {
+      "name": "Physical therapist",
+      "aliases": [
+        "Physiotherapist"
+      ],
+      "translation": "Fisioterapeuta"
+    },
+    {
+      "name": "Prescription",
+      "translation": "Receita médica"
+    },
+    {
+      "name": "Psychologist",
+      "translation": "Psicólogo"
+    },
+    {
+      "name": "Reception",
+      "aliases": [
+        "Front desk"
+      ],
+      "translation": "Recepção"
+    },
+    {
+      "name": "Rubbing alcohol",
+      "aliases": [
+        "Isopropyl alcohol",
+        "Antiseptic alcohol"
+      ],
+      "translation": "Álcool 70"
+    },
+    {
+      "name": "Scale",
+      "aliases": [
+        "Weighing scale"
+      ],
+      "translation": "Balança"
+    },
+    {
+      "name": "Scalpel",
+      "translation": "Bisturi"
+    },
+    {
+      "name": "Scrubs",
+      "translation": "Pijama cirúrgico"
+    },
+    {
+      "name": "Security guard",
+      "aliases": [
+        "Security"
+      ],
+      "translation": "Segurança"
+    },
+    {
+      "name": "Splint",
+      "translation": "Tala"
+    },
+    {
+      "name": "Stethoscope",
+      "translation": "Estetoscópio"
+    },
+    {
+      "name": "Stretcher",
+      "aliases": [
+        "Gurney"
+      ],
+      "translation": "Maca"
+    },
+    {
+      "name": "Surgeon",
+      "translation": "Cirurgião"
+    },
+    {
+      "name": "Surgical cap",
+      "aliases": [
+        "Bouffant cap",
+        "Hair net"
+      ],
+      "translation": "Touca descartável"
+    },
+    {
+      "name": "Surgical gloves",
+      "aliases": [
+        "Medical gloves",
+        "Disposable gloves"
+      ],
+      "translation": "Luva cirúrgica"
+    },
+    {
+      "name": "Surgical mask",
+      "aliases": [
+        "Face mask",
+        "Medical mask"
+      ],
+      "translation": "Máscara cirúrgica"
+    },
+    {
+      "name": "Surgical scissors",
+      "aliases": [
+        "Medical scissors"
+      ],
+      "translation": "Tesoura cirúrgica"
+    },
+    {
+      "name": "Syringe",
+      "translation": "Seringa"
+    },
+    {
+      "name": "Thermometer",
+      "translation": "Termômetro"
+    },
+    {
+      "name": "Triage",
+      "translation": "Triagem"
+    },
+    {
+      "name": "Tweezers",
+      "aliases": [
+        "Forceps"
+      ],
+      "translation": "Pinça"
+    },
+    {
+      "name": "Ultrasound",
+      "aliases": [
+        "Sonogram"
+      ],
+      "translation": "Ultrassom"
+    },
+    {
+      "name": "Vaccine",
+      "translation": "Vacina"
+    },
+    {
+      "name": "Ventilator",
+      "aliases": [
+        "Respirator"
+      ],
+      "translation": "Respirador"
+    },
+    {
+      "name": "Visitor",
+      "translation": "Visitante"
+    },
+    {
+      "name": "Waiting room",
+      "translation": "Sala de espera"
+    },
+    {
+      "name": "Wheelchair",
+      "translation": "Cadeira de rodas"
+    },
+    {
+      "name": "X-ray",
+      "translation": "Raio-X"
+    }
+  ]
+}

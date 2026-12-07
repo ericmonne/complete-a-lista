@@ -1,0 +1,1055 @@
+{
+  "slug": "es-en-el-supermercado",
+  "title": "En el Supermercado",
+  "category": "Cotidiano",
+  "language": "es",
+  "description": "Secciones, equipos, personal, alimentos y productos de limpieza e higiene del supermercado.",
+  "tags": [
+    "espanhol",
+    "español",
+    "supermercado",
+    "compras",
+    "alimentos",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Abarrotes",
+      "aliases": [
+        "Despensa"
+      ],
+      "translation": "Mercearia"
+    },
+    {
+      "name": "Aceite de oliva",
+      "translation": "Azeite"
+    },
+    {
+      "name": "Aceite vegetal",
+      "aliases": [
+        "Aceite de cocina",
+        "Aceite de soja"
+      ],
+      "translation": "Óleo de soja"
+    },
+    {
+      "name": "Aceitunas",
+      "aliases": [
+        "Aceituna"
+      ],
+      "translation": "Azeitona"
+    },
+    {
+      "name": "Acondicionador",
+      "translation": "Condicionador"
+    },
+    {
+      "name": "Agua mineral",
+      "aliases": [
+        "Agua embotellada"
+      ],
+      "translation": "Água mineral"
+    },
+    {
+      "name": "Ajo",
+      "translation": "Alho"
+    },
+    {
+      "name": "Alarma antirrobo",
+      "aliases": [
+        "Arco de seguridad"
+      ],
+      "translation": "Alarme antifurto"
+    },
+    {
+      "name": "Alcohol",
+      "translation": "Álcool"
+    },
+    {
+      "name": "Arroz",
+      "translation": "Arroz"
+    },
+    {
+      "name": "Artículos para el hogar",
+      "aliases": [
+        "Menaje"
+      ],
+      "translation": "Utilidades domésticas"
+    },
+    {
+      "name": "Atún enlatado",
+      "aliases": [
+        "Atún en lata"
+      ],
+      "translation": "Atum em lata"
+    },
+    {
+      "name": "Autocobro",
+      "aliases": [
+        "Caja de autopago"
+      ],
+      "translation": "Autoatendimento"
+    },
+    {
+      "name": "Avena",
+      "translation": "Aveia"
+    },
+    {
+      "name": "Azúcar",
+      "translation": "Açúcar"
+    },
+    {
+      "name": "Baño",
+      "aliases": [
+        "Aseos",
+        "Sanitarios"
+      ],
+      "translation": "Banheiro"
+    },
+    {
+      "name": "Báscula",
+      "aliases": [
+        "Balanza"
+      ],
+      "translation": "Balança"
+    },
+    {
+      "name": "Bebidas",
+      "translation": "Bebidas"
+    },
+    {
+      "name": "Bolsa plástica",
+      "aliases": [
+        "Bolsa de plástico"
+      ],
+      "translation": "Sacola plástica"
+    },
+    {
+      "name": "Bolsa reutilizable",
+      "aliases": [
+        "Bolsa ecológica"
+      ],
+      "translation": "Sacola ecológica"
+    },
+    {
+      "name": "Bolsas de basura",
+      "aliases": [
+        "Bolsas para basura"
+      ],
+      "translation": "Saco de lixo"
+    },
+    {
+      "name": "Cacao en polvo",
+      "aliases": [
+        "Chocolate en polvo"
+      ],
+      "translation": "Achocolatado"
+    },
+    {
+      "name": "Café",
+      "translation": "Café"
+    },
+    {
+      "name": "Caja rápida",
+      "translation": "Caixa rápido"
+    },
+    {
+      "name": "Caja registradora",
+      "translation": "Caixa"
+    },
+    {
+      "name": "Cajero",
+      "translation": "Operador de caixa"
+    },
+    {
+      "name": "Carne",
+      "aliases": [
+        "Carnes"
+      ],
+      "translation": "Carnes"
+    },
+    {
+      "name": "Carne de cerdo",
+      "translation": "Carne suína"
+    },
+    {
+      "name": "Carne de res",
+      "aliases": [
+        "Carne vacuna"
+      ],
+      "translation": "Carne bovina"
+    },
+    {
+      "name": "Carnicería",
+      "translation": "Açougue"
+    },
+    {
+      "name": "Carnicero",
+      "translation": "Açougueiro"
+    },
+    {
+      "name": "Carrito de compras",
+      "aliases": [
+        "Carro de la compra",
+        "Changuito"
+      ],
+      "translation": "Carrinho de compras"
+    },
+    {
+      "name": "Cartel de oferta",
+      "aliases": [
+        "Rótulo de promoción"
+      ],
+      "translation": "Cartaz de promoção"
+    },
+    {
+      "name": "Cebolla",
+      "translation": "Cebola"
+    },
+    {
+      "name": "Cepillo de dientes",
+      "translation": "Escova de dentes"
+    },
+    {
+      "name": "Cereal",
+      "aliases": [
+        "Cereales"
+      ],
+      "translation": "Cereal matinal"
+    },
+    {
+      "name": "Cerveza",
+      "translation": "Cerveja"
+    },
+    {
+      "name": "Cesta de compras",
+      "aliases": [
+        "Canasta"
+      ],
+      "translation": "Cestinha"
+    },
+    {
+      "name": "Champú",
+      "translation": "Xampu"
+    },
+    {
+      "name": "Chorizo",
+      "aliases": [
+        "Longaniza"
+      ],
+      "translation": "Linguiça"
+    },
+    {
+      "name": "Cinta transportadora",
+      "translation": "Esteira do caixa"
+    },
+    {
+      "name": "Código de barras",
+      "translation": "Código de barras"
+    },
+    {
+      "name": "Condimentos",
+      "translation": "Condimentos"
+    },
+    {
+      "name": "Congelador",
+      "translation": "Freezer"
+    },
+    {
+      "name": "Congelados",
+      "translation": "Congelados"
+    },
+    {
+      "name": "Conservas",
+      "translation": "Conservas"
+    },
+    {
+      "name": "Cortadora de fiambres",
+      "aliases": [
+        "Rebanadora"
+      ],
+      "translation": "Fatiador de frios"
+    },
+    {
+      "name": "Crema de leche",
+      "aliases": [
+        "Nata"
+      ],
+      "translation": "Creme de leite"
+    },
+    {
+      "name": "Depósito",
+      "aliases": [
+        "Almacén",
+        "Bodega"
+      ],
+      "translation": "Depósito"
+    },
+    {
+      "name": "Desechables",
+      "aliases": [
+        "Descartables"
+      ],
+      "translation": "Descartáveis"
+    },
+    {
+      "name": "Desinfectante",
+      "translation": "Desinfetante"
+    },
+    {
+      "name": "Desodorante",
+      "translation": "Desodorante"
+    },
+    {
+      "name": "Detergente",
+      "aliases": [
+        "Lavavajillas",
+        "Lavalozas"
+      ],
+      "translation": "Detergente"
+    },
+    {
+      "name": "Detergente en polvo",
+      "aliases": [
+        "Jabón en polvo"
+      ],
+      "translation": "Sabão em pó"
+    },
+    {
+      "name": "Detergente líquido",
+      "aliases": [
+        "Jabón líquido"
+      ],
+      "translation": "Sabão líquido"
+    },
+    {
+      "name": "Dulcería",
+      "aliases": [
+        "Sección de golosinas"
+      ],
+      "translation": "Bomboniere"
+    },
+    {
+      "name": "Dulces",
+      "aliases": [
+        "Golosinas"
+      ],
+      "translation": "Doces"
+    },
+    {
+      "name": "Empacador",
+      "aliases": [
+        "Cerillo",
+        "Embolsador"
+      ],
+      "translation": "Empacotador"
+    },
+    {
+      "name": "Enlatados",
+      "aliases": [
+        "Productos enlatados"
+      ],
+      "translation": "Enlatados"
+    },
+    {
+      "name": "Entrada",
+      "translation": "Entrada"
+    },
+    {
+      "name": "Escalera mecánica",
+      "aliases": [
+        "Escalera eléctrica"
+      ],
+      "translation": "Escada rolante"
+    },
+    {
+      "name": "Escáner de código de barras",
+      "aliases": [
+        "Lector de código de barras"
+      ],
+      "translation": "Leitor de código de barras"
+    },
+    {
+      "name": "Escoba",
+      "translation": "Vassoura"
+    },
+    {
+      "name": "Especias",
+      "aliases": [
+        "Sazonadores"
+      ],
+      "translation": "Temperos"
+    },
+    {
+      "name": "Esponja",
+      "translation": "Esponja"
+    },
+    {
+      "name": "Estacionamiento",
+      "aliases": [
+        "Aparcamiento",
+        "Parqueadero"
+      ],
+      "translation": "Estacionamento"
+    },
+    {
+      "name": "Estante",
+      "aliases": [
+        "Repisa"
+      ],
+      "translation": "Prateleira"
+    },
+    {
+      "name": "Etiqueta",
+      "translation": "Rótulo"
+    },
+    {
+      "name": "Etiqueta de precio",
+      "translation": "Etiqueta de preço"
+    },
+    {
+      "name": "Fiambres",
+      "aliases": [
+        "Embutidos",
+        "Salchichonería"
+      ],
+      "translation": "Frios"
+    },
+    {
+      "name": "Fila",
+      "aliases": [
+        "Cola"
+      ],
+      "translation": "Fila"
+    },
+    {
+      "name": "Filtro de café",
+      "translation": "Coador de café"
+    },
+    {
+      "name": "Florería",
+      "aliases": [
+        "Floristería"
+      ],
+      "translation": "Floricultura"
+    },
+    {
+      "name": "Folleto de ofertas",
+      "aliases": [
+        "Catálogo de ofertas"
+      ],
+      "translation": "Folheto de ofertas"
+    },
+    {
+      "name": "Fósforos",
+      "aliases": [
+        "Cerillos",
+        "Cerillas"
+      ],
+      "translation": "Fósforo"
+    },
+    {
+      "name": "Frijoles",
+      "aliases": [
+        "Porotos",
+        "Alubias",
+        "Judías"
+      ],
+      "translation": "Feijão"
+    },
+    {
+      "name": "Frutas",
+      "translation": "Frutas"
+    },
+    {
+      "name": "Galletas",
+      "translation": "Biscoito / Bolacha"
+    },
+    {
+      "name": "Garrafón de agua",
+      "aliases": [
+        "Bidón de agua"
+      ],
+      "translation": "Garrafão de água"
+    },
+    {
+      "name": "Gelatina",
+      "translation": "Gelatina"
+    },
+    {
+      "name": "Gerente",
+      "aliases": [
+        "Encargado"
+      ],
+      "translation": "Gerente"
+    },
+    {
+      "name": "Góndola",
+      "translation": "Gôndola"
+    },
+    {
+      "name": "Granola",
+      "translation": "Granola"
+    },
+    {
+      "name": "Granos",
+      "translation": "Grãos"
+    },
+    {
+      "name": "Guardia de seguridad",
+      "aliases": [
+        "Vigilante"
+      ],
+      "translation": "Segurança"
+    },
+    {
+      "name": "Guisantes",
+      "aliases": [
+        "Chícharos",
+        "Arvejas"
+      ],
+      "translation": "Ervilha"
+    },
+    {
+      "name": "Harina de maíz",
+      "translation": "Fubá"
+    },
+    {
+      "name": "Harina de trigo",
+      "aliases": [
+        "Harina"
+      ],
+      "translation": "Farinha de trigo"
+    },
+    {
+      "name": "Harina de yuca",
+      "aliases": [
+        "Harina de mandioca"
+      ],
+      "translation": "Farinha de mandioca"
+    },
+    {
+      "name": "Helado",
+      "aliases": [
+        "Helados",
+        "Nieve"
+      ],
+      "translation": "Sorvetes"
+    },
+    {
+      "name": "Higiene personal",
+      "translation": "Higiene pessoal"
+    },
+    {
+      "name": "Hilo dental",
+      "aliases": [
+        "Seda dental"
+      ],
+      "translation": "Fio dental"
+    },
+    {
+      "name": "Hisopos",
+      "aliases": [
+        "Bastoncillos",
+        "Cotonetes"
+      ],
+      "translation": "Cotonete"
+    },
+    {
+      "name": "Huevo",
+      "aliases": [
+        "Huevos"
+      ],
+      "translation": "Ovo"
+    },
+    {
+      "name": "Isla de promociones",
+      "translation": "Ilha de promoções"
+    },
+    {
+      "name": "Jabón",
+      "aliases": [
+        "Jabón de tocador"
+      ],
+      "translation": "Sabonete"
+    },
+    {
+      "name": "Jamón",
+      "translation": "Presunto"
+    },
+    {
+      "name": "Jugo",
+      "aliases": [
+        "Zumo"
+      ],
+      "translation": "Suco"
+    },
+    {
+      "name": "Kétchup",
+      "aliases": [
+        "Salsa cátsup"
+      ],
+      "translation": "Ketchup"
+    },
+    {
+      "name": "Lácteos",
+      "translation": "Laticínios"
+    },
+    {
+      "name": "Leche",
+      "translation": "Leite"
+    },
+    {
+      "name": "Leche condensada",
+      "translation": "Leite condensado"
+    },
+    {
+      "name": "Lechuga",
+      "translation": "Alface"
+    },
+    {
+      "name": "Lejía",
+      "aliases": [
+        "Cloro",
+        "Lavandina"
+      ],
+      "translation": "Água sanitária"
+    },
+    {
+      "name": "Levadura",
+      "aliases": [
+        "Polvo para hornear"
+      ],
+      "translation": "Fermento"
+    },
+    {
+      "name": "Limón",
+      "aliases": [
+        "Lima"
+      ],
+      "translation": "Limão"
+    },
+    {
+      "name": "Limpiador multiusos",
+      "translation": "Limpador multiuso"
+    },
+    {
+      "name": "Lista de compras",
+      "aliases": [
+        "Lista de la compra"
+      ],
+      "translation": "Lista de compras"
+    },
+    {
+      "name": "Maíz",
+      "aliases": [
+        "Elote",
+        "Choclo"
+      ],
+      "translation": "Milho verde"
+    },
+    {
+      "name": "Maíz para palomitas",
+      "aliases": [
+        "Maíz pisingallo",
+        "Maíz palomero"
+      ],
+      "translation": "Milho de pipoca"
+    },
+    {
+      "name": "Mantequilla",
+      "aliases": [
+        "Manteca"
+      ],
+      "translation": "Manteiga"
+    },
+    {
+      "name": "Manzana",
+      "translation": "Maçã"
+    },
+    {
+      "name": "Margarina",
+      "translation": "Margarina"
+    },
+    {
+      "name": "Mayonesa",
+      "translation": "Maionese"
+    },
+    {
+      "name": "Miel",
+      "translation": "Mel"
+    },
+    {
+      "name": "Mostaza",
+      "translation": "Mostarda"
+    },
+    {
+      "name": "Mostrador de atención",
+      "translation": "Balcão de atendimento"
+    },
+    {
+      "name": "Naranja",
+      "translation": "Laranja"
+    },
+    {
+      "name": "Oferta",
+      "aliases": [
+        "Promoción",
+        "Descuento"
+      ],
+      "translation": "Promoção"
+    },
+    {
+      "name": "Palillos de dientes",
+      "aliases": [
+        "Mondadientes"
+      ],
+      "translation": "Palito de dente"
+    },
+    {
+      "name": "Pan de molde",
+      "aliases": [
+        "Pan de caja",
+        "Pan lactal"
+      ],
+      "translation": "Pão de forma"
+    },
+    {
+      "name": "Pan francés",
+      "aliases": [
+        "Bolillo",
+        "Marraqueta"
+      ],
+      "translation": "Pão francês"
+    },
+    {
+      "name": "Panadería",
+      "translation": "Padaria"
+    },
+    {
+      "name": "Panadero",
+      "translation": "Padeiro"
+    },
+    {
+      "name": "Papa",
+      "aliases": [
+        "Patata"
+      ],
+      "translation": "Batata"
+    },
+    {
+      "name": "Papaya",
+      "translation": "Mamão"
+    },
+    {
+      "name": "Papel aluminio",
+      "aliases": [
+        "Papel de aluminio"
+      ],
+      "translation": "Papel-alumínio"
+    },
+    {
+      "name": "Papel de cocina",
+      "aliases": [
+        "Rollo de cocina",
+        "Servitoallas"
+      ],
+      "translation": "Papel-toalha"
+    },
+    {
+      "name": "Papel film",
+      "aliases": [
+        "Plástico adherente"
+      ],
+      "translation": "Filme plástico"
+    },
+    {
+      "name": "Papel higiénico",
+      "translation": "Papel higiênico"
+    },
+    {
+      "name": "Papelería",
+      "translation": "Papelaria"
+    },
+    {
+      "name": "Pasillo",
+      "translation": "Corredor"
+    },
+    {
+      "name": "Pasta",
+      "translation": "Macarrão / Massas"
+    },
+    {
+      "name": "Pasta de dientes",
+      "aliases": [
+        "Crema dental",
+        "Dentífrico"
+      ],
+      "translation": "Pasta de dente"
+    },
+    {
+      "name": "Pasta de tomate",
+      "aliases": [
+        "Concentrado de tomate"
+      ],
+      "translation": "Extrato de tomate"
+    },
+    {
+      "name": "Perfumería",
+      "translation": "Perfumaria"
+    },
+    {
+      "name": "Pescadería",
+      "translation": "Peixaria"
+    },
+    {
+      "name": "Pescado",
+      "translation": "Peixe"
+    },
+    {
+      "name": "Pilas",
+      "aliases": [
+        "Baterías"
+      ],
+      "translation": "Pilha"
+    },
+    {
+      "name": "Piso",
+      "aliases": [
+        "Suelo"
+      ],
+      "translation": "Piso"
+    },
+    {
+      "name": "Plátano",
+      "aliases": [
+        "Banana",
+        "Banano"
+      ],
+      "translation": "Banana"
+    },
+    {
+      "name": "Pollo",
+      "translation": "Frango"
+    },
+    {
+      "name": "Precio",
+      "translation": "Preço"
+    },
+    {
+      "name": "Productos de limpieza",
+      "translation": "Limpeza"
+    },
+    {
+      "name": "Productos para mascotas",
+      "aliases": [
+        "Alimento para mascotas"
+      ],
+      "translation": "Pet shop / Ração"
+    },
+    {
+      "name": "Puerta automática",
+      "translation": "Porta automática"
+    },
+    {
+      "name": "Queso",
+      "translation": "Queijo"
+    },
+    {
+      "name": "Rastrillo",
+      "aliases": [
+        "Cuchilla de afeitar",
+        "Máquina de afeitar"
+      ],
+      "translation": "Lâmina de barbear"
+    },
+    {
+      "name": "Recibo",
+      "aliases": [
+        "Ticket de compra"
+      ],
+      "translation": "Cupom fiscal"
+    },
+    {
+      "name": "Refresco",
+      "aliases": [
+        "Gaseosa",
+        "Soda"
+      ],
+      "translation": "Refrigerante"
+    },
+    {
+      "name": "Refrigerador",
+      "aliases": [
+        "Nevera",
+        "Heladera",
+        "Frigorífico"
+      ],
+      "translation": "Geladeira / Refrigerador"
+    },
+    {
+      "name": "Reponedor",
+      "aliases": [
+        "Acomodador"
+      ],
+      "translation": "Repositor"
+    },
+    {
+      "name": "Rotisería",
+      "aliases": [
+        "Comida preparada"
+      ],
+      "translation": "Rotisseria"
+    },
+    {
+      "name": "Sal",
+      "translation": "Sal"
+    },
+    {
+      "name": "Salchicha",
+      "translation": "Salsicha"
+    },
+    {
+      "name": "Salida",
+      "translation": "Saída"
+    },
+    {
+      "name": "Salsa de tomate",
+      "translation": "Molho de tomate"
+    },
+    {
+      "name": "Sandía",
+      "translation": "Melancia"
+    },
+    {
+      "name": "Sardinas enlatadas",
+      "aliases": [
+        "Sardinas en lata"
+      ],
+      "translation": "Sardinha em lata"
+    },
+    {
+      "name": "Secador de piso",
+      "aliases": [
+        "Escurridor de piso",
+        "Haragán"
+      ],
+      "translation": "Rodo"
+    },
+    {
+      "name": "Sección de vinos",
+      "aliases": [
+        "Bodega de vinos"
+      ],
+      "translation": "Adega"
+    },
+    {
+      "name": "Servilleta",
+      "translation": "Guardanapo"
+    },
+    {
+      "name": "Suavizante",
+      "aliases": [
+        "Suavizante de ropa"
+      ],
+      "translation": "Amaciante"
+    },
+    {
+      "name": "Supervisor de caja",
+      "translation": "Fiscal de caixa"
+    },
+    {
+      "name": "Té",
+      "translation": "Chá"
+    },
+    {
+      "name": "Terminal de pago",
+      "aliases": [
+        "Datáfono",
+        "Terminal punto de venta"
+      ],
+      "translation": "Maquininha de cartão"
+    },
+    {
+      "name": "Toallas sanitarias",
+      "aliases": [
+        "Compresas"
+      ],
+      "translation": "Absorvente"
+    },
+    {
+      "name": "Tocino",
+      "aliases": [
+        "Tocineta",
+        "Panceta"
+      ],
+      "translation": "Bacon"
+    },
+    {
+      "name": "Tomate",
+      "aliases": [
+        "Jitomate"
+      ],
+      "translation": "Tomate"
+    },
+    {
+      "name": "Trapo de piso",
+      "aliases": [
+        "Bayeta"
+      ],
+      "translation": "Pano de chão"
+    },
+    {
+      "name": "Uvas",
+      "aliases": [
+        "Uva"
+      ],
+      "translation": "Uva"
+    },
+    {
+      "name": "Vela",
+      "translation": "Vela"
+    },
+    {
+      "name": "Verdulería",
+      "aliases": [
+        "Frutería y verdulería"
+      ],
+      "translation": "Hortifrúti"
+    },
+    {
+      "name": "Verduras",
+      "aliases": [
+        "Vegetales",
+        "Legumbres"
+      ],
+      "translation": "Legumes / Verduras"
+    },
+    {
+      "name": "Vinagre",
+      "translation": "Vinagre"
+    },
+    {
+      "name": "Vino",
+      "translation": "Vinho"
+    },
+    {
+      "name": "Vitrina refrigerada",
+      "aliases": [
+        "Isla de congelados"
+      ],
+      "translation": "Balcão refrigerado"
+    },
+    {
+      "name": "Yogur",
+      "aliases": [
+        "Yogurt"
+      ],
+      "translation": "Iogurte"
+    },
+    {
+      "name": "Zanahoria",
+      "translation": "Cenoura"
+    }
+  ]
+}

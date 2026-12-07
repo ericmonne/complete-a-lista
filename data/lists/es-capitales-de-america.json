@@ -1,0 +1,194 @@
+{
+  "slug": "es-capitales-de-america",
+  "title": "Capitales de América",
+  "category": "Geografia",
+  "language": "es",
+  "description": "Las capitales nacionales de los 35 países soberanos de América en español con traducción al portugués.",
+  "tags": [
+    "espanhol",
+    "español",
+    "capitales",
+    "capitais",
+    "américa",
+    "america",
+    "geografia"
+  ],
+  "items": [
+    {
+      "name": "Asunción",
+      "translation": "Assunção (Paraguai)"
+    },
+    {
+      "name": "Basseterre",
+      "translation": "Basseterre (São Cristóvão e Neves)"
+    },
+    {
+      "name": "Belmopán",
+      "translation": "Belmopan (Belize)"
+    },
+    {
+      "name": "Bogotá",
+      "translation": "Bogotá (Colômbia)"
+    },
+    {
+      "name": "Brasilia",
+      "translation": "Brasília (Brasil)"
+    },
+    {
+      "name": "Bridgetown",
+      "translation": "Bridgetown (Barbados)"
+    },
+    {
+      "name": "Buenos Aires",
+      "translation": "Buenos Aires (Argentina)"
+    },
+    {
+      "name": "Caracas",
+      "translation": "Caracas (Venezuela)"
+    },
+    {
+      "name": "Castries",
+      "translation": "Castries (Santa Lúcia)"
+    },
+    {
+      "name": "Ciudad de Guatemala",
+      "aliases": [
+        "Guatemala"
+      ],
+      "translation": "Cidade da Guatemala (Guatemala)"
+    },
+    {
+      "name": "Ciudad de México",
+      "aliases": [
+        "México",
+        "CDMX"
+      ],
+      "translation": "Cidade do México (México)"
+    },
+    {
+      "name": "Ciudad de Panamá",
+      "aliases": [
+        "Panamá"
+      ],
+      "translation": "Cidade do Panamá (Panamá)"
+    },
+    {
+      "name": "Georgetown",
+      "translation": "Georgetown (Guiana)"
+    },
+    {
+      "name": "Kingston",
+      "translation": "Kingston (Jamaica)"
+    },
+    {
+      "name": "Kingstown",
+      "translation": "Kingstown (São Vicente e Granadinas)"
+    },
+    {
+      "name": "La Habana",
+      "aliases": [
+        "Habana"
+      ],
+      "translation": "Havana (Cuba)"
+    },
+    {
+      "name": "La Paz",
+      "aliases": [
+        "Sucre"
+      ],
+      "translation": "La Paz (Bolívia)"
+    },
+    {
+      "name": "Lima",
+      "translation": "Lima (Peru)"
+    },
+    {
+      "name": "Managua",
+      "translation": "Manágua (Nicarágua)"
+    },
+    {
+      "name": "Montevideo",
+      "translation": "Montevidéu (Uruguai)"
+    },
+    {
+      "name": "Nasáu",
+      "aliases": [
+        "Nassau"
+      ],
+      "translation": "Nassau (Bahamas)"
+    },
+    {
+      "name": "Ottawa",
+      "translation": "Ottawa (Canadá)"
+    },
+    {
+      "name": "Paramaribo",
+      "translation": "Paramaribo (Suriname)"
+    },
+    {
+      "name": "Puerto España",
+      "aliases": [
+        "Port of Spain"
+      ],
+      "translation": "Port of Spain (Trinidad e Tobago)"
+    },
+    {
+      "name": "Puerto Príncipe",
+      "translation": "Porto Príncipe (Haiti)"
+    },
+    {
+      "name": "Quito",
+      "translation": "Quito (Equador)"
+    },
+    {
+      "name": "Roseau",
+      "translation": "Roseau (Dominica)"
+    },
+    {
+      "name": "Saint George",
+      "aliases": [
+        "Saint George's",
+        "San Jorge"
+      ],
+      "translation": "Saint George's (Granada)"
+    },
+    {
+      "name": "Saint John",
+      "aliases": [
+        "Saint John's",
+        "San Juan"
+      ],
+      "translation": "Saint John's (Antígua e Barbuda)"
+    },
+    {
+      "name": "San José",
+      "translation": "San José (Costa Rica)"
+    },
+    {
+      "name": "San Salvador",
+      "translation": "San Salvador (El Salvador)"
+    },
+    {
+      "name": "Santiago",
+      "aliases": [
+        "Santiago de Chile"
+      ],
+      "translation": "Santiago (Chile)"
+    },
+    {
+      "name": "Santo Domingo",
+      "translation": "Santo Domingo (República Dominicana)"
+    },
+    {
+      "name": "Tegucigalpa",
+      "translation": "Tegucigalpa (Honduras)"
+    },
+    {
+      "name": "Washington D. C.",
+      "aliases": [
+        "Washington"
+      ],
+      "translation": "Washington, D.C. (Estados Unidos)"
+    }
+  ]
+}

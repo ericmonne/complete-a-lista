@@ -1,0 +1,673 @@
+{
+  "slug": "es-en-el-bolso-de-mujer",
+  "title": "En el Bolso de Mujer",
+  "category": "Cotidiano",
+  "language": "es",
+  "description": "Cosméticos, documentos, accesorios y objetos cotidianos dentro de un bolso femenino.",
+  "tags": [
+    "espanhol",
+    "español",
+    "bolso",
+    "cartera",
+    "bolsa",
+    "maquillaje",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Agenda",
+      "translation": "Agenda"
+    },
+    {
+      "name": "Aguja",
+      "translation": "Agulha"
+    },
+    {
+      "name": "Alcohol en gel",
+      "aliases": [
+        "Gel antibacterial"
+      ],
+      "translation": "Álcool em gel"
+    },
+    {
+      "name": "Alfiler",
+      "aliases": [
+        "Imperdible"
+      ],
+      "translation": "Alfinete"
+    },
+    {
+      "name": "Algodón",
+      "translation": "Algodão"
+    },
+    {
+      "name": "Alicate de uñas",
+      "aliases": [
+        "Cortaúñas"
+      ],
+      "translation": "Alicate de unha"
+    },
+    {
+      "name": "Analgésico",
+      "translation": "Analgésico"
+    },
+    {
+      "name": "Anillo",
+      "translation": "Anel"
+    },
+    {
+      "name": "Anticonceptivos",
+      "aliases": [
+        "Pastillas anticonceptivas"
+      ],
+      "translation": "Anticoncepcional"
+    },
+    {
+      "name": "Aretes",
+      "aliases": [
+        "Pendientes",
+        "Aros"
+      ],
+      "translation": "Brinco"
+    },
+    {
+      "name": "Auriculares",
+      "aliases": [
+        "Audífonos"
+      ],
+      "translation": "Fone de ouvido"
+    },
+    {
+      "name": "Bálsamo labial",
+      "aliases": [
+        "Manteca de cacao",
+        "Protector labial"
+      ],
+      "translation": "Protetor labial / Manteiga de cacau"
+    },
+    {
+      "name": "Barra de cereal",
+      "aliases": [
+        "Barrita energética"
+      ],
+      "translation": "Barra de cereal"
+    },
+    {
+      "name": "Base de maquillaje",
+      "translation": "Base"
+    },
+    {
+      "name": "Batería externa",
+      "aliases": [
+        "Cargador portátil",
+        "Power bank"
+      ],
+      "translation": "Power bank / Carregador portátil"
+    },
+    {
+      "name": "Billetera",
+      "aliases": [
+        "Cartera",
+        "Monedero"
+      ],
+      "translation": "Carteira"
+    },
+    {
+      "name": "Bisutería",
+      "aliases": [
+        "Joyería"
+      ],
+      "translation": "Bijuteria"
+    },
+    {
+      "name": "Bloc de notas",
+      "translation": "Bloco de anotações"
+    },
+    {
+      "name": "Bolígrafo",
+      "aliases": [
+        "Pluma",
+        "Lapicera"
+      ],
+      "translation": "Caneta"
+    },
+    {
+      "name": "Botella de agua",
+      "aliases": [
+        "Agua"
+      ],
+      "translation": "Garrafa de água"
+    },
+    {
+      "name": "Botón",
+      "translation": "Botão"
+    },
+    {
+      "name": "Brillo labial",
+      "aliases": [
+        "Gloss"
+      ],
+      "translation": "Gloss"
+    },
+    {
+      "name": "Brocha de maquillaje",
+      "aliases": [
+        "Pincel de maquillaje"
+      ],
+      "translation": "Pincel de maquiagem"
+    },
+    {
+      "name": "Bufanda",
+      "translation": "Cachecol"
+    },
+    {
+      "name": "Calculadora",
+      "translation": "Calculadora"
+    },
+    {
+      "name": "Caramelos",
+      "aliases": [
+        "Pastillas de menta",
+        "Dulces"
+      ],
+      "translation": "Bala"
+    },
+    {
+      "name": "Cargador de celular",
+      "aliases": [
+        "Cargador",
+        "Cargador de móvil"
+      ],
+      "translation": "Carregador de celular"
+    },
+    {
+      "name": "Celular",
+      "aliases": [
+        "Móvil",
+        "Teléfono móvil"
+      ],
+      "translation": "Celular"
+    },
+    {
+      "name": "Cepillo de dientes",
+      "translation": "Escova de dente"
+    },
+    {
+      "name": "Cepillo de pelo",
+      "aliases": [
+        "Cepillo para el cabello"
+      ],
+      "translation": "Escova de cabelo"
+    },
+    {
+      "name": "Chequera",
+      "aliases": [
+        "Talonario de cheques"
+      ],
+      "translation": "Talão de cheque"
+    },
+    {
+      "name": "Chicle",
+      "translation": "Chiclete"
+    },
+    {
+      "name": "Chocolate",
+      "translation": "Chocolate"
+    },
+    {
+      "name": "Coletero",
+      "aliases": [
+        "Dona para el pelo",
+        "Moña"
+      ],
+      "translation": "Xuxinha"
+    },
+    {
+      "name": "Condón",
+      "aliases": [
+        "Preservativo"
+      ],
+      "translation": "Preservativo"
+    },
+    {
+      "name": "Corrector",
+      "translation": "Corretivo"
+    },
+    {
+      "name": "Crema de manos",
+      "aliases": [
+        "Crema para manos"
+      ],
+      "translation": "Creme para as mãos"
+    },
+    {
+      "name": "Crema hidratante",
+      "translation": "Creme hidratante"
+    },
+    {
+      "name": "Cuaderno",
+      "translation": "Caderno"
+    },
+    {
+      "name": "Curita",
+      "aliases": [
+        "Tirita",
+        "Apósito"
+      ],
+      "translation": "Band-aid"
+    },
+    {
+      "name": "Delineador",
+      "aliases": [
+        "Delineador líquido"
+      ],
+      "translation": "Delineador"
+    },
+    {
+      "name": "Delineador de labios",
+      "aliases": [
+        "Lápiz labial"
+      ],
+      "translation": "Lápis de boca"
+    },
+    {
+      "name": "Desodorante",
+      "translation": "Desodorante"
+    },
+    {
+      "name": "Diadema",
+      "aliases": [
+        "Vincha",
+        "Cintillo"
+      ],
+      "translation": "Tiara"
+    },
+    {
+      "name": "Dinero",
+      "aliases": [
+        "Efectivo"
+      ],
+      "translation": "Dinheiro"
+    },
+    {
+      "name": "Documento de identidad",
+      "aliases": [
+        "DNI",
+        "Cédula",
+        "Identificación"
+      ],
+      "translation": "Identidade / RG"
+    },
+    {
+      "name": "Documentos",
+      "translation": "Documento"
+    },
+    {
+      "name": "Esmalte de uñas",
+      "aliases": [
+        "Esmalte"
+      ],
+      "translation": "Esmalte"
+    },
+    {
+      "name": "Espejo",
+      "aliases": [
+        "Espejo de bolsillo"
+      ],
+      "translation": "Espelho"
+    },
+    {
+      "name": "Estado de cuenta",
+      "aliases": [
+        "Extracto bancario"
+      ],
+      "translation": "Extrato bancário"
+    },
+    {
+      "name": "Estuche",
+      "aliases": [
+        "Cartuchera"
+      ],
+      "translation": "Estojo"
+    },
+    {
+      "name": "Foto",
+      "aliases": [
+        "Fotografía"
+      ],
+      "translation": "Foto"
+    },
+    {
+      "name": "Gafas de sol",
+      "aliases": [
+        "Lentes de sol",
+        "Anteojos de sol"
+      ],
+      "translation": "Óculos de sol"
+    },
+    {
+      "name": "Gafas graduadas",
+      "aliases": [
+        "Lentes",
+        "Anteojos"
+      ],
+      "translation": "Óculos de grau"
+    },
+    {
+      "name": "Gorra",
+      "translation": "Boné"
+    },
+    {
+      "name": "Gotas para los ojos",
+      "aliases": [
+        "Colirio"
+      ],
+      "translation": "Colírio"
+    },
+    {
+      "name": "Guantes",
+      "aliases": [
+        "Guante"
+      ],
+      "translation": "Luva"
+    },
+    {
+      "name": "Hilo dental",
+      "aliases": [
+        "Seda dental"
+      ],
+      "translation": "Fio dental"
+    },
+    {
+      "name": "Hisopos",
+      "aliases": [
+        "Bastoncillos",
+        "Cotonetes"
+      ],
+      "translation": "Cotonete"
+    },
+    {
+      "name": "Horquilla",
+      "aliases": [
+        "Pasador",
+        "Invisibles"
+      ],
+      "translation": "Grampo de cabelo"
+    },
+    {
+      "name": "Iluminador",
+      "translation": "Iluminador"
+    },
+    {
+      "name": "Labial",
+      "aliases": [
+        "Pintalabios"
+      ],
+      "translation": "Batom"
+    },
+    {
+      "name": "Lápiz",
+      "translation": "Lápis"
+    },
+    {
+      "name": "Lápiz de ojos",
+      "translation": "Lápis de olho"
+    },
+    {
+      "name": "Lentes de contacto",
+      "aliases": [
+        "Lentillas"
+      ],
+      "translation": "Lente de contato"
+    },
+    {
+      "name": "Libreta",
+      "aliases": [
+        "Libreta pequeña"
+      ],
+      "translation": "Caderneta"
+    },
+    {
+      "name": "Libro",
+      "translation": "Livro"
+    },
+    {
+      "name": "Licencia de conducir",
+      "aliases": [
+        "Carnet de conducir",
+        "Permiso de conducir"
+      ],
+      "translation": "CNH / Carteira de motorista"
+    },
+    {
+      "name": "Liga para el cabello",
+      "aliases": [
+        "Goma de pelo",
+        "Colita"
+      ],
+      "translation": "Elástico de cabelo"
+    },
+    {
+      "name": "Lima de uñas",
+      "translation": "Lixa de unha"
+    },
+    {
+      "name": "Linterna",
+      "translation": "Lanterna"
+    },
+    {
+      "name": "Llavero",
+      "translation": "Chaveiro"
+    },
+    {
+      "name": "Llaves",
+      "aliases": [
+        "Llave"
+      ],
+      "translation": "Chave"
+    },
+    {
+      "name": "Mascarilla facial",
+      "aliases": [
+        "Mascarilla"
+      ],
+      "translation": "Máscara facial"
+    },
+    {
+      "name": "Medicina",
+      "aliases": [
+        "Medicamento",
+        "Remedio"
+      ],
+      "translation": "Remédio"
+    },
+    {
+      "name": "Memoria USB",
+      "aliases": [
+        "Pendrive"
+      ],
+      "translation": "Pen drive"
+    },
+    {
+      "name": "Monedas",
+      "aliases": [
+        "Moneda"
+      ],
+      "translation": "Moeda"
+    },
+    {
+      "name": "Navaja",
+      "aliases": [
+        "Navaja multiusos"
+      ],
+      "translation": "Canivete"
+    },
+    {
+      "name": "Neceser",
+      "aliases": [
+        "Cosmetiquera"
+      ],
+      "translation": "Nécessaire"
+    },
+    {
+      "name": "Pañuelos de papel",
+      "aliases": [
+        "Pañuelos desechables"
+      ],
+      "translation": "Lenço de papel"
+    },
+    {
+      "name": "Papel higiénico",
+      "translation": "Papel higiênico"
+    },
+    {
+      "name": "Paraguas",
+      "aliases": [
+        "Sombrilla"
+      ],
+      "translation": "Guarda-chuva"
+    },
+    {
+      "name": "Pasaporte",
+      "translation": "Passaporte"
+    },
+    {
+      "name": "Pasta de dientes",
+      "aliases": [
+        "Crema dental",
+        "Dentífrico"
+      ],
+      "translation": "Pasta de dente"
+    },
+    {
+      "name": "Pastilla",
+      "aliases": [
+        "Comprimido",
+        "Píldora"
+      ],
+      "translation": "Comprimido"
+    },
+    {
+      "name": "Peine",
+      "translation": "Pente"
+    },
+    {
+      "name": "Perfume",
+      "translation": "Perfume"
+    },
+    {
+      "name": "Pinza para el cabello",
+      "aliases": [
+        "Broche para el pelo",
+        "Hebilla"
+      ],
+      "translation": "Presilha de cabelo"
+    },
+    {
+      "name": "Pinzas",
+      "aliases": [
+        "Pinza de depilar"
+      ],
+      "translation": "Pinça"
+    },
+    {
+      "name": "Polvo compacto",
+      "translation": "Pó compacto"
+    },
+    {
+      "name": "Protector solar",
+      "aliases": [
+        "Bloqueador solar"
+      ],
+      "translation": "Protetor solar"
+    },
+    {
+      "name": "Pulsera",
+      "aliases": [
+        "Brazalete"
+      ],
+      "translation": "Pulseira"
+    },
+    {
+      "name": "Quitaesmalte",
+      "aliases": [
+        "Acetona"
+      ],
+      "translation": "Acetona / Removedor de esmalte"
+    },
+    {
+      "name": "Recibo",
+      "aliases": [
+        "Ticket de compra"
+      ],
+      "translation": "Cupom fiscal"
+    },
+    {
+      "name": "Reloj",
+      "translation": "Relógio"
+    },
+    {
+      "name": "Rímel",
+      "aliases": [
+        "Máscara de pestañas"
+      ],
+      "translation": "Rímel"
+    },
+    {
+      "name": "Rubor",
+      "aliases": [
+        "Colorete"
+      ],
+      "translation": "Blush"
+    },
+    {
+      "name": "Sombra de ojos",
+      "translation": "Sombra"
+    },
+    {
+      "name": "Tableta",
+      "aliases": [
+        "Tablet"
+      ],
+      "translation": "Tablet"
+    },
+    {
+      "name": "Tarjeta de crédito",
+      "translation": "Cartão de crédito"
+    },
+    {
+      "name": "Tarjeta de débito",
+      "translation": "Cartão de débito"
+    },
+    {
+      "name": "Tarjeta de presentación",
+      "aliases": [
+        "Tarjeta de visita"
+      ],
+      "translation": "Cartão de visita"
+    },
+    {
+      "name": "Tarjeta de transporte",
+      "aliases": [
+        "Abono de transporte"
+      ],
+      "translation": "Cartão de transporte"
+    },
+    {
+      "name": "Tijeras",
+      "translation": "Tesoura"
+    },
+    {
+      "name": "Toalla sanitaria",
+      "aliases": [
+        "Compresa",
+        "Toallita femenina"
+      ],
+      "translation": "Absorvente"
+    },
+    {
+      "name": "Toallitas húmedas",
+      "translation": "Lenço umedecido"
+    }
+  ]
+}

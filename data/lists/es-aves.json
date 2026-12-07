@@ -1,0 +1,325 @@
+{
+  "slug": "es-aves",
+  "title": "Aves (ES)",
+  "category": "Natureza",
+  "language": "es",
+  "description": "Aves rapaces, canoras, acuáticas, exóticas y domésticas en español.",
+  "tags": [
+    "espanhol",
+    "español",
+    "aves",
+    "pájaros",
+    "pássaros",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Águila",
+      "translation": "Águia"
+    },
+    {
+      "name": "Águila arpía",
+      "translation": "Harpia / Gavião-real"
+    },
+    {
+      "name": "Águila calva",
+      "translation": "Águia-careca"
+    },
+    {
+      "name": "Águila pescadora",
+      "translation": "Águia-pescadora"
+    },
+    {
+      "name": "Albatros",
+      "translation": "Albatroz"
+    },
+    {
+      "name": "Alondra",
+      "translation": "Cotovia"
+    },
+    {
+      "name": "Arrendajo",
+      "translation": "Gralha"
+    },
+    {
+      "name": "Avestruz",
+      "translation": "Avestruz"
+    },
+    {
+      "name": "Búho",
+      "translation": "Coruja"
+    },
+    {
+      "name": "Buitre",
+      "aliases": [
+        "Zopilote"
+      ],
+      "translation": "Abutre / Urubu"
+    },
+    {
+      "name": "Cacatúa",
+      "translation": "Cacatua"
+    },
+    {
+      "name": "Canario",
+      "translation": "Canário"
+    },
+    {
+      "name": "Cardenal",
+      "translation": "Cardeal"
+    },
+    {
+      "name": "Casuario",
+      "translation": "Casuar"
+    },
+    {
+      "name": "Cernícalo",
+      "translation": "Peneireiro"
+    },
+    {
+      "name": "Cigüeña",
+      "translation": "Cegonha"
+    },
+    {
+      "name": "Cisne",
+      "translation": "Cisne"
+    },
+    {
+      "name": "Codorniz",
+      "translation": "Codorna"
+    },
+    {
+      "name": "Colibrí",
+      "aliases": [
+        "Picaflor"
+      ],
+      "translation": "Beija-flor"
+    },
+    {
+      "name": "Cóndor",
+      "translation": "Condor"
+    },
+    {
+      "name": "Cormorán",
+      "translation": "Cormorão / Biguá"
+    },
+    {
+      "name": "Cuco",
+      "translation": "Cuco"
+    },
+    {
+      "name": "Cuervo",
+      "translation": "Corvo"
+    },
+    {
+      "name": "Dodo",
+      "translation": "Dodô"
+    },
+    {
+      "name": "Emú",
+      "translation": "Emu"
+    },
+    {
+      "name": "Estornino",
+      "translation": "Estorninho"
+    },
+    {
+      "name": "Faisán",
+      "translation": "Faisão"
+    },
+    {
+      "name": "Flamenco",
+      "translation": "Flamingo"
+    },
+    {
+      "name": "Fragata",
+      "translation": "Fragata"
+    },
+    {
+      "name": "Frailecillo",
+      "translation": "Papagaio-do-mar"
+    },
+    {
+      "name": "Gallina",
+      "translation": "Galinha"
+    },
+    {
+      "name": "Gallina de Guinea",
+      "aliases": [
+        "Pintada"
+      ],
+      "translation": "Galinha-d'angola"
+    },
+    {
+      "name": "Gallo",
+      "translation": "Galo"
+    },
+    {
+      "name": "Ganso",
+      "aliases": [
+        "Oca"
+      ],
+      "translation": "Ganso"
+    },
+    {
+      "name": "Garza",
+      "translation": "Garça"
+    },
+    {
+      "name": "Gavilán",
+      "translation": "Gavião"
+    },
+    {
+      "name": "Gaviota",
+      "translation": "Gaivota"
+    },
+    {
+      "name": "Golondrina",
+      "translation": "Andorinha"
+    },
+    {
+      "name": "Gorrión",
+      "translation": "Pardal"
+    },
+    {
+      "name": "Grulla",
+      "translation": "Grou"
+    },
+    {
+      "name": "Guacamayo",
+      "aliases": [
+        "Guacamaya"
+      ],
+      "translation": "Arara"
+    },
+    {
+      "name": "Halcón",
+      "translation": "Falcão"
+    },
+    {
+      "name": "Hornero",
+      "translation": "João-de-barro"
+    },
+    {
+      "name": "Ibis",
+      "translation": "Íbis / Guará"
+    },
+    {
+      "name": "Jilguero",
+      "translation": "Pintassilgo"
+    },
+    {
+      "name": "Kiwi",
+      "translation": "Quivi / Kiwi"
+    },
+    {
+      "name": "Lechuza",
+      "translation": "Coruja-das-torres / Suindara"
+    },
+    {
+      "name": "Loro",
+      "aliases": [
+        "Papagayo"
+      ],
+      "translation": "Papagaio"
+    },
+    {
+      "name": "Martín pescador",
+      "translation": "Martim-pescador"
+    },
+    {
+      "name": "Mirlo",
+      "translation": "Melro"
+    },
+    {
+      "name": "Ñandú",
+      "translation": "Ema"
+    },
+    {
+      "name": "Ninfa",
+      "translation": "Calopsita"
+    },
+    {
+      "name": "Pájaro carpintero",
+      "aliases": [
+        "Carpintero"
+      ],
+      "translation": "Pica-pau"
+    },
+    {
+      "name": "Paloma",
+      "translation": "Pombo / Pomba"
+    },
+    {
+      "name": "Pato",
+      "translation": "Pato"
+    },
+    {
+      "name": "Pavo",
+      "aliases": [
+        "Guajolote"
+      ],
+      "translation": "Peru"
+    },
+    {
+      "name": "Pavo real",
+      "translation": "Pavão"
+    },
+    {
+      "name": "Pelícano",
+      "translation": "Pelicano"
+    },
+    {
+      "name": "Perdiz",
+      "translation": "Perdiz"
+    },
+    {
+      "name": "Periquito",
+      "translation": "Periquito"
+    },
+    {
+      "name": "Petirrojo",
+      "translation": "Pisco-de-peito-ruivo"
+    },
+    {
+      "name": "Pingüino",
+      "translation": "Pinguim"
+    },
+    {
+      "name": "Pinzón",
+      "translation": "Tentilhão"
+    },
+    {
+      "name": "Quetzal",
+      "translation": "Quetzal"
+    },
+    {
+      "name": "Ruiseñor",
+      "translation": "Rouxinol"
+    },
+    {
+      "name": "Somormujo",
+      "translation": "Mergulhão"
+    },
+    {
+      "name": "Tórtola",
+      "translation": "Rolinha / Rola"
+    },
+    {
+      "name": "Tucán",
+      "translation": "Tucano"
+    },
+    {
+      "name": "Urraca",
+      "translation": "Pega"
+    },
+    {
+      "name": "Vencejo",
+      "translation": "Andorinhão"
+    },
+    {
+      "name": "Zorzal",
+      "translation": "Tordo / Sabiá"
+    }
+  ]
+}

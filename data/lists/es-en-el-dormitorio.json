@@ -1,0 +1,527 @@
+{
+  "slug": "es-en-el-dormitorio",
+  "title": "En el Dormitorio",
+  "category": "Cotidiano",
+  "language": "es",
+  "description": "Muebles, ropa, aparatos electrónicos y objetos cotidianos que hay en un dormitorio.",
+  "tags": [
+    "espanhol",
+    "español",
+    "dormitorio",
+    "quarto",
+    "casa",
+    "cotidiano",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Abrigo",
+      "aliases": [
+        "Chaqueta",
+        "Campera",
+        "Chamarra"
+      ],
+      "translation": "Casaco"
+    },
+    {
+      "name": "Aire acondicionado",
+      "translation": "Ar-condicionado"
+    },
+    {
+      "name": "Alfombra",
+      "aliases": [
+        "Tapete"
+      ],
+      "translation": "Tapete"
+    },
+    {
+      "name": "Almohada",
+      "translation": "Travesseiro"
+    },
+    {
+      "name": "Armario",
+      "translation": "Armário"
+    },
+    {
+      "name": "Auriculares",
+      "aliases": [
+        "Audífonos"
+      ],
+      "translation": "Fone de ouvido"
+    },
+    {
+      "name": "Bata",
+      "aliases": [
+        "Albornoz"
+      ],
+      "translation": "Roupão"
+    },
+    {
+      "name": "Baúl",
+      "translation": "Baú"
+    },
+    {
+      "name": "Blusa",
+      "translation": "Blusa"
+    },
+    {
+      "name": "Bolígrafo",
+      "aliases": [
+        "Pluma",
+        "Lapicera"
+      ],
+      "translation": "Caneta"
+    },
+    {
+      "name": "Bolso",
+      "aliases": [
+        "Bolsa",
+        "Cartera"
+      ],
+      "translation": "Bolsa"
+    },
+    {
+      "name": "Bombilla",
+      "aliases": [
+        "Foco",
+        "Ampolleta"
+      ],
+      "translation": "Lâmpada"
+    },
+    {
+      "name": "Cabecero",
+      "aliases": [
+        "Cabecera"
+      ],
+      "translation": "Cabeceira"
+    },
+    {
+      "name": "Caja organizadora",
+      "translation": "Caixa organizadora"
+    },
+    {
+      "name": "Calcetines",
+      "aliases": [
+        "Medias"
+      ],
+      "translation": "Meia"
+    },
+    {
+      "name": "Cama",
+      "translation": "Cama"
+    },
+    {
+      "name": "Cama nido",
+      "translation": "Bicama"
+    },
+    {
+      "name": "Camiseta",
+      "aliases": [
+        "Playera",
+        "Remera",
+        "Polera"
+      ],
+      "translation": "Camiseta"
+    },
+    {
+      "name": "Cargador",
+      "aliases": [
+        "Cargador de celular",
+        "Cargador de móvil"
+      ],
+      "translation": "Carregador"
+    },
+    {
+      "name": "Celular",
+      "aliases": [
+        "Móvil",
+        "Teléfono móvil"
+      ],
+      "translation": "Celular"
+    },
+    {
+      "name": "Cesto de la ropa",
+      "aliases": [
+        "Cesta de la ropa"
+      ],
+      "translation": "Cesto de roupa"
+    },
+    {
+      "name": "Chanclas",
+      "aliases": [
+        "Chancletas",
+        "Ojotas"
+      ],
+      "translation": "Chinelo"
+    },
+    {
+      "name": "Cojín",
+      "aliases": [
+        "Almohadón"
+      ],
+      "translation": "Almofada"
+    },
+    {
+      "name": "Colcha",
+      "aliases": [
+        "Cubrecama"
+      ],
+      "translation": "Colcha"
+    },
+    {
+      "name": "Colchón",
+      "translation": "Colchão"
+    },
+    {
+      "name": "Cómoda",
+      "translation": "Cômoda"
+    },
+    {
+      "name": "Computadora",
+      "aliases": [
+        "Ordenador",
+        "PC"
+      ],
+      "translation": "Computador"
+    },
+    {
+      "name": "Consola",
+      "aliases": [
+        "Videojuego"
+      ],
+      "translation": "Console / Videogame"
+    },
+    {
+      "name": "Control remoto",
+      "aliases": [
+        "Mando a distancia"
+      ],
+      "translation": "Controle remoto"
+    },
+    {
+      "name": "Cortina",
+      "aliases": [
+        "Cortinas"
+      ],
+      "translation": "Cortina"
+    },
+    {
+      "name": "Cuaderno",
+      "aliases": [
+        "Libreta"
+      ],
+      "translation": "Caderno"
+    },
+    {
+      "name": "Cuadro",
+      "translation": "Quadro"
+    },
+    {
+      "name": "Despertador",
+      "translation": "Despertador"
+    },
+    {
+      "name": "Diario",
+      "translation": "Diário"
+    },
+    {
+      "name": "Edredón",
+      "aliases": [
+        "Nórdico",
+        "Plumón"
+      ],
+      "translation": "Edredom"
+    },
+    {
+      "name": "Enchufe",
+      "aliases": [
+        "Tomacorriente"
+      ],
+      "translation": "Tomada"
+    },
+    {
+      "name": "Escritorio",
+      "translation": "Escrivaninha"
+    },
+    {
+      "name": "Espejo",
+      "translation": "Espelho"
+    },
+    {
+      "name": "Estante",
+      "aliases": [
+        "Repisa",
+        "Balda"
+      ],
+      "translation": "Prateleira"
+    },
+    {
+      "name": "Estantería",
+      "aliases": [
+        "Librero"
+      ],
+      "translation": "Estante"
+    },
+    {
+      "name": "Funda de almohada",
+      "translation": "Fronha"
+    },
+    {
+      "name": "Gafas",
+      "aliases": [
+        "Lentes",
+        "Anteojos"
+      ],
+      "translation": "Óculos"
+    },
+    {
+      "name": "Gorra",
+      "translation": "Boné"
+    },
+    {
+      "name": "Guitarra",
+      "aliases": [
+        "Guitarra acústica"
+      ],
+      "translation": "Violão"
+    },
+    {
+      "name": "Humidificador",
+      "translation": "Umidificador"
+    },
+    {
+      "name": "Interruptor",
+      "aliases": [
+        "Apagador"
+      ],
+      "translation": "Interruptor"
+    },
+    {
+      "name": "Juguete",
+      "translation": "Brinquedo"
+    },
+    {
+      "name": "Lámpara",
+      "translation": "Luminária"
+    },
+    {
+      "name": "Lámpara de mesa",
+      "aliases": [
+        "Lámpara de noche",
+        "Velador"
+      ],
+      "translation": "Abajur"
+    },
+    {
+      "name": "Libro",
+      "translation": "Livro"
+    },
+    {
+      "name": "Litera",
+      "aliases": [
+        "Cucheta",
+        "Camarote"
+      ],
+      "translation": "Beliche"
+    },
+    {
+      "name": "Manta",
+      "aliases": [
+        "Cobija",
+        "Frazada"
+      ],
+      "translation": "Cobertor / Manta"
+    },
+    {
+      "name": "Mesita de noche",
+      "aliases": [
+        "Mesa de luz",
+        "Buró"
+      ],
+      "translation": "Criado-mudo"
+    },
+    {
+      "name": "Mochila",
+      "translation": "Mochila"
+    },
+    {
+      "name": "Pantalón",
+      "aliases": [
+        "Pantalones"
+      ],
+      "translation": "Calça"
+    },
+    {
+      "name": "Pantalón corto",
+      "aliases": [
+        "Short",
+        "Shorts"
+      ],
+      "translation": "Short"
+    },
+    {
+      "name": "Pantuflas",
+      "aliases": [
+        "Zapatillas de casa"
+      ],
+      "translation": "Pantufa"
+    },
+    {
+      "name": "Papel pintado",
+      "aliases": [
+        "Papel tapiz"
+      ],
+      "translation": "Papel de parede"
+    },
+    {
+      "name": "Peluche",
+      "aliases": [
+        "Osito de peluche"
+      ],
+      "translation": "Pelúcia"
+    },
+    {
+      "name": "Percha",
+      "aliases": [
+        "Gancho"
+      ],
+      "translation": "Cabide"
+    },
+    {
+      "name": "Perfume",
+      "translation": "Perfume"
+    },
+    {
+      "name": "Persiana",
+      "translation": "Persiana"
+    },
+    {
+      "name": "Pijama",
+      "aliases": [
+        "Piyama"
+      ],
+      "translation": "Pijama"
+    },
+    {
+      "name": "Portarretratos",
+      "aliases": [
+        "Marco de fotos"
+      ],
+      "translation": "Porta-retrato"
+    },
+    {
+      "name": "Portátil",
+      "aliases": [
+        "Laptop",
+        "Notebook"
+      ],
+      "translation": "Notebook"
+    },
+    {
+      "name": "Póster",
+      "aliases": [
+        "Cartel"
+      ],
+      "translation": "Pôster"
+    },
+    {
+      "name": "Protector de colchón",
+      "translation": "Protetor de colchão"
+    },
+    {
+      "name": "Puerta",
+      "translation": "Porta"
+    },
+    {
+      "name": "Puf",
+      "translation": "Pufe"
+    },
+    {
+      "name": "Radio reloj",
+      "translation": "Rádio-relógio"
+    },
+    {
+      "name": "Ratón",
+      "aliases": [
+        "Mouse"
+      ],
+      "translation": "Mouse"
+    },
+    {
+      "name": "Reloj",
+      "translation": "Relógio"
+    },
+    {
+      "name": "Ropa",
+      "translation": "Roupa"
+    },
+    {
+      "name": "Ropa de cama",
+      "translation": "Roupa de cama"
+    },
+    {
+      "name": "Ropero",
+      "aliases": [
+        "Guardarropa",
+        "Clóset"
+      ],
+      "translation": "Guarda-roupa"
+    },
+    {
+      "name": "Sábana",
+      "translation": "Lençol"
+    },
+    {
+      "name": "Silla",
+      "translation": "Cadeira"
+    },
+    {
+      "name": "Teclado",
+      "translation": "Teclado"
+    },
+    {
+      "name": "Televisión",
+      "aliases": [
+        "TV",
+        "Televisor"
+      ],
+      "translation": "Televisão"
+    },
+    {
+      "name": "Tocador",
+      "translation": "Penteadeira"
+    },
+    {
+      "name": "Ventana",
+      "translation": "Janela"
+    },
+    {
+      "name": "Ventilador",
+      "translation": "Ventilador"
+    },
+    {
+      "name": "Vestido",
+      "translation": "Vestido"
+    },
+    {
+      "name": "Zapatero",
+      "translation": "Sapateira"
+    },
+    {
+      "name": "Zapatillas",
+      "aliases": [
+        "Tenis",
+        "Zapatillas deportivas",
+        "Bambas"
+      ],
+      "translation": "Tênis"
+    },
+    {
+      "name": "Zapato",
+      "aliases": [
+        "Zapatos"
+      ],
+      "translation": "Sapato"
+    }
+  ]
+}

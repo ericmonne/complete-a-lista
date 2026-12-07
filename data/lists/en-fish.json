@@ -1,0 +1,368 @@
+{
+  "slug": "en-fish",
+  "title": "Fish",
+  "category": "Natureza",
+  "language": "en",
+  "description": "Freshwater and saltwater fish in English (true fish only, no whales or invertebrates).",
+  "tags": [
+    "inglês",
+    "english",
+    "fish",
+    "peixes",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Amberjack",
+      "translation": "Olho-de-boi"
+    },
+    {
+      "name": "Anchovy",
+      "translation": "Anchova / Biqueirão"
+    },
+    {
+      "name": "Angelfish",
+      "translation": "Acará-bandeira / Peixe-anjo"
+    },
+    {
+      "name": "Anglerfish",
+      "translation": "Tamboril / Peixe-pescador"
+    },
+    {
+      "name": "Arapaima",
+      "aliases": [
+        "Pirarucu"
+      ],
+      "translation": "Pirarucu"
+    },
+    {
+      "name": "Barracuda",
+      "translation": "Barracuda"
+    },
+    {
+      "name": "Bass",
+      "translation": "Robalo / Achigã"
+    },
+    {
+      "name": "Betta",
+      "aliases": [
+        "Siamese fighting fish"
+      ],
+      "translation": "Peixe-betta"
+    },
+    {
+      "name": "Bonito",
+      "translation": "Bonito"
+    },
+    {
+      "name": "Bream",
+      "translation": "Brema / Sargo"
+    },
+    {
+      "name": "Bull shark",
+      "translation": "Tubarão-touro"
+    },
+    {
+      "name": "Carp",
+      "aliases": [
+        "Koi"
+      ],
+      "translation": "Carpa"
+    },
+    {
+      "name": "Catfish",
+      "translation": "Bagre / Peixe-gato"
+    },
+    {
+      "name": "Clownfish",
+      "translation": "Peixe-palhaço"
+    },
+    {
+      "name": "Cod",
+      "translation": "Bacalhau"
+    },
+    {
+      "name": "Coelacanth",
+      "translation": "Celacanto"
+    },
+    {
+      "name": "Conger eel",
+      "translation": "Congro"
+    },
+    {
+      "name": "Croaker",
+      "translation": "Corvina"
+    },
+    {
+      "name": "Dogfish",
+      "translation": "Cação"
+    },
+    {
+      "name": "Dorado",
+      "translation": "Dourado"
+    },
+    {
+      "name": "Eel",
+      "translation": "Enguia"
+    },
+    {
+      "name": "Electric eel",
+      "translation": "Poraquê / Peixe-elétrico"
+    },
+    {
+      "name": "Flounder",
+      "translation": "Linguado"
+    },
+    {
+      "name": "Flying fish",
+      "translation": "Peixe-voador"
+    },
+    {
+      "name": "Goldfish",
+      "translation": "Peixe-dourado / Kinguio"
+    },
+    {
+      "name": "Great white shark",
+      "aliases": [
+        "White shark"
+      ],
+      "translation": "Tubarão-branco"
+    },
+    {
+      "name": "Grouper",
+      "translation": "Garoupa / Mero"
+    },
+    {
+      "name": "Guppy",
+      "translation": "Guppy / Lebiste"
+    },
+    {
+      "name": "Haddock",
+      "translation": "Hadoque"
+    },
+    {
+      "name": "Hake",
+      "translation": "Merluza"
+    },
+    {
+      "name": "Halibut",
+      "translation": "Alabote / Linguado-gigante"
+    },
+    {
+      "name": "Hammerhead shark",
+      "translation": "Tubarão-martelo"
+    },
+    {
+      "name": "Herring",
+      "translation": "Arenque"
+    },
+    {
+      "name": "Lamprey",
+      "translation": "Lampreia"
+    },
+    {
+      "name": "Lanternfish",
+      "translation": "Peixe-lanterna"
+    },
+    {
+      "name": "Lionfish",
+      "translation": "Peixe-leão"
+    },
+    {
+      "name": "Lungfish",
+      "translation": "Piramboia / Peixe-pulmonado"
+    },
+    {
+      "name": "Mackerel",
+      "translation": "Cavala / Cavalinha"
+    },
+    {
+      "name": "Mahi-mahi",
+      "aliases": [
+        "Dolphinfish"
+      ],
+      "translation": "Dourado-do-mar"
+    },
+    {
+      "name": "Manta ray",
+      "translation": "Jamanta / Raia-manta"
+    },
+    {
+      "name": "Marlin",
+      "translation": "Agulhão / Marlim"
+    },
+    {
+      "name": "Minnow",
+      "translation": "Vairão / Peixinho"
+    },
+    {
+      "name": "Moray eel",
+      "translation": "Moreia"
+    },
+    {
+      "name": "Mullet",
+      "translation": "Tainha"
+    },
+    {
+      "name": "Nurse shark",
+      "translation": "Tubarão-lixa"
+    },
+    {
+      "name": "Pacu",
+      "translation": "Pacu"
+    },
+    {
+      "name": "Parrotfish",
+      "translation": "Peixe-papagaio"
+    },
+    {
+      "name": "Peacock bass",
+      "translation": "Tucunaré"
+    },
+    {
+      "name": "Perch",
+      "translation": "Perca"
+    },
+    {
+      "name": "Pike",
+      "translation": "Lúcio"
+    },
+    {
+      "name": "Piranha",
+      "translation": "Piranha"
+    },
+    {
+      "name": "Plaice",
+      "translation": "Solha"
+    },
+    {
+      "name": "Pollock",
+      "aliases": [
+        "Pollack"
+      ],
+      "translation": "Escamudo / Polaca"
+    },
+    {
+      "name": "Pompano",
+      "translation": "Pampo"
+    },
+    {
+      "name": "Pufferfish",
+      "aliases": [
+        "Blowfish",
+        "Fugu"
+      ],
+      "translation": "Baiacu"
+    },
+    {
+      "name": "Rainbow trout",
+      "translation": "Truta-arco-íris"
+    },
+    {
+      "name": "Ray",
+      "translation": "Arraia / Raia"
+    },
+    {
+      "name": "Red snapper",
+      "translation": "Pargo / Vermelho"
+    },
+    {
+      "name": "Sailfish",
+      "translation": "Peixe-vela"
+    },
+    {
+      "name": "Salmon",
+      "translation": "Salmão"
+    },
+    {
+      "name": "Sardine",
+      "aliases": [
+        "Pilchard"
+      ],
+      "translation": "Sardinha"
+    },
+    {
+      "name": "Sawfish",
+      "translation": "Peixe-serra"
+    },
+    {
+      "name": "Sea bass",
+      "translation": "Robalo-europeu"
+    },
+    {
+      "name": "Seahorse",
+      "translation": "Cavalo-marinho"
+    },
+    {
+      "name": "Shark",
+      "translation": "Tubarão"
+    },
+    {
+      "name": "Skate",
+      "translation": "Raia-emplastro"
+    },
+    {
+      "name": "Snook",
+      "translation": "Robalo-branco"
+    },
+    {
+      "name": "Sole",
+      "translation": "Solha / Linguado"
+    },
+    {
+      "name": "Stingray",
+      "translation": "Arraia-prego"
+    },
+    {
+      "name": "Stonefish",
+      "translation": "Peixe-pedra"
+    },
+    {
+      "name": "Sturgeon",
+      "translation": "Esturjão"
+    },
+    {
+      "name": "Sunfish",
+      "aliases": [
+        "Ocean sunfish"
+      ],
+      "translation": "Peixe-lua"
+    },
+    {
+      "name": "Swordfish",
+      "translation": "Espadarte / Peixe-espada"
+    },
+    {
+      "name": "Tiger shark",
+      "translation": "Tubarão-tigre"
+    },
+    {
+      "name": "Tilapia",
+      "translation": "Tilápia"
+    },
+    {
+      "name": "Triggerfish",
+      "translation": "Peixe-porco / Cangulo"
+    },
+    {
+      "name": "Trout",
+      "translation": "Truta"
+    },
+    {
+      "name": "Tuna",
+      "translation": "Atum"
+    },
+    {
+      "name": "Whale shark",
+      "translation": "Tubarão-baleia"
+    },
+    {
+      "name": "Whiting",
+      "translation": "Pescada"
+    },
+    {
+      "name": "Wreckfish",
+      "translation": "Cherne"
+    }
+  ]
+}
