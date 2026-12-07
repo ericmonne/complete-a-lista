@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 75 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 103 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 75, 'Should load all 75 lists (51 PT + 12 EN + 12 ES)');
+  assert.equal(lists.length, 103, 'Should load all 103 lists (79 PT + 12 EN + 12 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -84,7 +84,35 @@ test('loadAllLists loads all 75 lists sorted alphabetically and validates item c
     '100-filmes-franquias-de-ficcao-cientifica',
     '100-filmes-maior-bilheteria-da-historia',
     '100-jogos-de-videogame-mais-vendidos',
-    '100-franquias-de-videogame-mais-vendidas'
+    '100-franquias-de-videogame-mais-vendidas',
+    '200-maiores-jogadores-futebol-masculino',
+    '200-melhores-jogadores-futebol-seculo-xxi',
+    '200-jogadores-famosos-selecao-brasileira',
+    'esportes-olimpicos-de-verao',
+    'esportes-olimpicos-de-inverno',
+    '200-celebridades-brasileiras-mais-famosas',
+    '200-celebridades-europeias-mais-famosas',
+    '200-celebridades-estadunidenses-mais-famosas',
+    '200-bandas-musicais-mais-famosas',
+    '200-bandas-de-rock-mais-famosas',
+    '100-bandas-de-rock-brasileiras-mais-famosas',
+    '100-grupos-de-samba-pagode-mais-famosos',
+    '200-artistas-mais-streamings-spotify',
+    '200-musicas-de-rock-mais-famosas',
+    '200-musicas-brasileiras-mais-famosas',
+    '200-musicas-de-rock-brasileiras-mais-famosas',
+    '200-musicas-de-mpb-mais-famosas',
+    '200-sambas-mais-famosos',
+    '200-discos-de-rock-mais-importantes',
+    '200-discos-brasileiros-mais-importantes',
+    '200-discos-musicais-mais-importantes',
+    '200-musicas-pop-anos-1990',
+    '200-musicas-pop-anos-2000',
+    '200-musicas-pop-anos-2010',
+    '200-musicas-mais-tocadas-anos-2020',
+    '200-musicas-rock-anos-1990',
+    '200-musicas-rock-anos-2000',
+    '200-musicas-rock-anos-2010'
   ];
 
   const slugSet = new Set(lists.map((l) => l.slug));
@@ -426,12 +454,81 @@ test('language practice lists include English and Spanish with Portuguese transl
   assert.ok(appJs.includes('id="btn-toggle-translation"'), 'Translation toggle button must exist in game view');
 });
 
+test('sports, celebrities, and music lists validate exact counts, year bounds, and optional clues', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+
+  assert.equal(bySlug.get('esportes-olimpicos-de-verao')?.itemCount, 63);
+  assert.equal(bySlug.get('esportes-olimpicos-de-inverno')?.itemCount, 17);
+
+  for (const slug of [
+    '200-maiores-jogadores-futebol-masculino',
+    '200-melhores-jogadores-futebol-seculo-xxi',
+    '200-celebridades-europeias-mais-famosas'
+  ]) {
+    const list = bySlug.get(slug);
+    assert.ok(list, `Missing country-clue list: ${slug}`);
+    assert.equal(list.hasClues, true);
+    assert.equal(list.clueLabel, 'País');
+    for (const item of list.items) {
+      assert.match(item.clue, /^[A-Z]{3}$/, `${slug}: invalid country clue on "${item.name}"`);
+    }
+  }
+
+  const decadeBounds = new Map([
+    ['200-musicas-pop-anos-1990', [1990, 1999]],
+    ['200-musicas-pop-anos-2000', [2000, 2009]],
+    ['200-musicas-pop-anos-2010', [2010, 2019]],
+    ['200-musicas-mais-tocadas-anos-2020', [2020, 2026]],
+    ['200-musicas-rock-anos-1990', [1990, 1999]],
+    ['200-musicas-rock-anos-2000', [2000, 2009]],
+    ['200-musicas-rock-anos-2010', [2010, 2019]]
+  ]);
+
+  const musicWithClueSlugs = [
+    '200-musicas-de-rock-mais-famosas',
+    '200-musicas-brasileiras-mais-famosas',
+    '200-musicas-de-rock-brasileiras-mais-famosas',
+    '200-musicas-de-mpb-mais-famosas',
+    '200-sambas-mais-famosos',
+    '200-discos-de-rock-mais-importantes',
+    '200-discos-brasileiros-mais-importantes',
+    '200-discos-musicais-mais-importantes',
+    ...decadeBounds.keys()
+  ];
+
+  for (const slug of musicWithClueSlugs) {
+    const list = bySlug.get(slug);
+    assert.ok(list, `Missing music list: ${slug}`);
+    assert.equal(list.itemCount, 200);
+    assert.equal(list.hasClues, true);
+    assert.equal(list.clueLabel, 'Artista');
+    const bounds = decadeBounds.get(slug);
+    for (const item of list.items) {
+      assert.match(item.suffix, /^\(\d{4}\)$/, `${slug}: invalid year suffix on "${item.name}"`);
+      assert.ok(item.clue.length > 0, `${slug}: missing artist clue on "${item.name}"`);
+      if (bounds) {
+        const year = Number(item.suffix.slice(1, 5));
+        assert.ok(
+          year >= bounds[0] && year <= bounds[1],
+          `${slug}: year ${year} out of bounds [${bounds[0]}, ${bounds[1]}] for "${item.name}"`
+        );
+      }
+    }
+  }
+
+  const appJs = fs.readFileSync(path.join(PUBLIC_DIR, 'app.js'), 'utf8');
+  assert.ok(appJs.includes('list.hasClues'), 'app.js must support optional list.hasClues');
+  assert.ok(appJs.includes('list.clueLabel'), 'app.js must render custom list.clueLabel');
+  assert.match(appJs, /showTranslationHint:\s*false/, 'Optional clue toggle must remain OFF by default');
+});
+
 test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 75);
-    assert.ok(result.totalCategories >= 8);
+    assert.equal(result.totalLists, 103);
+    assert.ok(result.totalCategories >= 13);
     assert.equal(result.totalLanguages, 2);
 
     const indexHtml = fs.readFileSync(path.join(tempOut, 'index.html'), 'utf8');
@@ -447,8 +544,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 75);
-    assert.equal(listsJson.lists.length, 75);
+    assert.equal(listsJson.total, 103);
+    assert.equal(listsJson.lists.length, 103);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);

@@ -1,0 +1,26 @@
+{
+  "slug": "esportes-olimpicos-de-inverno",
+  "title": "Esportes olímpicos de inverno",
+  "category": "Esportes",
+  "description": "Todas as modalidades olímpicas de inverno atuais, incluindo a estreia do esqui de montanha em 2026 e a histórica patrulha militar.",
+  "tags": ["olimpíadas", "jogos olímpicos", "esportes de inverno", "esportes", "inverno"],
+  "items": [
+    { "name": "Biatlo", "aliases": ["Biathlon"] },
+    { "name": "Bobsled", "aliases": ["Bobsleigh"] },
+    { "name": "Combinado Nórdico", "aliases": ["Nordic Combined"] },
+    { "name": "Curling" },
+    { "name": "Esqui Alpino", "aliases": ["Alpine Skiing"] },
+    { "name": "Esqui Cross-Country", "aliases": ["Cross-Country Skiing", "Esqui de Fundo"] },
+    { "name": "Esqui de Montanha", "aliases": ["Esqui-alpinismo", "Esqui Alpinismo", "Ski Mountaineering", "Skimo"] },
+    { "name": "Esqui Estilo Livre", "aliases": ["Freestyle Skiing"] },
+    { "name": "Hóquei no Gelo", "aliases": ["Ice Hockey", "Hóquei sobre o Gelo"] },
+    { "name": "Luge" },
+    { "name": "Patinação Artística", "aliases": ["Figure Skating", "Patinação Artística no Gelo"] },
+    { "name": "Patinação de Velocidade", "aliases": ["Speed Skating"] },
+    { "name": "Patinação de Velocidade em Pista Curta", "aliases": ["Short Track", "Short Track Speed Skating", "Patinação em Pista Curta"] },
+    { "name": "Patrulha Militar", "aliases": ["Military Patrol"] },
+    { "name": "Salto de Esqui", "aliases": ["Ski Jumping", "Saltos de Esqui"] },
+    { "name": "Skeleton" },
+    { "name": "Snowboard", "aliases": ["Snowboarding"] }
+  ]
+}

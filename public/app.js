@@ -508,6 +508,8 @@ function renderListCard(list) {
   const pct =
     list.itemCount > 0 ? Math.round((foundCount / list.itemCount) * 100) : 0;
   const isPracticeLang = list.language && list.language !== 'pt';
+  const hasOptionalClue = Boolean(list.hasTranslations || list.hasClues);
+  const clueLabel = list.clueLabel || (list.hasTranslations ? 'Tradução' : 'Dica');
 
   return `
     <article class="list-card">
@@ -827,15 +829,15 @@ function renderGameItemsGrid() {
           ? item.displayName || item.name
           : buildHintWithExtraLetters(item, state.extraHintIndices.get(item.id));
 
-      const showTranslation =
-        Boolean(item.translation) && (isFound || isMissed || state.showTranslationHint);
+      const itemClue = item.translation || item.clue || '';
+      const showClue = Boolean(itemClue) && (isFound || isMissed || state.showTranslationHint);
 
       return `
         <div class="${classes.join(' ')}" data-item-id="${item.id}">
           <span class="item-index">${item.id}.</span>
           <div class="item-content">
             <span class="item-text">${escapeHtml(displayText)}</span>
-            ${showTranslation ? `<span class="item-translation">${escapeHtml(item.translation)}</span>` : ''}
+            ${showClue ? `<span class="item-translation">${escapeHtml(itemClue)}</span>` : ''}
           </div>
         </div>
       `;
@@ -907,7 +909,8 @@ function handleFoundItem(item) {
     renderGameView(state.currentList);
   } else {
     const label = item.displayName || item.name;
-    const msg = item.translation ? `${label} (${item.translation})` : label;
+    const extra = item.translation || item.clue;
+    const msg = extra ? `${label} (${extra})` : label;
     setFeedback(`Acertou: ${msg}!`, 'success');
   }
 }
@@ -920,6 +923,8 @@ function renderGameView(list) {
   const isCompleted = list.itemCount > 0 && foundCount >= list.itemCount;
 
   const isPracticeLang = list.language && list.language !== 'pt';
+  const hasOptionalClue = Boolean(list.hasTranslations || list.hasClues);
+  const clueLabel = list.clueLabel || (list.hasTranslations ? 'Tradução' : 'Dica');
 
   mainContent.innerHTML = `
     <nav class="breadcrumb" aria-label="Caminho">
@@ -984,15 +989,15 @@ function renderGameView(list) {
         />
         <div class="game-action-buttons">
           ${
-            list.hasTranslations
+            hasOptionalClue
               ? `<button
                   id="btn-toggle-translation"
                   type="button"
                   class="btn-neutral ${state.showTranslationHint ? 'btn-translation-on' : ''}"
                   aria-pressed="${String(state.showTranslationHint)}"
-                  title="Mostrar ou ocultar a tradução em português como dica"
+                  title="Mostrar ou ocultar ${escapeHtml(clueLabel.toLowerCase())} como dica opcional"
                 >
-                  Tradução: ${state.showTranslationHint ? 'ON' : 'OFF'}
+                  ${escapeHtml(clueLabel)}: ${state.showTranslationHint ? 'ON' : 'OFF'}
                 </button>`
               : ''
           }
@@ -1073,7 +1078,7 @@ function renderGameView(list) {
   if (btnToggleTranslation) {
     btnToggleTranslation.addEventListener('click', () => {
       state.showTranslationHint = !state.showTranslationHint;
-      btnToggleTranslation.textContent = `Tradução: ${state.showTranslationHint ? 'ON' : 'OFF'}`;
+      btnToggleTranslation.textContent = `${clueLabel}: ${state.showTranslationHint ? 'ON' : 'OFF'}`;
       btnToggleTranslation.classList.toggle('btn-translation-on', state.showTranslationHint);
       btnToggleTranslation.setAttribute('aria-pressed', String(state.showTranslationHint));
       const grid = document.getElementById('game-items-grid');
@@ -1082,8 +1087,8 @@ function renderGameView(list) {
       }
       setFeedback(
         state.showTranslationHint
-          ? 'Dica de tradução em português ativada.'
-          : 'Dica de tradução em português ocultada.',
+          ? `Dica de ${clueLabel.toLowerCase()} ativada.`
+          : `Dica de ${clueLabel.toLowerCase()} ocultada.`,
         ''
       );
     });
