@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 103 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 138 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 103, 'Should load all 103 lists (79 PT + 12 EN + 12 ES)');
+  assert.equal(lists.length, 138, 'Should load all 138 lists (114 PT + 12 EN + 12 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -112,7 +112,42 @@ test('loadAllLists loads all 103 lists sorted alphabetically and validates item 
     '200-musicas-mais-tocadas-anos-2020',
     '200-musicas-rock-anos-1990',
     '200-musicas-rock-anos-2000',
-    '200-musicas-rock-anos-2010'
+    '200-musicas-rock-anos-2010',
+    'tem-no-quarto',
+    'tem-no-brasil',
+    'tem-na-casa',
+    'tem-no-hospital',
+    'tem-no-banheiro',
+    'tem-no-mercado',
+    'tem-no-parque-de-diversoes',
+    'volei-me-lembra',
+    'brasil-me-lembra',
+    'natureza-me-lembra',
+    'futebol-me-lembra',
+    'praia-me-lembra',
+    'infancia-me-lembra',
+    'escola-me-lembra',
+    'festa-junina-me-lembra',
+    'natal-me-lembra',
+    'viagem-me-lembra',
+    'arvores',
+    'flores',
+    'repteis',
+    'mamiferos',
+    'artropodes',
+    'peixes',
+    'anfibios',
+    'aves',
+    'pedras-preciosas',
+    'fauna-brasileira',
+    'flora-brasileira',
+    'nomes-de-homem-sem-o',
+    'nomes-de-mulheres-sem-a',
+    'drinks-famosos',
+    'temperos',
+    'jogos-de-tabuleiro',
+    'comida-por-paises',
+    'lista-de-supermercado'
   ];
 
   const slugSet = new Set(lists.map((l) => l.slug));
@@ -523,12 +558,82 @@ test('sports, celebrities, and music lists validate exact counts, year bounds, a
   assert.match(appJs, /showTranslationHint:\s*false/, 'Optional clue toggle must remain OFF by default');
 });
 
+test('themed categories, nature, letter-excluded names, and country dishes satisfy schema rules', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+
+  assert.equal(bySlug.get('tem-na-bolsa-de-mulher')?.category, 'Tem em...');
+  const cozinha = bySlug.get('itens-de-cozinha');
+  assert.equal(cozinha?.category, 'Tem em...');
+  assert.equal(cozinha?.title, 'Tem na cozinha');
+  assert.equal(bySlug.get('frutas')?.category, 'Natureza');
+
+  const expectedCategories = [
+    ['tem-no-quarto', 'Tem em...'],
+    ['tem-no-brasil', 'Tem em...'],
+    ['tem-na-casa', 'Tem em...'],
+    ['tem-no-hospital', 'Tem em...'],
+    ['tem-no-banheiro', 'Tem em...'],
+    ['tem-no-mercado', 'Tem em...'],
+    ['tem-no-parque-de-diversoes', 'Tem em...'],
+    ['volei-me-lembra', 'Isso me lembra'],
+    ['brasil-me-lembra', 'Isso me lembra'],
+    ['natureza-me-lembra', 'Isso me lembra'],
+    ['futebol-me-lembra', 'Isso me lembra'],
+    ['praia-me-lembra', 'Isso me lembra'],
+    ['infancia-me-lembra', 'Isso me lembra'],
+    ['escola-me-lembra', 'Isso me lembra'],
+    ['festa-junina-me-lembra', 'Isso me lembra'],
+    ['natal-me-lembra', 'Isso me lembra'],
+    ['viagem-me-lembra', 'Isso me lembra'],
+    ['arvores', 'Natureza'],
+    ['flores', 'Natureza'],
+    ['repteis', 'Natureza'],
+    ['mamiferos', 'Natureza'],
+    ['artropodes', 'Natureza'],
+    ['peixes', 'Natureza'],
+    ['anfibios', 'Natureza'],
+    ['aves', 'Natureza'],
+    ['pedras-preciosas', 'Natureza'],
+    ['fauna-brasileira', 'Natureza'],
+    ['flora-brasileira', 'Natureza'],
+    ['nomes-de-homem-sem-o', 'Nomes'],
+    ['nomes-de-mulheres-sem-a', 'Nomes'],
+    ['drinks-famosos', 'Comidas e Bebidas'],
+    ['temperos', 'Comidas e Bebidas'],
+    ['jogos-de-tabuleiro', 'Jogos'],
+    ['comida-por-paises', 'Comidas e Bebidas'],
+    ['lista-de-supermercado', 'Cotidiano']
+  ];
+  for (const [slug, cat] of expectedCategories) {
+    assert.equal(bySlug.get(slug)?.category, cat, `${slug} must belong to ${cat}`);
+  }
+
+  for (const item of bySlug.get('nomes-de-homem-sem-o').items) {
+    assert.equal(/o/i.test(normalizeText(item.name)), false, `Unexpected letter O in "${item.name}"`);
+    for (const alias of item.aliases) {
+      assert.equal(/o/i.test(normalizeText(alias)), false, `Unexpected letter O in alias "${alias}"`);
+    }
+  }
+
+  for (const item of bySlug.get('nomes-de-mulheres-sem-a').items) {
+    assert.equal(/a/i.test(normalizeText(item.name)), false, `Unexpected letter A in "${item.name}"`);
+    for (const alias of item.aliases) {
+      assert.equal(/a/i.test(normalizeText(alias)), false, `Unexpected letter A in alias "${alias}"`);
+    }
+  }
+
+  for (const item of bySlug.get('comida-por-paises').items) {
+    assert.match(item.suffix, /^\([^)]+\)$/, `Missing country suffix on "${item.name}"`);
+  }
+});
+
 test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 103);
-    assert.ok(result.totalCategories >= 13);
+    assert.equal(result.totalLists, 138);
+    assert.ok(result.totalCategories >= 16);
     assert.equal(result.totalLanguages, 2);
 
     const indexHtml = fs.readFileSync(path.join(tempOut, 'index.html'), 'utf8');
@@ -544,8 +649,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 103);
-    assert.equal(listsJson.lists.length, 103);
+    assert.equal(listsJson.total, 138);
+    assert.equal(listsJson.lists.length, 138);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);
