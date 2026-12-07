@@ -1,0 +1,444 @@
+{
+  "slug": "en-most-read-books",
+  "title": "Most Read Books in the World",
+  "category": "Literatura",
+  "language": "en",
+  "description": "100 of the most widely read and influential books in the world, with titles in English and Portuguese translations.",
+  "tags": [
+    "inglês",
+    "english",
+    "books",
+    "livros",
+    "literatura",
+    "reading"
+  ],
+  "items": [
+    {
+      "name": "A Brief History of Time",
+      "translation": "Uma Breve História do Tempo"
+    },
+    {
+      "name": "A Clockwork Orange",
+      "translation": "Laranja Mecânica"
+    },
+    {
+      "name": "A Game of Thrones",
+      "translation": "A Guerra dos Tronos"
+    },
+    {
+      "name": "A Tale of Two Cities",
+      "translation": "Um Conto de Duas Cidades"
+    },
+    {
+      "name": "A Thousand Splendid Suns",
+      "translation": "A Cidade do Sol"
+    },
+    {
+      "name": "Alice's Adventures in Wonderland",
+      "aliases": [
+        "Alice in Wonderland"
+      ],
+      "translation": "Alice no País das Maravilhas"
+    },
+    {
+      "name": "All Quiet on the Western Front",
+      "translation": "Nada de Novo no Front"
+    },
+    {
+      "name": "Animal Farm",
+      "translation": "A Revolução dos Bichos"
+    },
+    {
+      "name": "Anna Karenina",
+      "translation": "Anna Kariênina"
+    },
+    {
+      "name": "Anne of Green Gables",
+      "translation": "Anne de Green Gables"
+    },
+    {
+      "name": "Around the World in Eighty Days",
+      "translation": "A Volta ao Mundo em 80 Dias"
+    },
+    {
+      "name": "Atomic Habits",
+      "translation": "Hábitos Atômicos"
+    },
+    {
+      "name": "Brave New World",
+      "translation": "Admirável Mundo Novo"
+    },
+    {
+      "name": "Charlotte's Web",
+      "translation": "A Teia de Charlotte"
+    },
+    {
+      "name": "Crime and Punishment",
+      "translation": "Crime e Castigo"
+    },
+    {
+      "name": "David Copperfield",
+      "translation": "David Copperfield"
+    },
+    {
+      "name": "Don Quixote",
+      "translation": "Dom Quixote"
+    },
+    {
+      "name": "Dracula",
+      "translation": "Drácula"
+    },
+    {
+      "name": "Dune",
+      "translation": "Duna"
+    },
+    {
+      "name": "Eat, Pray, Love",
+      "translation": "Comer, Rezar, Amar"
+    },
+    {
+      "name": "Emma",
+      "translation": "Emma"
+    },
+    {
+      "name": "Fahrenheit 451",
+      "translation": "Fahrenheit 451"
+    },
+    {
+      "name": "Frankenstein",
+      "translation": "Frankenstein"
+    },
+    {
+      "name": "Gone with the Wind",
+      "translation": "E o Vento Levou"
+    },
+    {
+      "name": "Great Expectations",
+      "translation": "Grandes Esperanças"
+    },
+    {
+      "name": "Gulliver's Travels",
+      "translation": "Viagens de Gulliver"
+    },
+    {
+      "name": "Hamlet",
+      "translation": "Hamlet"
+    },
+    {
+      "name": "Harry Potter and the Chamber of Secrets",
+      "translation": "Harry Potter e a Câmara Secreta"
+    },
+    {
+      "name": "Harry Potter and the Deathly Hallows",
+      "translation": "Harry Potter e as Relíquias da Morte"
+    },
+    {
+      "name": "Harry Potter and the Goblet of Fire",
+      "translation": "Harry Potter e o Cálice de Fogo"
+    },
+    {
+      "name": "Harry Potter and the Half-Blood Prince",
+      "translation": "Harry Potter e o Enigma do Príncipe"
+    },
+    {
+      "name": "Harry Potter and the Order of the Phoenix",
+      "translation": "Harry Potter e a Ordem da Fênix"
+    },
+    {
+      "name": "Harry Potter and the Philosopher's Stone",
+      "aliases": [
+        "Harry Potter and the Sorcerer's Stone"
+      ],
+      "translation": "Harry Potter e a Pedra Filosofal"
+    },
+    {
+      "name": "Harry Potter and the Prisoner of Azkaban",
+      "translation": "Harry Potter e o Prisioneiro de Azkaban"
+    },
+    {
+      "name": "Heidi",
+      "translation": "Heidi"
+    },
+    {
+      "name": "How to Win Friends and Influence People",
+      "translation": "Como Fazer Amigos e Influenciar Pessoas"
+    },
+    {
+      "name": "It",
+      "translation": "It: A Coisa"
+    },
+    {
+      "name": "Jane Eyre",
+      "translation": "Jane Eyre"
+    },
+    {
+      "name": "Journey to the Center of the Earth",
+      "translation": "Viagem ao Centro da Terra"
+    },
+    {
+      "name": "Jurassic Park",
+      "translation": "Parque dos Dinossauros"
+    },
+    {
+      "name": "Les Misérables",
+      "translation": "Os Miseráveis"
+    },
+    {
+      "name": "Little Women",
+      "translation": "Mulherzinhas / Adoráveis Mulheres"
+    },
+    {
+      "name": "Lolita",
+      "translation": "Lolita"
+    },
+    {
+      "name": "Lord of the Flies",
+      "translation": "O Senhor das Moscas"
+    },
+    {
+      "name": "Macbeth",
+      "translation": "Macbeth"
+    },
+    {
+      "name": "Madame Bovary",
+      "translation": "Madame Bovary"
+    },
+    {
+      "name": "Man's Search for Meaning",
+      "translation": "Em Busca de Sentido"
+    },
+    {
+      "name": "Moby-Dick",
+      "aliases": [
+        "Moby Dick"
+      ],
+      "translation": "Moby Dick"
+    },
+    {
+      "name": "Nineteen Eighty-Four",
+      "aliases": [
+        "1984"
+      ],
+      "translation": "1984"
+    },
+    {
+      "name": "Norwegian Wood",
+      "translation": "Norwegian Wood"
+    },
+    {
+      "name": "One Hundred Years of Solitude",
+      "translation": "Cem Anos de Solidão"
+    },
+    {
+      "name": "Peter Pan",
+      "translation": "Peter Pan"
+    },
+    {
+      "name": "Pride and Prejudice",
+      "translation": "Orgulho e Preconceito"
+    },
+    {
+      "name": "Robinson Crusoe",
+      "translation": "Robinson Crusoé"
+    },
+    {
+      "name": "Romeo and Juliet",
+      "translation": "Romeu e Julieta"
+    },
+    {
+      "name": "Sapiens",
+      "aliases": [
+        "Sapiens: A Brief History of Humankind"
+      ],
+      "translation": "Sapiens: Uma Breve História da Humanidade"
+    },
+    {
+      "name": "Sense and Sensibility",
+      "translation": "Razão e Sensibilidade"
+    },
+    {
+      "name": "Siddhartha",
+      "translation": "Sidarta"
+    },
+    {
+      "name": "Sophie's World",
+      "translation": "O Mundo de Sofia"
+    },
+    {
+      "name": "Strange Case of Dr Jekyll and Mr Hyde",
+      "aliases": [
+        "Dr Jekyll and Mr Hyde"
+      ],
+      "translation": "O Médico e o Monstro"
+    },
+    {
+      "name": "The Adventures of Huckleberry Finn",
+      "translation": "As Aventuras de Huckleberry Finn"
+    },
+    {
+      "name": "The Adventures of Sherlock Holmes",
+      "translation": "As Aventuras de Sherlock Holmes"
+    },
+    {
+      "name": "The Adventures of Tom Sawyer",
+      "translation": "As Aventuras de Tom Sawyer"
+    },
+    {
+      "name": "The Alchemist",
+      "translation": "O Alquimista"
+    },
+    {
+      "name": "The Art of War",
+      "translation": "A Arte da Guerra"
+    },
+    {
+      "name": "The Bible",
+      "aliases": [
+        "Holy Bible"
+      ],
+      "translation": "A Bíblia Sagrada"
+    },
+    {
+      "name": "The Book Thief",
+      "translation": "A Menina que Roubava Livros"
+    },
+    {
+      "name": "The Brothers Karamazov",
+      "translation": "Os Irmãos Karamázov"
+    },
+    {
+      "name": "The Catcher in the Rye",
+      "translation": "O Apanhador no Campo de Centeio"
+    },
+    {
+      "name": "The Chronicles of Narnia",
+      "translation": "As Crônicas de Nárnia"
+    },
+    {
+      "name": "The Count of Monte Cristo",
+      "translation": "O Conde de Monte Cristo"
+    },
+    {
+      "name": "The Da Vinci Code",
+      "translation": "O Código Da Vinci"
+    },
+    {
+      "name": "The Diary of a Young Girl",
+      "aliases": [
+        "The Diary of Anne Frank"
+      ],
+      "translation": "O Diário de Anne Frank"
+    },
+    {
+      "name": "The Divine Comedy",
+      "translation": "A Divina Comédia"
+    },
+    {
+      "name": "The Fault in Our Stars",
+      "translation": "A Culpa é das Estrelas"
+    },
+    {
+      "name": "The Giver",
+      "translation": "O Doador de Memórias"
+    },
+    {
+      "name": "The Godfather",
+      "translation": "O Poderoso Chefão"
+    },
+    {
+      "name": "The Grapes of Wrath",
+      "translation": "As Vinhas da Ira"
+    },
+    {
+      "name": "The Great Gatsby",
+      "translation": "O Grande Gatsby"
+    },
+    {
+      "name": "The Hitchhiker's Guide to the Galaxy",
+      "translation": "O Guia do Mochileiro das Galáxias"
+    },
+    {
+      "name": "The Hobbit",
+      "translation": "O Hobbit"
+    },
+    {
+      "name": "The Hunger Games",
+      "translation": "Jogos Vorazes"
+    },
+    {
+      "name": "The Kite Runner",
+      "translation": "O Caçador de Pipas"
+    },
+    {
+      "name": "The Lion, the Witch and the Wardrobe",
+      "translation": "O Leão, a Feiticeira e o Guarda-Roupa"
+    },
+    {
+      "name": "The Little Prince",
+      "translation": "O Pequeno Príncipe"
+    },
+    {
+      "name": "The Lord of the Rings",
+      "translation": "O Senhor dos Anéis"
+    },
+    {
+      "name": "The Name of the Rose",
+      "translation": "O Nome da Rosa"
+    },
+    {
+      "name": "The Odyssey",
+      "aliases": [
+        "Odyssey"
+      ],
+      "translation": "Odisseia"
+    },
+    {
+      "name": "The Old Man and the Sea",
+      "translation": "O Velho e o Mar"
+    },
+    {
+      "name": "The Picture of Dorian Gray",
+      "translation": "O Retrato de Dorian Gray"
+    },
+    {
+      "name": "The Prince",
+      "translation": "O Príncipe"
+    },
+    {
+      "name": "The Secret Garden",
+      "translation": "O Jardim Secreto"
+    },
+    {
+      "name": "The Shining",
+      "translation": "O Iluminado"
+    },
+    {
+      "name": "The Three Musketeers",
+      "translation": "Os Três Mosqueteiros"
+    },
+    {
+      "name": "To Kill a Mockingbird",
+      "translation": "O Sol é para Todos / Matar um Rouxinol"
+    },
+    {
+      "name": "Treasure Island",
+      "translation": "A Ilha do Tesouro"
+    },
+    {
+      "name": "Twilight",
+      "translation": "Crepúsculo"
+    },
+    {
+      "name": "Ulysses",
+      "translation": "Ulisses"
+    },
+    {
+      "name": "War and Peace",
+      "translation": "Guerra e Paz"
+    },
+    {
+      "name": "Wuthering Heights",
+      "translation": "O Morro dos Ventos Uivantes"
+    }
+  ]
+}

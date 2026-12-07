@@ -1,0 +1,628 @@
+{
+  "slug": "100-filmes-franquias-de-ficcao-cientifica",
+  "title": "100 filmes e franquias de ficção científica mais famosos",
+  "category": "Cinema",
+  "description": "Os 100 filmes e franquias de ficção científica (sci-fi) mais influentes e populares do cinema (sequências agrupadas na franquia).",
+  "tags": [
+    "ficção científica",
+    "sci-fi",
+    "filmes",
+    "franquias",
+    "cinema"
+  ],
+  "items": [
+    {
+      "name": "12 Macacos",
+      "aliases": [
+        "Os 12 Macacos",
+        "Twelve Monkeys"
+      ]
+    },
+    {
+      "name": "2001: Uma Odisseia no Espaço",
+      "aliases": [
+        "2001: A Space Odyssey"
+      ]
+    },
+    {
+      "name": "A Chegada",
+      "aliases": [
+        "Arrival"
+      ]
+    },
+    {
+      "name": "A Coisa",
+      "aliases": [
+        "The Thing",
+        "O Enigma de Outro Mundo"
+      ]
+    },
+    {
+      "name": "A Guerra dos Mundos",
+      "aliases": [
+        "Guerra dos Mundos",
+        "War of the Worlds"
+      ]
+    },
+    {
+      "name": "A Ilha",
+      "aliases": [
+        "The Island"
+      ]
+    },
+    {
+      "name": "A Mosca",
+      "aliases": [
+        "The Fly"
+      ]
+    },
+    {
+      "name": "A Origem",
+      "aliases": [
+        "Inception"
+      ]
+    },
+    {
+      "name": "Akira",
+      "aliases": [
+        "Akira 1988"
+      ]
+    },
+    {
+      "name": "Alien",
+      "aliases": [
+        "Alien, o Oitavo Passageiro"
+      ]
+    },
+    {
+      "name": "Alita: Anjo de Combate",
+      "aliases": [
+        "Alita: Battle Angel"
+      ]
+    },
+    {
+      "name": "Aniquilação",
+      "aliases": [
+        "Annihilation"
+      ]
+    },
+    {
+      "name": "Armageddon",
+      "aliases": [
+        "Armagedom"
+      ]
+    },
+    {
+      "name": "Avatar",
+      "aliases": [
+        "Avatar James Cameron"
+      ]
+    },
+    {
+      "name": "Blade Runner",
+      "aliases": [
+        "Blade Runner, o Caçador de Androides"
+      ]
+    },
+    {
+      "name": "Brilho Eterno de uma Mente sem Lembranças",
+      "aliases": [
+        "Eternal Sunshine of the Spotless Mind"
+      ]
+    },
+    {
+      "name": "Chappie",
+      "aliases": [
+        "Chappie Neill Blomkamp"
+      ]
+    },
+    {
+      "name": "Círculo de Fogo",
+      "aliases": [
+        "Pacific Rim"
+      ]
+    },
+    {
+      "name": "Cloverfield",
+      "aliases": [
+        "Cloverfield: Monstro"
+      ]
+    },
+    {
+      "name": "Contato",
+      "aliases": [
+        "Contact"
+      ]
+    },
+    {
+      "name": "De Volta para o Futuro",
+      "aliases": [
+        "Back to the Future"
+      ]
+    },
+    {
+      "name": "Demolidor do Futuro",
+      "aliases": [
+        "O Demolidor",
+        "Demolition Man"
+      ]
+    },
+    {
+      "name": "Distrito 9",
+      "aliases": [
+        "District 9"
+      ]
+    },
+    {
+      "name": "Donnie Darko",
+      "aliases": [
+        "Donnie Darko Richard Kelly"
+      ]
+    },
+    {
+      "name": "Dredd",
+      "aliases": [
+        "Juiz Dredd"
+      ]
+    },
+    {
+      "name": "Duna",
+      "aliases": [
+        "Dune"
+      ]
+    },
+    {
+      "name": "E.T. O Extraterrestre",
+      "aliases": [
+        "E.T.",
+        "E.T. the Extra-Terrestrial"
+      ]
+    },
+    {
+      "name": "Efeito Borboleta",
+      "aliases": [
+        "O Efeito Borboleta",
+        "The Butterfly Effect"
+      ]
+    },
+    {
+      "name": "Ela",
+      "aliases": [
+        "Her"
+      ]
+    },
+    {
+      "name": "Elysium",
+      "aliases": [
+        "Elysium Neill Blomkamp"
+      ]
+    },
+    {
+      "name": "Eu, Robô",
+      "aliases": [
+        "I, Robot"
+      ]
+    },
+    {
+      "name": "Ex Machina",
+      "aliases": [
+        "Ex_Machina: Instinto Artificial"
+      ]
+    },
+    {
+      "name": "Expresso do Amanhã",
+      "aliases": [
+        "Snowpiercer"
+      ]
+    },
+    {
+      "name": "Exterminador do Futuro",
+      "aliases": [
+        "O Exterminador do Futuro",
+        "The Terminator"
+      ]
+    },
+    {
+      "name": "Extermínio",
+      "aliases": [
+        "28 Days Later"
+      ]
+    },
+    {
+      "name": "Fahrenheit 451",
+      "aliases": [
+        "Fahrenheit 451 1966"
+      ]
+    },
+    {
+      "name": "Filhos da Esperança",
+      "aliases": [
+        "Children of Men"
+      ]
+    },
+    {
+      "name": "Flash Gordon",
+      "aliases": [
+        "Flash Gordon 1980"
+      ]
+    },
+    {
+      "name": "Gattaca",
+      "aliases": [
+        "Gattaca: Experiência Genética"
+      ]
+    },
+    {
+      "name": "Ghost in the Shell",
+      "aliases": [
+        "O Fantasma do Futuro"
+      ]
+    },
+    {
+      "name": "Gravidade",
+      "aliases": [
+        "Gravity"
+      ]
+    },
+    {
+      "name": "Guardiões da Galáxia",
+      "aliases": [
+        "Guardians of the Galaxy"
+      ]
+    },
+    {
+      "name": "Guerra Mundial Z",
+      "aliases": [
+        "World War Z"
+      ]
+    },
+    {
+      "name": "Homem-Aranha no Aranhaverso",
+      "aliases": [
+        "Spider-Man: Into the Spider-Verse"
+      ]
+    },
+    {
+      "name": "I.A. Inteligência Artificial",
+      "aliases": [
+        "A.I. Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Independence Day",
+      "aliases": [
+        "O Dia da Independência"
+      ]
+    },
+    {
+      "name": "Interestelar",
+      "aliases": [
+        "Interstellar"
+      ]
+    },
+    {
+      "name": "Jogador Nº 1",
+      "aliases": [
+        "Ready Player One"
+      ]
+    },
+    {
+      "name": "Jogos Vorazes",
+      "aliases": [
+        "The Hunger Games"
+      ]
+    },
+    {
+      "name": "Jornada nas Estrelas",
+      "aliases": [
+        "Star Trek"
+      ]
+    },
+    {
+      "name": "Jurassic Park",
+      "aliases": [
+        "Parque dos Dinossauros",
+        "Jurassic World"
+      ]
+    },
+    {
+      "name": "K-PAX",
+      "aliases": [
+        "K-PAX: O Caminho da Luz"
+      ]
+    },
+    {
+      "name": "Laranja Mecânica",
+      "aliases": [
+        "A Clockwork Orange"
+      ]
+    },
+    {
+      "name": "Looper",
+      "aliases": [
+        "Looper: Assassinos do Futuro"
+      ]
+    },
+    {
+      "name": "Lunar",
+      "aliases": [
+        "Moon"
+      ]
+    },
+    {
+      "name": "Mad Max",
+      "aliases": [
+        "Mad Max: Estrada da Fúria"
+      ]
+    },
+    {
+      "name": "Matrix",
+      "aliases": [
+        "The Matrix"
+      ]
+    },
+    {
+      "name": "Metrópolis",
+      "aliases": [
+        "Metropolis"
+      ]
+    },
+    {
+      "name": "MIB: Homens de Preto",
+      "aliases": [
+        "Men in Black",
+        "Homens de Preto"
+      ]
+    },
+    {
+      "name": "Minority Report",
+      "aliases": [
+        "Minority Report: A Nova Lei"
+      ]
+    },
+    {
+      "name": "Não Olhe para Cima",
+      "aliases": [
+        "Don't Look Up"
+      ]
+    },
+    {
+      "name": "Não! Não Olhe!",
+      "aliases": [
+        "Nope"
+      ]
+    },
+    {
+      "name": "No Limite do Amanhã",
+      "aliases": [
+        "Edge of Tomorrow"
+      ]
+    },
+    {
+      "name": "O Dia em que a Terra Parou",
+      "aliases": [
+        "The Day the Earth Stood Still"
+      ]
+    },
+    {
+      "name": "O Guia do Mochileiro das Galáxias",
+      "aliases": [
+        "The Hitchhiker's Guide to the Galaxy"
+      ]
+    },
+    {
+      "name": "O Homem Bicentenário",
+      "aliases": [
+        "Bicentennial Man"
+      ]
+    },
+    {
+      "name": "O Homem do Futuro",
+      "aliases": [
+        "O Homem do Futuro Brasil"
+      ]
+    },
+    {
+      "name": "O Homem Invisível",
+      "aliases": [
+        "The Invisible Man"
+      ]
+    },
+    {
+      "name": "O Poço",
+      "aliases": [
+        "El Hoyo",
+        "The Platform"
+      ]
+    },
+    {
+      "name": "O Predador",
+      "aliases": [
+        "Predador",
+        "Predator"
+      ]
+    },
+    {
+      "name": "O Quinto Elemento",
+      "aliases": [
+        "The Fifth Element"
+      ]
+    },
+    {
+      "name": "O Show de Truman",
+      "aliases": [
+        "The Truman Show"
+      ]
+    },
+    {
+      "name": "O Sobrevivente",
+      "aliases": [
+        "The Running Man"
+      ]
+    },
+    {
+      "name": "O Vingador do Futuro",
+      "aliases": [
+        "Total Recall"
+      ]
+    },
+    {
+      "name": "Oblivion",
+      "aliases": [
+        "Oblivion Joseph Kosinski"
+      ]
+    },
+    {
+      "name": "Perdido em Marte",
+      "aliases": [
+        "The Martian"
+      ]
+    },
+    {
+      "name": "Planeta dos Macacos",
+      "aliases": [
+        "Planet of the Apes"
+      ]
+    },
+    {
+      "name": "Planeta Proibido",
+      "aliases": [
+        "Forbidden Planet"
+      ]
+    },
+    {
+      "name": "Predestinado",
+      "aliases": [
+        "Predestination"
+      ]
+    },
+    {
+      "name": "Primer",
+      "aliases": [
+        "Primer Shane Carruth"
+      ]
+    },
+    {
+      "name": "Prometheus",
+      "aliases": [
+        "Prometeu"
+      ]
+    },
+    {
+      "name": "RoboCop",
+      "aliases": [
+        "RoboCop: O Policial do Futuro"
+      ]
+    },
+    {
+      "name": "Rogue One",
+      "aliases": [
+        "Star Wars"
+      ]
+    },
+    {
+      "name": "Sem Limites",
+      "aliases": [
+        "Limitless"
+      ]
+    },
+    {
+      "name": "Sinais",
+      "aliases": [
+        "Signs"
+      ]
+    },
+    {
+      "name": "Solaris",
+      "aliases": [
+        "Solyaris"
+      ]
+    },
+    {
+      "name": "Stalker",
+      "aliases": [
+        "Stalker Tarkovsky"
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "aliases": [
+        "Guerra nas Estrelas"
+      ]
+    },
+    {
+      "name": "Tenet",
+      "aliases": [
+        "Tenet Christopher Nolan"
+      ]
+    },
+    {
+      "name": "Tron",
+      "aliases": [
+        "Tron: Uma Odisseia Eletrônica"
+      ]
+    },
+    {
+      "name": "Tropas Estelares",
+      "aliases": [
+        "Starship Troopers"
+      ]
+    },
+    {
+      "name": "Tudo em Todo o Lugar ao Mesmo Tempo",
+      "aliases": [
+        "Everything Everywhere All at Once"
+      ]
+    },
+    {
+      "name": "Um Lugar Silencioso",
+      "aliases": [
+        "A Quiet Place"
+      ]
+    },
+    {
+      "name": "Uma Noite de Crime",
+      "aliases": [
+        "The Purge"
+      ]
+    },
+    {
+      "name": "Vanilla Sky",
+      "aliases": [
+        "Abre los Ojos"
+      ]
+    },
+    {
+      "name": "Viagem à Lua",
+      "aliases": [
+        "Le Voyage dans la Lune",
+        "A Trip to the Moon"
+      ]
+    },
+    {
+      "name": "Vingadores",
+      "aliases": [
+        "Os Vingadores",
+        "The Avengers"
+      ]
+    },
+    {
+      "name": "WALL-E",
+      "aliases": [
+        "Wall E"
+      ]
+    },
+    {
+      "name": "Watchmen",
+      "aliases": [
+        "Watchmen: O Filme"
+      ]
+    },
+    {
+      "name": "X-Men",
+      "aliases": [
+        "X-Men: O Filme"
+      ]
+    }
+  ]
+}

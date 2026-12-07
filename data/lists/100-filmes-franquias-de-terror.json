@@ -1,0 +1,630 @@
+{
+  "slug": "100-filmes-franquias-de-terror",
+  "title": "100 filmes e franquias de terror mais famosos",
+  "category": "Cinema",
+  "description": "Os 100 filmes e franquias de terror mais icônicos do cinema mundial (sequências agrupadas na franquia, aceitando título em português e no original).",
+  "tags": [
+    "terror",
+    "horror",
+    "filmes",
+    "franquias",
+    "cinema"
+  ],
+  "items": [
+    {
+      "name": "A Bruxa",
+      "aliases": [
+        "The Witch",
+        "The VVitch"
+      ]
+    },
+    {
+      "name": "A Bruxa de Blair",
+      "aliases": [
+        "The Blair Witch Project"
+      ]
+    },
+    {
+      "name": "A Casa de Cera",
+      "aliases": [
+        "House of Wax"
+      ]
+    },
+    {
+      "name": "A Casa Monstro",
+      "aliases": [
+        "Monster House"
+      ]
+    },
+    {
+      "name": "A Coisa",
+      "aliases": [
+        "The Thing",
+        "O Enigma de Outro Mundo"
+      ]
+    },
+    {
+      "name": "A Entidade",
+      "aliases": [
+        "Sinister"
+      ]
+    },
+    {
+      "name": "A Freira",
+      "aliases": [
+        "The Nun"
+      ]
+    },
+    {
+      "name": "A Hora do Espanto",
+      "aliases": [
+        "Fright Night"
+      ]
+    },
+    {
+      "name": "A Hora do Pesadelo",
+      "aliases": [
+        "A Nightmare on Elm Street",
+        "Freddy Krueger"
+      ]
+    },
+    {
+      "name": "A Morte do Demônio",
+      "aliases": [
+        "Evil Dead",
+        "Uma Noite Alucinante"
+      ]
+    },
+    {
+      "name": "A Morte Te Dá Parabéns",
+      "aliases": [
+        "Happy Death Day"
+      ]
+    },
+    {
+      "name": "A Mosca",
+      "aliases": [
+        "The Fly"
+      ]
+    },
+    {
+      "name": "A Múmia",
+      "aliases": [
+        "The Mummy"
+      ]
+    },
+    {
+      "name": "A Noite dos Mortos-Vivos",
+      "aliases": [
+        "Night of the Living Dead"
+      ]
+    },
+    {
+      "name": "A Órfã",
+      "aliases": [
+        "Orphan"
+      ]
+    },
+    {
+      "name": "A Profecia",
+      "aliases": [
+        "The Omen"
+      ]
+    },
+    {
+      "name": "A Substância",
+      "aliases": [
+        "The Substance"
+      ]
+    },
+    {
+      "name": "Alien",
+      "aliases": [
+        "Alien, o Oitavo Passageiro"
+      ]
+    },
+    {
+      "name": "Amityville",
+      "aliases": [
+        "The Amityville Horror",
+        "Horror em Amityville"
+      ]
+    },
+    {
+      "name": "Annabelle",
+      "aliases": [
+        "Annabelle Conjuring"
+      ]
+    },
+    {
+      "name": "Arrasta-me para o Inferno",
+      "aliases": [
+        "Drag Me to Hell"
+      ]
+    },
+    {
+      "name": "Atividade Paranormal",
+      "aliases": [
+        "Paranormal Activity"
+      ]
+    },
+    {
+      "name": "Babadook",
+      "aliases": [
+        "The Babadook"
+      ]
+    },
+    {
+      "name": "Candyman",
+      "aliases": [
+        "O Mistério de Candyman"
+      ]
+    },
+    {
+      "name": "Carrie, a Estranha",
+      "aliases": [
+        "Carrie"
+      ]
+    },
+    {
+      "name": "Casamento Sangrento",
+      "aliases": [
+        "Ready or Not"
+      ]
+    },
+    {
+      "name": "Cemitério Maldito",
+      "aliases": [
+        "Pet Sematary"
+      ]
+    },
+    {
+      "name": "Chucky",
+      "aliases": [
+        "Brinquedo Assassino",
+        "Child's Play"
+      ]
+    },
+    {
+      "name": "Corra!",
+      "aliases": [
+        "Get Out"
+      ]
+    },
+    {
+      "name": "Creep",
+      "aliases": [
+        "Creep Mark Duplass"
+      ]
+    },
+    {
+      "name": "Deixa Ela Entrar",
+      "aliases": [
+        "Låt den rätte komma in",
+        "Let the Right One In"
+      ]
+    },
+    {
+      "name": "Despertar dos Mortos",
+      "aliases": [
+        "Dawn of the Dead",
+        "Madrugada dos Mortos"
+      ]
+    },
+    {
+      "name": "Drácula",
+      "aliases": [
+        "Dracula"
+      ]
+    },
+    {
+      "name": "Entrevista com o Vampiro",
+      "aliases": [
+        "Interview with the Vampire"
+      ]
+    },
+    {
+      "name": "Eu Sei o que Vocês Fizeram no Verão Passado",
+      "aliases": [
+        "I Know What You Did Last Summer"
+      ]
+    },
+    {
+      "name": "Extermínio",
+      "aliases": [
+        "28 Days Later"
+      ]
+    },
+    {
+      "name": "Fale Comigo",
+      "aliases": [
+        "Talk to Me"
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's",
+      "aliases": [
+        "FNAF"
+      ]
+    },
+    {
+      "name": "Frankenstein",
+      "aliases": [
+        "Frankenstein 1931"
+      ]
+    },
+    {
+      "name": "Garota Infernal",
+      "aliases": [
+        "Jennifer's Body"
+      ]
+    },
+    {
+      "name": "Gremlins",
+      "aliases": [
+        "Gremlins Joe Dante"
+      ]
+    },
+    {
+      "name": "Halloween",
+      "aliases": [
+        "Halloween: A Noite do Terror"
+      ]
+    },
+    {
+      "name": "Hellraiser",
+      "aliases": [
+        "Hellraiser: Renascido do Inferno"
+      ]
+    },
+    {
+      "name": "Hereditário",
+      "aliases": [
+        "Hereditary"
+      ]
+    },
+    {
+      "name": "Hostel",
+      "aliases": [
+        "O Albergue"
+      ]
+    },
+    {
+      "name": "Invasão Zumbi",
+      "aliases": [
+        "Train to Busan"
+      ]
+    },
+    {
+      "name": "Invocação do Mal",
+      "aliases": [
+        "The Conjuring"
+      ]
+    },
+    {
+      "name": "It: A Coisa",
+      "aliases": [
+        "It"
+      ]
+    },
+    {
+      "name": "Jogos Mortais",
+      "aliases": [
+        "Saw"
+      ]
+    },
+    {
+      "name": "Krampus",
+      "aliases": [
+        "Krampus: O Terror do Natal"
+      ]
+    },
+    {
+      "name": "Louca Obsessão",
+      "aliases": [
+        "Misery"
+      ]
+    },
+    {
+      "name": "M3GAN",
+      "aliases": [
+        "Megan"
+      ]
+    },
+    {
+      "name": "Martyrs",
+      "aliases": [
+        "Mártires"
+      ]
+    },
+    {
+      "name": "Maxxxine",
+      "aliases": [
+        "X",
+        "Pearl"
+      ]
+    },
+    {
+      "name": "Midsommar",
+      "aliases": [
+        "Midsommar: O Mal Não Espera a Noite"
+      ]
+    },
+    {
+      "name": "Nós",
+      "aliases": [
+        "Us"
+      ]
+    },
+    {
+      "name": "Nosferatu",
+      "aliases": [
+        "Nosferatu, uma Sinfonia de Horror"
+      ]
+    },
+    {
+      "name": "O Bebê de Rosemary",
+      "aliases": [
+        "Rosemary's Baby"
+      ]
+    },
+    {
+      "name": "O Chamado",
+      "aliases": [
+        "The Ring",
+        "Ringu"
+      ]
+    },
+    {
+      "name": "O Exorcismo de Emily Rose",
+      "aliases": [
+        "The Exorcism of Emily Rose"
+      ]
+    },
+    {
+      "name": "O Exorcista",
+      "aliases": [
+        "The Exorcist"
+      ]
+    },
+    {
+      "name": "O Farol",
+      "aliases": [
+        "The Lighthouse"
+      ]
+    },
+    {
+      "name": "O Grito",
+      "aliases": [
+        "The Grudge",
+        "Ju-on"
+      ]
+    },
+    {
+      "name": "O Homem Invisível",
+      "aliases": [
+        "The Invisible Man"
+      ]
+    },
+    {
+      "name": "O Iluminado",
+      "aliases": [
+        "The Shining"
+      ]
+    },
+    {
+      "name": "O Labirinto do Fauno",
+      "aliases": [
+        "El Laberinto del Fauno",
+        "Pan's Labyrinth"
+      ]
+    },
+    {
+      "name": "O Massacre da Serra Elétrica",
+      "aliases": [
+        "The Texas Chain Saw Massacre"
+      ]
+    },
+    {
+      "name": "O Menu",
+      "aliases": [
+        "The Menu"
+      ]
+    },
+    {
+      "name": "O Nevoeiro",
+      "aliases": [
+        "The Mist"
+      ]
+    },
+    {
+      "name": "O Orfanato",
+      "aliases": [
+        "El Orfanato",
+        "The Orphanage"
+      ]
+    },
+    {
+      "name": "O Poço",
+      "aliases": [
+        "El Hoyo",
+        "The Platform"
+      ]
+    },
+    {
+      "name": "O Sexto Sentido",
+      "aliases": [
+        "The Sixth Sense"
+      ]
+    },
+    {
+      "name": "O Silêncio dos Inocentes",
+      "aliases": [
+        "The Silence of the Lambs"
+      ]
+    },
+    {
+      "name": "O Telefone Preto",
+      "aliases": [
+        "The Black Phone"
+      ]
+    },
+    {
+      "name": "Olhos Famintos",
+      "aliases": [
+        "Jeepers Creepers"
+      ]
+    },
+    {
+      "name": "Os Outros",
+      "aliases": [
+        "The Others"
+      ]
+    },
+    {
+      "name": "Os Pássaros",
+      "aliases": [
+        "The Birds"
+      ]
+    },
+    {
+      "name": "Pânico",
+      "aliases": [
+        "Scream"
+      ]
+    },
+    {
+      "name": "Pecadores",
+      "aliases": [
+        "Sinners"
+      ]
+    },
+    {
+      "name": "Phantasm",
+      "aliases": [
+        "Fantasma"
+      ]
+    },
+    {
+      "name": "Poltergeist",
+      "aliases": [
+        "Poltergeist: O Fenômeno"
+      ]
+    },
+    {
+      "name": "Premonição",
+      "aliases": [
+        "Final Destination"
+      ]
+    },
+    {
+      "name": "Psicopata Americano",
+      "aliases": [
+        "American Psycho"
+      ]
+    },
+    {
+      "name": "Psicose",
+      "aliases": [
+        "Psycho"
+      ]
+    },
+    {
+      "name": "REC",
+      "aliases": [
+        "[REC]"
+      ]
+    },
+    {
+      "name": "Resident Evil",
+      "aliases": [
+        "Resident Evil: O Hóspede Maldito"
+      ]
+    },
+    {
+      "name": "Rua Cloverfield, 10",
+      "aliases": [
+        "Cloverfield",
+        "10 Cloverfield Lane"
+      ]
+    },
+    {
+      "name": "Sexta-Feira 13",
+      "aliases": [
+        "Friday the 13th"
+      ]
+    },
+    {
+      "name": "Sobrenatural",
+      "aliases": [
+        "Insidious"
+      ]
+    },
+    {
+      "name": "Sorria",
+      "aliases": [
+        "Smile"
+      ]
+    },
+    {
+      "name": "Suspiria",
+      "aliases": [
+        "Suspíria"
+      ]
+    },
+    {
+      "name": "Terrifier",
+      "aliases": [
+        "Art, o Palhaço"
+      ]
+    },
+    {
+      "name": "Terror em Silent Hill",
+      "aliases": [
+        "Silent Hill"
+      ]
+    },
+    {
+      "name": "Tubarão",
+      "aliases": [
+        "Jaws"
+      ]
+    },
+    {
+      "name": "Um Drink no Inferno",
+      "aliases": [
+        "From Dusk Till Dawn"
+      ]
+    },
+    {
+      "name": "Um Lobisomem Americano em Londres",
+      "aliases": [
+        "An American Werewolf in London"
+      ]
+    },
+    {
+      "name": "Um Lugar Silencioso",
+      "aliases": [
+        "A Quiet Place"
+      ]
+    },
+    {
+      "name": "Uma Noite de Crime",
+      "aliases": [
+        "The Purge"
+      ]
+    },
+    {
+      "name": "V/H/S",
+      "aliases": [
+        "VHS"
+      ]
+    },
+    {
+      "name": "Zumbilândia",
+      "aliases": [
+        "Zombieland"
+      ]
+    }
+  ]
+}

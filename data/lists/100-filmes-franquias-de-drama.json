@@ -1,0 +1,625 @@
+{
+  "slug": "100-filmes-franquias-de-drama",
+  "title": "100 filmes e franquias de drama mais famosos",
+  "category": "Cinema",
+  "description": "Os 100 filmes e franquias de drama mais aclamados e marcantes do cinema mundial (sequências agrupadas na franquia).",
+  "tags": [
+    "drama",
+    "filmes",
+    "franquias",
+    "cinema",
+    "clássicos"
+  ],
+  "items": [
+    {
+      "name": "12 Anos de Escravidão",
+      "aliases": [
+        "12 Years a Slave"
+      ]
+    },
+    {
+      "name": "12 Homens e uma Sentença",
+      "aliases": [
+        "12 Angry Men"
+      ]
+    },
+    {
+      "name": "A Baleia",
+      "aliases": [
+        "The Whale"
+      ]
+    },
+    {
+      "name": "A Cor Púrpura",
+      "aliases": [
+        "The Color Purple"
+      ]
+    },
+    {
+      "name": "A Escolha de Sofia",
+      "aliases": [
+        "Sophie's Choice"
+      ]
+    },
+    {
+      "name": "A Espera de um Milagre",
+      "aliases": [
+        "The Green Mile"
+      ]
+    },
+    {
+      "name": "A Lista de Schindler",
+      "aliases": [
+        "Schindler's List"
+      ]
+    },
+    {
+      "name": "A Malvada",
+      "aliases": [
+        "All About Eve"
+      ]
+    },
+    {
+      "name": "A Paixão de Cristo",
+      "aliases": [
+        "The Passion of the Christ"
+      ]
+    },
+    {
+      "name": "A Ponte do Rio Kwai",
+      "aliases": [
+        "The Bridge on the River Kwai"
+      ]
+    },
+    {
+      "name": "A Rede Social",
+      "aliases": [
+        "The Social Network"
+      ]
+    },
+    {
+      "name": "A Separação",
+      "aliases": [
+        "Jodaeiye Nader az Simin",
+        "A Separation"
+      ]
+    },
+    {
+      "name": "A Vida dos Outros",
+      "aliases": [
+        "Das Leben der Anderen",
+        "The Lives of Others"
+      ]
+    },
+    {
+      "name": "A Vida é Bela",
+      "aliases": [
+        "La Vita è Bella",
+        "Life Is Beautiful"
+      ]
+    },
+    {
+      "name": "Aftersun",
+      "aliases": [
+        "Aftersun Charlotte Wells"
+      ]
+    },
+    {
+      "name": "Ainda Estou Aqui",
+      "aliases": [
+        "I'm Still Here"
+      ]
+    },
+    {
+      "name": "Amadeus",
+      "aliases": [
+        "Amadeus Milos Forman"
+      ]
+    },
+    {
+      "name": "Anatomia de uma Queda",
+      "aliases": [
+        "Anatomie d'une chute",
+        "Anatomy of a Fall"
+      ]
+    },
+    {
+      "name": "Antes do Amanhecer",
+      "aliases": [
+        "Before Sunrise",
+        "Trilogia Antes"
+      ]
+    },
+    {
+      "name": "Apocalypse Now",
+      "aliases": [
+        "Apocalypse Now Francis Ford Coppola"
+      ]
+    },
+    {
+      "name": "As Pontes de Madison",
+      "aliases": [
+        "The Bridges of Madison County"
+      ]
+    },
+    {
+      "name": "Babylon",
+      "aliases": [
+        "Babilônia"
+      ]
+    },
+    {
+      "name": "Beleza Americana",
+      "aliases": [
+        "American Beauty"
+      ]
+    },
+    {
+      "name": "Bohemian Rhapsody",
+      "aliases": [
+        "Bohemian Rhapsody Queen"
+      ]
+    },
+    {
+      "name": "Boyhood",
+      "aliases": [
+        "Boyhood: Da Infância à Juventude"
+      ]
+    },
+    {
+      "name": "Brilho Eterno de uma Mente sem Lembranças",
+      "aliases": [
+        "Eternal Sunshine of the Spotless Mind"
+      ]
+    },
+    {
+      "name": "Brokeback Mountain",
+      "aliases": [
+        "O Segredo de Brokeback Mountain"
+      ]
+    },
+    {
+      "name": "Capote",
+      "aliases": [
+        "Capote Philip Seymour Hoffman"
+      ]
+    },
+    {
+      "name": "Casablanca",
+      "aliases": [
+        "Casablanca 1942"
+      ]
+    },
+    {
+      "name": "Central do Brasil",
+      "aliases": [
+        "Central Station"
+      ]
+    },
+    {
+      "name": "Cidadão Kane",
+      "aliases": [
+        "Citizen Kane"
+      ]
+    },
+    {
+      "name": "Cidade de Deus",
+      "aliases": [
+        "City of God"
+      ]
+    },
+    {
+      "name": "Cisne Negro",
+      "aliases": [
+        "Black Swan"
+      ]
+    },
+    {
+      "name": "Clube da Luta",
+      "aliases": [
+        "Fight Club"
+      ]
+    },
+    {
+      "name": "Clube de Compras Dallas",
+      "aliases": [
+        "Dallas Buyers Club"
+      ]
+    },
+    {
+      "name": "Como Estrelas na Terra",
+      "aliases": [
+        "Taare Zameen Par"
+      ]
+    },
+    {
+      "name": "Coringa",
+      "aliases": [
+        "Joker"
+      ]
+    },
+    {
+      "name": "Crepúsculo dos Deuses",
+      "aliases": [
+        "Sunset Boulevard"
+      ]
+    },
+    {
+      "name": "Dança com Lobos",
+      "aliases": [
+        "Dances with Wolves"
+      ]
+    },
+    {
+      "name": "Diário de uma Paixão",
+      "aliases": [
+        "The Notebook"
+      ]
+    },
+    {
+      "name": "E o Vento Levou",
+      "aliases": [
+        "Gone with the Wind"
+      ]
+    },
+    {
+      "name": "Ela",
+      "aliases": [
+        "Her"
+      ]
+    },
+    {
+      "name": "Erin Brockovich",
+      "aliases": [
+        "Erin Brockovich: Uma Mulher de Talento"
+      ]
+    },
+    {
+      "name": "Filadélfia",
+      "aliases": [
+        "Philadelphia"
+      ]
+    },
+    {
+      "name": "Forrest Gump: O Contador de Histórias",
+      "aliases": [
+        "Forrest Gump"
+      ]
+    },
+    {
+      "name": "Garota Exemplar",
+      "aliases": [
+        "Gone Girl"
+      ]
+    },
+    {
+      "name": "Gênio Indomável",
+      "aliases": [
+        "Good Will Hunting"
+      ]
+    },
+    {
+      "name": "Gran Torino",
+      "aliases": [
+        "Gran Torino Clint Eastwood"
+      ]
+    },
+    {
+      "name": "Green Book: O Guia",
+      "aliases": [
+        "Green Book"
+      ]
+    },
+    {
+      "name": "História de um Casamento",
+      "aliases": [
+        "Marriage Story"
+      ]
+    },
+    {
+      "name": "Histórias Cruzadas",
+      "aliases": [
+        "The Help"
+      ]
+    },
+    {
+      "name": "Hotel Ruanda",
+      "aliases": [
+        "Hotel Rwanda"
+      ]
+    },
+    {
+      "name": "Intocáveis",
+      "aliases": [
+        "Intouchables",
+        "The Intouchables"
+      ]
+    },
+    {
+      "name": "Kramer vs. Kramer",
+      "aliases": [
+        "Kramer vs Kramer"
+      ]
+    },
+    {
+      "name": "Ladrões de Bicicleta",
+      "aliases": [
+        "Ladri di biciclette",
+        "Bicycle Thieves"
+      ]
+    },
+    {
+      "name": "Magnólia",
+      "aliases": [
+        "Magnolia"
+      ]
+    },
+    {
+      "name": "Manchester à Beira-Mar",
+      "aliases": [
+        "Manchester by the Sea"
+      ]
+    },
+    {
+      "name": "Me Chame pelo Seu Nome",
+      "aliases": [
+        "Call Me by Your Name"
+      ]
+    },
+    {
+      "name": "Menina de Ouro",
+      "aliases": [
+        "Million Dollar Baby"
+      ]
+    },
+    {
+      "name": "Moonlight: Sob a Luz do Luar",
+      "aliases": [
+        "Moonlight"
+      ]
+    },
+    {
+      "name": "Nasce uma Estrela",
+      "aliases": [
+        "A Star Is Born"
+      ]
+    },
+    {
+      "name": "Nascido em 4 de Julho",
+      "aliases": [
+        "Born on the Fourth of July"
+      ]
+    },
+    {
+      "name": "O Artista",
+      "aliases": [
+        "The Artist"
+      ]
+    },
+    {
+      "name": "O Brutalista",
+      "aliases": [
+        "The Brutalist"
+      ]
+    },
+    {
+      "name": "O Clube dos Cinco",
+      "aliases": [
+        "The Breakfast Club"
+      ]
+    },
+    {
+      "name": "O Curioso Caso de Benjamin Button",
+      "aliases": [
+        "The Curious Case of Benjamin Button"
+      ]
+    },
+    {
+      "name": "O Discurso do Rei",
+      "aliases": [
+        "The King's Speech"
+      ]
+    },
+    {
+      "name": "O Fabuloso Destino de Amélie Poulain",
+      "aliases": [
+        "Amélie",
+        "Le Fabuleux Destin d'Amélie Poulain"
+      ]
+    },
+    {
+      "name": "O Grande Gatsby",
+      "aliases": [
+        "The Great Gatsby"
+      ]
+    },
+    {
+      "name": "O Homem Elefante",
+      "aliases": [
+        "The Elephant Man"
+      ]
+    },
+    {
+      "name": "O Labirinto do Fauno",
+      "aliases": [
+        "Pan's Labyrinth"
+      ]
+    },
+    {
+      "name": "O Lobo de Wall Street",
+      "aliases": [
+        "The Wolf of Wall Street"
+      ]
+    },
+    {
+      "name": "O Pianista",
+      "aliases": [
+        "The Pianist"
+      ]
+    },
+    {
+      "name": "O Poderoso Chefão",
+      "aliases": [
+        "The Godfather"
+      ]
+    },
+    {
+      "name": "O Quarto de Jack",
+      "aliases": [
+        "Room"
+      ]
+    },
+    {
+      "name": "O Resgate do Soldado Ryan",
+      "aliases": [
+        "Saving Private Ryan"
+      ]
+    },
+    {
+      "name": "O Show de Truman",
+      "aliases": [
+        "The Truman Show"
+      ]
+    },
+    {
+      "name": "Oppenheimer",
+      "aliases": [
+        "Oppenheimer Christopher Nolan"
+      ]
+    },
+    {
+      "name": "Os Bons Companheiros",
+      "aliases": [
+        "Goodfellas"
+      ]
+    },
+    {
+      "name": "Os Miseráveis",
+      "aliases": [
+        "Les Misérables"
+      ]
+    },
+    {
+      "name": "Os Sete Samurais",
+      "aliases": [
+        "Shichinin no Samurai",
+        "Seven Samurai"
+      ]
+    },
+    {
+      "name": "Os Sonhadores",
+      "aliases": [
+        "The Dreamers"
+      ]
+    },
+    {
+      "name": "Os Suspeitos",
+      "aliases": [
+        "Prisoners"
+      ]
+    },
+    {
+      "name": "Parasita",
+      "aliases": [
+        "Parasite"
+      ]
+    },
+    {
+      "name": "Perfume de Mulher",
+      "aliases": [
+        "Scent of a Woman"
+      ]
+    },
+    {
+      "name": "Platoon",
+      "aliases": [
+        "Platoon Oliver Stone"
+      ]
+    },
+    {
+      "name": "Pulp Fiction: Tempo de Violência",
+      "aliases": [
+        "Pulp Fiction"
+      ]
+    },
+    {
+      "name": "Quem Quer Ser um Milionário?",
+      "aliases": [
+        "Slumdog Millionaire"
+      ]
+    },
+    {
+      "name": "Rain Man",
+      "aliases": [
+        "Rain Man Barry Levinson"
+      ]
+    },
+    {
+      "name": "Réquiem para um Sonho",
+      "aliases": [
+        "Requiem for a Dream"
+      ]
+    },
+    {
+      "name": "Retrato de uma Jovem em Chamas",
+      "aliases": [
+        "Portrait de la jeune fille en feu",
+        "Portrait of a Lady on Fire"
+      ]
+    },
+    {
+      "name": "Sangue Negro",
+      "aliases": [
+        "There Will Be Blood"
+      ]
+    },
+    {
+      "name": "Sempre ao Seu Lado",
+      "aliases": [
+        "Hachi: A Dog's Tale"
+      ]
+    },
+    {
+      "name": "Sociedade dos Poetas Mortos",
+      "aliases": [
+        "Dead Poets Society"
+      ]
+    },
+    {
+      "name": "Taxi Driver",
+      "aliases": [
+        "Taxi Driver: Motorista de Táxi"
+      ]
+    },
+    {
+      "name": "Titanic",
+      "aliases": [
+        "Titanic 1997"
+      ]
+    },
+    {
+      "name": "Touro Indomável",
+      "aliases": [
+        "Raging Bull"
+      ]
+    },
+    {
+      "name": "Um Sonho de Liberdade",
+      "aliases": [
+        "The Shawshank Redemption"
+      ]
+    },
+    {
+      "name": "Uma Mente Brilhante",
+      "aliases": [
+        "A Beautiful Mind"
+      ]
+    },
+    {
+      "name": "Whiplash: Em Busca da Perfeição",
+      "aliases": [
+        "Whiplash"
+      ]
+    }
+  ]
+}

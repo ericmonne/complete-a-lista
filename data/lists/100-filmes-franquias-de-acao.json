@@ -1,0 +1,631 @@
+{
+  "slug": "100-filmes-franquias-de-acao",
+  "title": "100 filmes e franquias de ação mais famosos",
+  "category": "Cinema",
+  "description": "Os 100 filmes e franquias de ação mais famosos do cinema (sequências agrupadas na franquia, aceitando título em português e no original).",
+  "tags": [
+    "ação",
+    "filmes",
+    "franquias",
+    "cinema",
+    "aventura"
+  ],
+  "items": [
+    {
+      "name": "007",
+      "aliases": [
+        "James Bond"
+      ]
+    },
+    {
+      "name": "300",
+      "aliases": [
+        "300 de Esparta"
+      ]
+    },
+    {
+      "name": "A Lenda do Zorro",
+      "aliases": [
+        "Zorro",
+        "A Máscara do Zorro"
+      ]
+    },
+    {
+      "name": "A Múmia",
+      "aliases": [
+        "The Mummy"
+      ]
+    },
+    {
+      "name": "A Outra Face",
+      "aliases": [
+        "Face/Off"
+      ]
+    },
+    {
+      "name": "A Rocha",
+      "aliases": [
+        "The Rock"
+      ]
+    },
+    {
+      "name": "Alita: Anjo de Combate",
+      "aliases": [
+        "Alita: Battle Angel"
+      ]
+    },
+    {
+      "name": "Anônimo",
+      "aliases": [
+        "Nobody"
+      ]
+    },
+    {
+      "name": "Aquaman",
+      "aliases": [
+        "Aquaman DC"
+      ]
+    },
+    {
+      "name": "Arma Letal",
+      "aliases": [
+        "Máquina Mortífera",
+        "Lethal Weapon"
+      ]
+    },
+    {
+      "name": "Atômica",
+      "aliases": [
+        "Atomic Blonde"
+      ]
+    },
+    {
+      "name": "Avatar",
+      "aliases": [
+        "Avatar James Cameron"
+      ]
+    },
+    {
+      "name": "Baby Driver",
+      "aliases": [
+        "Em Ritmo de Fuga"
+      ]
+    },
+    {
+      "name": "Bad Boys",
+      "aliases": [
+        "Os Bad Boys"
+      ]
+    },
+    {
+      "name": "Batman",
+      "aliases": [
+        "O Cavaleiro das Trevas",
+        "The Dark Knight"
+      ]
+    },
+    {
+      "name": "Blade",
+      "aliases": [
+        "Blade, o Caçador de Vampiros"
+      ]
+    },
+    {
+      "name": "Bourne",
+      "aliases": [
+        "A Identidade Bourne",
+        "The Bourne Identity",
+        "Jason Bourne"
+      ]
+    },
+    {
+      "name": "Busca Implacável",
+      "aliases": [
+        "Taken"
+      ]
+    },
+    {
+      "name": "Caçadores da Arca Perdida",
+      "aliases": [
+        "Indiana Jones"
+      ]
+    },
+    {
+      "name": "Capitão América",
+      "aliases": [
+        "Captain America"
+      ]
+    },
+    {
+      "name": "Carga Explosiva",
+      "aliases": [
+        "The Transporter"
+      ]
+    },
+    {
+      "name": "Cobra",
+      "aliases": [
+        "Stallone Cobra"
+      ]
+    },
+    {
+      "name": "Comando para Matar",
+      "aliases": [
+        "Commando"
+      ]
+    },
+    {
+      "name": "Con Air",
+      "aliases": [
+        "Con Air: A Rota da Fuga"
+      ]
+    },
+    {
+      "name": "Conan, o Bárbaro",
+      "aliases": [
+        "Conan the Barbarian"
+      ]
+    },
+    {
+      "name": "Coração Valente",
+      "aliases": [
+        "Braveheart"
+      ]
+    },
+    {
+      "name": "Deadpool",
+      "aliases": [
+        "Deadpool & Wolverine"
+      ]
+    },
+    {
+      "name": "Dia de Treinamento",
+      "aliases": [
+        "Training Day"
+      ]
+    },
+    {
+      "name": "Django Livre",
+      "aliases": [
+        "Django Unchained"
+      ]
+    },
+    {
+      "name": "Dredd",
+      "aliases": [
+        "Juiz Dredd"
+      ]
+    },
+    {
+      "name": "Duro de Matar",
+      "aliases": [
+        "Die Hard"
+      ]
+    },
+    {
+      "name": "Esquadrão Suicida",
+      "aliases": [
+        "Suicide Squad"
+      ]
+    },
+    {
+      "name": "Eu Sou a Lenda",
+      "aliases": [
+        "I Am Legend"
+      ]
+    },
+    {
+      "name": "Eu, Robô",
+      "aliases": [
+        "I, Robot"
+      ]
+    },
+    {
+      "name": "Exterminador do Futuro",
+      "aliases": [
+        "O Exterminador do Futuro",
+        "The Terminator"
+      ]
+    },
+    {
+      "name": "Fogo contra Fogo",
+      "aliases": [
+        "Heat"
+      ]
+    },
+    {
+      "name": "Fuga de Nova York",
+      "aliases": [
+        "Escape from New York"
+      ]
+    },
+    {
+      "name": "Fúria de Titãs",
+      "aliases": [
+        "Clash of the Titans"
+      ]
+    },
+    {
+      "name": "G.I. Joe",
+      "aliases": [
+        "Comandos em Ação"
+      ]
+    },
+    {
+      "name": "Gladiador",
+      "aliases": [
+        "Gladiator"
+      ]
+    },
+    {
+      "name": "Guardiões da Galáxia",
+      "aliases": [
+        "Guardians of the Galaxy"
+      ]
+    },
+    {
+      "name": "Guerra Mundial Z",
+      "aliases": [
+        "World War Z"
+      ]
+    },
+    {
+      "name": "Highlander",
+      "aliases": [
+        "Highlander: O Guerreiro Imortal"
+      ]
+    },
+    {
+      "name": "Homem de Ferro",
+      "aliases": [
+        "Iron Man"
+      ]
+    },
+    {
+      "name": "Homem-Aranha",
+      "aliases": [
+        "Spider-Man"
+      ]
+    },
+    {
+      "name": "Hora do Rush",
+      "aliases": [
+        "A Hora do Rush",
+        "Rush Hour"
+      ]
+    },
+    {
+      "name": "Independence Day",
+      "aliases": [
+        "O Dia da Independência"
+      ]
+    },
+    {
+      "name": "Ip Man",
+      "aliases": [
+        "O Grande Mestre"
+      ]
+    },
+    {
+      "name": "Jack Reacher",
+      "aliases": [
+        "Jack Reacher: O Último Tiro"
+      ]
+    },
+    {
+      "name": "John Wick",
+      "aliases": [
+        "De Volta ao Jogo"
+      ]
+    },
+    {
+      "name": "Jumanji",
+      "aliases": [
+        "Jumanji: Bem-Vindo à Selva"
+      ]
+    },
+    {
+      "name": "Jurassic Park",
+      "aliases": [
+        "Parque dos Dinossauros",
+        "Jurassic World"
+      ]
+    },
+    {
+      "name": "Karate Kid",
+      "aliases": [
+        "Karatê Kid"
+      ]
+    },
+    {
+      "name": "Kick-Ass",
+      "aliases": [
+        "Kick-Ass: Quebrando Tudo"
+      ]
+    },
+    {
+      "name": "Kill Bill",
+      "aliases": [
+        "Kill Bill: Volume 1"
+      ]
+    },
+    {
+      "name": "King Kong",
+      "aliases": [
+        "Kong"
+      ]
+    },
+    {
+      "name": "Kingsman",
+      "aliases": [
+        "Kingsman: Serviço Secreto"
+      ]
+    },
+    {
+      "name": "Lara Croft: Tomb Raider",
+      "aliases": [
+        "Tomb Raider"
+      ]
+    },
+    {
+      "name": "Mad Max",
+      "aliases": [
+        "Mad Max: Estrada da Fúria"
+      ]
+    },
+    {
+      "name": "Matrix",
+      "aliases": [
+        "The Matrix"
+      ]
+    },
+    {
+      "name": "MIB: Homens de Preto",
+      "aliases": [
+        "Men in Black",
+        "Homens de Preto"
+      ]
+    },
+    {
+      "name": "Missão Impossível",
+      "aliases": [
+        "Mission: Impossible"
+      ]
+    },
+    {
+      "name": "Mulher-Maravilha",
+      "aliases": [
+        "Wonder Woman"
+      ]
+    },
+    {
+      "name": "O Conde de Monte Cristo",
+      "aliases": [
+        "The Count of Monte Cristo"
+      ]
+    },
+    {
+      "name": "O Grande Dragão Branco",
+      "aliases": [
+        "Bloodsport"
+      ]
+    },
+    {
+      "name": "O Homem de Aço",
+      "aliases": [
+        "Superman"
+      ]
+    },
+    {
+      "name": "O Implacável",
+      "aliases": [
+        "Get Carter"
+      ]
+    },
+    {
+      "name": "O Profissional",
+      "aliases": [
+        "Léon: The Professional"
+      ]
+    },
+    {
+      "name": "O Protetor",
+      "aliases": [
+        "The Equalizer"
+      ]
+    },
+    {
+      "name": "O Quinto Elemento",
+      "aliases": [
+        "The Fifth Element"
+      ]
+    },
+    {
+      "name": "O Regresso",
+      "aliases": [
+        "The Revenant"
+      ]
+    },
+    {
+      "name": "O Resgate",
+      "aliases": [
+        "Extraction",
+        "Resgate"
+      ]
+    },
+    {
+      "name": "O Tigre e o Dragão",
+      "aliases": [
+        "Crouching Tiger, Hidden Dragon"
+      ]
+    },
+    {
+      "name": "Operação Invasão",
+      "aliases": [
+        "The Raid"
+      ]
+    },
+    {
+      "name": "Os Mercenários",
+      "aliases": [
+        "The Expendables"
+      ]
+    },
+    {
+      "name": "Pantera Negra",
+      "aliases": [
+        "Black Panther"
+      ]
+    },
+    {
+      "name": "Piratas do Caribe",
+      "aliases": [
+        "Pirates of the Caribbean"
+      ]
+    },
+    {
+      "name": "Predador",
+      "aliases": [
+        "O Predador",
+        "Predator"
+      ]
+    },
+    {
+      "name": "Rambo",
+      "aliases": [
+        "First Blood",
+        "Rambo: Programado para Matar"
+      ]
+    },
+    {
+      "name": "RED: Aposentados e Perigosos",
+      "aliases": [
+        "RED"
+      ]
+    },
+    {
+      "name": "RoboCop",
+      "aliases": [
+        "RoboCop: O Policial do Futuro"
+      ]
+    },
+    {
+      "name": "Rocky",
+      "aliases": [
+        "Rocky, um Lutador",
+        "Creed"
+      ]
+    },
+    {
+      "name": "RRR",
+      "aliases": [
+        "Revolta, Rebelião, Revolução"
+      ]
+    },
+    {
+      "name": "Salt",
+      "aliases": [
+        "Salt Angelina Jolie"
+      ]
+    },
+    {
+      "name": "Scarface",
+      "aliases": [
+        "Scarface 1983"
+      ]
+    },
+    {
+      "name": "Sicario",
+      "aliases": [
+        "Sicario: Terra de Ninguém"
+      ]
+    },
+    {
+      "name": "Sr. e Sra. Smith",
+      "aliases": [
+        "Mr. & Mrs. Smith"
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "aliases": [
+        "Guerra nas Estrelas"
+      ]
+    },
+    {
+      "name": "Thor",
+      "aliases": [
+        "Thor Marvel"
+      ]
+    },
+    {
+      "name": "Top Gun",
+      "aliases": [
+        "Top Gun: Ases Indomáveis"
+      ]
+    },
+    {
+      "name": "Transformers",
+      "aliases": [
+        "Transformers Michael Bay"
+      ]
+    },
+    {
+      "name": "Troia",
+      "aliases": [
+        "Troy"
+      ]
+    },
+    {
+      "name": "Tropa de Elite",
+      "aliases": [
+        "Elite Squad"
+      ]
+    },
+    {
+      "name": "True Lies",
+      "aliases": [
+        "True Lies James Cameron"
+      ]
+    },
+    {
+      "name": "V de Vingança",
+      "aliases": [
+        "V for Vendetta"
+      ]
+    },
+    {
+      "name": "Velocidade Máxima",
+      "aliases": [
+        "Speed"
+      ]
+    },
+    {
+      "name": "Velozes e Furiosos",
+      "aliases": [
+        "The Fast and the Furious",
+        "Fast & Furious"
+      ]
+    },
+    {
+      "name": "Vingadores",
+      "aliases": [
+        "Os Vingadores",
+        "The Avengers"
+      ]
+    },
+    {
+      "name": "Wolverine",
+      "aliases": [
+        "Logan",
+        "X-Men"
+      ]
+    },
+    {
+      "name": "X-Men",
+      "aliases": [
+        "X-Men: O Filme"
+      ]
+    }
+  ]
+}

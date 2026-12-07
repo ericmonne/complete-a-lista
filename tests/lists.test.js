@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 53 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 75 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 53, 'Should load all 53 lists (31 PT + 11 EN + 11 ES)');
+  assert.equal(lists.length, 75, 'Should load all 75 lists (51 PT + 12 EN + 12 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -62,7 +62,29 @@ test('loadAllLists loads all 53 lists sorted alphabetically and validates item c
     '200-personagens-literatura-ocidental',
     '200-nomes-masculinos-brasil',
     '200-nomes-femininos-brasil',
-    '200-clubes-de-futebol-do-mundo'
+    '200-clubes-de-futebol-do-mundo',
+    '200-livros-mais-lidos-do-mundo',
+    'en-most-read-books',
+    'es-libros-mas-leidos',
+    '100-livros-brasileiros-mais-famosos',
+    '200-series-de-tv-mais-famosas',
+    'filmes-vencedores-oscar-melhor-filme',
+    'filmes-com-mais-premios-oscar',
+    'atores-com-mais-premios-oscar',
+    'atrizes-com-mais-premios-oscar',
+    '100-diretores-mais-famosos-do-cinema',
+    '100-filmes-franquias-de-terror',
+    '100-filmes-franquias-de-acao',
+    '100-filmes-franquias-de-drama',
+    '200-filmes-franquias-de-animacao',
+    '100-filmes-franquias-de-comedia',
+    '100-filmes-franquias-brasileiros',
+    '100-filmes-franquias-europeus',
+    '100-filmes-franquias-de-faroeste',
+    '100-filmes-franquias-de-ficcao-cientifica',
+    '100-filmes-maior-bilheteria-da-historia',
+    '100-jogos-de-videogame-mais-vendidos',
+    '100-franquias-de-videogame-mais-vendidas'
   ];
 
   const slugSet = new Set(lists.map((l) => l.slug));
@@ -88,6 +110,13 @@ test('loadAllLists loads all 53 lists sorted alphabetically and validates item c
         lastItem.initial >= 'V',
         `${list.slug} should span A-Z without truncation (got last item ${lastItem.name})`
       );
+    } else if (list.slug.startsWith('100-')) {
+      assert.equal(list.items.length, 100, `${list.slug} should have exactly 100 items`);
+      const lastItem = list.items[list.items.length - 1];
+      assert.ok(
+        lastItem.initial >= 'V',
+        `${list.slug} should span A-Z without truncation (got last item ${lastItem.name})`
+      );
     } else if (list.slug !== 'todos-os-paises-do-mundo') {
       assert.ok(list.items.length <= 200, `${list.slug} should respect 200 items default`);
     }
@@ -98,6 +127,36 @@ test('loadAllLists loads all 53 lists sorted alphabetically and validates item c
         `Items in ${list.slug} not sorted: ${list.items[i - 1].name} before ${list.items[i].name}`
       );
     }
+  }
+});
+
+test('Oscar lists follow objective cutoffs and include year or win-count suffixes', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+
+  const bestPicture = bySlug.get('filmes-vencedores-oscar-melhor-filme');
+  assert.equal(bestPicture.itemCount, 98);
+  for (const item of bestPicture.items) {
+    assert.match(item.suffix, /^\(\d{4}\)$/, `${item.name} must have a 4-digit year suffix`);
+  }
+  assert.ok(bestPicture.items.some((i) => i.name === 'Uma Batalha Após a Outra' && i.aliases.includes('One Battle After Another')));
+
+  const mostOscars = bySlug.get('filmes-com-mais-premios-oscar');
+  assert.equal(mostOscars.itemCount, 70);
+  for (const item of mostOscars.items) {
+    assert.match(item.suffix, /^\((5|6|7|8|9|10|11)\)$/, `${item.name} must have win count 5-11 suffix`);
+  }
+
+  const actors = bySlug.get('atores-com-mais-premios-oscar');
+  assert.equal(actors.itemCount, 24);
+  for (const item of actors.items) {
+    assert.match(item.suffix, /^\((2|3)\)$/, `${item.name} must have win count 2-3 suffix`);
+  }
+
+  const actresses = bySlug.get('atrizes-com-mais-premios-oscar');
+  assert.equal(actresses.itemCount, 22);
+  for (const item of actresses.items) {
+    assert.match(item.suffix, /^\((2|3|4)\)$/, `${item.name} must have win count 2-4 suffix`);
   }
 });
 
@@ -294,12 +353,12 @@ test('HTTP server serves API endpoints, SPA routes, and 404 responses', async ()
     const enRes = await fetch(`${baseUrl}/api/lists?lang=en`);
     assert.equal(enRes.status, 200);
     const enJson = await enRes.json();
-    assert.equal(enJson.total, 11);
+    assert.equal(enJson.total, 12);
 
     const esRes = await fetch(`${baseUrl}/api/lists?lang=es`);
     assert.equal(esRes.status, 200);
     const esJson = await esRes.json();
-    assert.equal(esJson.total, 11);
+    assert.equal(esJson.total, 12);
 
     // SPA routes
     for (const route of ['/', '/listas', '/idiomas', '/jogo/tem-na-bolsa-de-mulher', '/jogo/en-animals']) {
@@ -334,7 +393,8 @@ test('language practice lists include English and Spanish with Portuguese transl
     'en-in-the-bathroom',
     'en-countries',
     'en-common-verbs',
-    'en-common-adjectives'
+    'en-common-adjectives',
+    'en-most-read-books'
   ];
   const expectedEsSlugs = [
     'es-animales',
@@ -347,7 +407,8 @@ test('language practice lists include English and Spanish with Portuguese transl
     'es-en-el-bano',
     'es-paises',
     'es-verbos-comunes',
-    'es-adjetivos-comunes'
+    'es-adjetivos-comunes',
+    'es-libros-mas-leidos'
   ];
 
   const bySlug = new Map(lists.map((l) => [l.slug, l]));
@@ -369,7 +430,7 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 53);
+    assert.equal(result.totalLists, 75);
     assert.ok(result.totalCategories >= 8);
     assert.equal(result.totalLanguages, 2);
 
@@ -386,8 +447,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 53);
-    assert.equal(listsJson.lists.length, 53);
+    assert.equal(listsJson.total, 75);
+    assert.equal(listsJson.lists.length, 75);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);

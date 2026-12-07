@@ -1,0 +1,649 @@
+{
+  "slug": "100-filmes-franquias-europeus",
+  "title": "100 filmes e franquias europeus mais famosos",
+  "category": "Cinema",
+  "description": "Os 100 filmes e franquias mais icônicos do cinema europeu (Reino Unido, França, Itália, Alemanha, Espanha, Países Nórdicos e Leste Europeu).",
+  "tags": [
+    "cinema europeu",
+    "europa",
+    "filmes",
+    "clássicos",
+    "franquias"
+  ],
+  "items": [
+    {
+      "name": "007",
+      "aliases": [
+        "James Bond"
+      ]
+    },
+    {
+      "name": "2001: Uma Odisseia no Espaço",
+      "aliases": [
+        "2001: A Space Odyssey"
+      ]
+    },
+    {
+      "name": "4 Meses, 3 Semanas e 2 Dias",
+      "aliases": [
+        "4 luni, 3 săptămâni și 2 zile",
+        "4 Months, 3 Weeks and 2 Days"
+      ]
+    },
+    {
+      "name": "8½",
+      "aliases": [
+        "Oito e Meio",
+        "8 e Meio",
+        "Otto e mezzo"
+      ]
+    },
+    {
+      "name": "A Bela da Tarde",
+      "aliases": [
+        "Belle de Jour"
+      ]
+    },
+    {
+      "name": "A Bela e a Fera",
+      "aliases": [
+        "La Belle et la Bête"
+      ]
+    },
+    {
+      "name": "A Caça",
+      "aliases": [
+        "Jagten",
+        "The Hunt"
+      ]
+    },
+    {
+      "name": "A Doce Vida",
+      "aliases": [
+        "La Dolce Vita"
+      ]
+    },
+    {
+      "name": "A Dupla Vida de Véronique",
+      "aliases": [
+        "La Double Vie de Véronique"
+      ]
+    },
+    {
+      "name": "A Estrada da Vida",
+      "aliases": [
+        "La Strada"
+      ]
+    },
+    {
+      "name": "A Grande Beleza",
+      "aliases": [
+        "La Grande Bellezza",
+        "The Great Beauty"
+      ]
+    },
+    {
+      "name": "A Grande Ilusão",
+      "aliases": [
+        "La Grande Illusion"
+      ]
+    },
+    {
+      "name": "A Má Educação",
+      "aliases": [
+        "La Mala Educación"
+      ]
+    },
+    {
+      "name": "A Noite Americana",
+      "aliases": [
+        "La Nuit Américaine",
+        "Day for Night"
+      ]
+    },
+    {
+      "name": "A Paixão de Joana d'Arc",
+      "aliases": [
+        "La Passion de Jeanne d'Arc"
+      ]
+    },
+    {
+      "name": "A Pele que Habito",
+      "aliases": [
+        "La Piel que Habito",
+        "The Skin I Live In"
+      ]
+    },
+    {
+      "name": "A Pior Pessoa do Mundo",
+      "aliases": [
+        "Verdens verste menneske",
+        "The Worst Person in the World"
+      ]
+    },
+    {
+      "name": "A Queda: As Últimas Horas de Hitler",
+      "aliases": [
+        "Der Untergang",
+        "Downfall"
+      ]
+    },
+    {
+      "name": "A Rainha",
+      "aliases": [
+        "The Queen"
+      ]
+    },
+    {
+      "name": "A Regra do Jogo",
+      "aliases": [
+        "La Règle du Jeu"
+      ]
+    },
+    {
+      "name": "A Vida de Adèle",
+      "aliases": [
+        "La Vie d'Adèle",
+        "Blue Is the Warmest Colour"
+      ]
+    },
+    {
+      "name": "A Vida de Brian",
+      "aliases": [
+        "Monty Python's Life of Brian"
+      ]
+    },
+    {
+      "name": "A Vida dos Outros",
+      "aliases": [
+        "Das Leben der Anderen",
+        "The Lives of Others"
+      ]
+    },
+    {
+      "name": "A Vida é Bela",
+      "aliases": [
+        "La Vita è Bella",
+        "Life Is Beautiful"
+      ]
+    },
+    {
+      "name": "Acossado",
+      "aliases": [
+        "À Bout de Souffle",
+        "Breathless"
+      ]
+    },
+    {
+      "name": "Aftersun",
+      "aliases": [
+        "Aftersun Charlotte Wells"
+      ]
+    },
+    {
+      "name": "Aguirre, a Cólera dos Deuses",
+      "aliases": [
+        "Aguirre, der Zorn Gottes"
+      ]
+    },
+    {
+      "name": "Amarcord",
+      "aliases": [
+        "Amarcord Federico Fellini"
+      ]
+    },
+    {
+      "name": "Amor",
+      "aliases": [
+        "Amour"
+      ]
+    },
+    {
+      "name": "Anatomia de uma Queda",
+      "aliases": [
+        "Anatomie d'une chute",
+        "Anatomy of a Fall"
+      ]
+    },
+    {
+      "name": "Andrei Rublev",
+      "aliases": [
+        "Andrey Rublyov"
+      ]
+    },
+    {
+      "name": "Asas do Desejo",
+      "aliases": [
+        "Der Himmel über Berlin",
+        "Wings of Desire"
+      ]
+    },
+    {
+      "name": "Asterix & Obelix",
+      "aliases": [
+        "Astérix et Obélix"
+      ]
+    },
+    {
+      "name": "Billy Elliot",
+      "aliases": [
+        "Billy Elliot Stephen Daldry"
+      ]
+    },
+    {
+      "name": "Blow-Up: Depois Daquele Beijo",
+      "aliases": [
+        "Blow-Up"
+      ]
+    },
+    {
+      "name": "Caché",
+      "aliases": [
+        "Escondido"
+      ]
+    },
+    {
+      "name": "Cinema Paradiso",
+      "aliases": [
+        "Nuovo Cinema Paradiso"
+      ]
+    },
+    {
+      "name": "Cléo das 5 às 7",
+      "aliases": [
+        "Cléo de 5 à 7"
+      ]
+    },
+    {
+      "name": "Corra, Lola, Corra",
+      "aliases": [
+        "Lola rennt",
+        "Run Lola Run"
+      ]
+    },
+    {
+      "name": "Dançando no Escuro",
+      "aliases": [
+        "Dancer in the Dark"
+      ]
+    },
+    {
+      "name": "Deixa Ela Entrar",
+      "aliases": [
+        "Låt den rätte komma in",
+        "Let the Right One In"
+      ]
+    },
+    {
+      "name": "Desejo e Reparação",
+      "aliases": [
+        "Atonement"
+      ]
+    },
+    {
+      "name": "Dogville",
+      "aliases": [
+        "Dogville Lars von Trier"
+      ]
+    },
+    {
+      "name": "Druk: Mais uma Rodada",
+      "aliases": [
+        "Druk",
+        "Another Round"
+      ]
+    },
+    {
+      "name": "El Ángel Exterminador",
+      "aliases": [
+        "O Anjo Exterminador"
+      ]
+    },
+    {
+      "name": "Fale com Ela",
+      "aliases": [
+        "Hable con Ella",
+        "Talk to Her"
+      ]
+    },
+    {
+      "name": "Fanny e Alexander",
+      "aliases": [
+        "Fanny och Alexander"
+      ]
+    },
+    {
+      "name": "Fitzcarraldo",
+      "aliases": [
+        "Fitzcarraldo Werner Herzog"
+      ]
+    },
+    {
+      "name": "Full Monty",
+      "aliases": [
+        "Ou Tudo ou Nada",
+        "The Full Monty"
+      ]
+    },
+    {
+      "name": "Guerra Fria",
+      "aliases": [
+        "Zimna wojna",
+        "Cold War"
+      ]
+    },
+    {
+      "name": "Harry Potter",
+      "aliases": [
+        "Harry Potter e a Pedra Filosofal"
+      ]
+    },
+    {
+      "name": "Ida",
+      "aliases": [
+        "Ida Paweł Pawlikowski"
+      ]
+    },
+    {
+      "name": "Intocáveis",
+      "aliases": [
+        "Intouchables",
+        "The Intouchables"
+      ]
+    },
+    {
+      "name": "Irreversível",
+      "aliases": [
+        "Irréversible"
+      ]
+    },
+    {
+      "name": "Jules e Jim",
+      "aliases": [
+        "Jules et Jim"
+      ]
+    },
+    {
+      "name": "Kingsman",
+      "aliases": [
+        "Kingsman: The Secret Service"
+      ]
+    },
+    {
+      "name": "L'Avventura",
+      "aliases": [
+        "A Aventura"
+      ]
+    },
+    {
+      "name": "La Haine",
+      "aliases": [
+        "O Ódio"
+      ]
+    },
+    {
+      "name": "Ladrões de Bicicleta",
+      "aliases": [
+        "Ladri di biciclette",
+        "Bicycle Thieves"
+      ]
+    },
+    {
+      "name": "Laranja Mecânica",
+      "aliases": [
+        "A Clockwork Orange"
+      ]
+    },
+    {
+      "name": "Lawrence da Arábia",
+      "aliases": [
+        "Lawrence of Arabia"
+      ]
+    },
+    {
+      "name": "M, o Vampiro de Dusseldorf",
+      "aliases": [
+        "M",
+        "M - Eine Stadt sucht einen Mörder"
+      ]
+    },
+    {
+      "name": "Malena",
+      "aliases": [
+        "Malèna"
+      ]
+    },
+    {
+      "name": "Melancolia",
+      "aliases": [
+        "Melancholia"
+      ]
+    },
+    {
+      "name": "Metrópolis",
+      "aliases": [
+        "Metropolis"
+      ]
+    },
+    {
+      "name": "Monty Python em Busca do Cálice Sagrado",
+      "aliases": [
+        "Monty Python and the Holy Grail"
+      ]
+    },
+    {
+      "name": "Morangos Silvestres",
+      "aliases": [
+        "Smultronstället",
+        "Wild Strawberries"
+      ]
+    },
+    {
+      "name": "Mr. Bean",
+      "aliases": [
+        "Bean"
+      ]
+    },
+    {
+      "name": "O Barco: Inferno no Mar",
+      "aliases": [
+        "Das Boot"
+      ]
+    },
+    {
+      "name": "O Discurso do Rei",
+      "aliases": [
+        "The King's Speech"
+      ]
+    },
+    {
+      "name": "O Fabuloso Destino de Amélie Poulain",
+      "aliases": [
+        "Amélie",
+        "Le Fabuleux Destin d'Amélie Poulain"
+      ]
+    },
+    {
+      "name": "O Filho de Saul",
+      "aliases": [
+        "Saul fia",
+        "Son of Saul"
+      ]
+    },
+    {
+      "name": "O Leopardo",
+      "aliases": [
+        "Il Gattopardo",
+        "The Leopard"
+      ]
+    },
+    {
+      "name": "O Orfanato",
+      "aliases": [
+        "El Orfanato"
+      ]
+    },
+    {
+      "name": "O Pianista",
+      "aliases": [
+        "The Pianist"
+      ]
+    },
+    {
+      "name": "O Quarto do Filho",
+      "aliases": [
+        "La Stanza del Figlio"
+      ]
+    },
+    {
+      "name": "O Sétimo Selo",
+      "aliases": [
+        "Det sjunde inseglet",
+        "The Seventh Seal"
+      ]
+    },
+    {
+      "name": "Os Incompreendidos",
+      "aliases": [
+        "Les Quatre Cents Coups",
+        "The 400 Blows"
+      ]
+    },
+    {
+      "name": "Os Sonhadores",
+      "aliases": [
+        "The Dreamers"
+      ]
+    },
+    {
+      "name": "Paddington",
+      "aliases": [
+        "As Aventuras de Paddington"
+      ]
+    },
+    {
+      "name": "Paris, Texas",
+      "aliases": [
+        "Paris Texas Wim Wenders"
+      ]
+    },
+    {
+      "name": "Persona",
+      "aliases": [
+        "Quando Duas Mulheres Pecam"
+      ]
+    },
+    {
+      "name": "Polanski",
+      "aliases": [
+        "Repulsa ao Sexo",
+        "Repulsion"
+      ]
+    },
+    {
+      "name": "Quem Quer Ser um Milionário?",
+      "aliases": [
+        "Slumdog Millionaire"
+      ]
+    },
+    {
+      "name": "Retrato de uma Jovem em Chamas",
+      "aliases": [
+        "Portrait de la jeune fille en feu",
+        "Portrait of a Lady on Fire"
+      ]
+    },
+    {
+      "name": "Roma, Cidade Aberta",
+      "aliases": [
+        "Roma città aperta"
+      ]
+    },
+    {
+      "name": "Shaun of the Dead",
+      "aliases": [
+        "Todo Mundo Quase Morto"
+      ]
+    },
+    {
+      "name": "Simplesmente Amor",
+      "aliases": [
+        "Love Actually"
+      ]
+    },
+    {
+      "name": "Solaris",
+      "aliases": [
+        "Solyaris"
+      ]
+    },
+    {
+      "name": "Stalker",
+      "aliases": [
+        "Stalker Tarkovsky"
+      ]
+    },
+    {
+      "name": "Suspiria",
+      "aliases": [
+        "Suspíria"
+      ]
+    },
+    {
+      "name": "Taxi",
+      "aliases": [
+        "Táxi Luc Besson"
+      ]
+    },
+    {
+      "name": "Trainspotting",
+      "aliases": [
+        "Trainspotting: Sem Limites"
+      ]
+    },
+    {
+      "name": "Três Cores",
+      "aliases": [
+        "A Liberdade é Azul",
+        "Trois Couleurs"
+      ]
+    },
+    {
+      "name": "Triângulo da Tristeza",
+      "aliases": [
+        "Triangle of Sadness"
+      ]
+    },
+    {
+      "name": "Tudo Sobre Minha Mãe",
+      "aliases": [
+        "Todo Sobre Mi Madre",
+        "All About My Mother"
+      ]
+    },
+    {
+      "name": "Um Lugar Chamado Notting Hill",
+      "aliases": [
+        "Notting Hill"
+      ]
+    },
+    {
+      "name": "Volver",
+      "aliases": [
+        "Volver Pedro Almodóvar"
+      ]
+    },
+    {
+      "name": "Wallace & Gromit",
+      "aliases": [
+        "Wallace and Gromit"
+      ]
+    },
+    {
+      "name": "Zona de Interesse",
+      "aliases": [
+        "The Zone of Interest"
+      ]
+    }
+  ]
+}

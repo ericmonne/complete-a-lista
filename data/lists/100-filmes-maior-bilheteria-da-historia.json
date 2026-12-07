@@ -1,0 +1,625 @@
+{
+  "slug": "100-filmes-maior-bilheteria-da-historia",
+  "title": "100 filmes com maior bilheteria da história",
+  "category": "Cinema",
+  "description": "Os 100 filmes individuais de maior arrecadação nominal nas bilheterias mundiais (aceitando títulos em português e no original).",
+  "tags": [
+    "bilheteria",
+    "cinema",
+    "blockbusters",
+    "recordes",
+    "filmes"
+  ],
+  "items": [
+    {
+      "name": "007 contra Spectre",
+      "aliases": [
+        "Spectre"
+      ]
+    },
+    {
+      "name": "007: Operação Skyfall",
+      "aliases": [
+        "Skyfall"
+      ]
+    },
+    {
+      "name": "A Bela e a Fera",
+      "aliases": [
+        "Beauty and the Beast",
+        "A Bela e a Fera 2017"
+      ]
+    },
+    {
+      "name": "A Era do Gelo 3",
+      "aliases": [
+        "Ice Age: Dawn of the Dinosaurs",
+        "A Era do Gelo: Despertar dos Dinossauros"
+      ]
+    },
+    {
+      "name": "A Era do Gelo 4",
+      "aliases": [
+        "Ice Age: Continental Drift",
+        "A Era do Gelo: Deriva Continental"
+      ]
+    },
+    {
+      "name": "A Origem",
+      "aliases": [
+        "Inception"
+      ]
+    },
+    {
+      "name": "A Saga Crepúsculo: Amanhecer - Parte 2",
+      "aliases": [
+        "The Twilight Saga: Breaking Dawn - Part 2"
+      ]
+    },
+    {
+      "name": "Aladdin",
+      "aliases": [
+        "Aladdin 2019"
+      ]
+    },
+    {
+      "name": "Alice no País das Maravilhas",
+      "aliases": [
+        "Alice in Wonderland"
+      ]
+    },
+    {
+      "name": "Aquaman",
+      "aliases": [
+        "Aquaman DC"
+      ]
+    },
+    {
+      "name": "Avatar",
+      "aliases": [
+        "Avatar 2009"
+      ]
+    },
+    {
+      "name": "Avatar: Fogo e Cinzas",
+      "aliases": [
+        "Avatar: Fire and Ash"
+      ]
+    },
+    {
+      "name": "Avatar: O Caminho da Água",
+      "aliases": [
+        "Avatar: The Way of Water"
+      ]
+    },
+    {
+      "name": "Barbie",
+      "aliases": [
+        "Barbie 2023"
+      ]
+    },
+    {
+      "name": "Batman vs Superman: A Origem da Justiça",
+      "aliases": [
+        "Batman v Superman: Dawn of Justice"
+      ]
+    },
+    {
+      "name": "Batman: O Cavaleiro das Trevas",
+      "aliases": [
+        "The Dark Knight",
+        "O Cavaleiro das Trevas"
+      ]
+    },
+    {
+      "name": "Batman: O Cavaleiro das Trevas Ressurge",
+      "aliases": [
+        "The Dark Knight Rises",
+        "O Cavaleiro das Trevas Ressurge"
+      ]
+    },
+    {
+      "name": "Bohemian Rhapsody",
+      "aliases": [
+        "Bohemian Rhapsody Queen"
+      ]
+    },
+    {
+      "name": "Capitã Marvel",
+      "aliases": [
+        "Captain Marvel"
+      ]
+    },
+    {
+      "name": "Capitão América: Guerra Civil",
+      "aliases": [
+        "Captain America: Civil War"
+      ]
+    },
+    {
+      "name": "Coco",
+      "aliases": [
+        "Viva: A Vida é uma Festa"
+      ]
+    },
+    {
+      "name": "Coringa",
+      "aliases": [
+        "Joker"
+      ]
+    },
+    {
+      "name": "Deadpool & Wolverine",
+      "aliases": [
+        "Deadpool e Wolverine"
+      ]
+    },
+    {
+      "name": "Divertida Mente",
+      "aliases": [
+        "Inside Out"
+      ]
+    },
+    {
+      "name": "Divertida Mente 2",
+      "aliases": [
+        "Inside Out 2"
+      ]
+    },
+    {
+      "name": "Doutor Estranho no Multiverso da Loucura",
+      "aliases": [
+        "Doctor Strange in the Multiverse of Madness"
+      ]
+    },
+    {
+      "name": "E.T. O Extraterrestre",
+      "aliases": [
+        "E.T.",
+        "E.T. the Extra-Terrestrial"
+      ]
+    },
+    {
+      "name": "Frozen",
+      "aliases": [
+        "Frozen: Uma Aventura Congelante"
+      ]
+    },
+    {
+      "name": "Frozen II",
+      "aliases": [
+        "Frozen 2"
+      ]
+    },
+    {
+      "name": "Guardiões da Galáxia Vol. 2",
+      "aliases": [
+        "Guardians of the Galaxy Vol. 2"
+      ]
+    },
+    {
+      "name": "Guardiões da Galáxia Vol. 3",
+      "aliases": [
+        "Guardians of the Galaxy Vol. 3"
+      ]
+    },
+    {
+      "name": "Harry Potter e a Câmara Secreta",
+      "aliases": [
+        "Harry Potter and the Chamber of Secrets"
+      ]
+    },
+    {
+      "name": "Harry Potter e a Ordem da Fênix",
+      "aliases": [
+        "Harry Potter and the Order of the Phoenix"
+      ]
+    },
+    {
+      "name": "Harry Potter e a Pedra Filosofal",
+      "aliases": [
+        "Harry Potter and the Philosopher's Stone",
+        "Harry Potter and the Sorcerer's Stone"
+      ]
+    },
+    {
+      "name": "Harry Potter e as Relíquias da Morte: Parte 1",
+      "aliases": [
+        "Harry Potter and the Deathly Hallows - Part 1"
+      ]
+    },
+    {
+      "name": "Harry Potter e as Relíquias da Morte: Parte 2",
+      "aliases": [
+        "Harry Potter and the Deathly Hallows - Part 2"
+      ]
+    },
+    {
+      "name": "Harry Potter e o Cálice de Fogo",
+      "aliases": [
+        "Harry Potter and the Goblet of Fire"
+      ]
+    },
+    {
+      "name": "Harry Potter e o Enigma do Príncipe",
+      "aliases": [
+        "Harry Potter and the Half-Blood Prince"
+      ]
+    },
+    {
+      "name": "Homem de Ferro 3",
+      "aliases": [
+        "Iron Man 3"
+      ]
+    },
+    {
+      "name": "Homem-Aranha 3",
+      "aliases": [
+        "Spider-Man 3"
+      ]
+    },
+    {
+      "name": "Homem-Aranha: De Volta ao Lar",
+      "aliases": [
+        "Spider-Man: Homecoming"
+      ]
+    },
+    {
+      "name": "Homem-Aranha: Longe de Casa",
+      "aliases": [
+        "Spider-Man: Far From Home"
+      ]
+    },
+    {
+      "name": "Homem-Aranha: Sem Volta para Casa",
+      "aliases": [
+        "Spider-Man: No Way Home"
+      ]
+    },
+    {
+      "name": "Jogos Vorazes: Em Chamas",
+      "aliases": [
+        "The Hunger Games: Catching Fire"
+      ]
+    },
+    {
+      "name": "Jumanji: Bem-Vindo à Selva",
+      "aliases": [
+        "Jumanji: Welcome to the Jungle"
+      ]
+    },
+    {
+      "name": "Jurassic Park",
+      "aliases": [
+        "Parque dos Dinossauros"
+      ]
+    },
+    {
+      "name": "Jurassic World",
+      "aliases": [
+        "Jurassic World: O Mundo dos Dinossauros"
+      ]
+    },
+    {
+      "name": "Jurassic World: Domínio",
+      "aliases": [
+        "Jurassic World Dominion"
+      ]
+    },
+    {
+      "name": "Jurassic World: Recomeço",
+      "aliases": [
+        "Jurassic World Rebirth"
+      ]
+    },
+    {
+      "name": "Jurassic World: Reino Ameaçado",
+      "aliases": [
+        "Jurassic World: Fallen Kingdom"
+      ]
+    },
+    {
+      "name": "Lilo & Stitch",
+      "aliases": [
+        "Lilo & Stitch 2025",
+        "Lilo e Stitch"
+      ]
+    },
+    {
+      "name": "Meu Malvado Favorito 2",
+      "aliases": [
+        "Despicable Me 2"
+      ]
+    },
+    {
+      "name": "Meu Malvado Favorito 3",
+      "aliases": [
+        "Despicable Me 3"
+      ]
+    },
+    {
+      "name": "Meu Malvado Favorito 4",
+      "aliases": [
+        "Despicable Me 4"
+      ]
+    },
+    {
+      "name": "Minions",
+      "aliases": [
+        "Minions 2015"
+      ]
+    },
+    {
+      "name": "Minions 2: A Origem de Gru",
+      "aliases": [
+        "Minions: The Rise of Gru"
+      ]
+    },
+    {
+      "name": "Moana 2",
+      "aliases": [
+        "Moana 2 Disney"
+      ]
+    },
+    {
+      "name": "Mulher-Maravilha",
+      "aliases": [
+        "Wonder Woman"
+      ]
+    },
+    {
+      "name": "Ne Zha 2",
+      "aliases": [
+        "Ne Zha II"
+      ]
+    },
+    {
+      "name": "O Hobbit: A Batalha dos Cinco Exércitos",
+      "aliases": [
+        "The Hobbit: The Battle of the Five Armies"
+      ]
+    },
+    {
+      "name": "O Hobbit: A Desolação de Smaug",
+      "aliases": [
+        "The Hobbit: The Desolation of Smaug"
+      ]
+    },
+    {
+      "name": "O Hobbit: Uma Jornada Inesperada",
+      "aliases": [
+        "The Hobbit: An Unexpected Journey"
+      ]
+    },
+    {
+      "name": "O Rei Leão",
+      "aliases": [
+        "The Lion King",
+        "O Rei Leão 1994"
+      ]
+    },
+    {
+      "name": "O Rei Leão (2019)",
+      "aliases": [
+        "The Lion King 2019"
+      ]
+    },
+    {
+      "name": "O Senhor dos Anéis: As Duas Torres",
+      "aliases": [
+        "The Lord of the Rings: The Two Towers"
+      ]
+    },
+    {
+      "name": "O Senhor dos Anéis: O Retorno do Rei",
+      "aliases": [
+        "The Lord of the Rings: The Return of the King"
+      ]
+    },
+    {
+      "name": "O Senhor dos Anéis: Sociedade do Anel",
+      "aliases": [
+        "The Lord of the Rings: The Fellowship of the Ring"
+      ]
+    },
+    {
+      "name": "Oppenheimer",
+      "aliases": [
+        "Oppenheimer 2023"
+      ]
+    },
+    {
+      "name": "Os Incríveis 2",
+      "aliases": [
+        "Incredibles 2"
+      ]
+    },
+    {
+      "name": "Os Vingadores",
+      "aliases": [
+        "The Avengers",
+        "Vingadores"
+      ]
+    },
+    {
+      "name": "Pantera Negra",
+      "aliases": [
+        "Black Panther"
+      ]
+    },
+    {
+      "name": "Pantera Negra: Wakanda para Sempre",
+      "aliases": [
+        "Black Panther: Wakanda Forever"
+      ]
+    },
+    {
+      "name": "Pets: A Vida Secreta dos Bichos",
+      "aliases": [
+        "The Secret Life of Pets"
+      ]
+    },
+    {
+      "name": "Piratas do Caribe: Navegando em Águas Misteriosas",
+      "aliases": [
+        "Pirates of the Caribbean: On Stranger Tides"
+      ]
+    },
+    {
+      "name": "Piratas do Caribe: No Fim do Mundo",
+      "aliases": [
+        "Pirates of the Caribbean: At World's End"
+      ]
+    },
+    {
+      "name": "Piratas do Caribe: O Baú da Morte",
+      "aliases": [
+        "Pirates of the Caribbean: Dead Man's Chest"
+      ]
+    },
+    {
+      "name": "Procurando Dory",
+      "aliases": [
+        "Finding Dory"
+      ]
+    },
+    {
+      "name": "Procurando Nemo",
+      "aliases": [
+        "Finding Nemo"
+      ]
+    },
+    {
+      "name": "Rogue One: Uma História Star Wars",
+      "aliases": [
+        "Rogue One: A Star Wars Story"
+      ]
+    },
+    {
+      "name": "Shrek 2",
+      "aliases": [
+        "Shrek II"
+      ]
+    },
+    {
+      "name": "Star Wars: A Ascensão Skywalker",
+      "aliases": [
+        "Star Wars: The Rise of Skywalker"
+      ]
+    },
+    {
+      "name": "Star Wars: Episódio I - A Ameaça Fantasma",
+      "aliases": [
+        "Star Wars: The Phantom Menace"
+      ]
+    },
+    {
+      "name": "Star Wars: O Despertar da Força",
+      "aliases": [
+        "Star Wars: The Force Awakens"
+      ]
+    },
+    {
+      "name": "Star Wars: Os Últimos Jedi",
+      "aliases": [
+        "Star Wars: The Last Jedi"
+      ]
+    },
+    {
+      "name": "Super Mario Bros. O Filme",
+      "aliases": [
+        "The Super Mario Bros. Movie"
+      ]
+    },
+    {
+      "name": "Thor: Ragnarok",
+      "aliases": [
+        "Thor Ragnarok"
+      ]
+    },
+    {
+      "name": "Titanic",
+      "aliases": [
+        "Titanic 1997"
+      ]
+    },
+    {
+      "name": "Top Gun: Maverick",
+      "aliases": [
+        "Top Gun 2"
+      ]
+    },
+    {
+      "name": "Toy Story 3",
+      "aliases": [
+        "Toy Story III"
+      ]
+    },
+    {
+      "name": "Toy Story 4",
+      "aliases": [
+        "Toy Story IV"
+      ]
+    },
+    {
+      "name": "Transformers: A Era da Extinção",
+      "aliases": [
+        "Transformers: Age of Extinction"
+      ]
+    },
+    {
+      "name": "Transformers: O Lado Oculto da Lua",
+      "aliases": [
+        "Transformers: Dark of the Moon"
+      ]
+    },
+    {
+      "name": "Um Filme Minecraft",
+      "aliases": [
+        "A Minecraft Movie"
+      ]
+    },
+    {
+      "name": "Velozes e Furiosos 7",
+      "aliases": [
+        "Furious 7"
+      ]
+    },
+    {
+      "name": "Velozes e Furiosos 8",
+      "aliases": [
+        "The Fate of the Furious"
+      ]
+    },
+    {
+      "name": "Vingadores: Era de Ultron",
+      "aliases": [
+        "Avengers: Age of Ultron"
+      ]
+    },
+    {
+      "name": "Vingadores: Guerra Infinita",
+      "aliases": [
+        "Avengers: Infinity War"
+      ]
+    },
+    {
+      "name": "Vingadores: Ultimato",
+      "aliases": [
+        "Avengers: Endgame"
+      ]
+    },
+    {
+      "name": "Zootopia",
+      "aliases": [
+        "Zootropolis"
+      ]
+    },
+    {
+      "name": "Zootopia 2",
+      "aliases": [
+        "Zootropolis 2"
+      ]
+    }
+  ]
+}

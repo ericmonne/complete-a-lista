@@ -1,0 +1,1271 @@
+{
+  "slug": "200-livros-mais-lidos-do-mundo",
+  "title": "200 livros mais lidos do mundo",
+  "category": "Literatura",
+  "description": "Os 200 livros e obras literárias mais lidos, vendidos e influentes do mundo (títulos em português, aceitando o título original).",
+  "tags": [
+    "livros",
+    "literatura",
+    "leitura",
+    "clássicos",
+    "best-sellers"
+  ],
+  "items": [
+    {
+      "name": "1984",
+      "aliases": [
+        "Nineteen Eighty-Four"
+      ]
+    },
+    {
+      "name": "A Arte da Guerra",
+      "aliases": [
+        "The Art of War",
+        "Sunzi Bingfa"
+      ]
+    },
+    {
+      "name": "A Bíblia Sagrada",
+      "aliases": [
+        "Bíblia",
+        "Bible",
+        "The Bible"
+      ]
+    },
+    {
+      "name": "A Cabana",
+      "aliases": [
+        "The Shack"
+      ]
+    },
+    {
+      "name": "A Caminho da Liberdade",
+      "aliases": [
+        "Long Walk to Freedom"
+      ]
+    },
+    {
+      "name": "A Casa dos Espíritos",
+      "aliases": [
+        "La Casa de los Espíritus"
+      ]
+    },
+    {
+      "name": "A Cidade do Sol",
+      "aliases": [
+        "A Thousand Splendid Suns"
+      ]
+    },
+    {
+      "name": "A Cor Púrpura",
+      "aliases": [
+        "The Color Purple"
+      ]
+    },
+    {
+      "name": "A Culpa é das Estrelas",
+      "aliases": [
+        "The Fault in Our Stars"
+      ]
+    },
+    {
+      "name": "A Divina Comédia",
+      "aliases": [
+        "La Divina Commedia",
+        "The Divine Comedy"
+      ]
+    },
+    {
+      "name": "A Estrada",
+      "aliases": [
+        "The Road"
+      ]
+    },
+    {
+      "name": "A Fazenda dos Animais",
+      "aliases": [
+        "A Revolução dos Bichos",
+        "Animal Farm"
+      ]
+    },
+    {
+      "name": "A Fúria dos Reis",
+      "aliases": [
+        "A Clash of Kings"
+      ]
+    },
+    {
+      "name": "A Garota no Trem",
+      "aliases": [
+        "The Girl on the Train"
+      ]
+    },
+    {
+      "name": "A Guerra dos Tronos",
+      "aliases": [
+        "A Game of Thrones"
+      ]
+    },
+    {
+      "name": "A Ilha do Tesouro",
+      "aliases": [
+        "Treasure Island"
+      ]
+    },
+    {
+      "name": "A Insustentável Leveza do Ser",
+      "aliases": [
+        "Nesnesitelná lehkost bytí",
+        "The Unbearable Lightness of Being"
+      ]
+    },
+    {
+      "name": "A Interpretação dos Sonhos",
+      "aliases": [
+        "Die Traumdeutung",
+        "The Interpretation of Dreams"
+      ]
+    },
+    {
+      "name": "A Letra Escarlate",
+      "aliases": [
+        "The Scarlet Letter"
+      ]
+    },
+    {
+      "name": "A Menina que Roubava Livros",
+      "aliases": [
+        "The Book Thief"
+      ]
+    },
+    {
+      "name": "A Metamorfose",
+      "aliases": [
+        "Die Verwandlung",
+        "The Metamorphosis"
+      ]
+    },
+    {
+      "name": "A Montanha Mágica",
+      "aliases": [
+        "Der Zauberberg",
+        "The Magic Mountain"
+      ]
+    },
+    {
+      "name": "A Mulher do Viajante no Tempo",
+      "aliases": [
+        "The Time Traveler's Wife"
+      ]
+    },
+    {
+      "name": "A Origem das Espécies",
+      "aliases": [
+        "On the Origin of Species"
+      ]
+    },
+    {
+      "name": "A Paciente Silenciosa",
+      "aliases": [
+        "The Silent Patient"
+      ]
+    },
+    {
+      "name": "A Peste",
+      "aliases": [
+        "La Peste",
+        "The Plague"
+      ]
+    },
+    {
+      "name": "A Ponte sobre o Rio Drina",
+      "aliases": [
+        "Na Drini ćuprija"
+      ]
+    },
+    {
+      "name": "A República",
+      "aliases": [
+        "Politeia",
+        "The Republic"
+      ]
+    },
+    {
+      "name": "A Revolta de Atlas",
+      "aliases": [
+        "Atlas Shrugged"
+      ]
+    },
+    {
+      "name": "A Sombra do Vento",
+      "aliases": [
+        "La Sombra del Viento",
+        "The Shadow of the Wind"
+      ]
+    },
+    {
+      "name": "A Tempestade de Espadas",
+      "aliases": [
+        "A Storm of Swords"
+      ]
+    },
+    {
+      "name": "A Torá",
+      "aliases": [
+        "Torah",
+        "Pentateuco"
+      ]
+    },
+    {
+      "name": "A Vida Secreta das Abelhas",
+      "aliases": [
+        "The Secret Life of Bees"
+      ]
+    },
+    {
+      "name": "A Volta ao Mundo em 80 Dias",
+      "aliases": [
+        "Le Tour du monde en quatre-vingts jours",
+        "Around the World in Eighty Days"
+      ]
+    },
+    {
+      "name": "Admirável Mundo Novo",
+      "aliases": [
+        "Brave New World"
+      ]
+    },
+    {
+      "name": "Água para Elefantes",
+      "aliases": [
+        "Water for Elephants"
+      ]
+    },
+    {
+      "name": "Alcorão",
+      "aliases": [
+        "Corão",
+        "Quran",
+        "Koran"
+      ]
+    },
+    {
+      "name": "Alice no País das Maravilhas",
+      "aliases": [
+        "Alice's Adventures in Wonderland"
+      ]
+    },
+    {
+      "name": "Amada",
+      "aliases": [
+        "Beloved"
+      ]
+    },
+    {
+      "name": "Anjos e Demônios",
+      "aliases": [
+        "Angels & Demons"
+      ]
+    },
+    {
+      "name": "Anna Kariênina",
+      "aliases": [
+        "Anna Karenina"
+      ]
+    },
+    {
+      "name": "Anne de Green Gables",
+      "aliases": [
+        "Anne of Green Gables"
+      ]
+    },
+    {
+      "name": "Antes que o Café Esfrie",
+      "aliases": [
+        "Before the Coffee Gets Cold"
+      ]
+    },
+    {
+      "name": "As Aventuras de Huckleberry Finn",
+      "aliases": [
+        "Adventures of Huckleberry Finn"
+      ]
+    },
+    {
+      "name": "As Aventuras de Sherlock Holmes",
+      "aliases": [
+        "The Adventures of Sherlock Holmes"
+      ]
+    },
+    {
+      "name": "As Aventuras de Tom Sawyer",
+      "aliases": [
+        "The Adventures of Tom Sawyer"
+      ]
+    },
+    {
+      "name": "As Crônicas de Nárnia",
+      "aliases": [
+        "The Chronicles of Narnia"
+      ]
+    },
+    {
+      "name": "As Mil e Uma Noites",
+      "aliases": [
+        "Arabian Nights",
+        "One Thousand and One Nights"
+      ]
+    },
+    {
+      "name": "As Vantagens de Ser Invisível",
+      "aliases": [
+        "The Perks of Being a Wallflower"
+      ]
+    },
+    {
+      "name": "As Vinhas da Ira",
+      "aliases": [
+        "The Grapes of Wrath"
+      ]
+    },
+    {
+      "name": "Assim Falou Zaratustra",
+      "aliases": [
+        "Also sprach Zarathustra",
+        "Thus Spoke Zarathustra"
+      ]
+    },
+    {
+      "name": "Atravessando o Espelho",
+      "aliases": [
+        "Alice Através do Espelho",
+        "Through the Looking-Glass"
+      ]
+    },
+    {
+      "name": "Breve História do Tempo",
+      "aliases": [
+        "Uma Breve História do Tempo",
+        "A Brief History of Time"
+      ]
+    },
+    {
+      "name": "Cândido",
+      "aliases": [
+        "Candide"
+      ]
+    },
+    {
+      "name": "Cem Anos de Solidão",
+      "aliases": [
+        "Cien Años de Soledad",
+        "One Hundred Years of Solitude"
+      ]
+    },
+    {
+      "name": "Cinder",
+      "aliases": [
+        "As Crônicas Lunares"
+      ]
+    },
+    {
+      "name": "Cinquenta Tons de Cinza",
+      "aliases": [
+        "Fifty Shades of Grey"
+      ]
+    },
+    {
+      "name": "Comer, Rezar, Amar",
+      "aliases": [
+        "Eat, Pray, Love"
+      ]
+    },
+    {
+      "name": "Como Fazer Amigos e Influenciar Pessoas",
+      "aliases": [
+        "How to Win Friends and Influence People"
+      ]
+    },
+    {
+      "name": "Crepúsculo",
+      "aliases": [
+        "Twilight"
+      ]
+    },
+    {
+      "name": "Crime e Castigo",
+      "aliases": [
+        "Prestupleniye i nakazaniye",
+        "Crime and Punishment"
+      ]
+    },
+    {
+      "name": "Da Terra à Lua",
+      "aliases": [
+        "De la Terre à la Lune",
+        "From the Earth to the Moon"
+      ]
+    },
+    {
+      "name": "David Copperfield",
+      "aliases": [
+        "The Personal History of David Copperfield"
+      ]
+    },
+    {
+      "name": "Deuses Americanos",
+      "aliases": [
+        "American Gods"
+      ]
+    },
+    {
+      "name": "Dom Casmurro",
+      "aliases": [
+        "Don Casmurro"
+      ]
+    },
+    {
+      "name": "Dom Quixote",
+      "aliases": [
+        "Don Quijote de la Mancha",
+        "Don Quixote"
+      ]
+    },
+    {
+      "name": "Drácula",
+      "aliases": [
+        "Dracula"
+      ]
+    },
+    {
+      "name": "Duna",
+      "aliases": [
+        "Dune"
+      ]
+    },
+    {
+      "name": "É Assim que Acaba",
+      "aliases": [
+        "It Ends with Us"
+      ]
+    },
+    {
+      "name": "E o Vento Levou",
+      "aliases": [
+        "Gone with the Wind"
+      ]
+    },
+    {
+      "name": "Em Busca de Sentido",
+      "aliases": [
+        "Man's Search for Meaning"
+      ]
+    },
+    {
+      "name": "Em Busca do Tempo Perdido",
+      "aliases": [
+        "À la recherche du temps perdu",
+        "In Search of Lost Time"
+      ]
+    },
+    {
+      "name": "Emma",
+      "aliases": [
+        "Emma Jane Austen"
+      ]
+    },
+    {
+      "name": "Eneida",
+      "aliases": [
+        "Aeneis",
+        "The Aeneid"
+      ]
+    },
+    {
+      "name": "Ensaio sobre a Cegueira",
+      "aliases": [
+        "Blindness"
+      ]
+    },
+    {
+      "name": "Estação Onze",
+      "aliases": [
+        "Station Eleven"
+      ]
+    },
+    {
+      "name": "Fahrenheit 451",
+      "aliases": [
+        "Fahrenheit Four Five One"
+      ]
+    },
+    {
+      "name": "Fausto",
+      "aliases": [
+        "Faust"
+      ]
+    },
+    {
+      "name": "Frankenstein",
+      "aliases": [
+        "O Prometeu Moderno"
+      ]
+    },
+    {
+      "name": "Garota Exemplar",
+      "aliases": [
+        "Gone Girl"
+      ]
+    },
+    {
+      "name": "Gente Ansiosa",
+      "aliases": [
+        "Anxious People"
+      ]
+    },
+    {
+      "name": "Grandes Esperanças",
+      "aliases": [
+        "Great Expectations"
+      ]
+    },
+    {
+      "name": "Guerra e Paz",
+      "aliases": [
+        "Voyna i mir",
+        "War and Peace"
+      ]
+    },
+    {
+      "name": "Hábitos Atômicos",
+      "aliases": [
+        "Atomic Habits"
+      ]
+    },
+    {
+      "name": "Hamlet",
+      "aliases": [
+        "A Tragédia de Hamlet"
+      ]
+    },
+    {
+      "name": "Harry Potter e a Câmara Secreta",
+      "aliases": [
+        "Harry Potter and the Chamber of Secrets"
+      ]
+    },
+    {
+      "name": "Harry Potter e a Ordem da Fênix",
+      "aliases": [
+        "Harry Potter and the Order of the Phoenix"
+      ]
+    },
+    {
+      "name": "Harry Potter e a Pedra Filosofal",
+      "aliases": [
+        "Harry Potter and the Philosopher's Stone",
+        "Harry Potter and the Sorcerer's Stone"
+      ]
+    },
+    {
+      "name": "Harry Potter e as Relíquias da Morte",
+      "aliases": [
+        "Harry Potter and the Deathly Hallows"
+      ]
+    },
+    {
+      "name": "Harry Potter e o Cálice de Fogo",
+      "aliases": [
+        "Harry Potter and the Goblet of Fire"
+      ]
+    },
+    {
+      "name": "Harry Potter e o Enigma do Príncipe",
+      "aliases": [
+        "Harry Potter and the Half-Blood Prince"
+      ]
+    },
+    {
+      "name": "Harry Potter e o Prisioneiro de Azkaban",
+      "aliases": [
+        "Harry Potter and the Prisoner of Azkaban"
+      ]
+    },
+    {
+      "name": "Heidi",
+      "aliases": [
+        "Heidis Lehr- und Wanderjahre"
+      ]
+    },
+    {
+      "name": "Homo Deus",
+      "aliases": [
+        "Homo Deus: A Brief History of Tomorrow"
+      ]
+    },
+    {
+      "name": "Ilíada",
+      "aliases": [
+        "A Ilíada",
+        "Iliad"
+      ]
+    },
+    {
+      "name": "Inferno",
+      "aliases": [
+        "Dan Brown Inferno"
+      ]
+    },
+    {
+      "name": "It: A Coisa",
+      "aliases": [
+        "It"
+      ]
+    },
+    {
+      "name": "Jane Eyre",
+      "aliases": [
+        "Jane Eyre An Autobiography"
+      ]
+    },
+    {
+      "name": "Jogos Vorazes",
+      "aliases": [
+        "The Hunger Games"
+      ]
+    },
+    {
+      "name": "Kafka à Beira-Mar",
+      "aliases": [
+        "Umibe no Kafuka",
+        "Kafka on the Shore"
+      ]
+    },
+    {
+      "name": "Laranja Mecânica",
+      "aliases": [
+        "A Clockwork Orange"
+      ]
+    },
+    {
+      "name": "Lolita",
+      "aliases": [
+        "Lolita Vladimir Nabokov"
+      ]
+    },
+    {
+      "name": "Macbeth",
+      "aliases": [
+        "The Tragedy of Macbeth"
+      ]
+    },
+    {
+      "name": "Madame Bovary",
+      "aliases": [
+        "Madame Bovary Gustave Flaubert"
+      ]
+    },
+    {
+      "name": "Matar um Rouxinol",
+      "aliases": [
+        "O Sol é para Todos",
+        "To Kill a Mockingbird"
+      ]
+    },
+    {
+      "name": "Meditações",
+      "aliases": [
+        "Meditations"
+      ]
+    },
+    {
+      "name": "Memórias de uma Gueixa",
+      "aliases": [
+        "Memoirs of a Geisha"
+      ]
+    },
+    {
+      "name": "Memórias Póstumas de Brás Cubas",
+      "aliases": [
+        "The Posthumous Memoirs of Brás Cubas"
+      ]
+    },
+    {
+      "name": "Moby Dick",
+      "aliases": [
+        "Moby-Dick"
+      ]
+    },
+    {
+      "name": "Mulherzinhas",
+      "aliases": [
+        "Adoráveis Mulheres",
+        "Little Women"
+      ]
+    },
+    {
+      "name": "Nada de Novo no Front",
+      "aliases": [
+        "Im Westen nichts Neues",
+        "All Quiet on the Western Front"
+      ]
+    },
+    {
+      "name": "Norwegian Wood",
+      "aliases": [
+        "Noruwei no Mori"
+      ]
+    },
+    {
+      "name": "O Alquimista",
+      "aliases": [
+        "The Alchemist"
+      ]
+    },
+    {
+      "name": "O Amor nos Tempos do Cólera",
+      "aliases": [
+        "El Amor en los Tiempos del Cólera",
+        "Love in the Time of Cholera"
+      ]
+    },
+    {
+      "name": "O Apanhador no Campo de Centeio",
+      "aliases": [
+        "The Catcher in the Rye"
+      ]
+    },
+    {
+      "name": "O Caçador de Pipas",
+      "aliases": [
+        "The Kite Runner"
+      ]
+    },
+    {
+      "name": "O Capital",
+      "aliases": [
+        "Das Kapital",
+        "Capital"
+      ]
+    },
+    {
+      "name": "O Chamado da Floresta",
+      "aliases": [
+        "The Call of the Wild"
+      ]
+    },
+    {
+      "name": "O Código Da Vinci",
+      "aliases": [
+        "The Da Vinci Code"
+      ]
+    },
+    {
+      "name": "O Conde de Monte Cristo",
+      "aliases": [
+        "Le Comte de Monte-Cristo",
+        "The Count of Monte Cristo"
+      ]
+    },
+    {
+      "name": "O Corcunda de Notre-Dame",
+      "aliases": [
+        "Notre-Dame de Paris",
+        "The Hunchback of Notre-Dame"
+      ]
+    },
+    {
+      "name": "O Diário de Anne Frank",
+      "aliases": [
+        "Het Achterhuis",
+        "The Diary of a Young Girl"
+      ]
+    },
+    {
+      "name": "O Diário de Bridget Jones",
+      "aliases": [
+        "Bridget Jones's Diary"
+      ]
+    },
+    {
+      "name": "O Diário de um Banana",
+      "aliases": [
+        "Diary of a Wimpy Kid"
+      ]
+    },
+    {
+      "name": "O Doador de Memórias",
+      "aliases": [
+        "The Giver"
+      ]
+    },
+    {
+      "name": "O Estrangeiro",
+      "aliases": [
+        "L'Étranger",
+        "The Stranger"
+      ]
+    },
+    {
+      "name": "O Exorcista",
+      "aliases": [
+        "The Exorcist"
+      ]
+    },
+    {
+      "name": "O Fantasma da Ópera",
+      "aliases": [
+        "Le Fantôme de l'Opéra",
+        "The Phantom of the Opera"
+      ]
+    },
+    {
+      "name": "O Físico",
+      "aliases": [
+        "The Physician"
+      ]
+    },
+    {
+      "name": "O Grande Gatsby",
+      "aliases": [
+        "The Great Gatsby"
+      ]
+    },
+    {
+      "name": "O Guia do Mochileiro das Galáxias",
+      "aliases": [
+        "The Hitchhiker's Guide to the Galaxy"
+      ]
+    },
+    {
+      "name": "O Hobbit",
+      "aliases": [
+        "The Hobbit"
+      ]
+    },
+    {
+      "name": "O Homem de Giz",
+      "aliases": [
+        "The Chalk Man"
+      ]
+    },
+    {
+      "name": "O Homem que Calculava",
+      "aliases": [
+        "The Man Who Counted"
+      ]
+    },
+    {
+      "name": "O Iluminado",
+      "aliases": [
+        "The Shining"
+      ]
+    },
+    {
+      "name": "O Jardim Secreto",
+      "aliases": [
+        "The Secret Garden"
+      ]
+    },
+    {
+      "name": "O Ladrão de Raios",
+      "aliases": [
+        "Percy Jackson e o Ladrão de Raios",
+        "The Lightning Thief"
+      ]
+    },
+    {
+      "name": "O Leão, a Feiticeira e o Guarda-Roupa",
+      "aliases": [
+        "The Lion, the Witch and the Wardrobe"
+      ]
+    },
+    {
+      "name": "O Livro dos Abraços",
+      "aliases": [
+        "El Libro de los Abrazos"
+      ]
+    },
+    {
+      "name": "O Lobo da Estepe",
+      "aliases": [
+        "Der Steppenwolf",
+        "Steppenwolf"
+      ]
+    },
+    {
+      "name": "O Mágico de Oz",
+      "aliases": [
+        "The Wonderful Wizard of Oz"
+      ]
+    },
+    {
+      "name": "O Manifesto Comunista",
+      "aliases": [
+        "Manifest der Kommunistischen Partei",
+        "The Communist Manifesto"
+      ]
+    },
+    {
+      "name": "O Médico e o Monstro",
+      "aliases": [
+        "Strange Case of Dr Jekyll and Mr Hyde"
+      ]
+    },
+    {
+      "name": "O Menino do Pijama Listrado",
+      "aliases": [
+        "The Boy in the Striped Pyjamas"
+      ]
+    },
+    {
+      "name": "O Morro dos Ventos Uivantes",
+      "aliases": [
+        "Wuthering Heights"
+      ]
+    },
+    {
+      "name": "O Mundo de Sofia",
+      "aliases": [
+        "Sofies verden",
+        "Sophie's World"
+      ]
+    },
+    {
+      "name": "O Nome da Rosa",
+      "aliases": [
+        "Il nome della rosa",
+        "The Name of the Rose"
+      ]
+    },
+    {
+      "name": "O Nome do Vento",
+      "aliases": [
+        "The Name of the Wind"
+      ]
+    },
+    {
+      "name": "O Pequeno Príncipe",
+      "aliases": [
+        "Le Petit Prince",
+        "The Little Prince"
+      ]
+    },
+    {
+      "name": "O Poder do Agora",
+      "aliases": [
+        "The Power of Now"
+      ]
+    },
+    {
+      "name": "O Poder do Hábito",
+      "aliases": [
+        "The Power of Habit"
+      ]
+    },
+    {
+      "name": "O Poderoso Chefão",
+      "aliases": [
+        "The Godfather"
+      ]
+    },
+    {
+      "name": "O Príncipe",
+      "aliases": [
+        "Il Principe",
+        "The Prince"
+      ]
+    },
+    {
+      "name": "O Processo",
+      "aliases": [
+        "Der Process",
+        "The Trial"
+      ]
+    },
+    {
+      "name": "O Profeta",
+      "aliases": [
+        "The Prophet"
+      ]
+    },
+    {
+      "name": "O Retrato de Dorian Gray",
+      "aliases": [
+        "The Picture of Dorian Gray"
+      ]
+    },
+    {
+      "name": "O Segredo",
+      "aliases": [
+        "The Secret"
+      ]
+    },
+    {
+      "name": "O Senhor das Moscas",
+      "aliases": [
+        "Lord of the Flies"
+      ]
+    },
+    {
+      "name": "O Senhor dos Anéis",
+      "aliases": [
+        "The Lord of the Rings"
+      ]
+    },
+    {
+      "name": "O Silêncio dos Inocentes",
+      "aliases": [
+        "The Silence of the Lambs"
+      ]
+    },
+    {
+      "name": "O Sol Também se Levanta",
+      "aliases": [
+        "The Sun Also Rises"
+      ]
+    },
+    {
+      "name": "O Velho e o Mar",
+      "aliases": [
+        "The Old Man and the Sea"
+      ]
+    },
+    {
+      "name": "Odisseia",
+      "aliases": [
+        "A Odisseia",
+        "Odyssey"
+      ]
+    },
+    {
+      "name": "Oliver Twist",
+      "aliases": [
+        "Oliver Twist Charles Dickens"
+      ]
+    },
+    {
+      "name": "Onde os Fracos Não Têm Vez",
+      "aliases": [
+        "No Country for Old Men"
+      ]
+    },
+    {
+      "name": "Orgulho e Preconceito",
+      "aliases": [
+        "Pride and Prejudice"
+      ]
+    },
+    {
+      "name": "Os Homens que Não Amavam as Mulheres",
+      "aliases": [
+        "Män som hatar kvinnor",
+        "The Girl with the Dragon Tattoo"
+      ]
+    },
+    {
+      "name": "Os Irmãos Karamázov",
+      "aliases": [
+        "Bratya Karamazovy",
+        "The Brothers Karamazov"
+      ]
+    },
+    {
+      "name": "Os Miseráveis",
+      "aliases": [
+        "Les Misérables"
+      ]
+    },
+    {
+      "name": "Os Pilares da Terra",
+      "aliases": [
+        "The Pillars of the Earth"
+      ]
+    },
+    {
+      "name": "Os sete maridos de Evelyn Hugo",
+      "aliases": [
+        "The Seven Husbands of Evelyn Hugo"
+      ]
+    },
+    {
+      "name": "Os Três Mosqueteiros",
+      "aliases": [
+        "Les Trois Mousquetaires",
+        "The Three Musketeers"
+      ]
+    },
+    {
+      "name": "Outlander: A Viajante do Tempo",
+      "aliases": [
+        "Outlander"
+      ]
+    },
+    {
+      "name": "Pai Rico, Pai Pobre",
+      "aliases": [
+        "Rich Dad Poor Dad"
+      ]
+    },
+    {
+      "name": "Para Todos os Garotos que Já Amei",
+      "aliases": [
+        "To All the Boys I've Loved Before"
+      ]
+    },
+    {
+      "name": "Parque dos Dinossauros",
+      "aliases": [
+        "Jurassic Park"
+      ]
+    },
+    {
+      "name": "Peter Pan",
+      "aliases": [
+        "Peter and Wendy"
+      ]
+    },
+    {
+      "name": "Pinóquio",
+      "aliases": [
+        "Le avventure di Pinocchio",
+        "The Adventures of Pinocchio"
+      ]
+    },
+    {
+      "name": "Pollyanna",
+      "aliases": [
+        "Poliana"
+      ]
+    },
+    {
+      "name": "Por Quem os Sinos Dobram",
+      "aliases": [
+        "For Whom the Bell Tolls"
+      ]
+    },
+    {
+      "name": "Quem Mexeu no Meu Queijo?",
+      "aliases": [
+        "Who Moved My Cheese?"
+      ]
+    },
+    {
+      "name": "Rápido e Devagar",
+      "aliases": [
+        "Thinking, Fast and Slow"
+      ]
+    },
+    {
+      "name": "Razão e Sensibilidade",
+      "aliases": [
+        "Sense and Sensibility"
+      ]
+    },
+    {
+      "name": "Rebecca",
+      "aliases": [
+        "Rebecca Daphne du Maurier"
+      ]
+    },
+    {
+      "name": "Robinson Crusoé",
+      "aliases": [
+        "Robinson Crusoe"
+      ]
+    },
+    {
+      "name": "Romeu e Julieta",
+      "aliases": [
+        "Romeo and Juliet"
+      ]
+    },
+    {
+      "name": "Sapiens",
+      "aliases": [
+        "Sapiens: Uma Breve História da Humanidade",
+        "Sapiens: A Brief History of Humankind"
+      ]
+    },
+    {
+      "name": "Sidarta",
+      "aliases": [
+        "Siddhartha"
+      ]
+    },
+    {
+      "name": "Sob a Redoma",
+      "aliases": [
+        "Under the Dome"
+      ]
+    },
+    {
+      "name": "Sol da Meia-Noite",
+      "aliases": [
+        "Midnight Sun"
+      ]
+    },
+    {
+      "name": "Tudo é Rio",
+      "aliases": [
+        "Carla Madeira Tudo é Rio"
+      ]
+    },
+    {
+      "name": "Ulisses",
+      "aliases": [
+        "Ulysses"
+      ]
+    },
+    {
+      "name": "Um Conto de Duas Cidades",
+      "aliases": [
+        "A Tale of Two Cities"
+      ]
+    },
+    {
+      "name": "Uma Dobra no Tempo",
+      "aliases": [
+        "A Wrinkle in Time"
+      ]
+    },
+    {
+      "name": "Ursinho Pooh",
+      "aliases": [
+        "Winnie-the-Pooh"
+      ]
+    },
+    {
+      "name": "Verity",
+      "aliases": [
+        "Verity Colleen Hoover"
+      ]
+    },
+    {
+      "name": "Vermelho, Branco e Sangue Azul",
+      "aliases": [
+        "Red, White & Royal Blue"
+      ]
+    },
+    {
+      "name": "Viagem ao Centro da Terra",
+      "aliases": [
+        "Voyage au centre de la Terre",
+        "Journey to the Center of the Earth"
+      ]
+    },
+    {
+      "name": "Viagens de Gulliver",
+      "aliases": [
+        "Gulliver's Travels"
+      ]
+    },
+    {
+      "name": "Vinte Mil Léguas Submarinas",
+      "aliases": [
+        "Vingt mille lieues sous les mers",
+        "Twenty Thousand Leagues Under the Seas"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,643 @@
+{
+  "slug": "100-filmes-franquias-de-faroeste",
+  "title": "100 filmes e franquias de faroeste mais famosos",
+  "category": "Cinema",
+  "description": "Os 100 filmes e franquias de faroeste (western) mais famosos da história do cinema (sequências agrupadas na franquia).",
+  "tags": [
+    "faroeste",
+    "western",
+    "filmes",
+    "franquias",
+    "cinema"
+  ],
+  "items": [
+    {
+      "name": "3:10 to Yuma",
+      "aliases": [
+        "Os Indomáveis",
+        "Galante e Sanguinário"
+      ]
+    },
+    {
+      "name": "A Balada de Buster Scruggs",
+      "aliases": [
+        "The Ballad of Buster Scruggs"
+      ]
+    },
+    {
+      "name": "A Conquista do Oeste",
+      "aliases": [
+        "How the West Was Won"
+      ]
+    },
+    {
+      "name": "A Morte Anda a Cavalo",
+      "aliases": [
+        "Da uomo a uomo",
+        "Death Rides a Horse"
+      ]
+    },
+    {
+      "name": "A Proposta",
+      "aliases": [
+        "The Proposition"
+      ]
+    },
+    {
+      "name": "A Vingança de Jesse James",
+      "aliases": [
+        "O Assassinato de Jesse James pelo Covarde Robert Ford",
+        "The Assassination of Jesse James by the Coward Robert Ford"
+      ]
+    },
+    {
+      "name": "Alamo",
+      "aliases": [
+        "O Álamo",
+        "The Alamo"
+      ]
+    },
+    {
+      "name": "Alta Tensão",
+      "aliases": [
+        "Ouro e Sangue",
+        "Bone Tomahawk",
+        "Rastro de Maldade"
+      ]
+    },
+    {
+      "name": "Appaloosa",
+      "aliases": [
+        "Appaloosa: Uma Cidade Sem Lei"
+      ]
+    },
+    {
+      "name": "As Aventuras de Jeremiah Johnson",
+      "aliases": [
+        "Mais Forte que a Vingança",
+        "Jeremiah Johnson"
+      ]
+    },
+    {
+      "name": "Assassinos da Lua das Flores",
+      "aliases": [
+        "Killers of the Flower Moon"
+      ]
+    },
+    {
+      "name": "Ataque dos Cães",
+      "aliases": [
+        "O Poder do Cão",
+        "Ataque dos Cães",
+        "The Power of the Dog"
+      ]
+    },
+    {
+      "name": "Austrália",
+      "aliases": [
+        "Australia"
+      ]
+    },
+    {
+      "name": "Bacurau",
+      "aliases": [
+        "Bacurau Kleber Mendonça"
+      ]
+    },
+    {
+      "name": "Banzé no Oeste",
+      "aliases": [
+        "Blazing Saddles"
+      ]
+    },
+    {
+      "name": "Batalha no Forte",
+      "aliases": [
+        "Forte Apache",
+        "Fort Apache"
+      ]
+    },
+    {
+      "name": "Billy the Kid",
+      "aliases": [
+        "Pat Garrett e Billy the Kid",
+        "Pat Garrett and Billy the Kid"
+      ]
+    },
+    {
+      "name": "Bravura Indômita",
+      "aliases": [
+        "True Grit"
+      ]
+    },
+    {
+      "name": "Broken Trail",
+      "aliases": [
+        "Trilha Sem Fim"
+      ]
+    },
+    {
+      "name": "Búfalo Bill",
+      "aliases": [
+        "Buffalo Bill e os Índios",
+        "Buffalo Bill and the Indians"
+      ]
+    },
+    {
+      "name": "Butch Cassidy",
+      "aliases": [
+        "Butch Cassidy and the Sundance Kid"
+      ]
+    },
+    {
+      "name": "Caminho do Sucesso",
+      "aliases": [
+        "O Cavaleiro Elétrico",
+        "The Electric Horseman"
+      ]
+    },
+    {
+      "name": "Cat Ballou",
+      "aliases": [
+        "Dívida de Sangue"
+      ]
+    },
+    {
+      "name": "Cavalgada dos Proscritos",
+      "aliases": [
+        "The Long Riders"
+      ]
+    },
+    {
+      "name": "Céu Amarelo",
+      "aliases": [
+        "Yellow Sky"
+      ]
+    },
+    {
+      "name": "Cidade do Medo",
+      "aliases": [
+        "O Estranho Sem Nome",
+        "High Plains Drifter"
+      ]
+    },
+    {
+      "name": "Cimarron",
+      "aliases": [
+        "Cimarron 1931"
+      ]
+    },
+    {
+      "name": "Conduzido pelo Ódio",
+      "aliases": [
+        "O Rastro da Pantera",
+        "Track of the Cat"
+      ]
+    },
+    {
+      "name": "Cowboys & Aliens",
+      "aliases": [
+        "Cowboys e Aliens"
+      ]
+    },
+    {
+      "name": "Dança com Lobos",
+      "aliases": [
+        "Dances with Wolves"
+      ]
+    },
+    {
+      "name": "De Volta para o Futuro III",
+      "aliases": [
+        "Back to the Future Part III"
+      ]
+    },
+    {
+      "name": "Dead Man",
+      "aliases": [
+        "Dead Man Jim Jarmusch"
+      ]
+    },
+    {
+      "name": "Desaparecidas",
+      "aliases": [
+        "The Missing"
+      ]
+    },
+    {
+      "name": "Deus Perdoa, Eu Não!",
+      "aliases": [
+        "Dio perdona... io no!"
+      ]
+    },
+    {
+      "name": "Diabo a Quatro",
+      "aliases": [
+        "Os Profissionais",
+        "The Professionals"
+      ]
+    },
+    {
+      "name": "Django",
+      "aliases": [
+        "Django 1966"
+      ]
+    },
+    {
+      "name": "Django Livre",
+      "aliases": [
+        "Django Unchained"
+      ]
+    },
+    {
+      "name": "Duelo ao Sol",
+      "aliases": [
+        "Duel in the Sun"
+      ]
+    },
+    {
+      "name": "Duelo de Titãs",
+      "aliases": [
+        "Last Train from Gun Hill",
+        "O Último Trem de Gun Hill"
+      ]
+    },
+    {
+      "name": "El Dorado",
+      "aliases": [
+        "El Dorado Howard Hawks"
+      ]
+    },
+    {
+      "name": "El Topo",
+      "aliases": [
+        "El Topo Alejandro Jodorowsky"
+      ]
+    },
+    {
+      "name": "Era Uma Vez no Oeste",
+      "aliases": [
+        "Once Upon a Time in the West",
+        "C'era una volta il West"
+      ]
+    },
+    {
+      "name": "Faroeste Caboclo",
+      "aliases": [
+        "Faroeste Caboclo 2013"
+      ]
+    },
+    {
+      "name": "Gerônimo",
+      "aliases": [
+        "Geronimo: Uma Lenda Americana"
+      ]
+    },
+    {
+      "name": "Hombre",
+      "aliases": [
+        "Hombre Paul Newman"
+      ]
+    },
+    {
+      "name": "Hostis",
+      "aliases": [
+        "Hostiles"
+      ]
+    },
+    {
+      "name": "Hud, o Mais Forte",
+      "aliases": [
+        "Hud"
+      ]
+    },
+    {
+      "name": "Johnny Guitar",
+      "aliases": [
+        "Johnny Guitar Nicholas Ray"
+      ]
+    },
+    {
+      "name": "Josey Wales, o Fora-da-Lei",
+      "aliases": [
+        "The Outlaw Josey Wales"
+      ]
+    },
+    {
+      "name": "Laços de Fogo",
+      "aliases": [
+        "O Ouro de Mackenna",
+        "Mackenna's Gold"
+      ]
+    },
+    {
+      "name": "Legião Invencível",
+      "aliases": [
+        "She Wore a Yellow Ribbon"
+      ]
+    },
+    {
+      "name": "Lonesome Dove",
+      "aliases": [
+        "Os Pistoleiros do Oeste"
+      ]
+    },
+    {
+      "name": "Matar ou Morrer",
+      "aliases": [
+        "High Noon"
+      ]
+    },
+    {
+      "name": "Maverick",
+      "aliases": [
+        "Maverick 1994"
+      ]
+    },
+    {
+      "name": "Meu Nome é Ninguém",
+      "aliases": [
+        "Il mio nome è Nessuno",
+        "My Name Is Nobody"
+      ]
+    },
+    {
+      "name": "Meu Ódio Será Tua Herança",
+      "aliases": [
+        "The Wild Bunch"
+      ]
+    },
+    {
+      "name": "No Tempo das Diligências",
+      "aliases": [
+        "Stagecoach"
+      ]
+    },
+    {
+      "name": "O Cavaleiro Pálido",
+      "aliases": [
+        "Pale Rider"
+      ]
+    },
+    {
+      "name": "O Cavaleiro Solitário",
+      "aliases": [
+        "The Lone Ranger"
+      ]
+    },
+    {
+      "name": "O Grande Silêncio",
+      "aliases": [
+        "Il grande silenzio",
+        "The Great Silence"
+      ]
+    },
+    {
+      "name": "O Homem do Oeste",
+      "aliases": [
+        "Man of the West"
+      ]
+    },
+    {
+      "name": "O Homem que Matou o Facínora",
+      "aliases": [
+        "The Man Who Shot Liberty Valance"
+      ]
+    },
+    {
+      "name": "O Matador",
+      "aliases": [
+        "The Gunfighter"
+      ]
+    },
+    {
+      "name": "O Pequeno Grande Homem",
+      "aliases": [
+        "Little Big Man"
+      ]
+    },
+    {
+      "name": "O Preço de um Homem",
+      "aliases": [
+        "The Naked Spur"
+      ]
+    },
+    {
+      "name": "O Regresso",
+      "aliases": [
+        "The Revenant"
+      ]
+    },
+    {
+      "name": "O Tesouro de Sierra Madre",
+      "aliases": [
+        "The Treasure of the Sierra Madre"
+      ]
+    },
+    {
+      "name": "O Vale da Vingança",
+      "aliases": [
+        "Vengeance Valley"
+      ]
+    },
+    {
+      "name": "Onde os Fracos Não Têm Vez",
+      "aliases": [
+        "No Country for Old Men"
+      ]
+    },
+    {
+      "name": "Os 7 Magníficos",
+      "aliases": [
+        "Sete Homens e um Destino",
+        "The Magnificent Seven"
+      ]
+    },
+    {
+      "name": "Os Brutos Também Amam",
+      "aliases": [
+        "Shane"
+      ]
+    },
+    {
+      "name": "Os Desajustados",
+      "aliases": [
+        "The Misfits"
+      ]
+    },
+    {
+      "name": "Os Imperdoáveis",
+      "aliases": [
+        "Unforgiven"
+      ]
+    },
+    {
+      "name": "Os Irmãos Sisters",
+      "aliases": [
+        "The Sisters Brothers"
+      ]
+    },
+    {
+      "name": "Os Jovens Pistoleiros",
+      "aliases": [
+        "Young Guns"
+      ]
+    },
+    {
+      "name": "Os Oito Odiados",
+      "aliases": [
+        "The Hateful Eight"
+      ]
+    },
+    {
+      "name": "Pacto de Justiça",
+      "aliases": [
+        "Open Range"
+      ]
+    },
+    {
+      "name": "Paixão dos Fortes",
+      "aliases": [
+        "My Darling Clementine"
+      ]
+    },
+    {
+      "name": "Por um Punhado de Dólares",
+      "aliases": [
+        "Per un pugno di dollari",
+        "A Fistful of Dollars"
+      ]
+    },
+    {
+      "name": "Por Uns Dólares a Mais",
+      "aliases": [
+        "Per qualche dollaro in più",
+        "For a Few Dollars More"
+      ]
+    },
+    {
+      "name": "Quando Explode a Vingança",
+      "aliases": [
+        "Giù la testa",
+        "Duck, You Sucker!"
+      ]
+    },
+    {
+      "name": "Quando os Homens São Homens",
+      "aliases": [
+        "McCabe & Mrs. Miller"
+      ]
+    },
+    {
+      "name": "Rango",
+      "aliases": [
+        "Rango 2011"
+      ]
+    },
+    {
+      "name": "Rápida e Mortal",
+      "aliases": [
+        "The Quick and the Dead"
+      ]
+    },
+    {
+      "name": "Rastros de Ódio",
+      "aliases": [
+        "The Searchers"
+      ]
+    },
+    {
+      "name": "Rio Bravo",
+      "aliases": [
+        "Onde Começa o Inferno"
+      ]
+    },
+    {
+      "name": "Rio Grande",
+      "aliases": [
+        "Rio Grande John Ford"
+      ]
+    },
+    {
+      "name": "Rio Lobo",
+      "aliases": [
+        "Rio Lobo Howard Hawks"
+      ]
+    },
+    {
+      "name": "Rio Vermelho",
+      "aliases": [
+        "Red River"
+      ]
+    },
+    {
+      "name": "Sem Lei, Sem Alma",
+      "aliases": [
+        "Gunfight at the O.K. Corral"
+      ]
+    },
+    {
+      "name": "Seraphim Falls",
+      "aliases": [
+        "À Procura de Vingança"
+      ]
+    },
+    {
+      "name": "Silverado",
+      "aliases": [
+        "Silverado Lawrence Kasdan"
+      ]
+    },
+    {
+      "name": "Soldado Azul",
+      "aliases": [
+        "Soldier Blue"
+      ]
+    },
+    {
+      "name": "Tombstone",
+      "aliases": [
+        "Tombstone: A Justiça Está Chegando"
+      ]
+    },
+    {
+      "name": "Três Enterros",
+      "aliases": [
+        "The Three Burials of Melquiades Estrada"
+      ]
+    },
+    {
+      "name": "Três Homens em Conflito",
+      "aliases": [
+        "O Bom, o Mau e o Feio",
+        "The Good, the Bad and the Ugly"
+      ]
+    },
+    {
+      "name": "Trinity",
+      "aliases": [
+        "Chamam-me Trinity",
+        "They Call Me Trinity",
+        "Lo chiamavano Trinità"
+      ]
+    },
+    {
+      "name": "Um Pistoleiro Chamado Papaco",
+      "aliases": [
+        "Papaco"
+      ]
+    },
+    {
+      "name": "Winchester '73",
+      "aliases": [
+        "Winchester 73"
+      ]
+    },
+    {
+      "name": "Wyatt Earp",
+      "aliases": [
+        "Wyatt Earp Kevin Costner"
+      ]
+    }
+  ]
+}

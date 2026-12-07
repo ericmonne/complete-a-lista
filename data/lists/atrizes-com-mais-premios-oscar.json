@@ -1,0 +1,31 @@
+{
+  "slug": "atrizes-com-mais-premios-oscar",
+  "title": "Atrizes com mais prêmios do Oscar",
+  "category": "Cinema",
+  "description": "Todas as 22 atrizes que venceram 2 ou mais Oscars competitivos de atuação (Principal ou Coadjuvante), com o total de estatuetas entre parênteses.",
+  "tags": ["oscar", "atrizes", "cinema", "prêmios", "recordes"],
+  "items": [
+    { "name": "Bette Davis", "suffix": "(2)" },
+    { "name": "Cate Blanchett", "suffix": "(2)" },
+    { "name": "Dianne Wiest", "suffix": "(2)" },
+    { "name": "Elizabeth Taylor", "suffix": "(2)" },
+    { "name": "Emma Stone", "suffix": "(2)" },
+    { "name": "Frances McDormand", "suffix": "(3)" },
+    { "name": "Glenda Jackson", "suffix": "(2)" },
+    { "name": "Helen Hayes", "suffix": "(2)" },
+    { "name": "Hilary Swank", "suffix": "(2)" },
+    { "name": "Ingrid Bergman", "suffix": "(3)" },
+    { "name": "Jane Fonda", "suffix": "(2)" },
+    { "name": "Jessica Lange", "suffix": "(2)" },
+    { "name": "Jodie Foster", "suffix": "(2)" },
+    { "name": "Katharine Hepburn", "suffix": "(4)" },
+    { "name": "Luise Rainer", "suffix": "(2)" },
+    { "name": "Maggie Smith", "suffix": "(2)" },
+    { "name": "Meryl Streep", "suffix": "(3)" },
+    { "name": "Olivia de Havilland", "suffix": "(2)" },
+    { "name": "Renée Zellweger", "suffix": "(2)" },
+    { "name": "Sally Field", "suffix": "(2)" },
+    { "name": "Shelley Winters", "suffix": "(2)" },
+    { "name": "Vivien Leigh", "suffix": "(2)" }
+  ]
+}

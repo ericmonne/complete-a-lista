@@ -1,0 +1,33 @@
+{
+  "slug": "atores-com-mais-premios-oscar",
+  "title": "Atores com mais prêmios do Oscar",
+  "category": "Cinema",
+  "description": "Todos os 24 atores que venceram 2 ou mais Oscars competitivos de atuação (Principal ou Coadjuvante), com o total de estatuetas entre parênteses.",
+  "tags": ["oscar", "atores", "cinema", "prêmios", "recordes"],
+  "items": [
+    { "name": "Adrien Brody", "suffix": "(2)" },
+    { "name": "Anthony Hopkins", "suffix": "(2)" },
+    { "name": "Anthony Quinn", "suffix": "(2)" },
+    { "name": "Christoph Waltz", "suffix": "(2)" },
+    { "name": "Daniel Day-Lewis", "suffix": "(3)" },
+    { "name": "Denzel Washington", "suffix": "(2)" },
+    { "name": "Dustin Hoffman", "suffix": "(2)" },
+    { "name": "Fredric March", "suffix": "(2)" },
+    { "name": "Gary Cooper", "suffix": "(2)" },
+    { "name": "Gene Hackman", "suffix": "(2)" },
+    { "name": "Jack Lemmon", "suffix": "(2)" },
+    { "name": "Jack Nicholson", "suffix": "(3)" },
+    { "name": "Jason Robards", "suffix": "(2)" },
+    { "name": "Kevin Spacey", "suffix": "(2)" },
+    { "name": "Mahershala Ali", "suffix": "(2)" },
+    { "name": "Marlon Brando", "suffix": "(2)" },
+    { "name": "Melvyn Douglas", "suffix": "(2)" },
+    { "name": "Michael Caine", "suffix": "(2)" },
+    { "name": "Peter Ustinov", "suffix": "(2)" },
+    { "name": "Robert De Niro", "suffix": "(2)" },
+    { "name": "Sean Penn", "suffix": "(3)" },
+    { "name": "Spencer Tracy", "suffix": "(2)" },
+    { "name": "Tom Hanks", "suffix": "(2)" },
+    { "name": "Walter Brennan", "suffix": "(3)" }
+  ]
+}

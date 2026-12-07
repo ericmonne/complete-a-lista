@@ -1,0 +1,617 @@
+{
+  "slug": "100-filmes-franquias-de-comedia",
+  "title": "100 filmes e franquias de comédia mais famosos",
+  "category": "Cinema",
+  "description": "Os 100 filmes e franquias de comédia mais famosos do cinema (sequências agrupadas na franquia).",
+  "tags": [
+    "comédia",
+    "humor",
+    "filmes",
+    "franquias",
+    "cinema"
+  ],
+  "items": [
+    {
+      "name": "10 Coisas que Eu Odeio em Você",
+      "aliases": [
+        "10 Things I Hate About You"
+      ]
+    },
+    {
+      "name": "A Era do Gelo",
+      "aliases": [
+        "Ice Age"
+      ]
+    },
+    {
+      "name": "A Escolha Perfeita",
+      "aliases": [
+        "Pitch Perfect"
+      ]
+    },
+    {
+      "name": "A Família Addams",
+      "aliases": [
+        "The Addams Family"
+      ]
+    },
+    {
+      "name": "A Morte Lhe Cai Bem",
+      "aliases": [
+        "Death Becomes Her"
+      ]
+    },
+    {
+      "name": "A Pantera Cor-de-Rosa",
+      "aliases": [
+        "The Pink Panther"
+      ]
+    },
+    {
+      "name": "A Vida de Brian",
+      "aliases": [
+        "Monty Python's Life of Brian"
+      ]
+    },
+    {
+      "name": "A Vida Secreta de Walter Mitty",
+      "aliases": [
+        "The Secret Life of Walter Mitty"
+      ]
+    },
+    {
+      "name": "Ace Ventura",
+      "aliases": [
+        "Ace Ventura: Um Detetive Diferente"
+      ]
+    },
+    {
+      "name": "Alguém Tem que Ceder",
+      "aliases": [
+        "Something's Gotta Give"
+      ]
+    },
+    {
+      "name": "American Pie",
+      "aliases": [
+        "American Pie: A Primeira Vez é Inesquecível"
+      ]
+    },
+    {
+      "name": "Anjos da Lei",
+      "aliases": [
+        "21 Jump Street"
+      ]
+    },
+    {
+      "name": "Apertem os Cintos... O Piloto Sumiu!",
+      "aliases": [
+        "Airplane!"
+      ]
+    },
+    {
+      "name": "As Branquelas",
+      "aliases": [
+        "White Chicks"
+      ]
+    },
+    {
+      "name": "As Férias da Minha Vida",
+      "aliases": [
+        "Last Holiday"
+      ]
+    },
+    {
+      "name": "As Patricinhas de Beverly Hills",
+      "aliases": [
+        "Clueless"
+      ]
+    },
+    {
+      "name": "Austin Powers",
+      "aliases": [
+        "Austin Powers: Um Agente Nada Discreto"
+      ]
+    },
+    {
+      "name": "Barbie",
+      "aliases": [
+        "Barbie Greta Gerwig"
+      ]
+    },
+    {
+      "name": "Beetlejuice",
+      "aliases": [
+        "Os Fantasmas se Divertem"
+      ]
+    },
+    {
+      "name": "Borat",
+      "aliases": [
+        "Borat: O Segundo Melhor Repórter"
+      ]
+    },
+    {
+      "name": "Caça-Fantasmas",
+      "aliases": [
+        "Os Caça-Fantasmas",
+        "Ghostbusters"
+      ]
+    },
+    {
+      "name": "Click",
+      "aliases": [
+        "Click Adam Sandler"
+      ]
+    },
+    {
+      "name": "Como se Fosse a Primeira Vez",
+      "aliases": [
+        "50 First Dates"
+      ]
+    },
+    {
+      "name": "Corra que a Polícia Vem Aí!",
+      "aliases": [
+        "The Naked Gun"
+      ]
+    },
+    {
+      "name": "Curtindo a Vida Adoidado",
+      "aliases": [
+        "Ferris Bueller's Day Off"
+      ]
+    },
+    {
+      "name": "De Volta para o Futuro",
+      "aliases": [
+        "Back to the Future"
+      ]
+    },
+    {
+      "name": "Debi & Lóide",
+      "aliases": [
+        "Dumb and Dumber"
+      ]
+    },
+    {
+      "name": "Diário de uma Princesa",
+      "aliases": [
+        "O Diário da Princesa",
+        "The Princess Diaries"
+      ]
+    },
+    {
+      "name": "Doze é Demais",
+      "aliases": [
+        "Cheaper by the Dozen"
+      ]
+    },
+    {
+      "name": "Dr. Fantástico",
+      "aliases": [
+        "Dr. Strangelove"
+      ]
+    },
+    {
+      "name": "Ela é Demais",
+      "aliases": [
+        "She's All That"
+      ]
+    },
+    {
+      "name": "Entrando Numa Fria",
+      "aliases": [
+        "Meet the Parents"
+      ]
+    },
+    {
+      "name": "Escola de Rock",
+      "aliases": [
+        "School of Rock"
+      ]
+    },
+    {
+      "name": "Esqueceram de Mim",
+      "aliases": [
+        "Home Alone"
+      ]
+    },
+    {
+      "name": "Eu, Eu Mesmo e Irene",
+      "aliases": [
+        "Me, Myself & Irene"
+      ]
+    },
+    {
+      "name": "Eurotrip",
+      "aliases": [
+        "EuroTrip: Passaporte para a Confusão"
+      ]
+    },
+    {
+      "name": "Feitiço do Tempo",
+      "aliases": [
+        "Groundhog Day"
+      ]
+    },
+    {
+      "name": "Gente Grande",
+      "aliases": [
+        "Grown Ups"
+      ]
+    },
+    {
+      "name": "Golpe Baixo",
+      "aliases": [
+        "The Longest Yard"
+      ]
+    },
+    {
+      "name": "Juno",
+      "aliases": [
+        "Juno Jason Reitman"
+      ]
+    },
+    {
+      "name": "Legalmente Loira",
+      "aliases": [
+        "Legally Blonde"
+      ]
+    },
+    {
+      "name": "Loucademia de Polícia",
+      "aliases": [
+        "Police Academy"
+      ]
+    },
+    {
+      "name": "Mamma Mia!",
+      "aliases": [
+        "Mamma Mia"
+      ]
+    },
+    {
+      "name": "Mary Poppins",
+      "aliases": [
+        "Mary Poppins 1964"
+      ]
+    },
+    {
+      "name": "Meninas Malvadas",
+      "aliases": [
+        "Mean Girls"
+      ]
+    },
+    {
+      "name": "Minha Mãe é uma Peça",
+      "aliases": [
+        "Dona Hermínia"
+      ]
+    },
+    {
+      "name": "Miss Simpatia",
+      "aliases": [
+        "Miss Congeniality"
+      ]
+    },
+    {
+      "name": "Monty Python em Busca do Cálice Sagrado",
+      "aliases": [
+        "Monty Python and the Holy Grail"
+      ]
+    },
+    {
+      "name": "Mr. Bean",
+      "aliases": [
+        "As Férias de Mr. Bean"
+      ]
+    },
+    {
+      "name": "Mudança de Hábito",
+      "aliases": [
+        "Sister Act"
+      ]
+    },
+    {
+      "name": "Napoleon Dynamite",
+      "aliases": [
+        "Napoleon Dynamite 2004"
+      ]
+    },
+    {
+      "name": "Noivo Neurótico, Noiva Nervosa",
+      "aliases": [
+        "Annie Hall"
+      ]
+    },
+    {
+      "name": "Norbit",
+      "aliases": [
+        "Norbit Eddie Murphy"
+      ]
+    },
+    {
+      "name": "O Amor Não Tira Férias",
+      "aliases": [
+        "The Holiday"
+      ]
+    },
+    {
+      "name": "O Âncora",
+      "aliases": [
+        "Anchorman: The Legend of Ron Burgundy"
+      ]
+    },
+    {
+      "name": "O Auto da Compadecida",
+      "aliases": [
+        "A Dog's Will"
+      ]
+    },
+    {
+      "name": "O Diabo Veste Prada",
+      "aliases": [
+        "The Devil Wears Prada"
+      ]
+    },
+    {
+      "name": "O Diário de Bridget Jones",
+      "aliases": [
+        "Bridget Jones's Diary"
+      ]
+    },
+    {
+      "name": "O Ditador",
+      "aliases": [
+        "The Dictator"
+      ]
+    },
+    {
+      "name": "O Grande Hotel Budapeste",
+      "aliases": [
+        "The Grand Budapest Hotel"
+      ]
+    },
+    {
+      "name": "O Grande Lebowski",
+      "aliases": [
+        "The Big Lebowski"
+      ]
+    },
+    {
+      "name": "O Máskara",
+      "aliases": [
+        "The Mask"
+      ]
+    },
+    {
+      "name": "O Mentiroso",
+      "aliases": [
+        "Liar Liar"
+      ]
+    },
+    {
+      "name": "O Pai da Noiva",
+      "aliases": [
+        "Father of the Bride"
+      ]
+    },
+    {
+      "name": "O Paizão",
+      "aliases": [
+        "Big Daddy"
+      ]
+    },
+    {
+      "name": "O Pequenino",
+      "aliases": [
+        "Little Man"
+      ]
+    },
+    {
+      "name": "O Professor Aloprado",
+      "aliases": [
+        "The Nutty Professor"
+      ]
+    },
+    {
+      "name": "O Show de Truman",
+      "aliases": [
+        "The Truman Show"
+      ]
+    },
+    {
+      "name": "O Terminal",
+      "aliases": [
+        "The Terminal"
+      ]
+    },
+    {
+      "name": "O Todo Poderoso",
+      "aliases": [
+        "Bruce Almighty"
+      ]
+    },
+    {
+      "name": "O Virgem de 40 Anos",
+      "aliases": [
+        "The 40-Year-Old Virgin"
+      ]
+    },
+    {
+      "name": "Operação Cupido",
+      "aliases": [
+        "The Parent Trap"
+      ]
+    },
+    {
+      "name": "Os Excêntricos Tenenbaums",
+      "aliases": [
+        "The Royal Tenenbaums"
+      ]
+    },
+    {
+      "name": "Os Muppets",
+      "aliases": [
+        "The Muppets"
+      ]
+    },
+    {
+      "name": "Pequena Miss Sunshine",
+      "aliases": [
+        "Little Miss Sunshine"
+      ]
+    },
+    {
+      "name": "Quanto Mais Quente Melhor",
+      "aliases": [
+        "Some Like It Hot"
+      ]
+    },
+    {
+      "name": "Quero Ficar com Polly",
+      "aliases": [
+        "Along Came Polly"
+      ]
+    },
+    {
+      "name": "Quero Ser Grande",
+      "aliases": [
+        "Big"
+      ]
+    },
+    {
+      "name": "Se Beber, Não Case!",
+      "aliases": [
+        "The Hangover"
+      ]
+    },
+    {
+      "name": "Sexta-Feira Muito Louca",
+      "aliases": [
+        "Freaky Friday"
+      ]
+    },
+    {
+      "name": "Shaun of the Dead",
+      "aliases": [
+        "Todo Mundo Quase Morto"
+      ]
+    },
+    {
+      "name": "Shrek",
+      "aliases": [
+        "Shrek DreamWorks"
+      ]
+    },
+    {
+      "name": "Simplesmente Amor",
+      "aliases": [
+        "Love Actually"
+      ]
+    },
+    {
+      "name": "Superbad: É Hoje",
+      "aliases": [
+        "Superbad"
+      ]
+    },
+    {
+      "name": "Ted",
+      "aliases": [
+        "Ted Seth MacFarlane"
+      ]
+    },
+    {
+      "name": "Tempos Modernos",
+      "aliases": [
+        "Modern Times"
+      ]
+    },
+    {
+      "name": "Todo Mundo em Pânico",
+      "aliases": [
+        "Scary Movie"
+      ]
+    },
+    {
+      "name": "Tootsie",
+      "aliases": [
+        "Tootsie Dustin Hoffman"
+      ]
+    },
+    {
+      "name": "Trovão Tropical",
+      "aliases": [
+        "Tropic Thunder"
+      ]
+    },
+    {
+      "name": "Um Dia a Casa Cai",
+      "aliases": [
+        "The Money Pit"
+      ]
+    },
+    {
+      "name": "Um Morto Muito Louco",
+      "aliases": [
+        "Weekend at Bernie's"
+      ]
+    },
+    {
+      "name": "Um Príncipe em Nova York",
+      "aliases": [
+        "Coming to America"
+      ]
+    },
+    {
+      "name": "Um Tira da Pesada",
+      "aliases": [
+        "Beverly Hills Cop"
+      ]
+    },
+    {
+      "name": "Uma Babá Quase Perfeita",
+      "aliases": [
+        "Mrs. Doubtfire"
+      ]
+    },
+    {
+      "name": "Uma Linda Mulher",
+      "aliases": [
+        "Pretty Woman"
+      ]
+    },
+    {
+      "name": "Uma Noite no Museu",
+      "aliases": [
+        "Night at the Museum"
+      ]
+    },
+    {
+      "name": "Vizinhos",
+      "aliases": [
+        "Neighbors"
+      ]
+    },
+    {
+      "name": "Vovó... Zona",
+      "aliases": [
+        "Big Momma's House"
+      ]
+    },
+    {
+      "name": "Zoolander",
+      "aliases": [
+        "Zoolander Ben Stiller"
+      ]
+    },
+    {
+      "name": "Zumbilândia",
+      "aliases": [
+        "Zombieland"
+      ]
+    }
+  ]
+}

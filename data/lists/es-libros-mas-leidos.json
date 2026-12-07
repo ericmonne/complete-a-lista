@@ -1,0 +1,438 @@
+{
+  "slug": "es-libros-mas-leidos",
+  "title": "Los libros más leídos del mundo",
+  "category": "Literatura",
+  "language": "es",
+  "description": "100 de los libros más leídos, vendidos e influyentes del mundo en español, con traducción al portugués.",
+  "tags": [
+    "espanhol",
+    "español",
+    "libros",
+    "livros",
+    "literatura",
+    "lectura"
+  ],
+  "items": [
+    {
+      "name": "1984",
+      "translation": "1984"
+    },
+    {
+      "name": "Alicia en el país de las maravillas",
+      "translation": "Alice no País das Maravilhas"
+    },
+    {
+      "name": "Ana Karenina",
+      "translation": "Anna Kariênina"
+    },
+    {
+      "name": "Breve historia del tiempo",
+      "translation": "Uma Breve História do Tempo"
+    },
+    {
+      "name": "Cien años de soledad",
+      "translation": "Cem Anos de Solidão"
+    },
+    {
+      "name": "Cómo ganar amigos e influir sobre las personas",
+      "translation": "Como Fazer Amigos e Influenciar Pessoas"
+    },
+    {
+      "name": "Crimen y castigo",
+      "translation": "Crime e Castigo"
+    },
+    {
+      "name": "Cumbres borrascosas",
+      "translation": "O Morro dos Ventos Uivantes"
+    },
+    {
+      "name": "David Copperfield",
+      "translation": "David Copperfield"
+    },
+    {
+      "name": "Don Quijote de la Mancha",
+      "aliases": [
+        "Don Quijote"
+      ],
+      "translation": "Dom Quixote"
+    },
+    {
+      "name": "Drácula",
+      "translation": "Drácula"
+    },
+    {
+      "name": "Dune",
+      "translation": "Duna"
+    },
+    {
+      "name": "El alquimista",
+      "translation": "O Alquimista"
+    },
+    {
+      "name": "El amor en los tiempos del cólera",
+      "translation": "O Amor nos Tempos do Cólera"
+    },
+    {
+      "name": "El arte de la guerra",
+      "translation": "A Arte da Guerra"
+    },
+    {
+      "name": "El código Da Vinci",
+      "translation": "O Código Da Vinci"
+    },
+    {
+      "name": "El conde de Montecristo",
+      "translation": "O Conde de Monte Cristo"
+    },
+    {
+      "name": "El diario de Ana Frank",
+      "translation": "O Diário de Anne Frank"
+    },
+    {
+      "name": "El extranjero",
+      "translation": "O Estrangeiro"
+    },
+    {
+      "name": "El extraño caso del doctor Jekyll y el señor Hyde",
+      "translation": "O Médico e o Monstro"
+    },
+    {
+      "name": "El gran Gatsby",
+      "translation": "O Grande Gatsby"
+    },
+    {
+      "name": "El guardián entre el centeno",
+      "translation": "O Apanhador no Campo de Centeio"
+    },
+    {
+      "name": "El hobbit",
+      "translation": "O Hobbit"
+    },
+    {
+      "name": "El hombre en busca de sentido",
+      "translation": "Em Busca de Sentido"
+    },
+    {
+      "name": "El jardín secreto",
+      "translation": "O Jardim Secreto"
+    },
+    {
+      "name": "El león, la bruja y el armario",
+      "translation": "O Leão, a Feiticeira e o Guarda-Roupa"
+    },
+    {
+      "name": "El maravilloso mago de Oz",
+      "aliases": [
+        "El mago de Oz"
+      ],
+      "translation": "O Mágico de Oz"
+    },
+    {
+      "name": "El mundo de Sofía",
+      "translation": "O Mundo de Sofia"
+    },
+    {
+      "name": "El nombre de la rosa",
+      "translation": "O Nome da Rosa"
+    },
+    {
+      "name": "El padrino",
+      "translation": "O Poderoso Chefão"
+    },
+    {
+      "name": "El príncipe",
+      "translation": "O Príncipe"
+    },
+    {
+      "name": "El principito",
+      "translation": "O Pequeno Príncipe"
+    },
+    {
+      "name": "El resplandor",
+      "translation": "O Iluminado"
+    },
+    {
+      "name": "El retrato de Dorian Gray",
+      "translation": "O Retrato de Dorian Gray"
+    },
+    {
+      "name": "El señor de las moscas",
+      "translation": "O Senhor das Moscas"
+    },
+    {
+      "name": "El señor de los anillos",
+      "translation": "O Senhor dos Anéis"
+    },
+    {
+      "name": "El viejo y el mar",
+      "translation": "O Velho e o Mar"
+    },
+    {
+      "name": "Emma",
+      "translation": "Emma"
+    },
+    {
+      "name": "En busca del tiempo perdido",
+      "translation": "Em Busca do Tempo Perdido"
+    },
+    {
+      "name": "Ensayo sobre la ceguera",
+      "translation": "Ensaio sobre a Cegueira"
+    },
+    {
+      "name": "Fahrenheit 451",
+      "translation": "Fahrenheit 451"
+    },
+    {
+      "name": "Frankenstein",
+      "translation": "Frankenstein"
+    },
+    {
+      "name": "Grandes esperanzas",
+      "translation": "Grandes Esperanças"
+    },
+    {
+      "name": "Guerra y paz",
+      "translation": "Guerra e Paz"
+    },
+    {
+      "name": "Hábitos atómicos",
+      "translation": "Hábitos Atômicos"
+    },
+    {
+      "name": "Hamlet",
+      "translation": "Hamlet"
+    },
+    {
+      "name": "Harry Potter y el cáliz de fuego",
+      "translation": "Harry Potter e o Cálice de Fogo"
+    },
+    {
+      "name": "Harry Potter y el misterio del príncipe",
+      "translation": "Harry Potter e o Enigma do Príncipe"
+    },
+    {
+      "name": "Harry Potter y el prisionero de Azkaban",
+      "translation": "Harry Potter e o Prisioneiro de Azkaban"
+    },
+    {
+      "name": "Harry Potter y la cámara secreta",
+      "translation": "Harry Potter e a Câmara Secreta"
+    },
+    {
+      "name": "Harry Potter y la Orden del Fénix",
+      "translation": "Harry Potter e a Ordem da Fênix"
+    },
+    {
+      "name": "Harry Potter y la piedra filosofal",
+      "translation": "Harry Potter e a Pedra Filosofal"
+    },
+    {
+      "name": "Harry Potter y las reliquias de la Muerte",
+      "translation": "Harry Potter e as Relíquias da Morte"
+    },
+    {
+      "name": "Heidi",
+      "translation": "Heidi"
+    },
+    {
+      "name": "Historia de dos ciudades",
+      "translation": "Um Conto de Duas Cidades"
+    },
+    {
+      "name": "Ilíada",
+      "aliases": [
+        "La Ilíada"
+      ],
+      "translation": "Ilíada"
+    },
+    {
+      "name": "It",
+      "aliases": [
+        "Eso"
+      ],
+      "translation": "It: A Coisa"
+    },
+    {
+      "name": "Jane Eyre",
+      "translation": "Jane Eyre"
+    },
+    {
+      "name": "Juego de tronos",
+      "translation": "A Guerra dos Tronos"
+    },
+    {
+      "name": "La Biblia",
+      "translation": "A Bíblia Sagrada"
+    },
+    {
+      "name": "La casa de los espíritus",
+      "translation": "A Casa dos Espíritos"
+    },
+    {
+      "name": "La divina comedia",
+      "translation": "A Divina Comédia"
+    },
+    {
+      "name": "La isla del tesoro",
+      "translation": "A Ilha do Tesouro"
+    },
+    {
+      "name": "La ladrona de libros",
+      "translation": "A Menina que Roubava Livros"
+    },
+    {
+      "name": "La metamorfosis",
+      "translation": "A Metamorfose"
+    },
+    {
+      "name": "La Odisea",
+      "aliases": [
+        "Odisea"
+      ],
+      "translation": "Odisseia"
+    },
+    {
+      "name": "La sombra del viento",
+      "translation": "A Sombra do Vento"
+    },
+    {
+      "name": "La vuelta al mundo en ochenta días",
+      "translation": "A Volta ao Mundo em 80 Dias"
+    },
+    {
+      "name": "Las aventuras de Huckleberry Finn",
+      "translation": "As Aventuras de Huckleberry Finn"
+    },
+    {
+      "name": "Las aventuras de Sherlock Holmes",
+      "translation": "As Aventuras de Sherlock Holmes"
+    },
+    {
+      "name": "Las aventuras de Tom Sawyer",
+      "translation": "As Aventuras de Tom Sawyer"
+    },
+    {
+      "name": "Las crónicas de Narnia",
+      "translation": "As Crônicas de Nárnia"
+    },
+    {
+      "name": "Las uvas de la ira",
+      "translation": "As Vinhas da Ira"
+    },
+    {
+      "name": "Lo que el viento se llevó",
+      "translation": "E o Vento Levou"
+    },
+    {
+      "name": "Lolita",
+      "translation": "Lolita"
+    },
+    {
+      "name": "Los hermanos Karamazov",
+      "translation": "Os Irmãos Karamázov"
+    },
+    {
+      "name": "Los juegos del hambre",
+      "translation": "Jogos Vorazes"
+    },
+    {
+      "name": "Los miserables",
+      "translation": "Os Miseráveis"
+    },
+    {
+      "name": "Los tres mosqueteros",
+      "translation": "Os Três Mosqueteiros"
+    },
+    {
+      "name": "Macbeth",
+      "translation": "Macbeth"
+    },
+    {
+      "name": "Madame Bovary",
+      "translation": "Madame Bovary"
+    },
+    {
+      "name": "Matar a un ruiseñor",
+      "translation": "O Sol é para Todos / Matar um Rouxinol"
+    },
+    {
+      "name": "Moby-Dick",
+      "aliases": [
+        "Moby Dick"
+      ],
+      "translation": "Moby Dick"
+    },
+    {
+      "name": "Mujercitas",
+      "translation": "Mulherzinhas / Adoráveis Mulheres"
+    },
+    {
+      "name": "Orgullo y prejuicio",
+      "translation": "Orgulho e Preconceito"
+    },
+    {
+      "name": "Parque Jurásico",
+      "translation": "Parque dos Dinossauros"
+    },
+    {
+      "name": "Pedro Páramo",
+      "translation": "Pedro Páramo"
+    },
+    {
+      "name": "Peter Pan",
+      "translation": "Peter Pan"
+    },
+    {
+      "name": "Rebelión en la granja",
+      "translation": "A Revolução dos Bichos"
+    },
+    {
+      "name": "Robinson Crusoe",
+      "translation": "Robinson Crusoé"
+    },
+    {
+      "name": "Romeo y Julieta",
+      "translation": "Romeu e Julieta"
+    },
+    {
+      "name": "Sapiens",
+      "aliases": [
+        "Sapiens: De animales a dioses"
+      ],
+      "translation": "Sapiens: Uma Breve História da Humanidade"
+    },
+    {
+      "name": "Sentido y sensibilidad",
+      "translation": "Razão e Sensibilidade"
+    },
+    {
+      "name": "Siddhartha",
+      "translation": "Sidarta"
+    },
+    {
+      "name": "Sin novedad en el frente",
+      "translation": "Nada de Novo no Front"
+    },
+    {
+      "name": "Ulises",
+      "translation": "Ulisses"
+    },
+    {
+      "name": "Un mundo feliz",
+      "translation": "Admirável Mundo Novo"
+    },
+    {
+      "name": "Veinte mil leguas de viaje submarino",
+      "translation": "Vinte Mil Léguas Submarinas"
+    },
+    {
+      "name": "Viaje al centro de la Tierra",
+      "translation": "Viagem ao Centro da Terra"
+    },
+    {
+      "name": "Viajes de Gulliver",
+      "translation": "Viagens de Gulliver"
+    }
+  ]
+}
