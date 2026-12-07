@@ -80,6 +80,11 @@ test('loadAllLists loads all 31 lists sorted alphabetically and validates item c
       assert.ok(list.items.length > 200, `${list.slug} should allow more than 200 clubs`);
     } else if (list.slug.startsWith('200-')) {
       assert.equal(list.items.length, 200, `${list.slug} should have exactly 200 items`);
+      const lastItem = list.items[list.items.length - 1];
+      assert.ok(
+        lastItem.initial >= 'V',
+        `${list.slug} should span A-Z without truncation (got last item ${lastItem.name})`
+      );
     } else if (list.slug !== 'todos-os-paises-do-mundo') {
       assert.ok(list.items.length <= 200, `${list.slug} should respect 200 items default`);
     }
@@ -87,6 +92,35 @@ test('loadAllLists loads all 31 lists sorted alphabetically and validates item c
       assert.ok(
         comparePtBR(list.items[i - 1].name, list.items[i].name) <= 0,
         `Items in ${list.slug} not sorted: ${list.items[i - 1].name} before ${list.items[i].name}`
+      );
+    }
+  }
+});
+
+test('200-item lists include expected S-Z iconic entries', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+  const expectedEntries = [
+    ['200-maiores-cidades-do-mundo', ['São Paulo', 'Tóquio', 'Xangai', 'Rio de Janeiro']],
+    ['200-nomes-masculinos-brasil', ['Paulo', 'Pedro', 'Yuri']],
+    ['200-nomes-femininos-brasil', ['Vanessa', 'Vitória', 'Zilda']],
+    ['200-personagens-cinema-live-action', ['Yoda', 'Zorro', 'Wandinha Addams']],
+    ['200-personagens-masculinos-cinema-animacao', ['WALL-E', 'Woody']],
+    ['200-personagens-femininos-cinema-animacao', ['Zelda']],
+    ['200-personagens-masculinos-tv-live-action', ['Walter White']],
+    ['200-personagens-femininos-tv-live-action', ['Wandinha Addams']],
+    ['200-personagens-masculinos-tv-animacao', ['Wolverine', 'Zuko']],
+    ['200-personagens-femininos-tv-animacao', ['Zelda']],
+    ['200-personagens-literatura-ocidental', ['Winston Smith']]
+  ];
+
+  for (const [slug, names] of expectedEntries) {
+    const list = bySlug.get(slug);
+    assert.ok(list, `Missing list ${slug}`);
+    for (const name of names) {
+      assert.ok(
+        list.items.some((i) => i.name === name),
+        `Expected "${name}" in ${slug}`
       );
     }
   }
