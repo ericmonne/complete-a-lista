@@ -1,5 +1,37 @@
 const STORAGE_THEME_KEY = 'complete-a-lista-theme';
 const STORAGE_PROGRESS_KEY = 'complete-a-lista-progress';
+const IS_STATIC = document.documentElement.dataset.static === 'true';
+
+function normalizeRoutePath(rawPath) {
+  let p = String(rawPath || '').trim();
+  if (p.startsWith('#')) p = p.slice(1);
+  if (!p.startsWith('/')) p = `/${p}`;
+  return p === '' ? '/' : p;
+}
+
+function toHref(routePath) {
+  const clean = normalizeRoutePath(routePath);
+  return IS_STATIC ? `#${clean}` : clean;
+}
+
+function getCurrentRoutePath() {
+  return IS_STATIC
+    ? normalizeRoutePath(window.location.hash || '/')
+    : normalizeRoutePath(window.location.pathname || '/');
+}
+
+function apiUrlLists() {
+  return IS_STATIC ? './api/lists.json' : '/api/lists';
+}
+
+function apiUrlCategories() {
+  return IS_STATIC ? './api/categories.json' : '/api/categories';
+}
+
+function apiUrlListDetail(slug) {
+  const encoded = encodeURIComponent(slug);
+  return IS_STATIC ? `./api/lists/${encoded}.json` : `/api/lists/${encoded}`;
+}
 
 const state = {
   categories: [],
@@ -224,7 +256,7 @@ function filterListsLocal(lists, query) {
 
 function renderSidebar() {
   const q = normalizeText(state.sidebarQuery);
-  const currentPath = window.location.pathname;
+  const currentPath = getCurrentRoutePath();
   const activeSlug = currentPath.startsWith('/jogo/')
     ? decodeURIComponent(currentPath.slice('/jogo/'.length).replace(/\/+$/, ''))
     : '';
@@ -257,7 +289,7 @@ function renderSidebar() {
           foundCount > 0 ? `${foundCount}/${list.itemCount}` : `${list.itemCount}`;
 
         return `
-          <a href="/jogo/${encodeURIComponent(list.slug)}" class="${classes.join(' ')}" data-link>
+          <a href="${toHref(`/jogo/${encodeURIComponent(list.slug)}`)}" class="${classes.join(' ')}" data-link>
             <span class="sidebar-list-title">${escapeHtml(list.title)}</span>
             <span class="count-pill">${escapeHtml(badgeText)}</span>
           </a>
@@ -325,7 +357,7 @@ function startTimer() {
 
 function updateNavActiveState(pathname) {
   document.querySelectorAll('.nav-pill').forEach((pill) => {
-    const target = pill.getAttribute('href');
+    const target = normalizeRoutePath(pill.getAttribute('href'));
     pill.classList.toggle('active', target === pathname);
   });
 }
@@ -354,7 +386,7 @@ function renderListCard(list) {
         </div>
       </div>
       <div class="list-card-footer">
-        <a href="/jogo/${encodeURIComponent(list.slug)}" class="play-link" data-link>
+        <a href="${toHref(`/jogo/${encodeURIComponent(list.slug)}`)}" class="play-link" data-link>
           Jogar agora →
         </a>
       </div>
@@ -381,12 +413,12 @@ function renderHomeView() {
         Todas as listas estão organizadas em ordem alfabética!
       </p>
       <div class="hero-actions">
-        <a href="/listas" class="btn-primary" data-link>
+        <a href="${toHref('/listas')}" class="btn-primary" data-link>
           Ver todas as listas
         </a>
         ${
           bolsa
-            ? `<a href="/jogo/${encodeURIComponent(bolsa.slug)}" class="btn-secondary" data-link>
+            ? `<a href="${toHref(`/jogo/${encodeURIComponent(bolsa.slug)}`)}" class="btn-secondary" data-link>
                 Jogar: ${escapeHtml(bolsa.title)}
               </a>`
             : ''
@@ -402,7 +434,7 @@ function renderHomeView() {
     <section>
       <div class="section-header">
         <h2 class="section-title">Listas em destaque</h2>
-        <a href="/listas" class="btn-neutral" data-link>Explorar catálogo completo →</a>
+        <a href="${toHref('/listas')}" class="btn-neutral" data-link>Explorar catálogo completo →</a>
       </div>
       <div class="lists-grid">
         ${featured.map(renderListCard).join('')}
@@ -436,8 +468,8 @@ function renderCatalogView() {
         <h1 class="section-title" style="font-size: 1.75rem;">Todas as Listas</h1>
         <p class="game-desc">Todas as listas disponíveis para jogo, organizadas em ordem alfabética.</p>
       </div>
-      <a href="/api/lists" target="_blank" rel="noopener" class="endpoint-link" title="Abrir endpoint JSON com todas as listas">
-        GET /api/lists ↗
+      <a href="${apiUrlLists()}" target="_blank" rel="noopener" class="endpoint-link" title="Abrir endpoint JSON com todas as listas">
+        ${IS_STATIC ? 'GET api/lists.json ↗' : 'GET /api/lists ↗'}
       </a>
     </div>
 
@@ -623,9 +655,9 @@ function renderGameView(list) {
 
   mainContent.innerHTML = `
     <nav class="breadcrumb" aria-label="Caminho">
-      <a href="/" data-link>Início</a>
+      <a href="${toHref('/')}" data-link>Início</a>
       <span>/</span>
-      <a href="/listas" data-link>Todas as Listas</a>
+      <a href="${toHref('/listas')}" data-link>Todas as Listas</a>
       <span>/</span>
       <span>${escapeHtml(list.category)}</span>
       <span>/</span>
@@ -838,7 +870,7 @@ function renderGameView(list) {
 async function openGameBySlug(slug) {
   mainContent.innerHTML = '<div class="loading-state">Carregando jogo...</div>';
   try {
-    const res = await fetch(`/api/lists/${encodeURIComponent(slug)}`);
+    const res = await fetch(apiUrlListDetail(slug));
     if (!res.ok) {
       stopTimer();
       state.currentList = null;
@@ -846,7 +878,7 @@ async function openGameBySlug(slug) {
         <div class="empty-state">
           <h2>Lista não encontrada</h2>
           <p>Não encontramos o jogo solicitado.</p>
-          <a href="/listas" class="btn-primary" data-link>Ver todas as listas</a>
+          <a href="${toHref('/listas')}" class="btn-primary" data-link>Ver todas as listas</a>
         </div>
       `;
       return;
@@ -874,9 +906,14 @@ async function openGameBySlug(slug) {
   }
 }
 
-async function navigate(pathname, push = true) {
-  if (push && window.location.pathname !== pathname) {
-    window.history.pushState({}, '', pathname);
+async function navigate(rawPath, push = true) {
+  const pathname = normalizeRoutePath(rawPath);
+  if (push && getCurrentRoutePath() !== pathname) {
+    if (IS_STATIC) {
+      window.location.hash = `#${pathname}`;
+    } else {
+      window.history.pushState({}, '', pathname);
+    }
   }
   updateNavActiveState(pathname);
 
@@ -921,21 +958,21 @@ async function bootstrap() {
     }
   });
 
-  window.addEventListener('popstate', () => {
-    navigate(window.location.pathname, false);
+  window.addEventListener(IS_STATIC ? 'hashchange' : 'popstate', () => {
+    navigate(getCurrentRoutePath(), false);
   });
 
   try {
     const [listsRes, catsRes] = await Promise.all([
-      fetch('/api/lists'),
-      fetch('/api/categories')
+      fetch(apiUrlLists()),
+      fetch(apiUrlCategories())
     ]);
     const listsData = await listsRes.json();
     const catsData = await catsRes.json();
     state.lists = listsData.lists || [];
     state.categories = catsData.categories || [];
     renderSidebar();
-    await navigate(window.location.pathname, false);
+    await navigate(getCurrentRoutePath(), false);
   } catch {
     mainContent.innerHTML =
       '<div class="empty-state">Não foi possível conectar ao servidor.</div>';

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -11,6 +12,7 @@ import {
   normalizeText,
   searchLists
 } from '../lib/lists.js';
+import { buildPages } from '../scripts/build-pages.js';
 import { createServer } from '../server.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -247,5 +249,46 @@ test('HTTP server serves API endpoints, SPA routes, and 404 responses', async ()
     }
   } finally {
     await new Promise((resolve) => server.close(resolve));
+  }
+});
+
+test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
+  const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
+  try {
+    const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
+    assert.equal(result.totalLists, 31);
+    assert.ok(result.totalCategories >= 8);
+
+    const indexHtml = fs.readFileSync(path.join(tempOut, 'index.html'), 'utf8');
+    assert.ok(indexHtml.includes('data-static="true"'));
+    assert.ok(indexHtml.includes('href="./styles.css"'));
+    assert.ok(indexHtml.includes('src="./app.js"'));
+    assert.ok(indexHtml.includes('href="#/listas"'));
+
+    assert.ok(fs.existsSync(path.join(tempOut, '.nojekyll')));
+    assert.ok(fs.existsSync(path.join(tempOut, '404.html')));
+    assert.ok(fs.existsSync(path.join(tempOut, 'styles.css')));
+    assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
+
+    const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
+    assert.equal(listsJson.total, 31);
+    assert.equal(listsJson.lists.length, 31);
+
+    const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
+    assert.equal(catsJson.totalCategories, result.totalCategories);
+
+    const bolsa = JSON.parse(
+      fs.readFileSync(path.join(tempOut, 'api', 'lists', 'tem-na-bolsa-de-mulher.json'), 'utf8')
+    );
+    assert.equal(bolsa.slug, 'tem-na-bolsa-de-mulher');
+    assert.ok(bolsa.items.length > 0);
+
+    const clubs = JSON.parse(
+      fs.readFileSync(path.join(tempOut, 'api', 'lists', '200-clubes-de-futebol-do-mundo.json'), 'utf8')
+    );
+    assert.equal(clubs.slug, '200-clubes-de-futebol-do-mundo');
+    assert.equal(clubs.items.length, 239);
+  } finally {
+    fs.rmSync(tempOut, { recursive: true, force: true });
   }
 });

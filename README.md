@@ -30,6 +30,16 @@ Acesse `http://localhost:3000` no navegador.
 npm test
 ```
 
+## Publicação no GitHub Pages (GitHub Actions)
+
+Para gerar o build estático localmente na pasta `dist/`:
+
+```powershell
+npm run build:pages
+```
+
+O workflow [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml) executa `npm test` e `npm run build:pages` automaticamente a cada push na branch `main` e publica a pasta `dist/` no GitHub Pages (certifique-se de selecionar **GitHub Actions** em **Settings → Pages → Source**).
+
 ## Endpoints da API
 
 - `GET /api/lists`: lista todas as listas disponíveis em ordem alfabética (suporta `?q=` e `?category=`).
