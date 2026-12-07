@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Complete a Lista</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button
+          id="sidebar-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Alternar barra lateral de listas"
+          aria-expanded="true"
+          title="Abrir/fechar menu de listas"
+        >
+          <span class="hamburger-icon" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+        <a href="/" class="brand" data-link>
+          <span class="brand-badge" aria-hidden="true">A?</span>
+          <span class="brand-text">Complete a Lista</span>
+        </a>
+      </div>
+
+      <nav class="topbar-actions" aria-label="Navegação principal">
+        <a href="/" class="nav-pill" data-link data-nav="home">Início</a>
+        <a href="/listas" class="nav-pill" data-link data-nav="listas">Todas as Listas</a>
+        <button
+          id="theme-toggle"
+          class="theme-btn"
+          type="button"
+          aria-label="Alternar entre modo claro e modo escuro"
+        >
+          <span id="theme-icon" aria-hidden="true">🌙</span>
+          <span id="theme-label">Modo escuro</span>
+        </button>
+      </nav>
+    </header>
+
+    <div class="workspace">
+      <aside id="sidebar" class="sidebar" aria-label="Menu lateral de listas por categoria">
+        <div class="sidebar-header">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input
+              id="sidebar-search"
+              type="search"
+              placeholder="Buscar listas (ex: bolsa)..."
+              autocomplete="off"
+              aria-label="Buscar listas no menu lateral"
+            />
+          </div>
+        </div>
+
+        <div class="sidebar-scroll">
+          <details id="sidebar-root-toggle" class="root-toggle" open>
+            <summary class="root-toggle-summary">
+              <span>Listas por Categoria</span>
+              <span id="sidebar-total-badge" class="count-pill">0</span>
+            </summary>
+            <div id="sidebar-categories" class="sidebar-categories"></div>
+          </details>
+        </div>
+
+        <div class="sidebar-footer">
+          <a href="/listas" class="sidebar-all-btn" data-link>
+            Ver todas as listas
+          </a>
+        </div>
+      </aside>
+
+      <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+      <main id="main-content" class="main-content" tabindex="-1">
+        <div class="loading-state">Carregando listas...</div>
+      </main>
+    </div>
+  </div>
+
+  <div
+    id="confirm-modal"
+    class="modal-backdrop"
+    hidden
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="confirm-modal-title"
+  >
+    <div class="modal-card">
+      <h2 id="confirm-modal-title" class="modal-title">Revelar todas as respostas?</h2>
+      <p id="confirm-modal-message" class="modal-message">
+        Tem certeza de que deseja revelar todos os itens restantes desta lista? O cronômetro será parado e os itens não encontrados serão marcados como revelados.
+      </p>
+      <div class="modal-actions">
+        <button id="confirm-cancel" type="button" class="btn-neutral">Cancelar</button>
+        <button id="confirm-accept" type="button" class="btn-secondary">Sim, revelar tudo</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

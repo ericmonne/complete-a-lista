@@ -1,0 +1,10 @@
+{
+  "name": "complete-a-lista",
+  "version": "1.0.0",
+  "description": "Jogo de adivinhação de listas por categoria com dica de primeira letra e quantidade de letras.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

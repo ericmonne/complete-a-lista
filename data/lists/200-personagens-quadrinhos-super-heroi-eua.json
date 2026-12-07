@@ -1,0 +1,914 @@
+{
+  "slug": "200-personagens-quadrinhos-super-heroi-eua",
+  "title": "200 personagens mais famosos dos quadrinhos de super-herói dos EUA",
+  "category": "Quadrinhos",
+  "description": "Heróis, anti-heróis e vilões clássicos da Marvel, DC, Image e outras editoras norte-americanas.",
+  "tags": [
+    "quadrinhos",
+    "super-heróis",
+    "marvel",
+    "dc",
+    "comics",
+    "eua"
+  ],
+  "items": [
+    {
+      "name": "Abominável",
+      "aliases": [
+        "Abomination"
+      ]
+    },
+    {
+      "name": "Abutre",
+      "aliases": [
+        "Vulture"
+      ]
+    },
+    {
+      "name": "Adam Warlock",
+      "aliases": [
+        "Warlock"
+      ]
+    },
+    {
+      "name": "Adão Negro",
+      "aliases": [
+        "Black Adam"
+      ]
+    },
+    "Agente Americano",
+    {
+      "name": "Agente Venom",
+      "aliases": [
+        "Flash Thompson"
+      ]
+    },
+    {
+      "name": "Águia Americana",
+      "aliases": [
+        "Vance Astro"
+      ]
+    },
+    {
+      "name": "Aniquilador",
+      "aliases": [
+        "Annihilus"
+      ]
+    },
+    {
+      "name": "Anjo",
+      "aliases": [
+        "Arcanjo",
+        "Angel"
+      ]
+    },
+    {
+      "name": "Antivenom",
+      "aliases": [
+        "Anti-Venom"
+      ]
+    },
+    "Apocalipse",
+    "Aquaman",
+    "Ares",
+    {
+      "name": "Arlequina",
+      "aliases": [
+        "Harley Quinn"
+      ]
+    },
+    {
+      "name": "Arqueiro Verde",
+      "aliases": [
+        "Green Arrow",
+        "Oliver Queen"
+      ]
+    },
+    {
+      "name": "Arraia Negra",
+      "aliases": [
+        "Black Manta"
+      ]
+    },
+    {
+      "name": "Asa Noturna",
+      "aliases": [
+        "Nightwing",
+        "Dick Grayson"
+      ]
+    },
+    "Atômica",
+    "Azrael",
+    "Bane",
+    "Banshee",
+    {
+      "name": "Barão Zemo",
+      "aliases": [
+        "Zemo"
+      ]
+    },
+    {
+      "name": "Batgirl",
+      "aliases": [
+        "Barbara Gordon"
+      ]
+    },
+    {
+      "name": "Batman",
+      "aliases": [
+        "Bruce Wayne",
+        "Homem-Morcego"
+      ]
+    },
+    {
+      "name": "Batwoman",
+      "aliases": [
+        "Kate Kane"
+      ]
+    },
+    {
+      "name": "Besouro Azul",
+      "aliases": [
+        "Blue Beetle"
+      ]
+    },
+    {
+      "name": "Beta Ray Bill",
+      "aliases": [
+        "Bill Raio Beta"
+      ]
+    },
+    "Bishop",
+    "Bizarro",
+    "Blade",
+    {
+      "name": "Bomba-Relógio",
+      "aliases": [
+        "Rick Jones"
+      ]
+    },
+    "Brainiac",
+    {
+      "name": "Cable",
+      "aliases": [
+        "Nathan Summers"
+      ]
+    },
+    {
+      "name": "Caçador de Marte",
+      "aliases": [
+        "J'onn J'onzz",
+        "Martian Manhunter"
+      ]
+    },
+    {
+      "name": "Canário Negro",
+      "aliases": [
+        "Black Canary"
+      ]
+    },
+    {
+      "name": "Capitã Marvel",
+      "aliases": [
+        "Carol Danvers",
+        "Ms. Marvel"
+      ]
+    },
+    {
+      "name": "Capitão América",
+      "aliases": [
+        "Steve Rogers"
+      ]
+    },
+    {
+      "name": "Capitão Britânia",
+      "aliases": [
+        "Captain Britain"
+      ]
+    },
+    {
+      "name": "Capitão Frio",
+      "aliases": [
+        "Captain Cold"
+      ]
+    },
+    {
+      "name": "Capuz Vermelho",
+      "aliases": [
+        "Red Hood",
+        "Jason Todd"
+      ]
+    },
+    {
+      "name": "Carnificina",
+      "aliases": [
+        "Carnage"
+      ]
+    },
+    {
+      "name": "Cavaleiro da Lua",
+      "aliases": [
+        "Moon Knight"
+      ]
+    },
+    {
+      "name": "Caveira Vermelha",
+      "aliases": [
+        "Red Skull"
+      ]
+    },
+    "Charada",
+    {
+      "name": "Cheetah",
+      "aliases": [
+        "Mulher-Leopardo"
+      ]
+    },
+    "Choque",
+    {
+      "name": "Ciborgue",
+      "aliases": [
+        "Cyborg"
+      ]
+    },
+    {
+      "name": "Ciclope",
+      "aliases": [
+        "Cyclops",
+        "Scott Summers"
+      ]
+    },
+    "Colossus",
+    {
+      "name": "Conan, o Bárbaro",
+      "aliases": [
+        "Conan"
+      ]
+    },
+    {
+      "name": "Constantine",
+      "aliases": [
+        "John Constantine"
+      ]
+    },
+    {
+      "name": "Coringa",
+      "aliases": [
+        "Joker"
+      ]
+    },
+    {
+      "name": "Corvo",
+      "aliases": [
+        "The Crow"
+      ]
+    },
+    {
+      "name": "Cristal",
+      "aliases": [
+        "Dazzler"
+      ]
+    },
+    {
+      "name": "Crocodilo",
+      "aliases": [
+        "Killer Croc"
+      ]
+    },
+    "Daken",
+    "Darkseid",
+    {
+      "name": "Deadpool",
+      "aliases": [
+        "Wade Wilson"
+      ]
+    },
+    "Demolidor",
+    "Dentes-de-Sabre",
+    "Desafiador",
+    {
+      "name": "Destruidor",
+      "aliases": [
+        "Drax",
+        "Drax o Destruidor"
+      ]
+    },
+    "Domino",
+    {
+      "name": "Donatello",
+      "aliases": [
+        "Tartaruga Ninja Donatello"
+      ]
+    },
+    {
+      "name": "Doutor Destino",
+      "aliases": [
+        "Doctor Doom",
+        "Victor Von Doom"
+      ]
+    },
+    {
+      "name": "Doutor Estranho",
+      "aliases": [
+        "Doctor Strange",
+        "Stephen Strange"
+      ]
+    },
+    {
+      "name": "Doutor Manhattan",
+      "aliases": [
+        "Doctor Manhattan"
+      ]
+    },
+    {
+      "name": "Doutor Octopus",
+      "aliases": [
+        "Doctor Octopus",
+        "Otto Octavius"
+      ]
+    },
+    {
+      "name": "Duas-Caras",
+      "aliases": [
+        "Two-Face",
+        "Harvey Dent"
+      ]
+    },
+    {
+      "name": "Duende Verde",
+      "aliases": [
+        "Green Goblin",
+        "Norman Osborn"
+      ]
+    },
+    "Electro",
+    "Elektra",
+    {
+      "name": "Emma Frost",
+      "aliases": [
+        "Rainha Branca"
+      ]
+    },
+    {
+      "name": "Encantor",
+      "aliases": [
+        "Enchantress"
+      ]
+    },
+    {
+      "name": "Enxame",
+      "aliases": [
+        "Swarm"
+      ]
+    },
+    "Espantalho",
+    {
+      "name": "Espectro",
+      "aliases": [
+        "The Spectre"
+      ]
+    },
+    {
+      "name": "Estelar",
+      "aliases": [
+        "Starfire"
+      ]
+    },
+    "Estrela Polar",
+    {
+      "name": "Etéreo",
+      "aliases": [
+        "Phantom Stranger"
+      ]
+    },
+    {
+      "name": "Exterminador",
+      "aliases": [
+        "Deathstroke",
+        "Slade Wilson"
+      ]
+    },
+    {
+      "name": "Falcão",
+      "aliases": [
+        "Falcon",
+        "Sam Wilson"
+      ]
+    },
+    {
+      "name": "Falcão Noturno",
+      "aliases": [
+        "Nighthawk"
+      ]
+    },
+    {
+      "name": "Fanático",
+      "aliases": [
+        "Juggernaut"
+      ]
+    },
+    "Fantasma",
+    {
+      "name": "Feiticeira Escarlate",
+      "aliases": [
+        "Scarlet Witch",
+        "Wanda Maximoff"
+      ]
+    },
+    {
+      "name": "Fênix",
+      "aliases": [
+        "Jean Grey",
+        "Fênix Negra"
+      ]
+    },
+    {
+      "name": "Fera",
+      "aliases": [
+        "Beast",
+        "Hank McCoy"
+      ]
+    },
+    "Flash",
+    {
+      "name": "Flash Reverso",
+      "aliases": [
+        "Reverse-Flash",
+        "Eobard Thawne"
+      ]
+    },
+    "Galactus",
+    "Gambit",
+    "Gamora",
+    {
+      "name": "Gata Negra",
+      "aliases": [
+        "Black Cat",
+        "Felicia Hardy"
+      ]
+    },
+    {
+      "name": "Gavião Arqueiro",
+      "aliases": [
+        "Hawkeye",
+        "Clint Barton"
+      ]
+    },
+    {
+      "name": "Gavião Negro",
+      "aliases": [
+        "Hawkman"
+      ]
+    },
+    {
+      "name": "Gladiador Dourado",
+      "aliases": [
+        "Booster Gold"
+      ]
+    },
+    "Gorila Grodd",
+    "Groot",
+    {
+      "name": "Guardião",
+      "aliases": [
+        "Guardian"
+      ]
+    },
+    {
+      "name": "Hela",
+      "aliases": [
+        "Hela de Asgard"
+      ]
+    },
+    "Hellboy",
+    {
+      "name": "Hera Venenosa",
+      "aliases": [
+        "Poison Ivy"
+      ]
+    },
+    "Homelander",
+    {
+      "name": "Homem de Ferro",
+      "aliases": [
+        "Iron Man",
+        "Tony Stark"
+      ]
+    },
+    {
+      "name": "Homem de Gelo",
+      "aliases": [
+        "Iceman"
+      ]
+    },
+    {
+      "name": "Homem-Aranha",
+      "aliases": [
+        "Spider-Man",
+        "Peter Parker"
+      ]
+    },
+    {
+      "name": "Homem-Borracha",
+      "aliases": [
+        "Plastic Man"
+      ]
+    },
+    {
+      "name": "Homem-Elástico",
+      "aliases": [
+        "Elongated Man"
+      ]
+    },
+    {
+      "name": "Homem-Formiga",
+      "aliases": [
+        "Ant-Man",
+        "Hank Pym",
+        "Scott Lang"
+      ]
+    },
+    {
+      "name": "Homem-Hídrico",
+      "aliases": [
+        "Hydro-Man"
+      ]
+    },
+    {
+      "name": "Homem-Múltiplo",
+      "aliases": [
+        "Multiple Man"
+      ]
+    },
+    "Hulk",
+    {
+      "name": "Invencível",
+      "aliases": [
+        "Invincible",
+        "Mark Grayson"
+      ]
+    },
+    {
+      "name": "Jessica Jones",
+      "aliases": [
+        "Safira"
+      ]
+    },
+    "Jubileu",
+    "Justiceiro",
+    {
+      "name": "Kang, o Conquistador",
+      "aliases": [
+        "Kang"
+      ]
+    },
+    {
+      "name": "Kate Bishop",
+      "aliases": [
+        "Gaviã Arqueira"
+      ]
+    },
+    "Killmonger",
+    {
+      "name": "Kraven, o Caçador",
+      "aliases": [
+        "Kraven"
+      ]
+    },
+    {
+      "name": "Lanterna Verde",
+      "aliases": [
+        "Green Lantern",
+        "Hal Jordan",
+        "John Stewart"
+      ]
+    },
+    {
+      "name": "Lex Luthor",
+      "aliases": [
+        "Luthor"
+      ]
+    },
+    {
+      "name": "Líder",
+      "aliases": [
+        "The Leader"
+      ]
+    },
+    "Lobo",
+    "Loki",
+    "Luke Cage",
+    "M.O.D.O.K.",
+    "Magia",
+    "Magneto",
+    "Man-Thing",
+    "Mandarim",
+    {
+      "name": "Máquina de Combate",
+      "aliases": [
+        "War Machine",
+        "James Rhodes"
+      ]
+    },
+    {
+      "name": "Mercúrio",
+      "aliases": [
+        "Quicksilver",
+        "Pietro Maximoff"
+      ]
+    },
+    "Metallo",
+    {
+      "name": "Miles Morales",
+      "aliases": [
+        "Homem-Aranha Miles Morales"
+      ]
+    },
+    "Mistério",
+    {
+      "name": "Mística",
+      "aliases": [
+        "Mystique"
+      ]
+    },
+    {
+      "name": "Monstro do Pântano",
+      "aliases": [
+        "Swamp Thing"
+      ]
+    },
+    {
+      "name": "Morbius",
+      "aliases": [
+        "Vampiro Vivo"
+      ]
+    },
+    "Morfeo",
+    "Ms. Marvel",
+    {
+      "name": "Mulher Invisível",
+      "aliases": [
+        "Invisible Woman",
+        "Sue Storm"
+      ]
+    },
+    {
+      "name": "Mulher-Aranha",
+      "aliases": [
+        "Spider-Woman"
+      ]
+    },
+    {
+      "name": "Mulher-Gato",
+      "aliases": [
+        "Catwoman",
+        "Selina Kyle"
+      ]
+    },
+    {
+      "name": "Mulher-Gavião",
+      "aliases": [
+        "Hawkgirl"
+      ]
+    },
+    {
+      "name": "Mulher-Hulk",
+      "aliases": [
+        "She-Hulk",
+        "Jennifer Walters"
+      ]
+    },
+    {
+      "name": "Mulher-Maravilha",
+      "aliases": [
+        "Wonder Woman",
+        "Diana Prince"
+      ]
+    },
+    {
+      "name": "Mulher-Vermelha",
+      "aliases": [
+        "Red She-Hulk"
+      ]
+    },
+    "Namor",
+    "Nebulosa",
+    {
+      "name": "Nick Fury",
+      "aliases": [
+        "Fury"
+      ]
+    },
+    {
+      "name": "Noturno",
+      "aliases": [
+        "Nightcrawler",
+        "Kurt Wagner"
+      ]
+    },
+    "Nova",
+    "Odin",
+    "Omni-Man",
+    {
+      "name": "Pantera Negra",
+      "aliases": [
+        "Black Panther",
+        "T'Challa"
+      ]
+    },
+    "Pinguim",
+    {
+      "name": "Pistoleiro",
+      "aliases": [
+        "Deadshot"
+      ]
+    },
+    "Poderosa",
+    {
+      "name": "Professor X",
+      "aliases": [
+        "Charles Xavier",
+        "Professor Xavier"
+      ]
+    },
+    {
+      "name": "Psylocke",
+      "aliases": [
+        "Betsy Braddock"
+      ]
+    },
+    {
+      "name": "Punho de Ferro",
+      "aliases": [
+        "Iron Fist",
+        "Danny Rand"
+      ]
+    },
+    {
+      "name": "Ra's al Ghul",
+      "aliases": [
+        "Ras al Ghul"
+      ]
+    },
+    "Raio Negro",
+    {
+      "name": "Ravena",
+      "aliases": [
+        "Raven"
+      ]
+    },
+    {
+      "name": "Rei do Crime",
+      "aliases": [
+        "Kingpin",
+        "Wilson Fisk"
+      ]
+    },
+    "Rhino",
+    {
+      "name": "Robin",
+      "aliases": [
+        "Tim Drake",
+        "Damian Wayne"
+      ]
+    },
+    {
+      "name": "Rocket Raccoon",
+      "aliases": [
+        "Rocket"
+      ]
+    },
+    "Rorschach",
+    {
+      "name": "Sabre de Prata",
+      "aliases": [
+        "Silver Sable"
+      ]
+    },
+    {
+      "name": "Senhor das Estrelas",
+      "aliases": [
+        "Star-Lord",
+        "Peter Quill"
+      ]
+    },
+    {
+      "name": "Senhor Destino",
+      "aliases": [
+        "Doctor Fate"
+      ]
+    },
+    {
+      "name": "Senhor Fantástico",
+      "aliases": [
+        "Mister Fantastic",
+        "Reed Richards"
+      ]
+    },
+    {
+      "name": "Senhor Frio",
+      "aliases": [
+        "Mr. Freeze"
+      ]
+    },
+    {
+      "name": "Senhor Milagre",
+      "aliases": [
+        "Mister Miracle"
+      ]
+    },
+    "Sentinela",
+    {
+      "name": "Shang-Chi",
+      "aliases": [
+        "Mestre do Kung Fu"
+      ]
+    },
+    {
+      "name": "Sinestro",
+      "aliases": [
+        "Thaal Sinestro"
+      ]
+    },
+    {
+      "name": "Soldado Invernal",
+      "aliases": [
+        "Winter Soldier",
+        "Bucky Barnes"
+      ]
+    },
+    "Spawn",
+    {
+      "name": "Sr. Sinistro",
+      "aliases": [
+        "Mister Sinister"
+      ]
+    },
+    {
+      "name": "Supergirl",
+      "aliases": [
+        "Kara Zor-El"
+      ]
+    },
+    {
+      "name": "Superman",
+      "aliases": [
+        "Super-Homem",
+        "Clark Kent"
+      ]
+    },
+    {
+      "name": "Surfista Prateado",
+      "aliases": [
+        "Silver Surfer"
+      ]
+    },
+    "Tempestade",
+    "Thanos",
+    "Thor",
+    {
+      "name": "Tocha Humana",
+      "aliases": [
+        "Human Torch",
+        "Johnny Storm"
+      ]
+    },
+    "Ultron",
+    {
+      "name": "Valquíria",
+      "aliases": [
+        "Valkyrie"
+      ]
+    },
+    "Vampira",
+    "Venom",
+    {
+      "name": "Vespa",
+      "aliases": [
+        "Wasp",
+        "Janet van Dyne"
+      ]
+    },
+    {
+      "name": "Visão",
+      "aliases": [
+        "Vision"
+      ]
+    },
+    {
+      "name": "Viúva Negra",
+      "aliases": [
+        "Black Widow",
+        "Natasha Romanoff"
+      ]
+    },
+    "Wolverine",
+    {
+      "name": "X-23",
+      "aliases": [
+        "Laura Kinney"
+      ]
+    },
+    "Zatanna"
+  ]
+}

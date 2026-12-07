@@ -1,0 +1,23 @@
+{
+  "slug": "paises-da-oceania",
+  "title": "Países da Oceania",
+  "category": "Geografia",
+  "description": "Todos os 14 países soberanos da Oceania.",
+  "tags": ["oceania", "países", "geografia", "continentes"],
+  "items": [
+    "Austrália",
+    "Fiji",
+    "Ilhas Marshall",
+    "Ilhas Salomão",
+    { "name": "Kiribati", "aliases": ["Quiribati"] },
+    { "name": "Micronésia", "aliases": ["Estados Federados da Micronésia"] },
+    "Nauru",
+    "Nova Zelândia",
+    "Palau",
+    "Papua-Nova Guiné",
+    "Samoa",
+    "Tonga",
+    "Tuvalu",
+    "Vanuatu"
+  ]
+}

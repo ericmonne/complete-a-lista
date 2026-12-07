@@ -1,0 +1,945 @@
+const STORAGE_THEME_KEY = 'complete-a-lista-theme';
+const STORAGE_PROGRESS_KEY = 'complete-a-lista-progress';
+
+const state = {
+  categories: [],
+  lists: [],
+  sidebarQuery: '',
+  catalogQuery: '',
+  catalogCategory: '',
+  currentList: null,
+  foundIds: new Set(),
+  revealedAll: false,
+  extraHintIndices: new Map(), // itemId -> Set<charIndex>
+  elapsedSeconds: 0,
+  timerHandle: null,
+  lastMatchedId: null
+};
+
+const appShell = document.querySelector('.app-shell');
+const sidebarToggleBtn = document.getElementById('sidebar-toggle');
+const sidebarBackdrop = document.getElementById('sidebar-backdrop');
+const sidebarSearchInput = document.getElementById('sidebar-search');
+const sidebarCategoriesEl = document.getElementById('sidebar-categories');
+const sidebarTotalBadge = document.getElementById('sidebar-total-badge');
+const mainContent = document.getElementById('main-content');
+const themeToggleBtn = document.getElementById('theme-toggle');
+const themeIcon = document.getElementById('theme-icon');
+const themeLabel = document.getElementById('theme-label');
+const confirmModal = document.getElementById('confirm-modal');
+const confirmModalTitle = document.getElementById('confirm-modal-title');
+const confirmModalMessage = document.getElementById('confirm-modal-message');
+const confirmCancelBtn = document.getElementById('confirm-cancel');
+const confirmAcceptBtn = document.getElementById('confirm-accept');
+
+let pendingConfirmAction = null;
+
+function closeConfirmModal() {
+  if (!confirmModal) return;
+  confirmModal.hidden = true;
+  pendingConfirmAction = null;
+}
+
+function openConfirmModal({ title, message, confirmLabel, onConfirm }) {
+  if (!confirmModal) return;
+  if (confirmModalTitle && title) confirmModalTitle.textContent = title;
+  if (confirmModalMessage && message) confirmModalMessage.textContent = message;
+  if (confirmAcceptBtn && confirmLabel) confirmAcceptBtn.textContent = confirmLabel;
+  pendingConfirmAction = typeof onConfirm === 'function' ? onConfirm : null;
+  confirmModal.hidden = false;
+  if (confirmCancelBtn) confirmCancelBtn.focus();
+}
+
+if (confirmCancelBtn) {
+  confirmCancelBtn.addEventListener('click', closeConfirmModal);
+}
+
+if (confirmAcceptBtn) {
+  confirmAcceptBtn.addEventListener('click', () => {
+    const action = pendingConfirmAction;
+    closeConfirmModal();
+    if (action) action();
+  });
+}
+
+if (confirmModal) {
+  confirmModal.addEventListener('click', (e) => {
+    if (e.target === confirmModal) closeConfirmModal();
+  });
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && confirmModal && !confirmModal.hidden) {
+    closeConfirmModal();
+  }
+});
+
+function normalizeText(str) {
+  return String(str || '')
+    .toLocaleLowerCase('pt-BR')
+    .replace(/ø/g, 'o')
+    .replace(/ł/g, 'l')
+    .replace(/đ/g, 'd')
+    .replace(/ß/g, 'ss')
+    .replace(/æ/g, 'ae')
+    .replace(/œ/g, 'oe')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function stripDiacriticsChar(ch) {
+  const folded = String(ch)
+    .replace(/ø/g, 'o')
+    .replace(/Ø/g, 'O')
+    .replace(/ł/g, 'l')
+    .replace(/Ł/g, 'L')
+    .replace(/đ/g, 'd')
+    .replace(/Đ/g, 'D')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+  return folded || ch;
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#39;');
+}
+
+function formatDuration(totalSeconds) {
+  const mins = Math.floor(totalSeconds / 60);
+  const secs = totalSeconds % 60;
+  return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+}
+
+function loadAllProgress() {
+  try {
+    const raw = localStorage.getItem(STORAGE_PROGRESS_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch {
+    return {};
+  }
+}
+
+function getListProgress(slug) {
+  const all = loadAllProgress();
+  const entry = all[slug];
+  if (!entry) {
+    return { foundIds: [], elapsedSeconds: 0, revealedAll: false };
+  }
+  return {
+    foundIds: Array.isArray(entry.foundIds) ? entry.foundIds : [],
+    elapsedSeconds: Number(entry.elapsedSeconds) || 0,
+    revealedAll: Boolean(entry.revealedAll)
+  };
+}
+
+function saveListProgress(slug, foundIdsSet, elapsedSeconds, revealedAll) {
+  const all = loadAllProgress();
+  all[slug] = {
+    foundIds: Array.from(foundIdsSet),
+    elapsedSeconds,
+    revealedAll
+  };
+  try {
+    localStorage.setItem(STORAGE_PROGRESS_KEY, JSON.stringify(all));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+function applyTheme(theme) {
+  const resolved = theme === 'dark' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', resolved);
+  localStorage.setItem(STORAGE_THEME_KEY, resolved);
+  if (resolved === 'dark') {
+    themeIcon.textContent = '☀️';
+    themeLabel.textContent = 'Modo claro';
+  } else {
+    themeIcon.textContent = '🌙';
+    themeLabel.textContent = 'Modo escuro';
+  }
+}
+
+function initTheme() {
+  const saved = localStorage.getItem(STORAGE_THEME_KEY);
+  applyTheme(saved === 'dark' ? 'dark' : 'light');
+  themeToggleBtn.addEventListener('click', () => {
+    const current = document.documentElement.getAttribute('data-theme');
+    applyTheme(current === 'dark' ? 'light' : 'dark');
+  });
+}
+
+function setSidebarCollapsed(collapsed) {
+  appShell.classList.toggle('sidebar-collapsed', collapsed);
+  sidebarToggleBtn.setAttribute('aria-expanded', String(!collapsed));
+  if (window.innerWidth <= 900) {
+    sidebarBackdrop.hidden = collapsed;
+  } else {
+    sidebarBackdrop.hidden = true;
+  }
+}
+
+function initSidebar() {
+  if (window.innerWidth <= 900) {
+    setSidebarCollapsed(true);
+  }
+
+  sidebarToggleBtn.addEventListener('click', () => {
+    const isCollapsed = appShell.classList.contains('sidebar-collapsed');
+    setSidebarCollapsed(!isCollapsed);
+  });
+
+  sidebarBackdrop.addEventListener('click', () => {
+    setSidebarCollapsed(true);
+  });
+
+  sidebarSearchInput.addEventListener('input', (e) => {
+    state.sidebarQuery = e.target.value;
+    renderSidebar();
+  });
+}
+
+function filterListsLocal(lists, query) {
+  const q = normalizeText(query);
+  if (!q) return lists;
+  return lists.filter((list) => {
+    const haystack = [
+      list.title,
+      list.category,
+      list.description,
+      ...(list.tags || [])
+    ]
+      .map(normalizeText)
+      .join(' ');
+    return haystack.includes(q);
+  });
+}
+
+function renderSidebar() {
+  const q = normalizeText(state.sidebarQuery);
+  const currentPath = window.location.pathname;
+  const activeSlug = currentPath.startsWith('/jogo/')
+    ? decodeURIComponent(currentPath.slice('/jogo/'.length).replace(/\/+$/, ''))
+    : '';
+
+  let totalShown = 0;
+  const categoryHtml = [];
+
+  for (const cat of state.categories) {
+    const matchingLists = q
+      ? filterListsLocal(cat.lists, state.sidebarQuery)
+      : cat.lists;
+
+    if (matchingLists.length === 0) continue;
+    totalShown += matchingLists.length;
+
+    const containsActive = matchingLists.some((l) => l.slug === activeSlug);
+    const shouldOpen = Boolean(q) || containsActive;
+
+    const itemsHtml = matchingLists
+      .map((list) => {
+        const progress = getListProgress(list.slug);
+        const foundCount = progress.foundIds.length;
+        const isCompleted = list.itemCount > 0 && foundCount >= list.itemCount;
+        const isActive = list.slug === activeSlug;
+        const classes = ['sidebar-list-link'];
+        if (isActive) classes.push('active');
+        if (isCompleted) classes.push('completed');
+
+        const badgeText =
+          foundCount > 0 ? `${foundCount}/${list.itemCount}` : `${list.itemCount}`;
+
+        return `
+          <a href="/jogo/${encodeURIComponent(list.slug)}" class="${classes.join(' ')}" data-link>
+            <span class="sidebar-list-title">${escapeHtml(list.title)}</span>
+            <span class="count-pill">${escapeHtml(badgeText)}</span>
+          </a>
+        `;
+      })
+      .join('');
+
+    categoryHtml.push(`
+      <details class="category-toggle" ${shouldOpen ? 'open' : ''}>
+        <summary class="category-summary">
+          <span class="category-summary-left">
+            <span class="category-arrow" aria-hidden="true">▸</span>
+            <span>${escapeHtml(cat.name)}</span>
+          </span>
+          <span class="count-pill">${matchingLists.length}</span>
+        </summary>
+        <div class="category-list">
+          ${itemsHtml}
+        </div>
+      </details>
+    `);
+  }
+
+  sidebarTotalBadge.textContent = String(totalShown);
+
+  if (categoryHtml.length === 0) {
+    sidebarCategoriesEl.innerHTML =
+      '<div class="sidebar-empty">Nenhuma lista encontrada para essa busca.</div>';
+  } else {
+    sidebarCategoriesEl.innerHTML = categoryHtml.join('');
+  }
+}
+
+function stopTimer() {
+  if (state.timerHandle) {
+    clearInterval(state.timerHandle);
+    state.timerHandle = null;
+  }
+}
+
+function startTimer() {
+  stopTimer();
+  state.timerHandle = setInterval(() => {
+    if (!state.currentList) return;
+    if (
+      state.revealedAll ||
+      state.foundIds.size >= state.currentList.itemCount
+    ) {
+      stopTimer();
+      return;
+    }
+    state.elapsedSeconds += 1;
+    saveListProgress(
+      state.currentList.slug,
+      state.foundIds,
+      state.elapsedSeconds,
+      state.revealedAll
+    );
+    const timerEl = document.getElementById('game-timer');
+    if (timerEl) {
+      timerEl.textContent = formatDuration(state.elapsedSeconds);
+    }
+  }, 1000);
+}
+
+function updateNavActiveState(pathname) {
+  document.querySelectorAll('.nav-pill').forEach((pill) => {
+    const target = pill.getAttribute('href');
+    pill.classList.toggle('active', target === pathname);
+  });
+}
+
+function renderListCard(list) {
+  const progress = getListProgress(list.slug);
+  const foundCount = progress.foundIds.length;
+  const pct =
+    list.itemCount > 0 ? Math.round((foundCount / list.itemCount) * 100) : 0;
+
+  return `
+    <article class="list-card">
+      <div class="list-card-top">
+        <span class="category-badge">${escapeHtml(list.category)}</span>
+        <span class="items-badge">${list.itemCount} itens</span>
+      </div>
+      <h3 class="list-card-title">${escapeHtml(list.title)}</h3>
+      <p class="list-card-desc">${escapeHtml(list.description)}</p>
+      <div class="card-progress">
+        <div class="card-progress-meta">
+          <span>Progresso</span>
+          <span>${foundCount}/${list.itemCount} (${pct}%)</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: ${pct}%"></div>
+        </div>
+      </div>
+      <div class="list-card-footer">
+        <a href="/jogo/${encodeURIComponent(list.slug)}" class="play-link" data-link>
+          Jogar agora →
+        </a>
+      </div>
+    </article>
+  `;
+}
+
+function renderHomeView() {
+  stopTimer();
+  state.currentList = null;
+
+  const totalItems = state.lists.reduce((acc, l) => acc + l.itemCount, 0);
+  const bolsa = state.lists.find((l) => l.slug === 'tem-na-bolsa-de-mulher');
+  const otherLists = state.lists.filter((l) => l.slug !== 'tem-na-bolsa-de-mulher');
+  const featured = bolsa ? [bolsa, ...otherLists].slice(0, 6) : state.lists.slice(0, 6);
+
+  mainContent.innerHTML = `
+    <section class="hero-card">
+      <span class="hero-eyebrow">Jogo de Memória e Vocabulário</span>
+      <h1 class="hero-title">Complete a Lista</h1>
+      <p class="hero-subtitle">
+        Escolha uma categoria e tente lembrar todos os itens da lista sabendo apenas a primeira letra
+        e o total de letras — por exemplo, <span class="hero-example-code">B???? (5)</span> para <strong>Batom</strong>.
+        Todas as listas estão organizadas em ordem alfabética!
+      </p>
+      <div class="hero-actions">
+        <a href="/listas" class="btn-primary" data-link>
+          Ver todas as listas
+        </a>
+        ${
+          bolsa
+            ? `<a href="/jogo/${encodeURIComponent(bolsa.slug)}" class="btn-secondary" data-link>
+                Jogar: ${escapeHtml(bolsa.title)}
+              </a>`
+            : ''
+        }
+      </div>
+      <div class="hero-stats">
+        <div class="stat-chip"><strong>${state.lists.length}</strong> listas disponíveis</div>
+        <div class="stat-chip"><strong>${state.categories.length}</strong> categorias</div>
+        <div class="stat-chip"><strong>${totalItems}</strong> itens para descobrir</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-header">
+        <h2 class="section-title">Listas em destaque</h2>
+        <a href="/listas" class="btn-neutral" data-link>Explorar catálogo completo →</a>
+      </div>
+      <div class="lists-grid">
+        ${featured.map(renderListCard).join('')}
+      </div>
+    </section>
+  `;
+}
+
+function renderCatalogView() {
+  stopTimer();
+  state.currentList = null;
+
+  const filtered = filterListsLocal(state.lists, state.catalogQuery).filter((list) => {
+    if (!state.catalogCategory) return true;
+    return list.category === state.catalogCategory;
+  });
+
+  const categoryPillsHtml = [
+    `<button type="button" class="filter-pill ${state.catalogCategory === '' ? 'active' : ''}" data-cat="">Todas (${state.lists.length})</button>`,
+    ...state.categories.map(
+      (cat) => `
+      <button type="button" class="filter-pill ${state.catalogCategory === cat.name ? 'active' : ''}" data-cat="${escapeHtml(cat.name)}">
+        ${escapeHtml(cat.name)} (${cat.count})
+      </button>`
+    )
+  ].join('');
+
+  mainContent.innerHTML = `
+    <div class="section-header">
+      <div>
+        <h1 class="section-title" style="font-size: 1.75rem;">Todas as Listas</h1>
+        <p class="game-desc">Todas as listas disponíveis para jogo, organizadas em ordem alfabética.</p>
+      </div>
+      <a href="/api/lists" target="_blank" rel="noopener" class="endpoint-link" title="Abrir endpoint JSON com todas as listas">
+        GET /api/lists ↗
+      </a>
+    </div>
+
+    <div class="catalog-toolbar">
+      <div class="catalog-search-row">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            id="catalog-search"
+            type="search"
+            value="${escapeHtml(state.catalogQuery)}"
+            placeholder="Buscar listas por título, categoria ou palavra-chave (ex: bolsa)..."
+            autocomplete="off"
+            aria-label="Buscar em todas as listas"
+          />
+        </div>
+      </div>
+      <div class="filter-pills" id="catalog-filter-pills">
+        ${categoryPillsHtml}
+      </div>
+    </div>
+
+    ${
+      filtered.length > 0
+        ? `<div class="lists-grid">${filtered.map(renderListCard).join('')}</div>`
+        : `<div class="empty-state">Nenhuma lista corresponde ao filtro atual.</div>`
+    }
+  `;
+
+  const searchInput = document.getElementById('catalog-search');
+  searchInput.addEventListener('input', (e) => {
+    state.catalogQuery = e.target.value;
+    const pos = e.target.selectionStart;
+    renderCatalogView();
+    const nextInput = document.getElementById('catalog-search');
+    if (nextInput) {
+      nextInput.focus();
+      if (typeof pos === 'number') {
+        nextInput.setSelectionRange(pos, pos);
+      }
+    }
+  });
+
+  document.querySelectorAll('#catalog-filter-pills .filter-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.catalogCategory = btn.getAttribute('data-cat') || '';
+      renderCatalogView();
+    });
+  });
+}
+
+function buildHintWithExtraLetters(item, revealedIndices) {
+  if (!revealedIndices || revealedIndices.size === 0) {
+    return item.hint;
+  }
+  const chars = Array.from(item.name.trim());
+  let letterIdx = 0;
+  let masked = '';
+
+  for (let i = 0; i < chars.length; i += 1) {
+    const ch = chars[i];
+    if (/\p{L}|\p{N}/u.test(ch)) {
+      const isWordInitial = i === 0 || /[\s\-/]/.test(chars[i - 1]);
+      if (isWordInitial) {
+        masked += stripDiacriticsChar(ch).toLocaleUpperCase('pt-BR');
+      } else if (revealedIndices.has(letterIdx)) {
+        masked += stripDiacriticsChar(ch).toLocaleLowerCase('pt-BR');
+      } else {
+        masked += '?';
+      }
+      letterIdx += 1;
+    } else {
+      masked += ch;
+    }
+  }
+  const baseHint = `${masked} (${item.letterCount})`;
+  return item.suffix ? `${baseHint} ${item.suffix}` : baseHint;
+}
+
+function renderGameItemsGrid() {
+  const list = state.currentList;
+  if (!list) return '';
+
+  return list.items
+    .map((item) => {
+      const isFound = state.foundIds.has(item.id);
+      const isMissed = !isFound && state.revealedAll;
+      const isJustFound = item.id === state.lastMatchedId;
+
+      const classes = ['item-slot'];
+      if (isFound) classes.push('found');
+      if (isMissed) classes.push('missed');
+      if (isJustFound) classes.push('just-found');
+
+      const displayText =
+        isFound || isMissed
+          ? item.displayName || item.name
+          : buildHintWithExtraLetters(item, state.extraHintIndices.get(item.id));
+
+      return `
+        <div class="${classes.join(' ')}" data-item-id="${item.id}">
+          <span class="item-index">${item.id}.</span>
+          <span class="item-text">${escapeHtml(displayText)}</span>
+        </div>
+      `;
+    })
+    .join('');
+}
+
+function updateGameHeaderMetrics() {
+  const list = state.currentList;
+  if (!list) return;
+
+  const foundCount = state.foundIds.size;
+  const pct =
+    list.itemCount > 0 ? Math.round((foundCount / list.itemCount) * 100) : 0;
+
+  const scoreEl = document.getElementById('game-score');
+  const pctEl = document.getElementById('game-pct');
+  const barEl = document.getElementById('game-progress-fill');
+
+  if (scoreEl) scoreEl.textContent = `${foundCount}/${list.itemCount}`;
+  if (pctEl) pctEl.textContent = `${pct}%`;
+  if (barEl) barEl.style.width = `${pct}%`;
+}
+
+function setFeedback(message, tone = '') {
+  const el = document.getElementById('game-feedback');
+  if (!el) return;
+  el.textContent = message;
+  el.className = `feedback-line ${tone}`.trim();
+}
+
+function matchGuess(guessText, includeFound = false) {
+  const list = state.currentList;
+  if (!list) return null;
+  const norm = normalizeText(guessText);
+  if (!norm) return null;
+
+  for (const item of list.items) {
+    if (!includeFound && state.foundIds.has(item.id)) continue;
+    if (normalizeText(item.name) === norm) return item;
+    if (item.displayName && normalizeText(item.displayName) === norm) return item;
+    for (const alias of item.aliases || []) {
+      if (normalizeText(alias) === norm) return item;
+    }
+  }
+  return null;
+}
+
+function handleFoundItem(item) {
+  state.foundIds.add(item.id);
+  state.lastMatchedId = item.id;
+  saveListProgress(
+    state.currentList.slug,
+    state.foundIds,
+    state.elapsedSeconds,
+    state.revealedAll
+  );
+
+  const grid = document.getElementById('game-items-grid');
+  if (grid) {
+    grid.innerHTML = renderGameItemsGrid();
+  }
+  updateGameHeaderMetrics();
+  renderSidebar();
+
+  if (state.foundIds.size >= state.currentList.itemCount) {
+    stopTimer();
+    setFeedback(`Parabéns! Você completou todos os ${state.currentList.itemCount} itens!`, 'success');
+    renderGameView(state.currentList);
+  } else {
+    setFeedback(`Acertou: ${item.displayName || item.name}!`, 'success');
+  }
+}
+
+function renderGameView(list) {
+  state.currentList = list;
+  const foundCount = state.foundIds.size;
+  const pct =
+    list.itemCount > 0 ? Math.round((foundCount / list.itemCount) * 100) : 0;
+  const isCompleted = list.itemCount > 0 && foundCount >= list.itemCount;
+
+  mainContent.innerHTML = `
+    <nav class="breadcrumb" aria-label="Caminho">
+      <a href="/" data-link>Início</a>
+      <span>/</span>
+      <a href="/listas" data-link>Todas as Listas</a>
+      <span>/</span>
+      <span>${escapeHtml(list.category)}</span>
+      <span>/</span>
+      <strong>${escapeHtml(list.title)}</strong>
+    </nav>
+
+    <section class="game-header-card">
+      <div class="game-title-row">
+        <div>
+          <span class="category-badge">${escapeHtml(list.category)}</span>
+          <h1 class="game-title">${escapeHtml(list.title)}</h1>
+          <p class="game-desc">${escapeHtml(list.description)}</p>
+        </div>
+        <div class="game-metrics">
+          <div class="metric-box">
+            <span class="metric-label">Acertos</span>
+            <span id="game-score" class="metric-value">${foundCount}/${list.itemCount}</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-label">Progresso</span>
+            <span id="game-pct" class="metric-value">${pct}%</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-label">Tempo</span>
+            <span id="game-timer" class="metric-value">${formatDuration(state.elapsedSeconds)}</span>
+          </div>
+        </div>
+      </div>
+      <div class="progress-track">
+        <div id="game-progress-fill" class="progress-fill" style="width: ${pct}%"></div>
+      </div>
+    </section>
+
+    ${
+      isCompleted
+        ? `<div class="victory-banner">
+            <span>🎉 Lista completa! Você encontrou todos os ${list.itemCount} itens em ${formatDuration(state.elapsedSeconds)}.</span>
+            <button id="btn-play-again" type="button" class="btn-green">Jogar novamente</button>
+          </div>`
+        : ''
+    }
+
+    <section class="game-controls-bar" aria-label="Controles do jogo">
+      <div class="answer-row">
+        <input
+          id="answer-input"
+          class="answer-input"
+          type="text"
+          placeholder="Digite um item da lista..."
+          autocomplete="off"
+          ${isCompleted || state.revealedAll ? 'disabled' : ''}
+          aria-label="Digite um item da lista"
+        />
+        <div class="game-action-buttons">
+          <button
+            id="btn-hint"
+            type="button"
+            class="btn-pink"
+            ${isCompleted || state.revealedAll ? 'disabled' : ''}
+          >
+            Dica
+          </button>
+          <button
+            id="btn-give-up"
+            type="button"
+            class="btn-secondary"
+            ${isCompleted || state.revealedAll ? 'disabled' : ''}
+          >
+            Revelar tudo
+          </button>
+          <button id="btn-reset" type="button" class="btn-neutral">
+            Reiniciar
+          </button>
+        </div>
+      </div>
+      <div id="game-feedback" class="feedback-line">
+        Dica: digite sem se preocupar com acentos ou maiúsculas. Os acertos entram automaticamente!
+      </div>
+    </section>
+
+    <section aria-label="Itens da lista em ordem alfabética">
+      <div id="game-items-grid" class="items-grid">
+        ${renderGameItemsGrid()}
+      </div>
+    </section>
+  `;
+
+  const answerInput = document.getElementById('answer-input');
+  if (answerInput && !answerInput.disabled) {
+    answerInput.focus();
+
+    answerInput.addEventListener('input', (e) => {
+      const value = e.target.value;
+      const matched = matchGuess(value, false);
+      if (matched) {
+        e.target.value = '';
+        handleFoundItem(matched);
+      }
+    });
+
+    answerInput.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter') return;
+      e.preventDefault();
+      const value = answerInput.value.trim();
+      if (!value) return;
+
+      const freshMatch = matchGuess(value, false);
+      if (freshMatch) {
+        answerInput.value = '';
+        handleFoundItem(freshMatch);
+        return;
+      }
+
+      const alreadyMatch = matchGuess(value, true);
+      if (alreadyMatch) {
+        setFeedback(`"${alreadyMatch.name}" já foi encontrado!`, 'warn');
+        answerInput.value = '';
+        return;
+      }
+
+      answerInput.classList.remove('shake');
+      void answerInput.offsetWidth;
+      answerInput.classList.add('shake');
+      setFeedback('Item não encontrado nesta lista.', 'warn');
+    });
+  }
+
+  const btnHint = document.getElementById('btn-hint');
+  if (btnHint) {
+    btnHint.addEventListener('click', () => {
+      const remaining = list.items.filter((item) => !state.foundIds.has(item.id));
+      if (remaining.length === 0) return;
+
+      const target = remaining[Math.floor(Math.random() * remaining.length)];
+      if (!state.extraHintIndices.has(target.id)) {
+        state.extraHintIndices.set(target.id, new Set());
+      }
+      const revealedSet = state.extraHintIndices.get(target.id);
+      const chars = Array.from(target.name.trim());
+      const unrevealedPositions = [];
+      let letterIdx = 0;
+      for (let i = 0; i < chars.length; i += 1) {
+        if (/\p{L}|\p{N}/u.test(chars[i])) {
+          const isWordInitial = i === 0 || /[\s\-/]/.test(chars[i - 1]);
+          if (!isWordInitial && !revealedSet.has(letterIdx)) {
+            unrevealedPositions.push(letterIdx);
+          }
+          letterIdx += 1;
+        }
+      }
+
+      if (unrevealedPositions.length > 0) {
+        const chosenPos =
+          unrevealedPositions[Math.floor(Math.random() * unrevealedPositions.length)];
+        revealedSet.add(chosenPos);
+        const grid = document.getElementById('game-items-grid');
+        if (grid) {
+          grid.innerHTML = renderGameItemsGrid();
+        }
+        setFeedback(`Dica aplicada no item #${target.id}!`, 'success');
+      } else {
+        setFeedback(`Todas as letras do item #${target.id} já estão visíveis!`, 'warn');
+      }
+    });
+  }
+
+  const btnGiveUp = document.getElementById('btn-give-up');
+  if (btnGiveUp) {
+    btnGiveUp.addEventListener('click', () => {
+      const remainingCount = list.itemCount - state.foundIds.size;
+      openConfirmModal({
+        title: 'Revelar todas as respostas?',
+        message: `Tem certeza de que deseja revelar os ${remainingCount} itens restantes desta lista? O cronômetro será parado e não será possível continuar preenchendo sem reiniciar.`,
+        confirmLabel: 'Sim, revelar tudo',
+        onConfirm: () => {
+          state.revealedAll = true;
+          stopTimer();
+          saveListProgress(
+            list.slug,
+            state.foundIds,
+            state.elapsedSeconds,
+            state.revealedAll
+          );
+          renderGameView(list);
+          setFeedback('Todos os itens restantes foram revelados em laranja.', 'warn');
+        }
+      });
+    });
+  }
+
+  const resetHandler = () => {
+    state.foundIds = new Set();
+    state.revealedAll = false;
+    state.extraHintIndices = new Map();
+    state.elapsedSeconds = 0;
+    state.lastMatchedId = null;
+    saveListProgress(list.slug, state.foundIds, 0, false);
+    renderSidebar();
+    renderGameView(list);
+    startTimer();
+  };
+
+  const btnReset = document.getElementById('btn-reset');
+  if (btnReset) btnReset.addEventListener('click', resetHandler);
+
+  const btnPlayAgain = document.getElementById('btn-play-again');
+  if (btnPlayAgain) btnPlayAgain.addEventListener('click', resetHandler);
+}
+
+async function openGameBySlug(slug) {
+  mainContent.innerHTML = '<div class="loading-state">Carregando jogo...</div>';
+  try {
+    const res = await fetch(`/api/lists/${encodeURIComponent(slug)}`);
+    if (!res.ok) {
+      stopTimer();
+      state.currentList = null;
+      mainContent.innerHTML = `
+        <div class="empty-state">
+          <h2>Lista não encontrada</h2>
+          <p>Não encontramos o jogo solicitado.</p>
+          <a href="/listas" class="btn-primary" data-link>Ver todas as listas</a>
+        </div>
+      `;
+      return;
+    }
+
+    const list = await res.json();
+    const saved = getListProgress(list.slug);
+    state.foundIds = new Set(saved.foundIds);
+    state.elapsedSeconds = saved.elapsedSeconds;
+    state.revealedAll = saved.revealedAll;
+    state.extraHintIndices = new Map();
+    state.lastMatchedId = null;
+
+    renderSidebar();
+    renderGameView(list);
+
+    if (!state.revealedAll && state.foundIds.size < list.itemCount) {
+      startTimer();
+    } else {
+      stopTimer();
+    }
+  } catch {
+    mainContent.innerHTML =
+      '<div class="empty-state">Erro ao carregar a lista. Tente novamente.</div>';
+  }
+}
+
+async function navigate(pathname, push = true) {
+  if (push && window.location.pathname !== pathname) {
+    window.history.pushState({}, '', pathname);
+  }
+  updateNavActiveState(pathname);
+
+  if (window.innerWidth <= 900) {
+    setSidebarCollapsed(true);
+  }
+
+  if (pathname === '/' || pathname === '') {
+    renderHomeView();
+    renderSidebar();
+    return;
+  }
+
+  if (pathname === '/listas') {
+    renderCatalogView();
+    renderSidebar();
+    return;
+  }
+
+  if (pathname.startsWith('/jogo/')) {
+    const slug = decodeURIComponent(pathname.slice('/jogo/'.length).replace(/\/+$/, ''));
+    await openGameBySlug(slug);
+    return;
+  }
+
+  renderHomeView();
+  renderSidebar();
+}
+
+async function bootstrap() {
+  initTheme();
+  initSidebar();
+
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[data-link]');
+    if (!link) return;
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    const href = link.getAttribute('href');
+    if (href) {
+      navigate(href, true);
+    }
+  });
+
+  window.addEventListener('popstate', () => {
+    navigate(window.location.pathname, false);
+  });
+
+  try {
+    const [listsRes, catsRes] = await Promise.all([
+      fetch('/api/lists'),
+      fetch('/api/categories')
+    ]);
+    const listsData = await listsRes.json();
+    const catsData = await catsRes.json();
+    state.lists = listsData.lists || [];
+    state.categories = catsData.categories || [];
+    renderSidebar();
+    await navigate(window.location.pathname, false);
+  } catch {
+    mainContent.innerHTML =
+      '<div class="empty-state">Não foi possível conectar ao servidor.</div>';
+  }
+}
+
+bootstrap();
