@@ -35,13 +35,18 @@ function apiUrlListDetail(slug) {
 
 const state = {
   categories: [],
+  languages: [],
   lists: [],
   sidebarQuery: '',
   catalogQuery: '',
   catalogCategory: '',
+  catalogLang: '',
+  idiomasQuery: '',
+  idiomasLang: '',
   currentList: null,
   foundIds: new Set(),
   revealedAll: false,
+  showTranslationHint: false,
   extraHintIndices: new Map(), // itemId -> Set<charIndex>
   elapsedSeconds: 0,
   timerHandle: null,
@@ -54,6 +59,9 @@ const sidebarBackdrop = document.getElementById('sidebar-backdrop');
 const sidebarSearchInput = document.getElementById('sidebar-search');
 const sidebarCategoriesEl = document.getElementById('sidebar-categories');
 const sidebarTotalBadge = document.getElementById('sidebar-total-badge');
+const sidebarLanguagesToggle = document.getElementById('sidebar-languages-toggle');
+const sidebarLanguagesEl = document.getElementById('sidebar-languages');
+const sidebarLangTotalBadge = document.getElementById('sidebar-lang-total-badge');
 const mainContent = document.getElementById('main-content');
 const themeToggleBtn = document.getElementById('theme-toggle');
 const themeIcon = document.getElementById('theme-icon');
@@ -254,26 +262,22 @@ function filterListsLocal(lists, query) {
   });
 }
 
-function renderSidebar() {
-  const q = normalizeText(state.sidebarQuery);
-  const currentPath = getCurrentRoutePath();
-  const activeSlug = currentPath.startsWith('/jogo/')
-    ? decodeURIComponent(currentPath.slice('/jogo/'.length).replace(/\/+$/, ''))
-    : '';
-
+function renderSidebarGroupHtml(groups, activeSlug, query) {
   let totalShown = 0;
-  const categoryHtml = [];
+  let containsActiveGroup = false;
+  const html = [];
 
-  for (const cat of state.categories) {
-    const matchingLists = q
-      ? filterListsLocal(cat.lists, state.sidebarQuery)
-      : cat.lists;
+  for (const group of groups) {
+    const matchingLists = query
+      ? filterListsLocal(group.lists, query)
+      : group.lists;
 
     if (matchingLists.length === 0) continue;
     totalShown += matchingLists.length;
 
     const containsActive = matchingLists.some((l) => l.slug === activeSlug);
-    const shouldOpen = Boolean(q) || containsActive;
+    if (containsActive) containsActiveGroup = true;
+    const shouldOpen = Boolean(query) || containsActive;
 
     const itemsHtml = matchingLists
       .map((list) => {
@@ -297,12 +301,12 @@ function renderSidebar() {
       })
       .join('');
 
-    categoryHtml.push(`
+    html.push(`
       <details class="category-toggle" ${shouldOpen ? 'open' : ''}>
         <summary class="category-summary">
           <span class="category-summary-left">
             <span class="category-arrow" aria-hidden="true">▸</span>
-            <span>${escapeHtml(cat.name)}</span>
+            <span>${escapeHtml(group.name)}</span>
           </span>
           <span class="count-pill">${matchingLists.length}</span>
         </summary>
@@ -313,13 +317,34 @@ function renderSidebar() {
     `);
   }
 
-  sidebarTotalBadge.textContent = String(totalShown);
+  return { totalShown, html, containsActiveGroup };
+}
 
-  if (categoryHtml.length === 0) {
-    sidebarCategoriesEl.innerHTML =
-      '<div class="sidebar-empty">Nenhuma lista encontrada para essa busca.</div>';
-  } else {
-    sidebarCategoriesEl.innerHTML = categoryHtml.join('');
+function renderSidebar() {
+  const q = normalizeText(state.sidebarQuery);
+  const currentPath = getCurrentRoutePath();
+  const activeSlug = currentPath.startsWith('/jogo/')
+    ? decodeURIComponent(currentPath.slice('/jogo/'.length).replace(/\/+$/, ''))
+    : '';
+
+  const catResult = renderSidebarGroupHtml(state.categories, activeSlug, q ? state.sidebarQuery : '');
+  sidebarTotalBadge.textContent = String(catResult.totalShown);
+  sidebarCategoriesEl.innerHTML =
+    catResult.html.length > 0
+      ? catResult.html.join('')
+      : '<div class="sidebar-empty">Nenhuma lista encontrada para essa busca.</div>';
+
+  if (sidebarLanguagesEl && sidebarLangTotalBadge) {
+    const langResult = renderSidebarGroupHtml(state.languages, activeSlug, q ? state.sidebarQuery : '');
+    sidebarLangTotalBadge.textContent = String(langResult.totalShown);
+    sidebarLanguagesEl.innerHTML =
+      langResult.html.length > 0
+        ? langResult.html.join('')
+        : '<div class="sidebar-empty">Nenhuma lista de idioma encontrada.</div>';
+
+    if (sidebarLanguagesToggle && (Boolean(q) && langResult.totalShown > 0 || langResult.containsActiveGroup || currentPath === '/idiomas')) {
+      sidebarLanguagesToggle.open = true;
+    }
   }
 }
 
@@ -367,11 +392,15 @@ function renderListCard(list) {
   const foundCount = progress.foundIds.length;
   const pct =
     list.itemCount > 0 ? Math.round((foundCount / list.itemCount) * 100) : 0;
+  const isPracticeLang = list.language && list.language !== 'pt';
 
   return `
     <article class="list-card">
       <div class="list-card-top">
-        <span class="category-badge">${escapeHtml(list.category)}</span>
+        <div class="badge-group">
+          <span class="category-badge">${escapeHtml(list.category)}</span>
+          ${isPracticeLang ? `<span class="lang-badge">${escapeHtml(list.languageLabel || list.language.toUpperCase())}</span>` : ''}
+        </div>
         <span class="items-badge">${list.itemCount} itens</span>
       </div>
       <h3 class="list-card-title">${escapeHtml(list.title)}</h3>
@@ -416,6 +445,9 @@ function renderHomeView() {
         <a href="${toHref('/listas')}" class="btn-primary" data-link>
           Ver todas as listas
         </a>
+        <a href="${toHref('/idiomas')}" class="btn-pink" data-link>
+          Praticar Idiomas (EN / ES)
+        </a>
         ${
           bolsa
             ? `<a href="${toHref(`/jogo/${encodeURIComponent(bolsa.slug)}`)}" class="btn-secondary" data-link>
@@ -427,6 +459,7 @@ function renderHomeView() {
       <div class="hero-stats">
         <div class="stat-chip"><strong>${state.lists.length}</strong> listas disponíveis</div>
         <div class="stat-chip"><strong>${state.categories.length}</strong> categorias</div>
+        <div class="stat-chip"><strong>${state.languages.length}</strong> idiomas para praticar</div>
         <div class="stat-chip"><strong>${totalItems}</strong> itens para descobrir</div>
       </div>
     </section>
@@ -448,19 +481,38 @@ function renderCatalogView() {
   state.currentList = null;
 
   const filtered = filterListsLocal(state.lists, state.catalogQuery).filter((list) => {
-    if (!state.catalogCategory) return true;
-    return list.category === state.catalogCategory;
+    if (state.catalogLang && (list.language || 'pt') !== state.catalogLang) return false;
+    if (state.catalogCategory && list.category !== state.catalogCategory) return false;
+    return true;
   });
 
-  const categoryPillsHtml = [
-    `<button type="button" class="filter-pill ${state.catalogCategory === '' ? 'active' : ''}" data-cat="">Todas (${state.lists.length})</button>`,
-    ...state.categories.map(
-      (cat) => `
-      <button type="button" class="filter-pill ${state.catalogCategory === cat.name ? 'active' : ''}" data-cat="${escapeHtml(cat.name)}">
-        ${escapeHtml(cat.name)} (${cat.count})
+  const ptCount = state.lists.filter((l) => !l.language || l.language === 'pt').length;
+  const langPillsHtml = [
+    `<button type="button" class="filter-pill ${state.catalogLang === '' ? 'active' : ''}" data-lang="">Todos os idiomas (${state.lists.length})</button>`,
+    `<button type="button" class="filter-pill ${state.catalogLang === 'pt' ? 'active' : ''}" data-lang="pt">Português (${ptCount})</button>`,
+    ...state.languages.map(
+      (lang) => `
+      <button type="button" class="filter-pill ${state.catalogLang === lang.code ? 'active' : ''}" data-lang="${escapeHtml(lang.code)}">
+        ${escapeHtml(lang.name)} (${lang.count})
       </button>`
     )
   ].join('');
+
+  const availableCategories = state.catalogLang && state.catalogLang !== 'pt'
+    ? []
+    : state.categories;
+
+  const categoryPillsHtml = availableCategories.length > 0
+    ? [
+        `<button type="button" class="filter-pill ${state.catalogCategory === '' ? 'active' : ''}" data-cat="">Todas as categorias</button>`,
+        ...availableCategories.map(
+          (cat) => `
+          <button type="button" class="filter-pill ${state.catalogCategory === cat.name ? 'active' : ''}" data-cat="${escapeHtml(cat.name)}">
+            ${escapeHtml(cat.name)} (${cat.count})
+          </button>`
+        )
+      ].join('')
+    : '';
 
   mainContent.innerHTML = `
     <div class="section-header">
@@ -481,15 +533,20 @@ function renderCatalogView() {
             id="catalog-search"
             type="search"
             value="${escapeHtml(state.catalogQuery)}"
-            placeholder="Buscar listas por título, categoria ou palavra-chave (ex: bolsa)..."
+            placeholder="Buscar listas por título, categoria, idioma ou palavra-chave (ex: bolsa, inglês)..."
             autocomplete="off"
             aria-label="Buscar em todas as listas"
           />
         </div>
       </div>
-      <div class="filter-pills" id="catalog-filter-pills">
-        ${categoryPillsHtml}
+      <div class="filter-pills" id="catalog-lang-pills">
+        ${langPillsHtml}
       </div>
+      ${
+        categoryPillsHtml
+          ? `<div class="filter-pills" id="catalog-filter-pills">${categoryPillsHtml}</div>`
+          : ''
+      }
     </div>
 
     ${
@@ -513,10 +570,96 @@ function renderCatalogView() {
     }
   });
 
+  document.querySelectorAll('#catalog-lang-pills .filter-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.catalogLang = btn.getAttribute('data-lang') || '';
+      if (state.catalogLang && state.catalogLang !== 'pt') {
+        state.catalogCategory = '';
+      }
+      renderCatalogView();
+    });
+  });
+
   document.querySelectorAll('#catalog-filter-pills .filter-pill').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.catalogCategory = btn.getAttribute('data-cat') || '';
       renderCatalogView();
+    });
+  });
+}
+
+function renderLanguagesView() {
+  stopTimer();
+  state.currentList = null;
+
+  const langLists = state.lists.filter((list) => list.language && list.language !== 'pt');
+  const filtered = filterListsLocal(langLists, state.idiomasQuery).filter((list) => {
+    if (state.idiomasLang && list.language !== state.idiomasLang) return false;
+    return true;
+  });
+
+  const langPillsHtml = [
+    `<button type="button" class="filter-pill ${state.idiomasLang === '' ? 'active' : ''}" data-lang="">Todos os idiomas (${langLists.length})</button>`,
+    ...state.languages.map(
+      (lang) => `
+      <button type="button" class="filter-pill ${state.idiomasLang === lang.code ? 'active' : ''}" data-lang="${escapeHtml(lang.code)}">
+        ${escapeHtml(lang.name)} (${lang.count})
+      </button>`
+    )
+  ].join('');
+
+  mainContent.innerHTML = `
+    <div class="section-header">
+      <div>
+        <h1 class="section-title" style="font-size: 1.75rem;">Praticar Idiomas</h1>
+        <p class="game-desc">Listas temáticas de vocabulário em outros idiomas. A tradução em português aparece após o acerto (ou pode ser ativada como dica opcional).</p>
+      </div>
+    </div>
+
+    <div class="catalog-toolbar">
+      <div class="catalog-search-row">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            id="idiomas-search"
+            type="search"
+            value="${escapeHtml(state.idiomasQuery)}"
+            placeholder="Buscar listas de idiomas (ex: animals, verbos, cocina)..."
+            autocomplete="off"
+            aria-label="Buscar listas de idiomas"
+          />
+        </div>
+      </div>
+      <div class="filter-pills" id="idiomas-lang-pills">
+        ${langPillsHtml}
+      </div>
+    </div>
+
+    ${
+      filtered.length > 0
+        ? `<div class="lists-grid">${filtered.map(renderListCard).join('')}</div>`
+        : `<div class="empty-state">Nenhuma lista de idioma encontrada para o filtro atual.</div>`
+    }
+  `;
+
+  const searchInput = document.getElementById('idiomas-search');
+  searchInput.addEventListener('input', (e) => {
+    state.idiomasQuery = e.target.value;
+    const pos = e.target.selectionStart;
+    renderLanguagesView();
+    const nextInput = document.getElementById('idiomas-search');
+    if (nextInput) {
+      nextInput.focus();
+      if (typeof pos === 'number') {
+        nextInput.setSelectionRange(pos, pos);
+      }
+    }
+  });
+
+  document.querySelectorAll('#idiomas-lang-pills .filter-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.idiomasLang = btn.getAttribute('data-lang') || '';
+      renderLanguagesView();
     });
   });
 }
@@ -569,10 +712,16 @@ function renderGameItemsGrid() {
           ? item.displayName || item.name
           : buildHintWithExtraLetters(item, state.extraHintIndices.get(item.id));
 
+      const showTranslation =
+        Boolean(item.translation) && (isFound || isMissed || state.showTranslationHint);
+
       return `
         <div class="${classes.join(' ')}" data-item-id="${item.id}">
           <span class="item-index">${item.id}.</span>
-          <span class="item-text">${escapeHtml(displayText)}</span>
+          <div class="item-content">
+            <span class="item-text">${escapeHtml(displayText)}</span>
+            ${showTranslation ? `<span class="item-translation">${escapeHtml(item.translation)}</span>` : ''}
+          </div>
         </div>
       `;
     })
@@ -642,7 +791,9 @@ function handleFoundItem(item) {
     setFeedback(`Parabéns! Você completou todos os ${state.currentList.itemCount} itens!`, 'success');
     renderGameView(state.currentList);
   } else {
-    setFeedback(`Acertou: ${item.displayName || item.name}!`, 'success');
+    const label = item.displayName || item.name;
+    const msg = item.translation ? `${label} (${item.translation})` : label;
+    setFeedback(`Acertou: ${msg}!`, 'success');
   }
 }
 
@@ -653,13 +804,15 @@ function renderGameView(list) {
     list.itemCount > 0 ? Math.round((foundCount / list.itemCount) * 100) : 0;
   const isCompleted = list.itemCount > 0 && foundCount >= list.itemCount;
 
+  const isPracticeLang = list.language && list.language !== 'pt';
+
   mainContent.innerHTML = `
     <nav class="breadcrumb" aria-label="Caminho">
       <a href="${toHref('/')}" data-link>Início</a>
       <span>/</span>
-      <a href="${toHref('/listas')}" data-link>Todas as Listas</a>
+      <a href="${toHref(isPracticeLang ? '/idiomas' : '/listas')}" data-link>${isPracticeLang ? 'Idiomas' : 'Todas as Listas'}</a>
       <span>/</span>
-      <span>${escapeHtml(list.category)}</span>
+      <span>${escapeHtml(isPracticeLang ? list.languageLabel : list.category)}</span>
       <span>/</span>
       <strong>${escapeHtml(list.title)}</strong>
     </nav>
@@ -667,7 +820,10 @@ function renderGameView(list) {
     <section class="game-header-card">
       <div class="game-title-row">
         <div>
-          <span class="category-badge">${escapeHtml(list.category)}</span>
+          <div class="badge-group">
+            <span class="category-badge">${escapeHtml(list.category)}</span>
+            ${isPracticeLang ? `<span class="lang-badge">${escapeHtml(list.languageLabel)}</span>` : ''}
+          </div>
           <h1 class="game-title">${escapeHtml(list.title)}</h1>
           <p class="game-desc">${escapeHtml(list.description)}</p>
         </div>
@@ -712,6 +868,19 @@ function renderGameView(list) {
           aria-label="Digite um item da lista"
         />
         <div class="game-action-buttons">
+          ${
+            list.hasTranslations
+              ? `<button
+                  id="btn-toggle-translation"
+                  type="button"
+                  class="btn-neutral ${state.showTranslationHint ? 'btn-translation-on' : ''}"
+                  aria-pressed="${String(state.showTranslationHint)}"
+                  title="Mostrar ou ocultar a tradução em português como dica"
+                >
+                  Tradução: ${state.showTranslationHint ? 'ON' : 'OFF'}
+                </button>`
+              : ''
+          }
           <button
             id="btn-hint"
             type="button"
@@ -782,6 +951,26 @@ function renderGameView(list) {
       void answerInput.offsetWidth;
       answerInput.classList.add('shake');
       setFeedback('Item não encontrado nesta lista.', 'warn');
+    });
+  }
+
+  const btnToggleTranslation = document.getElementById('btn-toggle-translation');
+  if (btnToggleTranslation) {
+    btnToggleTranslation.addEventListener('click', () => {
+      state.showTranslationHint = !state.showTranslationHint;
+      btnToggleTranslation.textContent = `Tradução: ${state.showTranslationHint ? 'ON' : 'OFF'}`;
+      btnToggleTranslation.classList.toggle('btn-translation-on', state.showTranslationHint);
+      btnToggleTranslation.setAttribute('aria-pressed', String(state.showTranslationHint));
+      const grid = document.getElementById('game-items-grid');
+      if (grid) {
+        grid.innerHTML = renderGameItemsGrid();
+      }
+      setFeedback(
+        state.showTranslationHint
+          ? 'Dica de tradução em português ativada.'
+          : 'Dica de tradução em português ocultada.',
+        ''
+      );
     });
   }
 
@@ -889,6 +1078,7 @@ async function openGameBySlug(slug) {
     state.foundIds = new Set(saved.foundIds);
     state.elapsedSeconds = saved.elapsedSeconds;
     state.revealedAll = saved.revealedAll;
+    state.showTranslationHint = false;
     state.extraHintIndices = new Map();
     state.lastMatchedId = null;
 
@@ -933,6 +1123,12 @@ async function navigate(rawPath, push = true) {
     return;
   }
 
+  if (pathname === '/idiomas') {
+    renderLanguagesView();
+    renderSidebar();
+    return;
+  }
+
   if (pathname.startsWith('/jogo/')) {
     const slug = decodeURIComponent(pathname.slice('/jogo/'.length).replace(/\/+$/, ''));
     await openGameBySlug(slug);
@@ -971,6 +1167,7 @@ async function bootstrap() {
     const catsData = await catsRes.json();
     state.lists = listsData.lists || [];
     state.categories = catsData.categories || [];
+    state.languages = catsData.languages || [];
     renderSidebar();
     await navigate(getCurrentRoutePath(), false);
   } catch {

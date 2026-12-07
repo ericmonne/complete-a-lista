@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { groupByCategory, loadAllLists, toListSummary } from '../lib/lists.js';
+import { groupByCategory, groupByLanguage, loadAllLists, toListSummary } from '../lib/lists.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -21,7 +21,8 @@ export function buildPages(options = {}) {
   fs.mkdirSync(path.join(outDir, 'api', 'lists'), { recursive: true });
 
   const lists = loadAllLists(listsDir);
-  const categories = groupByCategory(lists);
+  const categories = groupByCategory(lists.filter((list) => list.language === 'pt'));
+  const languages = groupByLanguage(lists);
 
   // 1. Static API JSON files
   fs.writeFileSync(
@@ -32,7 +33,16 @@ export function buildPages(options = {}) {
 
   fs.writeFileSync(
     path.join(outDir, 'api', 'categories.json'),
-    JSON.stringify({ totalCategories: categories.length, categories }, null, 2) + '\n',
+    JSON.stringify(
+      {
+        totalCategories: categories.length,
+        categories,
+        totalLanguages: languages.length,
+        languages
+      },
+      null,
+      2
+    ) + '\n',
     'utf8'
   );
 
@@ -57,7 +67,8 @@ export function buildPages(options = {}) {
     .replace('href="/styles.css"', 'href="./styles.css"')
     .replace('src="/app.js"', 'src="./app.js"')
     .replaceAll('href="/"', 'href="#/"')
-    .replaceAll('href="/listas"', 'href="#/listas"');
+    .replaceAll('href="/listas"', 'href="#/listas"')
+    .replaceAll('href="/idiomas"', 'href="#/idiomas"');
 
   fs.writeFileSync(path.join(outDir, 'index.html'), staticHtml, 'utf8');
 
@@ -73,7 +84,7 @@ export function buildPages(options = {}) {
   <script>
     (function () {
       var p = window.location.pathname;
-      var match = p.match(/^(.*?)\\/(listas|jogo\\/[^/]+)\\/?$/);
+      var match = p.match(/^(.*?)\\/(listas|idiomas|jogo\\/[^/]+)\\/?$/);
       if (match) {
         var base = match[1] || '';
         window.location.replace(base + '/#/' + match[2]);
@@ -95,7 +106,8 @@ export function buildPages(options = {}) {
   return {
     outDir,
     totalLists: lists.length,
-    totalCategories: categories.length
+    totalCategories: categories.length,
+    totalLanguages: languages.length
   };
 }
 

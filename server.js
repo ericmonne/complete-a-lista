@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   groupByCategory,
+  groupByLanguage,
   loadAllLists,
   normalizeText,
   searchLists,
@@ -71,11 +72,15 @@ export function createServer(options = {}) {
         const allLists = loadAllLists(listsDir);
         const q = url.searchParams.get('q') || '';
         const category = url.searchParams.get('category') || '';
+        const lang = (url.searchParams.get('lang') || '').trim().toLowerCase();
 
         let filtered = q ? searchLists(allLists, q) : allLists;
         if (category) {
           const normCat = normalizeText(category);
           filtered = filtered.filter((list) => normalizeText(list.category) === normCat);
+        }
+        if (lang) {
+          filtered = filtered.filter((list) => list.language === lang);
         }
 
         const summaries = filtered.map(toListSummary);
@@ -108,10 +113,13 @@ export function createServer(options = {}) {
         const allLists = loadAllLists(listsDir);
         const q = url.searchParams.get('q') || '';
         const filtered = q ? searchLists(allLists, q) : allLists;
-        const categories = groupByCategory(filtered);
+        const categories = groupByCategory(filtered.filter((list) => list.language === 'pt'));
+        const languages = groupByLanguage(filtered);
         sendJson(res, 200, {
           totalCategories: categories.length,
-          categories
+          categories,
+          totalLanguages: languages.length,
+          languages
         });
         return;
       }
@@ -133,10 +141,11 @@ export function createServer(options = {}) {
         return;
       }
 
-      // SPA routes: /, /listas, /jogo/:slug
+      // SPA routes: /, /listas, /idiomas, /jogo/:slug
       const isSpaRoute =
         pathname === '/' ||
         pathname === '/listas' ||
+        pathname === '/idiomas' ||
         /^\/jogo\/[^/]+\/?$/.test(pathname);
 
       if (isSpaRoute) {

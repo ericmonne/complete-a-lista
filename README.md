@@ -7,9 +7,9 @@ Aplicativo web de adivinhação de listas por categoria no estilo trivia, constr
 - **Dicas inteligentes:** exibe a primeira letra de cada palavra (sem diacríticos) e a quantidade total de letras entre parênteses — ex.: `Escova de dente` → `E????? D? D???? (13)`.
 - **Validação automática flexível:** ignora acentos, sinais diacríticos, pontuação e diferença entre maiúsculas e minúsculas; aceita sinônimos/aliases configurados em cada item (como nomes de clubes em português e no idioma original).
 - **Ordem alfabética (`pt-BR`):** categorias, listas e todos os itens dentro de cada lista são ordenados alfabeticamente.
-- **Menu lateral com busca:** barra lateral recolhível à esquerda com busca instantânea, toggle principal e subtoggles por categoria.
-- **Catálogo completo (`/listas`):** página dedicada com todas as listas disponíveis, busca e filtro por categoria.
-- **Controles de jogo:** botão de dica por letra, confirmação modal antes de revelar todas as respostas, reinício, cronômetro e progresso salvo no `localStorage`.
+- **Menu lateral com busca:** barra lateral recolhível à esquerda com busca instantânea, toggle principal para listas em português (`Listas por Categoria`) e seção dedicada para **Praticar Idiomas** (Inglês e Espanhol).
+- **Catálogo completo (`/listas`) e Idiomas (`/idiomas`):** páginas dedicadas com busca, filtros por idioma e categoria.
+- **Controles de jogo:** botão de dica por letra, botão liga/desliga de tradução em português (desligado por padrão, exibindo a tradução automaticamente ao acertar ou revelar), confirmação modal antes de revelar todas as respostas, reinício, cronômetro e progresso salvo no `localStorage`.
 - **Temas claro e escuro:**
   - **Modo claro:** tons pastéis de verde, laranja, rosa e roxo.
   - **Modo escuro:** grafite, marrom, violeta e marfim.
@@ -42,9 +42,9 @@ O workflow [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.y
 
 ## Endpoints da API
 
-- `GET /api/lists`: lista todas as listas disponíveis em ordem alfabética (suporta `?q=` e `?category=`).
+- `GET /api/lists`: lista todas as listas disponíveis em ordem alfabética (suporta `?q=`, `?category=` e `?lang=`).
 - `GET /api/lists/:slug`: retorna uma lista completa com seus itens e dicas pré-computadas.
-- `GET /api/categories`: retorna as categorias em ordem alfabética com suas respectivas listas.
+- `GET /api/categories`: retorna as categorias em ordem alfabética e os idiomas para praticar (`languages`).
 
 ## Como adicionar novas listas
 
@@ -55,11 +55,12 @@ Crie um arquivo `.json` em `data/lists/` com a estrutura:
   "slug": "minha-lista",
   "title": "Minha Lista",
   "category": "Categoria",
+  "language": "pt",
   "description": "Descrição da lista.",
   "tags": ["palavra-chave"],
   "items": [
     "Item simples",
-    { "name": "Item com sinônimo", "aliases": ["Sinônimo"], "suffix": "(OPCIONAL)" }
+    { "name": "Item com sinônimo", "aliases": ["Sinônimo"], "translation": "Tradução opcional", "suffix": "(OPCIONAL)" }
   ]
 }
 ```

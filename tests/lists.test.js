@@ -5,8 +5,11 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
+  compareByLocale,
   comparePtBR,
   groupByCategory,
+  groupByLanguage,
+  LANGUAGE_LOCALES,
   loadAllLists,
   maskItem,
   normalizeText,
@@ -29,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 31 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 53 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 31, 'Should load all 31 lists');
+  assert.equal(lists.length, 53, 'Should load all 53 lists (31 PT + 11 EN + 11 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -89,8 +92,9 @@ test('loadAllLists loads all 31 lists sorted alphabetically and validates item c
       assert.ok(list.items.length <= 200, `${list.slug} should respect 200 items default`);
     }
     for (let i = 1; i < list.items.length; i += 1) {
+      const locale = LANGUAGE_LOCALES[list.language] || 'pt-BR';
       assert.ok(
-        comparePtBR(list.items[i - 1].name, list.items[i].name) <= 0,
+        compareByLocale(list.items[i - 1].name, list.items[i].name, locale) <= 0,
         `Items in ${list.slug} not sorted: ${list.items[i - 1].name} before ${list.items[i].name}`
       );
     }
@@ -272,9 +276,21 @@ test('HTTP server serves API endpoints, SPA routes, and 404 responses', async ()
     assert.equal(catsRes.status, 200);
     const catsJson = await catsRes.json();
     assert.ok(catsJson.totalCategories >= 3);
+    assert.equal(catsJson.totalLanguages, 2);
+
+    // GET /api/lists?lang=en and ?lang=es
+    const enRes = await fetch(`${baseUrl}/api/lists?lang=en`);
+    assert.equal(enRes.status, 200);
+    const enJson = await enRes.json();
+    assert.equal(enJson.total, 11);
+
+    const esRes = await fetch(`${baseUrl}/api/lists?lang=es`);
+    assert.equal(esRes.status, 200);
+    const esJson = await esRes.json();
+    assert.equal(esJson.total, 11);
 
     // SPA routes
-    for (const route of ['/', '/listas', '/jogo/tem-na-bolsa-de-mulher']) {
+    for (const route of ['/', '/listas', '/idiomas', '/jogo/tem-na-bolsa-de-mulher', '/jogo/en-animals']) {
       const pageRes = await fetch(`${baseUrl}${route}`);
       assert.equal(pageRes.status, 200);
       const html = await pageRes.text();
@@ -286,18 +302,71 @@ test('HTTP server serves API endpoints, SPA routes, and 404 responses', async ()
   }
 });
 
+test('language practice lists include English and Spanish with Portuguese translations and toggle off by default', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const languages = groupByLanguage(lists);
+  assert.equal(languages.length, 2);
+  assert.deepEqual(
+    languages.map((l) => l.name),
+    ['Espanhol', 'Inglês']
+  );
+
+  const expectedEnSlugs = [
+    'en-animals',
+    'en-food-and-drinks',
+    'en-human-body',
+    'en-clothes',
+    'en-professions',
+    'en-in-the-kitchen',
+    'en-around-the-house',
+    'en-in-the-bathroom',
+    'en-countries',
+    'en-common-verbs',
+    'en-common-adjectives'
+  ];
+  const expectedEsSlugs = [
+    'es-animales',
+    'es-comidas-y-bebidas',
+    'es-cuerpo-humano',
+    'es-ropa',
+    'es-profesiones',
+    'es-en-la-cocina',
+    'es-en-la-casa',
+    'es-en-el-bano',
+    'es-paises',
+    'es-verbos-comunes',
+    'es-adjetivos-comunes'
+  ];
+
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+  for (const slug of [...expectedEnSlugs, ...expectedEsSlugs]) {
+    const list = bySlug.get(slug);
+    assert.ok(list, `Missing language list: ${slug}`);
+    assert.equal(list.hasTranslations, true, `${slug} must have translations`);
+    for (const item of list.items) {
+      assert.ok(item.translation.length > 0, `Missing translation for "${item.name}" in ${slug}`);
+    }
+  }
+
+  const appJs = fs.readFileSync(path.join(PUBLIC_DIR, 'app.js'), 'utf8');
+  assert.match(appJs, /showTranslationHint:\s*false/, 'Translation hint must be OFF by default');
+  assert.ok(appJs.includes('id="btn-toggle-translation"'), 'Translation toggle button must exist in game view');
+});
+
 test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 31);
+    assert.equal(result.totalLists, 53);
     assert.ok(result.totalCategories >= 8);
+    assert.equal(result.totalLanguages, 2);
 
     const indexHtml = fs.readFileSync(path.join(tempOut, 'index.html'), 'utf8');
     assert.ok(indexHtml.includes('data-static="true"'));
     assert.ok(indexHtml.includes('href="./styles.css"'));
     assert.ok(indexHtml.includes('src="./app.js"'));
     assert.ok(indexHtml.includes('href="#/listas"'));
+    assert.ok(indexHtml.includes('href="#/idiomas"'));
 
     assert.ok(fs.existsSync(path.join(tempOut, '.nojekyll')));
     assert.ok(fs.existsSync(path.join(tempOut, '404.html')));
@@ -305,17 +374,24 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 31);
-    assert.equal(listsJson.lists.length, 31);
+    assert.equal(listsJson.total, 53);
+    assert.equal(listsJson.lists.length, 53);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);
+    assert.equal(catsJson.totalLanguages, 2);
 
     const bolsa = JSON.parse(
       fs.readFileSync(path.join(tempOut, 'api', 'lists', 'tem-na-bolsa-de-mulher.json'), 'utf8')
     );
     assert.equal(bolsa.slug, 'tem-na-bolsa-de-mulher');
     assert.ok(bolsa.items.length > 0);
+
+    const enAnimals = JSON.parse(
+      fs.readFileSync(path.join(tempOut, 'api', 'lists', 'en-animals.json'), 'utf8')
+    );
+    assert.equal(enAnimals.language, 'en');
+    assert.ok(enAnimals.items.some((i) => i.name === 'Butterfly' && i.translation === 'Borboleta'));
 
     const clubs = JSON.parse(
       fs.readFileSync(path.join(tempOut, 'api', 'lists', '200-clubes-de-futebol-do-mundo.json'), 'utf8')
