@@ -1,5 +1,7 @@
 const STORAGE_THEME_KEY = 'complete-a-lista-theme';
 const STORAGE_PROGRESS_KEY = 'complete-a-lista-progress';
+const STORAGE_SIDEBAR_WIDTH_KEY = 'complete-a-lista-sidebar-width';
+const MIN_SIDEBAR_WIDTH = 300;
 const IS_STATIC = document.documentElement.dataset.static === 'true';
 
 function normalizeRoutePath(rawPath) {
@@ -55,6 +57,7 @@ const state = {
 
 const appShell = document.querySelector('.app-shell');
 const sidebarToggleBtn = document.getElementById('sidebar-toggle');
+const sidebarResizer = document.getElementById('sidebar-resizer');
 const sidebarBackdrop = document.getElementById('sidebar-backdrop');
 const sidebarSearchInput = document.getElementById('sidebar-search');
 const sidebarCategoriesEl = document.getElementById('sidebar-categories');
@@ -226,7 +229,117 @@ function setSidebarCollapsed(collapsed) {
   }
 }
 
+function getMaxSidebarWidth() {
+  return Math.max(MIN_SIDEBAR_WIDTH, Math.floor(window.innerWidth * 0.5));
+}
+
+function clampSidebarWidth(px) {
+  const num = Number(px);
+  if (!Number.isFinite(num)) return MIN_SIDEBAR_WIDTH;
+  return Math.min(getMaxSidebarWidth(), Math.max(MIN_SIDEBAR_WIDTH, Math.round(num)));
+}
+
+function applySidebarWidth(px, persist = false) {
+  const width = clampSidebarWidth(px);
+  document.documentElement.style.setProperty('--sidebar-width', `${width}px`);
+  if (sidebarResizer) {
+    sidebarResizer.setAttribute('aria-valuemin', String(MIN_SIDEBAR_WIDTH));
+    sidebarResizer.setAttribute('aria-valuemax', String(getMaxSidebarWidth()));
+    sidebarResizer.setAttribute('aria-valuenow', String(width));
+  }
+  if (persist) {
+    try {
+      localStorage.setItem(STORAGE_SIDEBAR_WIDTH_KEY, String(width));
+    } catch {
+      // Ignore storage quota errors
+    }
+  }
+  return width;
+}
+
+function initSidebarResizer() {
+  const savedWidth = localStorage.getItem(STORAGE_SIDEBAR_WIDTH_KEY);
+  applySidebarWidth(savedWidth ? Number(savedWidth) : MIN_SIDEBAR_WIDTH, false);
+
+  window.addEventListener('resize', () => {
+    const current = localStorage.getItem(STORAGE_SIDEBAR_WIDTH_KEY);
+    applySidebarWidth(current ? Number(current) : MIN_SIDEBAR_WIDTH, false);
+  });
+
+  if (!sidebarResizer) return;
+
+  let activePointerId = null;
+  let startX = 0;
+  let startWidth = MIN_SIDEBAR_WIDTH;
+
+  const stopResizing = (persist) => {
+    if (activePointerId === null) return;
+    activePointerId = null;
+    appShell.classList.remove('sidebar-resizing');
+    document.body.classList.remove('is-resizing-sidebar');
+    if (persist) {
+      const currentVar = document.documentElement.style.getPropertyValue('--sidebar-width');
+      const parsed = Number.parseInt(currentVar, 10);
+      applySidebarWidth(Number.isFinite(parsed) ? parsed : MIN_SIDEBAR_WIDTH, true);
+    }
+  };
+
+  sidebarResizer.addEventListener('pointerdown', (e) => {
+    if (window.innerWidth <= 900 || appShell.classList.contains('sidebar-collapsed')) return;
+    activePointerId = e.pointerId;
+    startX = e.clientX;
+    const currentVar = document.documentElement.style.getPropertyValue('--sidebar-width');
+    startWidth = clampSidebarWidth(Number.parseInt(currentVar, 10) || MIN_SIDEBAR_WIDTH);
+    appShell.classList.add('sidebar-resizing');
+    document.body.classList.add('is-resizing-sidebar');
+    if (typeof sidebarResizer.setPointerCapture === 'function') {
+      sidebarResizer.setPointerCapture(e.pointerId);
+    }
+    e.preventDefault();
+  });
+
+  sidebarResizer.addEventListener('pointermove', (e) => {
+    if (activePointerId !== e.pointerId) return;
+    const deltaX = e.clientX - startX;
+    applySidebarWidth(startWidth + deltaX, false);
+  });
+
+  sidebarResizer.addEventListener('pointerup', (e) => {
+    if (activePointerId !== e.pointerId) return;
+    stopResizing(true);
+  });
+
+  sidebarResizer.addEventListener('pointercancel', (e) => {
+    if (activePointerId !== e.pointerId) return;
+    stopResizing(true);
+  });
+
+  sidebarResizer.addEventListener('dblclick', () => {
+    applySidebarWidth(MIN_SIDEBAR_WIDTH, true);
+  });
+
+  sidebarResizer.addEventListener('keydown', (e) => {
+    const currentVar = document.documentElement.style.getPropertyValue('--sidebar-width');
+    const currentWidth = clampSidebarWidth(Number.parseInt(currentVar, 10) || MIN_SIDEBAR_WIDTH);
+    if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      applySidebarWidth(currentWidth + 24, true);
+    } else if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      applySidebarWidth(currentWidth - 24, true);
+    } else if (e.key === 'Home') {
+      e.preventDefault();
+      applySidebarWidth(MIN_SIDEBAR_WIDTH, true);
+    } else if (e.key === 'End') {
+      e.preventDefault();
+      applySidebarWidth(getMaxSidebarWidth(), true);
+    }
+  });
+}
+
 function initSidebar() {
+  initSidebarResizer();
+
   if (window.innerWidth <= 900) {
     setSidebarCollapsed(true);
   }
@@ -253,6 +366,8 @@ function filterListsLocal(lists, query) {
     const haystack = [
       list.title,
       list.category,
+      list.language,
+      list.languageLabel,
       list.description,
       ...(list.tags || [])
     ]
@@ -293,7 +408,7 @@ function renderSidebarGroupHtml(groups, activeSlug, query) {
           foundCount > 0 ? `${foundCount}/${list.itemCount}` : `${list.itemCount}`;
 
         return `
-          <a href="${toHref(`/jogo/${encodeURIComponent(list.slug)}`)}" class="${classes.join(' ')}" data-link>
+          <a href="${toHref(`/jogo/${encodeURIComponent(list.slug)}`)}" class="${classes.join(' ')}" title="${escapeHtml(list.title)}" data-link>
             <span class="sidebar-list-title">${escapeHtml(list.title)}</span>
             <span class="count-pill">${escapeHtml(badgeText)}</span>
           </a>

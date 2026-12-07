@@ -205,6 +205,18 @@ test('frontend requires confirmation modal before revealing all items', () => {
   );
 });
 
+test('frontend supports resizable left sidebar bounded between 300px and 50% viewport', () => {
+  const html = fs.readFileSync(path.join(PUBLIC_DIR, 'index.html'), 'utf8');
+  const css = fs.readFileSync(path.join(PUBLIC_DIR, 'styles.css'), 'utf8');
+  const appJs = fs.readFileSync(path.join(PUBLIC_DIR, 'app.js'), 'utf8');
+
+  assert.ok(html.includes('id="sidebar-resizer"'), 'index.html must include #sidebar-resizer');
+  assert.ok(css.includes('width: var(--sidebar-width, 300px)'), 'styles.css must bind sidebar width to CSS variable');
+  assert.ok(appJs.includes('MIN_SIDEBAR_WIDTH = 300'), 'app.js must set 300px minimum width');
+  assert.ok(appJs.includes('window.innerWidth * 0.5'), 'app.js must cap width at 50% of viewport');
+  assert.ok(appJs.includes('STORAGE_SIDEBAR_WIDTH_KEY'), 'app.js must persist sidebar width');
+});
+
 test('groupByCategory sorts categories and lists within each category alphabetically', () => {
   const lists = loadAllLists(LISTS_DIR);
   const categories = groupByCategory(lists);
