@@ -10,21 +10,25 @@
     "clássicos",
     "franquias"
   ],
+  "yearsLabel": "Ano",
   "items": [
     {
       "name": "007",
+      "years": "1962",
       "aliases": [
         "James Bond"
       ]
     },
     {
       "name": "2001: Uma Odisseia no Espaço",
+      "years": "1968",
       "aliases": [
         "2001: A Space Odyssey"
       ]
     },
     {
       "name": "4 Meses, 3 Semanas e 2 Dias",
+      "years": "2007",
       "aliases": [
         "4 luni, 3 săptămâni și 2 zile",
         "4 Months, 3 Weeks and 2 Days"
@@ -32,6 +36,7 @@
     },
     {
       "name": "8½",
+      "years": "1963",
       "aliases": [
         "Oito e Meio",
         "8 e Meio",
@@ -40,18 +45,21 @@
     },
     {
       "name": "A Bela da Tarde",
+      "years": "1967",
       "aliases": [
         "Belle de Jour"
       ]
     },
     {
       "name": "A Bela e a Fera",
+      "years": "1946",
       "aliases": [
         "La Belle et la Bête"
       ]
     },
     {
       "name": "A Caça",
+      "years": "2012",
       "aliases": [
         "Jagten",
         "The Hunt"
@@ -59,24 +67,28 @@
     },
     {
       "name": "A Doce Vida",
+      "years": "1960",
       "aliases": [
         "La Dolce Vita"
       ]
     },
     {
       "name": "A Dupla Vida de Véronique",
+      "years": "1991",
       "aliases": [
         "La Double Vie de Véronique"
       ]
     },
     {
       "name": "A Estrada da Vida",
+      "years": "1954",
       "aliases": [
         "La Strada"
       ]
     },
     {
       "name": "A Grande Beleza",
+      "years": "2013",
       "aliases": [
         "La Grande Bellezza",
         "The Great Beauty"
@@ -84,18 +96,21 @@
     },
     {
       "name": "A Grande Ilusão",
+      "years": "1937",
       "aliases": [
         "La Grande Illusion"
       ]
     },
     {
       "name": "A Má Educação",
+      "years": "2004",
       "aliases": [
         "La Mala Educación"
       ]
     },
     {
       "name": "A Noite Americana",
+      "years": "1973",
       "aliases": [
         "La Nuit Américaine",
         "Day for Night"
@@ -103,12 +118,14 @@
     },
     {
       "name": "A Paixão de Joana d'Arc",
+      "years": "1928",
       "aliases": [
         "La Passion de Jeanne d'Arc"
       ]
     },
     {
       "name": "A Pele que Habito",
+      "years": "2011",
       "aliases": [
         "La Piel que Habito",
         "The Skin I Live In"
@@ -116,6 +133,7 @@
     },
     {
       "name": "A Pior Pessoa do Mundo",
+      "years": "2021",
       "aliases": [
         "Verdens verste menneske",
         "The Worst Person in the World"
@@ -123,6 +141,7 @@
     },
     {
       "name": "A Queda: As Últimas Horas de Hitler",
+      "years": "2004",
       "aliases": [
         "Der Untergang",
         "Downfall"
@@ -130,18 +149,21 @@
     },
     {
       "name": "A Rainha",
+      "years": "2006",
       "aliases": [
         "The Queen"
       ]
     },
     {
       "name": "A Regra do Jogo",
+      "years": "1939",
       "aliases": [
         "La Règle du Jeu"
       ]
     },
     {
       "name": "A Vida de Adèle",
+      "years": "2013",
       "aliases": [
         "La Vie d'Adèle",
         "Blue Is the Warmest Colour"
@@ -149,12 +171,14 @@
     },
     {
       "name": "A Vida de Brian",
+      "years": "1979",
       "aliases": [
         "Monty Python's Life of Brian"
       ]
     },
     {
       "name": "A Vida dos Outros",
+      "years": "2006",
       "aliases": [
         "Das Leben der Anderen",
         "The Lives of Others"
@@ -162,6 +186,7 @@
     },
     {
       "name": "A Vida é Bela",
+      "years": "1997",
       "aliases": [
         "La Vita è Bella",
         "Life Is Beautiful"
@@ -169,6 +194,7 @@
     },
     {
       "name": "Acossado",
+      "years": "1960",
       "aliases": [
         "À Bout de Souffle",
         "Breathless"
@@ -176,30 +202,35 @@
     },
     {
       "name": "Aftersun",
+      "years": "2022",
       "aliases": [
         "Aftersun Charlotte Wells"
       ]
     },
     {
       "name": "Aguirre, a Cólera dos Deuses",
+      "years": "1972",
       "aliases": [
         "Aguirre, der Zorn Gottes"
       ]
     },
     {
       "name": "Amarcord",
+      "years": "1973",
       "aliases": [
         "Amarcord Federico Fellini"
       ]
     },
     {
       "name": "Amor",
+      "years": "2012",
       "aliases": [
         "Amour"
       ]
     },
     {
       "name": "Anatomia de uma Queda",
+      "years": "2023",
       "aliases": [
         "Anatomie d'une chute",
         "Anatomy of a Fall"
@@ -207,12 +238,14 @@
     },
     {
       "name": "Andrei Rublev",
+      "years": "1966",
       "aliases": [
         "Andrey Rublyov"
       ]
     },
     {
       "name": "Asas do Desejo",
+      "years": "1987",
       "aliases": [
         "Der Himmel über Berlin",
         "Wings of Desire"
@@ -220,42 +253,49 @@
     },
     {
       "name": "Asterix & Obelix",
+      "years": "1967",
       "aliases": [
         "Astérix et Obélix"
       ]
     },
     {
       "name": "Billy Elliot",
+      "years": "2000",
       "aliases": [
         "Billy Elliot Stephen Daldry"
       ]
     },
     {
       "name": "Blow-Up: Depois Daquele Beijo",
+      "years": "1966",
       "aliases": [
         "Blow-Up"
       ]
     },
     {
       "name": "Caché",
+      "years": "2005",
       "aliases": [
         "Escondido"
       ]
     },
     {
       "name": "Cinema Paradiso",
+      "years": "1988",
       "aliases": [
         "Nuovo Cinema Paradiso"
       ]
     },
     {
       "name": "Cléo das 5 às 7",
+      "years": "1962",
       "aliases": [
         "Cléo de 5 à 7"
       ]
     },
     {
       "name": "Corra, Lola, Corra",
+      "years": "1998",
       "aliases": [
         "Lola rennt",
         "Run Lola Run"
@@ -263,12 +303,14 @@
     },
     {
       "name": "Dançando no Escuro",
+      "years": "2000",
       "aliases": [
         "Dancer in the Dark"
       ]
     },
     {
       "name": "Deixa Ela Entrar",
+      "years": "2008",
       "aliases": [
         "Låt den rätte komma in",
         "Let the Right One In"
@@ -276,18 +318,21 @@
     },
     {
       "name": "Desejo e Reparação",
+      "years": "2007",
       "aliases": [
         "Atonement"
       ]
     },
     {
       "name": "Dogville",
+      "years": "2003",
       "aliases": [
         "Dogville Lars von Trier"
       ]
     },
     {
       "name": "Druk: Mais uma Rodada",
+      "years": "2020",
       "aliases": [
         "Druk",
         "Another Round"
@@ -295,12 +340,14 @@
     },
     {
       "name": "El Ángel Exterminador",
+      "years": "1962",
       "aliases": [
         "O Anjo Exterminador"
       ]
     },
     {
       "name": "Fale com Ela",
+      "years": "2002",
       "aliases": [
         "Hable con Ella",
         "Talk to Her"
@@ -308,18 +355,21 @@
     },
     {
       "name": "Fanny e Alexander",
+      "years": "1982",
       "aliases": [
         "Fanny och Alexander"
       ]
     },
     {
       "name": "Fitzcarraldo",
+      "years": "1982",
       "aliases": [
         "Fitzcarraldo Werner Herzog"
       ]
     },
     {
       "name": "Full Monty",
+      "years": "1997",
       "aliases": [
         "Ou Tudo ou Nada",
         "The Full Monty"
@@ -327,6 +377,7 @@
     },
     {
       "name": "Guerra Fria",
+      "years": "2018",
       "aliases": [
         "Zimna wojna",
         "Cold War"
@@ -334,18 +385,21 @@
     },
     {
       "name": "Harry Potter",
+      "years": "2001",
       "aliases": [
         "Harry Potter e a Pedra Filosofal"
       ]
     },
     {
       "name": "Ida",
+      "years": "2013",
       "aliases": [
         "Ida Paweł Pawlikowski"
       ]
     },
     {
       "name": "Intocáveis",
+      "years": "2011",
       "aliases": [
         "Intouchables",
         "The Intouchables"
@@ -353,36 +407,42 @@
     },
     {
       "name": "Irreversível",
+      "years": "2002",
       "aliases": [
         "Irréversible"
       ]
     },
     {
       "name": "Jules e Jim",
+      "years": "1962",
       "aliases": [
         "Jules et Jim"
       ]
     },
     {
       "name": "Kingsman",
+      "years": "2014",
       "aliases": [
         "Kingsman: The Secret Service"
       ]
     },
     {
       "name": "L'Avventura",
+      "years": "1960",
       "aliases": [
         "A Aventura"
       ]
     },
     {
       "name": "La Haine",
+      "years": "1995",
       "aliases": [
         "O Ódio"
       ]
     },
     {
       "name": "Ladrões de Bicicleta",
+      "years": "1948",
       "aliases": [
         "Ladri di biciclette",
         "Bicycle Thieves"
@@ -390,18 +450,21 @@
     },
     {
       "name": "Laranja Mecânica",
+      "years": "1971",
       "aliases": [
         "A Clockwork Orange"
       ]
     },
     {
       "name": "Lawrence da Arábia",
+      "years": "1962",
       "aliases": [
         "Lawrence of Arabia"
       ]
     },
     {
       "name": "M, o Vampiro de Dusseldorf",
+      "years": "1931",
       "aliases": [
         "M",
         "M - Eine Stadt sucht einen Mörder"
@@ -409,30 +472,35 @@
     },
     {
       "name": "Malena",
+      "years": "2000",
       "aliases": [
         "Malèna"
       ]
     },
     {
       "name": "Melancolia",
+      "years": "2011",
       "aliases": [
         "Melancholia"
       ]
     },
     {
       "name": "Metrópolis",
+      "years": "1927",
       "aliases": [
         "Metropolis"
       ]
     },
     {
       "name": "Monty Python em Busca do Cálice Sagrado",
+      "years": "1975",
       "aliases": [
         "Monty Python and the Holy Grail"
       ]
     },
     {
       "name": "Morangos Silvestres",
+      "years": "1957",
       "aliases": [
         "Smultronstället",
         "Wild Strawberries"
@@ -440,24 +508,28 @@
     },
     {
       "name": "Mr. Bean",
+      "years": "1997",
       "aliases": [
         "Bean"
       ]
     },
     {
       "name": "O Barco: Inferno no Mar",
+      "years": "1981",
       "aliases": [
         "Das Boot"
       ]
     },
     {
       "name": "O Discurso do Rei",
+      "years": "2010",
       "aliases": [
         "The King's Speech"
       ]
     },
     {
       "name": "O Fabuloso Destino de Amélie Poulain",
+      "years": "2001",
       "aliases": [
         "Amélie",
         "Le Fabuleux Destin d'Amélie Poulain"
@@ -465,6 +537,7 @@
     },
     {
       "name": "O Filho de Saul",
+      "years": "2015",
       "aliases": [
         "Saul fia",
         "Son of Saul"
@@ -472,6 +545,7 @@
     },
     {
       "name": "O Leopardo",
+      "years": "1963",
       "aliases": [
         "Il Gattopardo",
         "The Leopard"
@@ -479,24 +553,28 @@
     },
     {
       "name": "O Orfanato",
+      "years": "2007",
       "aliases": [
         "El Orfanato"
       ]
     },
     {
       "name": "O Pianista",
+      "years": "2002",
       "aliases": [
         "The Pianist"
       ]
     },
     {
       "name": "O Quarto do Filho",
+      "years": "2001",
       "aliases": [
         "La Stanza del Figlio"
       ]
     },
     {
       "name": "O Sétimo Selo",
+      "years": "1957",
       "aliases": [
         "Det sjunde inseglet",
         "The Seventh Seal"
@@ -504,6 +582,7 @@
     },
     {
       "name": "Os Incompreendidos",
+      "years": "1959",
       "aliases": [
         "Les Quatre Cents Coups",
         "The 400 Blows"
@@ -511,30 +590,35 @@
     },
     {
       "name": "Os Sonhadores",
+      "years": "2003",
       "aliases": [
         "The Dreamers"
       ]
     },
     {
       "name": "Paddington",
+      "years": "2014",
       "aliases": [
         "As Aventuras de Paddington"
       ]
     },
     {
       "name": "Paris, Texas",
+      "years": "1984",
       "aliases": [
         "Paris Texas Wim Wenders"
       ]
     },
     {
       "name": "Persona",
+      "years": "1966",
       "aliases": [
         "Quando Duas Mulheres Pecam"
       ]
     },
     {
       "name": "Polanski",
+      "years": "1965",
       "aliases": [
         "Repulsa ao Sexo",
         "Repulsion"
@@ -542,12 +626,14 @@
     },
     {
       "name": "Quem Quer Ser um Milionário?",
+      "years": "2008",
       "aliases": [
         "Slumdog Millionaire"
       ]
     },
     {
       "name": "Retrato de uma Jovem em Chamas",
+      "years": "2019",
       "aliases": [
         "Portrait de la jeune fille en feu",
         "Portrait of a Lady on Fire"
@@ -555,54 +641,63 @@
     },
     {
       "name": "Roma, Cidade Aberta",
+      "years": "1945",
       "aliases": [
         "Roma città aperta"
       ]
     },
     {
       "name": "Shaun of the Dead",
+      "years": "2004",
       "aliases": [
         "Todo Mundo Quase Morto"
       ]
     },
     {
       "name": "Simplesmente Amor",
+      "years": "2003",
       "aliases": [
         "Love Actually"
       ]
     },
     {
       "name": "Solaris",
+      "years": "1972",
       "aliases": [
         "Solyaris"
       ]
     },
     {
       "name": "Stalker",
+      "years": "1979",
       "aliases": [
         "Stalker Tarkovsky"
       ]
     },
     {
       "name": "Suspiria",
+      "years": "1977",
       "aliases": [
         "Suspíria"
       ]
     },
     {
       "name": "Taxi",
+      "years": "1998",
       "aliases": [
         "Táxi Luc Besson"
       ]
     },
     {
       "name": "Trainspotting",
+      "years": "1996",
       "aliases": [
         "Trainspotting: Sem Limites"
       ]
     },
     {
       "name": "Três Cores",
+      "years": "1993",
       "aliases": [
         "A Liberdade é Azul",
         "Trois Couleurs"
@@ -610,12 +705,14 @@
     },
     {
       "name": "Triângulo da Tristeza",
+      "years": "2022",
       "aliases": [
         "Triangle of Sadness"
       ]
     },
     {
       "name": "Tudo Sobre Minha Mãe",
+      "years": "1999",
       "aliases": [
         "Todo Sobre Mi Madre",
         "All About My Mother"
@@ -623,24 +720,28 @@
     },
     {
       "name": "Um Lugar Chamado Notting Hill",
+      "years": "1999",
       "aliases": [
         "Notting Hill"
       ]
     },
     {
       "name": "Volver",
+      "years": "2006",
       "aliases": [
         "Volver Pedro Almodóvar"
       ]
     },
     {
       "name": "Wallace & Gromit",
+      "years": "1989",
       "aliases": [
         "Wallace and Gromit"
       ]
     },
     {
       "name": "Zona de Interesse",
+      "years": "2023",
       "aliases": [
         "The Zone of Interest"
       ]

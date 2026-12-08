@@ -2,6 +2,7 @@
   "slug": "100-filmes-franquias-de-drama",
   "title": "100 filmes e franquias de drama mais famosos",
   "category": "Cinema",
+  "yearsLabel": "Ano",
   "description": "Os 100 filmes e franquias de drama mais aclamados e marcantes do cinema mundial (sequências agrupadas na franquia).",
   "tags": [
     "drama",
@@ -13,72 +14,84 @@
   "items": [
     {
       "name": "12 Anos de Escravidão",
+      "years": "2013",
       "aliases": [
         "12 Years a Slave"
       ]
     },
     {
       "name": "12 Homens e uma Sentença",
+      "years": "1957",
       "aliases": [
         "12 Angry Men"
       ]
     },
     {
       "name": "A Baleia",
+      "years": "2022",
       "aliases": [
         "The Whale"
       ]
     },
     {
       "name": "A Cor Púrpura",
+      "years": "1985",
       "aliases": [
         "The Color Purple"
       ]
     },
     {
       "name": "A Escolha de Sofia",
+      "years": "1982",
       "aliases": [
         "Sophie's Choice"
       ]
     },
     {
       "name": "A Espera de um Milagre",
+      "years": "1999",
       "aliases": [
         "The Green Mile"
       ]
     },
     {
       "name": "A Lista de Schindler",
+      "years": "1993",
       "aliases": [
         "Schindler's List"
       ]
     },
     {
       "name": "A Malvada",
+      "years": "1950",
       "aliases": [
         "All About Eve"
       ]
     },
     {
       "name": "A Paixão de Cristo",
+      "years": "2004",
       "aliases": [
         "The Passion of the Christ"
       ]
     },
     {
       "name": "A Ponte do Rio Kwai",
+      "years": "1957",
       "aliases": [
         "The Bridge on the River Kwai"
       ]
     },
     {
       "name": "A Rede Social",
+      "years": "2010",
       "aliases": [
         "The Social Network"
       ]
     },
     {
       "name": "A Separação",
+      "years": "2011",
       "aliases": [
         "Jodaeiye Nader az Simin",
         "A Separation"
@@ -86,6 +99,7 @@
     },
     {
       "name": "A Vida dos Outros",
+      "years": "2006",
       "aliases": [
         "Das Leben der Anderen",
         "The Lives of Others"
@@ -93,6 +107,7 @@
     },
     {
       "name": "A Vida é Bela",
+      "years": "1997",
       "aliases": [
         "La Vita è Bella",
         "Life Is Beautiful"
@@ -100,24 +115,28 @@
     },
     {
       "name": "Aftersun",
+      "years": "2022",
       "aliases": [
         "Aftersun Charlotte Wells"
       ]
     },
     {
       "name": "Ainda Estou Aqui",
+      "years": "2024",
       "aliases": [
         "I'm Still Here"
       ]
     },
     {
       "name": "Amadeus",
+      "years": "1984",
       "aliases": [
         "Amadeus Milos Forman"
       ]
     },
     {
       "name": "Anatomia de uma Queda",
+      "years": "2023",
       "aliases": [
         "Anatomie d'une chute",
         "Anatomy of a Fall"
@@ -125,6 +144,7 @@
     },
     {
       "name": "Antes do Amanhecer",
+      "years": "1995",
       "aliases": [
         "Before Sunrise",
         "Trilogia Antes"
@@ -132,204 +152,238 @@
     },
     {
       "name": "Apocalypse Now",
+      "years": "1979",
       "aliases": [
         "Apocalypse Now Francis Ford Coppola"
       ]
     },
     {
       "name": "As Pontes de Madison",
+      "years": "1995",
       "aliases": [
         "The Bridges of Madison County"
       ]
     },
     {
       "name": "Babylon",
+      "years": "2022",
       "aliases": [
         "Babilônia"
       ]
     },
     {
       "name": "Beleza Americana",
+      "years": "1999",
       "aliases": [
         "American Beauty"
       ]
     },
     {
       "name": "Bohemian Rhapsody",
+      "years": "2018",
       "aliases": [
         "Bohemian Rhapsody Queen"
       ]
     },
     {
       "name": "Boyhood",
+      "years": "2014",
       "aliases": [
         "Boyhood: Da Infância à Juventude"
       ]
     },
     {
       "name": "Brilho Eterno de uma Mente sem Lembranças",
+      "years": "2004",
       "aliases": [
         "Eternal Sunshine of the Spotless Mind"
       ]
     },
     {
       "name": "Brokeback Mountain",
+      "years": "2005",
       "aliases": [
         "O Segredo de Brokeback Mountain"
       ]
     },
     {
       "name": "Capote",
+      "years": "2005",
       "aliases": [
         "Capote Philip Seymour Hoffman"
       ]
     },
     {
       "name": "Casablanca",
+      "years": "1942",
       "aliases": [
         "Casablanca 1942"
       ]
     },
     {
       "name": "Central do Brasil",
+      "years": "1998",
       "aliases": [
         "Central Station"
       ]
     },
     {
       "name": "Cidadão Kane",
+      "years": "1941",
       "aliases": [
         "Citizen Kane"
       ]
     },
     {
       "name": "Cidade de Deus",
+      "years": "2002",
       "aliases": [
         "City of God"
       ]
     },
     {
       "name": "Cisne Negro",
+      "years": "2010",
       "aliases": [
         "Black Swan"
       ]
     },
     {
       "name": "Clube da Luta",
+      "years": "1999",
       "aliases": [
         "Fight Club"
       ]
     },
     {
       "name": "Clube de Compras Dallas",
+      "years": "2013",
       "aliases": [
         "Dallas Buyers Club"
       ]
     },
     {
       "name": "Como Estrelas na Terra",
+      "years": "2007",
       "aliases": [
         "Taare Zameen Par"
       ]
     },
     {
       "name": "Coringa",
+      "years": "2019",
       "aliases": [
         "Joker"
       ]
     },
     {
       "name": "Crepúsculo dos Deuses",
+      "years": "1950",
       "aliases": [
         "Sunset Boulevard"
       ]
     },
     {
       "name": "Dança com Lobos",
+      "years": "1990",
       "aliases": [
         "Dances with Wolves"
       ]
     },
     {
       "name": "Diário de uma Paixão",
+      "years": "2004",
       "aliases": [
         "The Notebook"
       ]
     },
     {
       "name": "E o Vento Levou",
+      "years": "1939",
       "aliases": [
         "Gone with the Wind"
       ]
     },
     {
       "name": "Ela",
+      "years": "2013",
       "aliases": [
         "Her"
       ]
     },
     {
       "name": "Erin Brockovich",
+      "years": "2000",
       "aliases": [
         "Erin Brockovich: Uma Mulher de Talento"
       ]
     },
     {
       "name": "Filadélfia",
+      "years": "1993",
       "aliases": [
         "Philadelphia"
       ]
     },
     {
       "name": "Forrest Gump: O Contador de Histórias",
+      "years": "1994",
       "aliases": [
         "Forrest Gump"
       ]
     },
     {
       "name": "Garota Exemplar",
+      "years": "2014",
       "aliases": [
         "Gone Girl"
       ]
     },
     {
       "name": "Gênio Indomável",
+      "years": "1997",
       "aliases": [
         "Good Will Hunting"
       ]
     },
     {
       "name": "Gran Torino",
+      "years": "2008",
       "aliases": [
         "Gran Torino Clint Eastwood"
       ]
     },
     {
       "name": "Green Book: O Guia",
+      "years": "2018",
       "aliases": [
         "Green Book"
       ]
     },
     {
       "name": "História de um Casamento",
+      "years": "2019",
       "aliases": [
         "Marriage Story"
       ]
     },
     {
       "name": "Histórias Cruzadas",
+      "years": "2011",
       "aliases": [
         "The Help"
       ]
     },
     {
       "name": "Hotel Ruanda",
+      "years": "2004",
       "aliases": [
         "Hotel Rwanda"
       ]
     },
     {
       "name": "Intocáveis",
+      "years": "2011",
       "aliases": [
         "Intouchables",
         "The Intouchables"
@@ -337,12 +391,14 @@
     },
     {
       "name": "Kramer vs. Kramer",
+      "years": "1979",
       "aliases": [
         "Kramer vs Kramer"
       ]
     },
     {
       "name": "Ladrões de Bicicleta",
+      "years": "1948",
       "aliases": [
         "Ladri di biciclette",
         "Bicycle Thieves"
@@ -350,78 +406,91 @@
     },
     {
       "name": "Magnólia",
+      "years": "1999",
       "aliases": [
         "Magnolia"
       ]
     },
     {
       "name": "Manchester à Beira-Mar",
+      "years": "2016",
       "aliases": [
         "Manchester by the Sea"
       ]
     },
     {
       "name": "Me Chame pelo Seu Nome",
+      "years": "2017",
       "aliases": [
         "Call Me by Your Name"
       ]
     },
     {
       "name": "Menina de Ouro",
+      "years": "2004",
       "aliases": [
         "Million Dollar Baby"
       ]
     },
     {
       "name": "Moonlight: Sob a Luz do Luar",
+      "years": "2016",
       "aliases": [
         "Moonlight"
       ]
     },
     {
       "name": "Nasce uma Estrela",
+      "years": "2018",
       "aliases": [
         "A Star Is Born"
       ]
     },
     {
       "name": "Nascido em 4 de Julho",
+      "years": "1989",
       "aliases": [
         "Born on the Fourth of July"
       ]
     },
     {
       "name": "O Artista",
+      "years": "2011",
       "aliases": [
         "The Artist"
       ]
     },
     {
       "name": "O Brutalista",
+      "years": "2024",
       "aliases": [
         "The Brutalist"
       ]
     },
     {
       "name": "O Clube dos Cinco",
+      "years": "1985",
       "aliases": [
         "The Breakfast Club"
       ]
     },
     {
       "name": "O Curioso Caso de Benjamin Button",
+      "years": "2008",
       "aliases": [
         "The Curious Case of Benjamin Button"
       ]
     },
     {
       "name": "O Discurso do Rei",
+      "years": "2010",
       "aliases": [
         "The King's Speech"
       ]
     },
     {
       "name": "O Fabuloso Destino de Amélie Poulain",
+      "years": "2001",
       "aliases": [
         "Amélie",
         "Le Fabuleux Destin d'Amélie Poulain"
@@ -429,78 +498,91 @@
     },
     {
       "name": "O Grande Gatsby",
+      "years": "2013",
       "aliases": [
         "The Great Gatsby"
       ]
     },
     {
       "name": "O Homem Elefante",
+      "years": "1980",
       "aliases": [
         "The Elephant Man"
       ]
     },
     {
       "name": "O Labirinto do Fauno",
+      "years": "2006",
       "aliases": [
         "Pan's Labyrinth"
       ]
     },
     {
       "name": "O Lobo de Wall Street",
+      "years": "2013",
       "aliases": [
         "The Wolf of Wall Street"
       ]
     },
     {
       "name": "O Pianista",
+      "years": "2002",
       "aliases": [
         "The Pianist"
       ]
     },
     {
       "name": "O Poderoso Chefão",
+      "years": "1972",
       "aliases": [
         "The Godfather"
       ]
     },
     {
       "name": "O Quarto de Jack",
+      "years": "2015",
       "aliases": [
         "Room"
       ]
     },
     {
       "name": "O Resgate do Soldado Ryan",
+      "years": "1998",
       "aliases": [
         "Saving Private Ryan"
       ]
     },
     {
       "name": "O Show de Truman",
+      "years": "1998",
       "aliases": [
         "The Truman Show"
       ]
     },
     {
       "name": "Oppenheimer",
+      "years": "2023",
       "aliases": [
         "Oppenheimer Christopher Nolan"
       ]
     },
     {
       "name": "Os Bons Companheiros",
+      "years": "1990",
       "aliases": [
         "Goodfellas"
       ]
     },
     {
       "name": "Os Miseráveis",
+      "years": "2012",
       "aliases": [
         "Les Misérables"
       ]
     },
     {
       "name": "Os Sete Samurais",
+      "years": "1954",
       "aliases": [
         "Shichinin no Samurai",
         "Seven Samurai"
@@ -508,60 +590,70 @@
     },
     {
       "name": "Os Sonhadores",
+      "years": "2003",
       "aliases": [
         "The Dreamers"
       ]
     },
     {
       "name": "Os Suspeitos",
+      "years": "2013",
       "aliases": [
         "Prisoners"
       ]
     },
     {
       "name": "Parasita",
+      "years": "2019",
       "aliases": [
         "Parasite"
       ]
     },
     {
       "name": "Perfume de Mulher",
+      "years": "1992",
       "aliases": [
         "Scent of a Woman"
       ]
     },
     {
       "name": "Platoon",
+      "years": "1986",
       "aliases": [
         "Platoon Oliver Stone"
       ]
     },
     {
       "name": "Pulp Fiction: Tempo de Violência",
+      "years": "1994",
       "aliases": [
         "Pulp Fiction"
       ]
     },
     {
       "name": "Quem Quer Ser um Milionário?",
+      "years": "2008",
       "aliases": [
         "Slumdog Millionaire"
       ]
     },
     {
       "name": "Rain Man",
+      "years": "1988",
       "aliases": [
         "Rain Man Barry Levinson"
       ]
     },
     {
       "name": "Réquiem para um Sonho",
+      "years": "2000",
       "aliases": [
         "Requiem for a Dream"
       ]
     },
     {
       "name": "Retrato de uma Jovem em Chamas",
+      "years": "2019",
       "aliases": [
         "Portrait de la jeune fille en feu",
         "Portrait of a Lady on Fire"
@@ -569,54 +661,63 @@
     },
     {
       "name": "Sangue Negro",
+      "years": "2007",
       "aliases": [
         "There Will Be Blood"
       ]
     },
     {
       "name": "Sempre ao Seu Lado",
+      "years": "2009",
       "aliases": [
         "Hachi: A Dog's Tale"
       ]
     },
     {
       "name": "Sociedade dos Poetas Mortos",
+      "years": "1989",
       "aliases": [
         "Dead Poets Society"
       ]
     },
     {
       "name": "Taxi Driver",
+      "years": "1976",
       "aliases": [
         "Taxi Driver: Motorista de Táxi"
       ]
     },
     {
       "name": "Titanic",
+      "years": "1997",
       "aliases": [
         "Titanic 1997"
       ]
     },
     {
       "name": "Touro Indomável",
+      "years": "1980",
       "aliases": [
         "Raging Bull"
       ]
     },
     {
       "name": "Um Sonho de Liberdade",
+      "years": "1994",
       "aliases": [
         "The Shawshank Redemption"
       ]
     },
     {
       "name": "Uma Mente Brilhante",
+      "years": "2001",
       "aliases": [
         "A Beautiful Mind"
       ]
     },
     {
       "name": "Whiplash: Em Busca da Perfeição",
+      "years": "2014",
       "aliases": [
         "Whiplash"
       ]

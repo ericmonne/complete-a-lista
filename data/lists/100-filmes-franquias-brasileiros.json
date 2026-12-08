@@ -10,106 +10,407 @@
     "franquias",
     "cinema"
   ],
+  "yearsLabel": "Ano",
   "items": [
-    "2 Filhos de Francisco",
-    "A Dama do Lotação",
-    "A Falecida",
-    "A Grande Família: O Filme",
-    "A Hora da Estrela",
-    "A Hora e a Vez de Augusto Matraga",
-    "A Marvada Carne",
-    "A Mulher Invisível",
-    "A Ostra e o Vento",
-    "A Vida Invisível",
-    "Abril Despedaçado",
-    "Ainda Estou Aqui",
-    "Amarelo Manga",
-    "Aquarius",
-    "As Melhores Coisas do Mundo",
-    "Assalto ao Banco Central",
-    "Até que a Sorte nos Separe",
-    "Bacurau",
-    "Baile Perfumado",
-    "Bicho de Sete Cabeças",
-    "Bingo: O Rei das Manhãs",
-    "Boca de Ouro",
-    "Bossa Nova",
-    "Bruna Surfistinha",
-    "Cabra Marcado para Morrer",
-    "Café com Canela",
-    "Carandiru",
-    "Carlota Joaquina, Princesa do Brazil",
-    "Casa de Areia",
-    "Central do Brasil",
-    "Chega de Saudade",
-    "Chico Xavier",
-    "Cidade Baixa",
-    "Cidade de Deus",
-    "Cine Holliúdy",
-    "Colegas",
-    "Como Nossos Pais",
-    "De Pernas pro Ar",
-    "Desmundo",
-    "Deus e o Diabo na Terra do Sol",
-    "Divã",
-    "Do Começo ao Fim",
-    "Dona Flor e Seus Dois Maridos",
-    "Edifício Master",
-    "Eduardo e Mônica",
-    "Eles Não Usam Black-Tie",
-    "Elis",
-    "Estômago",
-    "Eu Receberia as Piores Notícias dos Seus Lindos Lábios",
-    "Eu Tu Eles",
-    "Faroeste Caboclo",
-    "Febre do Rato",
-    "Flores Raras",
-    "Gaijin: Os Caminhos da Liberdade",
-    "Gonzaga: De Pai para Filho",
-    "Heleno",
-    "Hoje Eu Quero Voltar Sozinho",
-    "Ilha das Flores",
-    "Jogo de Cena",
-    "Lavoura Arcaica",
-    "Limite",
-    "Lisbela e o Prisioneiro",
-    "Lixo Extraordinário",
-    "Macunaíma",
-    "Madame Satã",
-    "Marighella",
-    "Marte Um",
-    "Meu Nome Não é Johnny",
-    "Meu Passado Me Condena",
-    "Minha Mãe é uma Peça",
-    "Nise: O Coração da Loucura",
-    "Nosso Lar",
-    "O Ano em Que Meus Pais Saíram de Férias",
-    "O Auto da Compadecida",
-    "O Beijo no Asfalto",
-    "O Cangaceiro",
-    "O Cheiro do Ralo",
-    "O Homem do Futuro",
-    "O Homem que Copiava",
-    "O Invasor",
-    "O Menino e o Mundo",
-    "O Pagador de Promessas",
-    "O Palhaço",
-    "O Primeiro Dia",
-    "O Quatrilho",
-    "O Que é Isso, Companheiro?",
-    "O Som ao Redor",
-    "Olga",
-    "Orfeu Negro",
-    "Os Trapalhões",
-    "Pixote: A Lei do Mais Fraco",
-    "Praia do Futuro",
-    "Que Horas Ela Volta?",
-    "Rio 40 Graus",
-    "Se Eu Fosse Você",
-    "Terra em Transe",
-    "Tropa de Elite",
-    "Vai que Cola",
-    "Vidas Secas",
-    "Xuxa"
+    {
+      "name": "2 Filhos de Francisco",
+      "years": "2005"
+    },
+    {
+      "name": "A Dama do Lotação",
+      "years": "1978"
+    },
+    {
+      "name": "A Falecida",
+      "years": "1965"
+    },
+    {
+      "name": "A Grande Família: O Filme",
+      "years": "2007"
+    },
+    {
+      "name": "A Hora da Estrela",
+      "years": "1985"
+    },
+    {
+      "name": "A Hora e a Vez de Augusto Matraga",
+      "years": "1965"
+    },
+    {
+      "name": "A Marvada Carne",
+      "years": "1985"
+    },
+    {
+      "name": "A Mulher Invisível",
+      "years": "2009"
+    },
+    {
+      "name": "A Ostra e o Vento",
+      "years": "1997"
+    },
+    {
+      "name": "A Vida Invisível",
+      "years": "2019"
+    },
+    {
+      "name": "Abril Despedaçado",
+      "years": "2001"
+    },
+    {
+      "name": "Ainda Estou Aqui",
+      "years": "2024"
+    },
+    {
+      "name": "Amarelo Manga",
+      "years": "2002"
+    },
+    {
+      "name": "Aquarius",
+      "years": "2016"
+    },
+    {
+      "name": "As Melhores Coisas do Mundo",
+      "years": "2010"
+    },
+    {
+      "name": "Assalto ao Banco Central",
+      "years": "2011"
+    },
+    {
+      "name": "Até que a Sorte nos Separe",
+      "years": "2012"
+    },
+    {
+      "name": "Bacurau",
+      "years": "2019"
+    },
+    {
+      "name": "Baile Perfumado",
+      "years": "1996"
+    },
+    {
+      "name": "Bicho de Sete Cabeças",
+      "years": "2000"
+    },
+    {
+      "name": "Bingo: O Rei das Manhãs",
+      "years": "2017"
+    },
+    {
+      "name": "Boca de Ouro",
+      "years": "1963"
+    },
+    {
+      "name": "Bossa Nova",
+      "years": "2000"
+    },
+    {
+      "name": "Bruna Surfistinha",
+      "years": "2011"
+    },
+    {
+      "name": "Cabra Marcado para Morrer",
+      "years": "1984"
+    },
+    {
+      "name": "Café com Canela",
+      "years": "2017"
+    },
+    {
+      "name": "Carandiru",
+      "years": "2003"
+    },
+    {
+      "name": "Carlota Joaquina, Princesa do Brazil",
+      "years": "1995"
+    },
+    {
+      "name": "Casa de Areia",
+      "years": "2005"
+    },
+    {
+      "name": "Central do Brasil",
+      "years": "1998"
+    },
+    {
+      "name": "Chega de Saudade",
+      "years": "2007"
+    },
+    {
+      "name": "Chico Xavier",
+      "years": "2010"
+    },
+    {
+      "name": "Cidade Baixa",
+      "years": "2005"
+    },
+    {
+      "name": "Cidade de Deus",
+      "years": "2002"
+    },
+    {
+      "name": "Cine Holliúdy",
+      "years": "2012"
+    },
+    {
+      "name": "Colegas",
+      "years": "2012"
+    },
+    {
+      "name": "Como Nossos Pais",
+      "years": "2017"
+    },
+    {
+      "name": "De Pernas pro Ar",
+      "years": "2010"
+    },
+    {
+      "name": "Desmundo",
+      "years": "2002"
+    },
+    {
+      "name": "Deus e o Diabo na Terra do Sol",
+      "years": "1964"
+    },
+    {
+      "name": "Divã",
+      "years": "2009"
+    },
+    {
+      "name": "Do Começo ao Fim",
+      "years": "2009"
+    },
+    {
+      "name": "Dona Flor e Seus Dois Maridos",
+      "years": "1976"
+    },
+    {
+      "name": "Edifício Master",
+      "years": "2002"
+    },
+    {
+      "name": "Eduardo e Mônica",
+      "years": "2020"
+    },
+    {
+      "name": "Eles Não Usam Black-Tie",
+      "years": "1981"
+    },
+    {
+      "name": "Elis",
+      "years": "2016"
+    },
+    {
+      "name": "Estômago",
+      "years": "2007"
+    },
+    {
+      "name": "Eu Receberia as Piores Notícias dos Seus Lindos Lábios",
+      "years": "2011"
+    },
+    {
+      "name": "Eu Tu Eles",
+      "years": "2000"
+    },
+    {
+      "name": "Faroeste Caboclo",
+      "years": "2013"
+    },
+    {
+      "name": "Febre do Rato",
+      "years": "2011"
+    },
+    {
+      "name": "Flores Raras",
+      "years": "2013"
+    },
+    {
+      "name": "Gaijin: Os Caminhos da Liberdade",
+      "years": "1980"
+    },
+    {
+      "name": "Gonzaga: De Pai para Filho",
+      "years": "2012"
+    },
+    {
+      "name": "Heleno",
+      "years": "2011"
+    },
+    {
+      "name": "Hoje Eu Quero Voltar Sozinho",
+      "years": "2014"
+    },
+    {
+      "name": "Ilha das Flores",
+      "years": "1989"
+    },
+    {
+      "name": "Jogo de Cena",
+      "years": "2007"
+    },
+    {
+      "name": "Lavoura Arcaica",
+      "years": "2001"
+    },
+    {
+      "name": "Limite",
+      "years": "1931"
+    },
+    {
+      "name": "Lisbela e o Prisioneiro",
+      "years": "2003"
+    },
+    {
+      "name": "Lixo Extraordinário",
+      "years": "2010"
+    },
+    {
+      "name": "Macunaíma",
+      "years": "1969"
+    },
+    {
+      "name": "Madame Satã",
+      "years": "2002"
+    },
+    {
+      "name": "Marighella",
+      "years": "2019"
+    },
+    {
+      "name": "Marte Um",
+      "years": "2022"
+    },
+    {
+      "name": "Meu Nome Não é Johnny",
+      "years": "2008"
+    },
+    {
+      "name": "Meu Passado Me Condena",
+      "years": "2013"
+    },
+    {
+      "name": "Minha Mãe é uma Peça",
+      "years": "2013"
+    },
+    {
+      "name": "Nise: O Coração da Loucura",
+      "years": "2015"
+    },
+    {
+      "name": "Nosso Lar",
+      "years": "2010"
+    },
+    {
+      "name": "O Ano em Que Meus Pais Saíram de Férias",
+      "years": "2006"
+    },
+    {
+      "name": "O Auto da Compadecida",
+      "years": "2000"
+    },
+    {
+      "name": "O Beijo no Asfalto",
+      "years": "1981"
+    },
+    {
+      "name": "O Cangaceiro",
+      "years": "1953"
+    },
+    {
+      "name": "O Cheiro do Ralo",
+      "years": "2006"
+    },
+    {
+      "name": "O Homem do Futuro",
+      "years": "2011"
+    },
+    {
+      "name": "O Homem que Copiava",
+      "years": "2003"
+    },
+    {
+      "name": "O Invasor",
+      "years": "2001"
+    },
+    {
+      "name": "O Menino e o Mundo",
+      "years": "2013"
+    },
+    {
+      "name": "O Pagador de Promessas",
+      "years": "1962"
+    },
+    {
+      "name": "O Palhaço",
+      "years": "2011"
+    },
+    {
+      "name": "O Primeiro Dia",
+      "years": "1998"
+    },
+    {
+      "name": "O Quatrilho",
+      "years": "1995"
+    },
+    {
+      "name": "O Que é Isso, Companheiro?",
+      "years": "1997"
+    },
+    {
+      "name": "O Som ao Redor",
+      "years": "2012"
+    },
+    {
+      "name": "Olga",
+      "years": "2004"
+    },
+    {
+      "name": "Orfeu Negro",
+      "years": "1959"
+    },
+    {
+      "name": "Os Trapalhões",
+      "years": "1966"
+    },
+    {
+      "name": "Pixote: A Lei do Mais Fraco",
+      "years": "1980"
+    },
+    {
+      "name": "Praia do Futuro",
+      "years": "2014"
+    },
+    {
+      "name": "Que Horas Ela Volta?",
+      "years": "2015"
+    },
+    {
+      "name": "Rio 40 Graus",
+      "years": "1955"
+    },
+    {
+      "name": "Se Eu Fosse Você",
+      "years": "2006"
+    },
+    {
+      "name": "Terra em Transe",
+      "years": "1967"
+    },
+    {
+      "name": "Tropa de Elite",
+      "years": "2007"
+    },
+    {
+      "name": "Vai que Cola",
+      "years": "2015"
+    },
+    {
+      "name": "Vidas Secas",
+      "years": "1963"
+    },
+    {
+      "name": "Xuxa",
+      "years": "1988"
+    }
   ]
 }

@@ -2,6 +2,7 @@
   "slug": "200-filmes-franquias-de-animacao",
   "title": "200 filmes e franquias de animação mais famosos",
   "category": "Cinema",
+  "yearsLabel": "Ano",
   "description": "Os 200 filmes e franquias de animação mais famosos do cinema (Disney, Pixar, DreamWorks, Studio Ghibli, Illumination e mais, com sequências agrupadas na franquia).",
   "tags": [
     "animação",
@@ -14,24 +15,28 @@
   "items": [
     {
       "name": "101 Dálmatas",
+      "years": "1961",
       "aliases": [
         "One Hundred and One Dalmatians"
       ]
     },
     {
       "name": "A Bela Adormecida",
+      "years": "1959",
       "aliases": [
         "Sleeping Beauty"
       ]
     },
     {
       "name": "A Bela e a Fera",
+      "years": "1991",
       "aliases": [
         "Beauty and the Beast"
       ]
     },
     {
       "name": "A Branca de Neve e os Sete Anões",
+      "years": "1937",
       "aliases": [
         "Branca de Neve",
         "Snow White and the Seven Dwarfs"
@@ -39,18 +44,21 @@
     },
     {
       "name": "A Caminho da Lua",
+      "years": "2020",
       "aliases": [
         "Over the Moon"
       ]
     },
     {
       "name": "A Casa Monstro",
+      "years": "2006",
       "aliases": [
         "Monster House"
       ]
     },
     {
       "name": "A Colina Kokuriko",
+      "years": "2011",
       "aliases": [
         "Kokuriko-zaka kara",
         "From Up on Poppy Hill"
@@ -58,84 +66,98 @@
     },
     {
       "name": "A Dama e o Vagabundo",
+      "years": "1955",
       "aliases": [
         "Lady and the Tramp"
       ]
     },
     {
       "name": "A Era do Gelo",
+      "years": "2002",
       "aliases": [
         "Ice Age"
       ]
     },
     {
       "name": "A Espada Era a Lei",
+      "years": "1963",
       "aliases": [
         "The Sword in the Stone"
       ]
     },
     {
       "name": "A Família do Futuro",
+      "years": "2007",
       "aliases": [
         "Meet the Robinsons"
       ]
     },
     {
       "name": "A Família Mitchell e a Revolta das Máquinas",
+      "years": "2021",
       "aliases": [
         "The Mitchells vs. the Machines"
       ]
     },
     {
       "name": "A Fuga das Galinhas",
+      "years": "2000",
       "aliases": [
         "Chicken Run"
       ]
     },
     {
       "name": "A Lenda dos Guardiões",
+      "years": "2010",
       "aliases": [
         "Legend of the Guardians: The Owls of Ga'Hoole"
       ]
     },
     {
       "name": "A Mansão Mágica",
+      "years": "2013",
       "aliases": [
         "The House of Magic"
       ]
     },
     {
       "name": "A Noiva Cadáver",
+      "years": "2005",
       "aliases": [
         "Corpse Bride"
       ]
     },
     {
       "name": "A Nova Onda do Imperador",
+      "years": "2000",
       "aliases": [
         "The Emperor's New Groove"
       ]
     },
     {
       "name": "A Origem dos Guardiões",
+      "years": "2012",
       "aliases": [
         "Rise of the Guardians"
       ]
     },
     {
       "name": "A Pequena Sereia",
+      "years": "1989",
       "aliases": [
         "The Little Mermaid"
       ]
     },
     {
       "name": "A Princesa e o Sapo",
+      "years": "2009",
       "aliases": [
         "The Princess and the Frog"
       ]
     },
     {
       "name": "A Princesa Mononoke",
+      "years": "1997",
       "aliases": [
         "Princesa Mononoke",
         "Mononoke Hime",
@@ -144,6 +166,7 @@
     },
     {
       "name": "A Tartaruga Vermelha",
+      "years": "2016",
       "aliases": [
         "La Tortue Rouge",
         "The Red Turtle"
@@ -151,6 +174,7 @@
     },
     {
       "name": "A Viagem de Chihiro",
+      "years": "2001",
       "aliases": [
         "Sen to Chihiro no Kamikakushi",
         "Spirited Away"
@@ -158,6 +182,7 @@
     },
     {
       "name": "A Vida de Inseto",
+      "years": "1998",
       "aliases": [
         "Vida de Inseto",
         "A Bug's Life"
@@ -165,6 +190,7 @@
     },
     {
       "name": "A Voz do Silêncio",
+      "years": "2016",
       "aliases": [
         "Koe no Katachi",
         "A Silent Voice"
@@ -172,72 +198,84 @@
     },
     {
       "name": "Akira",
+      "years": "1988",
       "aliases": [
         "Akira 1988"
       ]
     },
     {
       "name": "Aladdin",
+      "years": "1992",
       "aliases": [
         "Aladdim"
       ]
     },
     {
       "name": "Alice no País das Maravilhas",
+      "years": "1951",
       "aliases": [
         "Alice in Wonderland"
       ]
     },
     {
       "name": "Alvin e os Esquilos",
+      "years": "2007",
       "aliases": [
         "Alvin and the Chipmunks"
       ]
     },
     {
       "name": "Anastasia",
+      "years": "1997",
       "aliases": [
         "Anastásia"
       ]
     },
     {
       "name": "Angry Birds",
+      "years": "2016",
       "aliases": [
         "The Angry Birds Movie"
       ]
     },
     {
       "name": "Anomalisa",
+      "years": "2015",
       "aliases": [
         "Anomalisa Charlie Kaufman"
       ]
     },
     {
       "name": "Aristogatas",
+      "years": "1970",
       "aliases": [
         "The Aristocats"
       ]
     },
     {
       "name": "Arlo, o Menino Jacaré",
+      "years": "2021",
       "aliases": [
         "Arlo the Alligator Boy"
       ]
     },
     {
       "name": "As Aventuras de Peabody e Sherman",
+      "years": "2014",
       "aliases": [
         "Mr. Peabody & Sherman"
       ]
     },
     {
       "name": "As Aventuras de Tintim",
+      "years": "2011",
       "aliases": [
         "The Adventures of Tintin"
       ]
     },
     {
       "name": "As Aventuras do Ursinho Pooh",
+      "years": "1977",
       "aliases": [
         "Ursinho Pooh",
         "Winnie the Pooh"
@@ -245,6 +283,7 @@
     },
     {
       "name": "As Bicicletas de Belleville",
+      "years": "2003",
       "aliases": [
         "Les Triplettes de Belleville",
         "The Triplets of Belleville"
@@ -252,54 +291,63 @@
     },
     {
       "name": "As Memórias de Marnie",
+      "years": "2014",
       "aliases": [
         "When Marnie Was There"
       ]
     },
     {
       "name": "Atlantis: O Reino Perdido",
+      "years": "2001",
       "aliases": [
         "Atlantis: The Lost Empire"
       ]
     },
     {
       "name": "Balto",
+      "years": "1995",
       "aliases": [
         "Balto 1995"
       ]
     },
     {
       "name": "Bambi",
+      "years": "1942",
       "aliases": [
         "Bambi 1942"
       ]
     },
     {
       "name": "Barbie",
+      "years": "2001",
       "aliases": [
         "Barbie Animada"
       ]
     },
     {
       "name": "Batman: A Máscara do Fantasma",
+      "years": "1993",
       "aliases": [
         "Batman: Mask of the Phantasm"
       ]
     },
     {
       "name": "Bee Movie",
+      "years": "2007",
       "aliases": [
         "Bee Movie: A História de uma Abelha"
       ]
     },
     {
       "name": "Bernardo e Bianca",
+      "years": "1977",
       "aliases": [
         "The Rescuers"
       ]
     },
     {
       "name": "Bicho Vai Pegar",
+      "years": "2006",
       "aliases": [
         "O Bicho Vai Pegar",
         "Open Season"
@@ -307,12 +355,14 @@
     },
     {
       "name": "Bolt: Supercão",
+      "years": "2008",
       "aliases": [
         "Bolt"
       ]
     },
     {
       "name": "Bom Dinossauro",
+      "years": "2015",
       "aliases": [
         "O Bom Dinossauro",
         "The Good Dinosaur"
@@ -320,18 +370,21 @@
     },
     {
       "name": "Cada Um na Sua Casa",
+      "years": "2015",
       "aliases": [
         "Home"
       ]
     },
     {
       "name": "Carros",
+      "years": "2006",
       "aliases": [
         "Cars"
       ]
     },
     {
       "name": "Castelo Animado",
+      "years": "2004",
       "aliases": [
         "O Castelo Animado",
         "Howl's Moving Castle"
@@ -339,36 +392,42 @@
     },
     {
       "name": "Cegonhas",
+      "years": "2016",
       "aliases": [
         "Storks"
       ]
     },
     {
       "name": "Chico & Rita",
+      "years": "2010",
       "aliases": [
         "Chico and Rita"
       ]
     },
     {
       "name": "Cinderela",
+      "years": "1950",
       "aliases": [
         "Cinderella"
       ]
     },
     {
       "name": "Como Treinar o Seu Dragão",
+      "years": "2010",
       "aliases": [
         "How to Train Your Dragon"
       ]
     },
     {
       "name": "Coraline",
+      "years": "2009",
       "aliases": [
         "Coraline e o Mundo Secreto"
       ]
     },
     {
       "name": "Corcunda de Notre Dame",
+      "years": "1996",
       "aliases": [
         "O Corcunda de Notre Dame",
         "The Hunchback of Notre Dame"
@@ -376,66 +435,77 @@
     },
     {
       "name": "Detona Ralph",
+      "years": "2012",
       "aliases": [
         "Wreck-It Ralph"
       ]
     },
     {
       "name": "Deu a Louca na Chapeuzinho",
+      "years": "2005",
       "aliases": [
         "Hoodwinked!"
       ]
     },
     {
       "name": "Divertida Mente",
+      "years": "2015",
       "aliases": [
         "Inside Out"
       ]
     },
     {
       "name": "Dois Irmãos: Uma Jornada Fantástica",
+      "years": "2020",
       "aliases": [
         "Onward"
       ]
     },
     {
       "name": "Dumbo",
+      "years": "1941",
       "aliases": [
         "Dumbo 1941"
       ]
     },
     {
       "name": "Elementos",
+      "years": "2023",
       "aliases": [
         "Elemental"
       ]
     },
     {
       "name": "Em Busca do Vale Encantado",
+      "years": "1988",
       "aliases": [
         "The Land Before Time"
       ]
     },
     {
       "name": "Encanto",
+      "years": "2021",
       "aliases": [
         "Encanto Disney"
       ]
     },
     {
       "name": "Enrolados",
+      "years": "2010",
       "aliases": [
         "Tangled"
       ]
     },
     {
       "name": "Fantasía",
+      "years": "1940",
       "aliases": [
         "Fantasia"
       ]
     },
     {
       "name": "Ferdinando",
+      "years": "2017",
       "aliases": [
         "O Touro Ferdinando",
         "Ferdinand"
@@ -443,84 +513,98 @@
     },
     {
       "name": "Festa da Salsicha",
+      "years": "2016",
       "aliases": [
         "Sausage Party"
       ]
     },
     {
       "name": "Festa no Céu",
+      "years": "2014",
       "aliases": [
         "The Book of Life"
       ]
     },
     {
       "name": "Fievel: Um Conto Americano",
+      "years": "1986",
       "aliases": [
         "An American Tail"
       ]
     },
     {
       "name": "Flow",
+      "years": "2024",
       "aliases": [
         "Flow 2024"
       ]
     },
     {
       "name": "FormiguinhaZ",
+      "years": "1998",
       "aliases": [
         "Antz"
       ]
     },
     {
       "name": "Frankenweenie",
+      "years": "2012",
       "aliases": [
         "Frankenweenie Tim Burton"
       ]
     },
     {
       "name": "Frozen",
+      "years": "2013",
       "aliases": [
         "Frozen: Uma Aventura Congelante"
       ]
     },
     {
       "name": "Garfield",
+      "years": "2004",
       "aliases": [
         "Garfield: O Filme"
       ]
     },
     {
       "name": "Gato de Botas",
+      "years": "2011",
       "aliases": [
         "Puss in Boots"
       ]
     },
     {
       "name": "Ghost in the Shell",
+      "years": "1995",
       "aliases": [
         "O Fantasma do Futuro"
       ]
     },
     {
       "name": "Gnomeu e Julieta",
+      "years": "2011",
       "aliases": [
         "Gnomeo & Juliet"
       ]
     },
     {
       "name": "Happy Feet",
+      "years": "2006",
       "aliases": [
         "Happy Feet: O Pinguim"
       ]
     },
     {
       "name": "Hércules",
+      "years": "1997",
       "aliases": [
         "Hercules"
       ]
     },
     {
       "name": "Homem-Aranha no Aranhaverso",
+      "years": "2018",
       "aliases": [
         "Spider-Man: Into the Spider-Verse",
         "Aranhaverso"
@@ -528,30 +612,35 @@
     },
     {
       "name": "Hotel Transilvânia",
+      "years": "2012",
       "aliases": [
         "Hotel Transylvania"
       ]
     },
     {
       "name": "Irmão Urso",
+      "years": "2003",
       "aliases": [
         "Brother Bear"
       ]
     },
     {
       "name": "James e o Pêssego Gigante",
+      "years": "1996",
       "aliases": [
         "James and the Giant Peach"
       ]
     },
     {
       "name": "José: O Rei dos Sonhos",
+      "years": "2000",
       "aliases": [
         "Joseph: King of Dreams"
       ]
     },
     {
       "name": "Kiki: Entregas Expressas",
+      "years": "1989",
       "aliases": [
         "O Serviço de Entregas da Kiki",
         "Kiki's Delivery Service"
@@ -559,30 +648,35 @@
     },
     {
       "name": "Klaus",
+      "years": "2019",
       "aliases": [
         "Klaus Netflix"
       ]
     },
     {
       "name": "Kubo e as Cordas Mágicas",
+      "years": "2016",
       "aliases": [
         "Kubo and the Two Strings"
       ]
     },
     {
       "name": "Kung Fu Panda",
+      "years": "2008",
       "aliases": [
         "Kung-Fu Panda"
       ]
     },
     {
       "name": "Lilo & Stitch",
+      "years": "2002",
       "aliases": [
         "Lilo e Stitch"
       ]
     },
     {
       "name": "Lorax",
+      "years": "2012",
       "aliases": [
         "O Lorax: Em Busca da Trúfula Perdida",
         "The Lorax"
@@ -590,36 +684,42 @@
     },
     {
       "name": "Luca",
+      "years": "2021",
       "aliases": [
         "Luca Pixar"
       ]
     },
     {
       "name": "Madagascar",
+      "years": "2005",
       "aliases": [
         "Madagáscar"
       ]
     },
     {
       "name": "Mary e Max",
+      "years": "2009",
       "aliases": [
         "Mary and Max"
       ]
     },
     {
       "name": "Megamente",
+      "years": "2010",
       "aliases": [
         "Megamind"
       ]
     },
     {
       "name": "Memórias de um Caracol",
+      "years": "2024",
       "aliases": [
         "Memoir of a Snail"
       ]
     },
     {
       "name": "Meu Malvado Favorito",
+      "years": "2010",
       "aliases": [
         "Despicable Me",
         "Minions"
@@ -627,6 +727,7 @@
     },
     {
       "name": "Meu Vizinho Totoro",
+      "years": "1988",
       "aliases": [
         "Totoro",
         "My Neighbor Totoro"
@@ -634,84 +735,98 @@
     },
     {
       "name": "Millennium Actress",
+      "years": "2001",
       "aliases": [
         "Atriz Milenar"
       ]
     },
     {
       "name": "Moana",
+      "years": "2016",
       "aliases": [
         "Moana: Um Mar de Aventuras"
       ]
     },
     {
       "name": "Mogli: O Menino Lobo",
+      "years": "1967",
       "aliases": [
         "The Jungle Book"
       ]
     },
     {
       "name": "Monstros S.A.",
+      "years": "2001",
       "aliases": [
         "Monsters, Inc."
       ]
     },
     {
       "name": "Monstros vs. Alienígenas",
+      "years": "2009",
       "aliases": [
         "Monsters vs. Aliens"
       ]
     },
     {
       "name": "Mulan",
+      "years": "1998",
       "aliases": [
         "Mulan Disney"
       ]
     },
     {
       "name": "Mune: O Guardião da Lua",
+      "years": "2014",
       "aliases": [
         "Mune: Guardian of the Moon"
       ]
     },
     {
       "name": "Nausicaä do Vale do Vento",
+      "years": "1984",
       "aliases": [
         "Nausicaä of the Valley of the Wind"
       ]
     },
     {
       "name": "Ne Zha",
+      "years": "2019",
       "aliases": [
         "Ne Zha 2"
       ]
     },
     {
       "name": "Nem que a Vaca Tussa",
+      "years": "2004",
       "aliases": [
         "Home on the Range"
       ]
     },
     {
       "name": "Nimona",
+      "years": "2023",
       "aliases": [
         "Nimona Netflix"
       ]
     },
     {
       "name": "O Caminho para El Dorado",
+      "years": "2000",
       "aliases": [
         "The Road to El Dorado"
       ]
     },
     {
       "name": "O Cão e a Raposa",
+      "years": "1981",
       "aliases": [
         "The Fox and the Hound"
       ]
     },
     {
       "name": "O Castelo no Céu",
+      "years": "1986",
       "aliases": [
         "Tenkū no Shiro Laputa",
         "Castle in the Sky"
@@ -719,6 +834,7 @@
     },
     {
       "name": "O Conto da Princesa Kaguya",
+      "years": "2013",
       "aliases": [
         "Kaguya-hime no Monogatari",
         "The Tale of the Princess Kaguya"
@@ -726,48 +842,56 @@
     },
     {
       "name": "O Espanta Tubarões",
+      "years": "2004",
       "aliases": [
         "Shark Tale"
       ]
     },
     {
       "name": "O Estranho Mundo de Jack",
+      "years": "1993",
       "aliases": [
         "The Nightmare Before Christmas"
       ]
     },
     {
       "name": "O Expresso Polar",
+      "years": "2004",
       "aliases": [
         "The Polar Express"
       ]
     },
     {
       "name": "O Fantástico Sr. Raposo",
+      "years": "2009",
       "aliases": [
         "Fantastic Mr. Fox"
       ]
     },
     {
       "name": "O Galinho Chicken Little",
+      "years": "2005",
       "aliases": [
         "Chicken Little"
       ]
     },
     {
       "name": "O Gigante de Ferro",
+      "years": "1999",
       "aliases": [
         "The Iron Giant"
       ]
     },
     {
       "name": "O Grinch",
+      "years": "2018",
       "aliases": [
         "The Grinch"
       ]
     },
     {
       "name": "O Menino e a Garça",
+      "years": "2023",
       "aliases": [
         "Kimitachi wa Dō Ikiru ka",
         "The Boy and the Heron"
@@ -775,18 +899,21 @@
     },
     {
       "name": "O Menino e o Mundo",
+      "years": "2013",
       "aliases": [
         "The Boy and the World"
       ]
     },
     {
       "name": "O Mundo dos Pequeninos",
+      "years": "2010",
       "aliases": [
         "Arrietty"
       ]
     },
     {
       "name": "O Natal do Charlie Brown",
+      "years": "1965",
       "aliases": [
         "Snoopy e Charlie Brown",
         "The Peanuts Movie"
@@ -794,192 +921,224 @@
     },
     {
       "name": "O Pequeno Príncipe",
+      "years": "2015",
       "aliases": [
         "The Little Prince"
       ]
     },
     {
       "name": "O Planeta do Tesouro",
+      "years": "2002",
       "aliases": [
         "Treasure Planet"
       ]
     },
     {
       "name": "O Poderoso Chefinho",
+      "years": "2017",
       "aliases": [
         "The Boss Baby"
       ]
     },
     {
       "name": "O Príncipe do Egito",
+      "years": "1998",
       "aliases": [
         "The Prince of Egypt"
       ]
     },
     {
       "name": "O Rei Leão",
+      "years": "1994",
       "aliases": [
         "The Lion King"
       ]
     },
     {
       "name": "O Segredo de Kells",
+      "years": "2009",
       "aliases": [
         "The Secret of Kells"
       ]
     },
     {
       "name": "Oliver e Sua Turma",
+      "years": "1988",
       "aliases": [
         "Oliver & Company"
       ]
     },
     {
       "name": "Operação Big Hero",
+      "years": "2014",
       "aliases": [
         "Big Hero 6"
       ]
     },
     {
       "name": "Operação Presente",
+      "years": "2011",
       "aliases": [
         "Arthur Christmas"
       ]
     },
     {
       "name": "Os Boxtrolls",
+      "years": "2014",
       "aliases": [
         "The Boxtrolls"
       ]
     },
     {
       "name": "Os Caras Malvados",
+      "years": "2022",
       "aliases": [
         "The Bad Guys"
       ]
     },
     {
       "name": "Os Croods",
+      "years": "2013",
       "aliases": [
         "The Croods"
       ]
     },
     {
       "name": "Os Incríveis",
+      "years": "2004",
       "aliases": [
         "The Incredibles"
       ]
     },
     {
       "name": "Os Jetsons: O Filme",
+      "years": "1990",
       "aliases": [
         "The Jetsons Movie"
       ]
     },
     {
       "name": "Os Pinguins de Madagascar",
+      "years": "2014",
       "aliases": [
         "Penguins of Madagascar"
       ]
     },
     {
       "name": "Os Sem-Floresta",
+      "years": "2006",
       "aliases": [
         "Over the Hedge"
       ]
     },
     {
       "name": "Os Simpsons: O Filme",
+      "years": "2007",
       "aliases": [
         "The Simpsons Movie"
       ]
     },
     {
       "name": "Os Smurfs",
+      "years": "2011",
       "aliases": [
         "The Smurfs"
       ]
     },
     {
       "name": "Paprika",
+      "years": "2006",
       "aliases": [
         "Paprika Satoshi Kon"
       ]
     },
     {
       "name": "ParaNorman",
+      "years": "2012",
       "aliases": [
         "Paranorman"
       ]
     },
     {
       "name": "Patrulha Canina: O Filme",
+      "years": "2021",
       "aliases": [
         "PAW Patrol: The Movie"
       ]
     },
     {
       "name": "Perfect Blue",
+      "years": "1997",
       "aliases": [
         "Perfect Blue Satoshi Kon"
       ]
     },
     {
       "name": "Persépolis",
+      "years": "2007",
       "aliases": [
         "Persepolis"
       ]
     },
     {
       "name": "Peter Pan",
+      "years": "1953",
       "aliases": [
         "Peter Pan Disney"
       ]
     },
     {
       "name": "Pets: A Vida Secreta dos Bichos",
+      "years": "2016",
       "aliases": [
         "The Secret Life of Pets"
       ]
     },
     {
       "name": "Pinóquio",
+      "years": "1940",
       "aliases": [
         "Pinocchio"
       ]
     },
     {
       "name": "Planeta 51",
+      "years": "2009",
       "aliases": [
         "Planet 51"
       ]
     },
     {
       "name": "Pocahontas",
+      "years": "1995",
       "aliases": [
         "Pocahontas Disney"
       ]
     },
     {
       "name": "Ponyo",
+      "years": "2008",
       "aliases": [
         "Ponyo: Uma Amizade que Veio do Mar"
       ]
     },
     {
       "name": "Por Água Abaixo",
+      "years": "2006",
       "aliases": [
         "Flushed Away"
       ]
     },
     {
       "name": "Porco Rosso",
+      "years": "1992",
       "aliases": [
         "Porco Rosso: O Último Herói Romântico"
       ]
     },
     {
       "name": "Procurando Nemo",
+      "years": "2003",
       "aliases": [
         "Finding Nemo",
         "Procurando Dory"
@@ -987,168 +1146,196 @@
     },
     {
       "name": "Rango",
+      "years": "2011",
       "aliases": [
         "Rango Gore Verbinski"
       ]
     },
     {
       "name": "Ratatouille",
+      "years": "2007",
       "aliases": [
         "Ratatui"
       ]
     },
     {
       "name": "Raya e o Último Dragão",
+      "years": "2021",
       "aliases": [
         "Raya and the Last Dragon"
       ]
     },
     {
       "name": "Red: Crescer é uma Fera",
+      "years": "2022",
       "aliases": [
         "Turning Red"
       ]
     },
     {
       "name": "Reino Escondido",
+      "years": "2013",
       "aliases": [
         "Epic"
       ]
     },
     {
       "name": "Rio",
+      "years": "2011",
       "aliases": [
         "Rio Carlos Saldanha"
       ]
     },
     {
       "name": "Robin Hood",
+      "years": "1973",
       "aliases": [
         "Robin Hood Disney"
       ]
     },
     {
       "name": "Robô Selvagem",
+      "years": "2024",
       "aliases": [
         "The Wild Robot"
       ]
     },
     {
       "name": "Robôs",
+      "years": "2005",
       "aliases": [
         "Robots"
       ]
     },
     {
       "name": "Scooby!",
+      "years": "2020",
       "aliases": [
         "Scoob!"
       ]
     },
     {
       "name": "Shrek",
+      "years": "2001",
       "aliases": [
         "Shrek DreamWorks"
       ]
     },
     {
       "name": "Sinbad: A Lenda dos Sete Mares",
+      "years": "2003",
       "aliases": [
         "Sinbad: Legend of the Seven Seas"
       ]
     },
     {
       "name": "Sing: Quem Canta Seus Males Espanta",
+      "years": "2016",
       "aliases": [
         "Sing"
       ]
     },
     {
       "name": "Soul",
+      "years": "2020",
       "aliases": [
         "Soul Pixar"
       ]
     },
     {
       "name": "South Park: Maior, Melhor e Sem Cortes",
+      "years": "1999",
       "aliases": [
         "South Park: Bigger, Longer & Uncut"
       ]
     },
     {
       "name": "Spirit: O Corcel Indomável",
+      "years": "2002",
       "aliases": [
         "Spirit: Stallion of the Cimarron"
       ]
     },
     {
       "name": "Super Mario Bros. O Filme",
+      "years": "2023",
       "aliases": [
         "The Super Mario Bros. Movie"
       ]
     },
     {
       "name": "Sussurros do Coração",
+      "years": "1995",
       "aliases": [
         "Whisper of the Heart"
       ]
     },
     {
       "name": "Suzume",
+      "years": "2022",
       "aliases": [
         "Suzume no Tojimari"
       ]
     },
     {
       "name": "Tá Chovendo Hambúrguer",
+      "years": "2009",
       "aliases": [
         "Cloudy with a Chance of Meatballs"
       ]
     },
     {
       "name": "Tá Dando Onda",
+      "years": "2007",
       "aliases": [
         "Surf's Up"
       ]
     },
     {
       "name": "Tarzan",
+      "years": "1999",
       "aliases": [
         "Tarzan Disney"
       ]
     },
     {
       "name": "Titã A.E.",
+      "years": "2000",
       "aliases": [
         "Titan A.E."
       ]
     },
     {
       "name": "Todos os Cães Merecem o Céu",
+      "years": "1989",
       "aliases": [
         "All Dogs Go to Heaven"
       ]
     },
     {
       "name": "Toy Story",
+      "years": "1995",
       "aliases": [
         "Toy Story Pixar"
       ]
     },
     {
       "name": "Transformers: O Início",
+      "years": "2024",
       "aliases": [
         "Transformers One"
       ]
     },
     {
       "name": "Trolls",
+      "years": "2016",
       "aliases": [
         "Trolls DreamWorks"
       ]
     },
     {
       "name": "Túmulo dos Vagalumes",
+      "years": "1988",
       "aliases": [
         "Hotaru no Haka",
         "Grave of the Fireflies"
@@ -1156,42 +1343,49 @@
     },
     {
       "name": "Turbo",
+      "years": "2013",
       "aliases": [
         "Turbo DreamWorks"
       ]
     },
     {
       "name": "Uma Aventura LEGO",
+      "years": "2014",
       "aliases": [
         "The Lego Movie"
       ]
     },
     {
       "name": "Uma Cilada para Roger Rabbit",
+      "years": "1988",
       "aliases": [
         "Who Framed Roger Rabbit"
       ]
     },
     {
       "name": "Up: Altas Aventuras",
+      "years": "2009",
       "aliases": [
         "Up"
       ]
     },
     {
       "name": "Valente",
+      "years": "2012",
       "aliases": [
         "Brave"
       ]
     },
     {
       "name": "Valsa com Bashir",
+      "years": "2008",
       "aliases": [
         "Waltz with Bashir"
       ]
     },
     {
       "name": "Vidas ao Vento",
+      "years": "2013",
       "aliases": [
         "Kaze Tachinu",
         "The Wind Rises"
@@ -1199,42 +1393,49 @@
     },
     {
       "name": "Viva: A Vida é uma Festa",
+      "years": "2017",
       "aliases": [
         "Coco"
       ]
     },
     {
       "name": "WALL-E",
+      "years": "2008",
       "aliases": [
         "Wall E"
       ]
     },
     {
       "name": "Wallace & Gromit",
+      "years": "2005",
       "aliases": [
         "Wallace & Gromit: A Batalha dos Vegetais"
       ]
     },
     {
       "name": "Wish: O Poder dos Desejos",
+      "years": "2023",
       "aliases": [
         "Wish"
       ]
     },
     {
       "name": "Wolfwalkers",
+      "years": "2020",
       "aliases": [
         "Wolfwalkers Cartoon Saloon"
       ]
     },
     {
       "name": "Your Name",
+      "years": "2016",
       "aliases": [
         "Kimi no Na wa"
       ]
     },
     {
       "name": "Zootopia",
+      "years": "2016",
       "aliases": [
         "Zootropolis"
       ]

@@ -10,9 +10,11 @@
     "franquias",
     "cinema"
   ],
+  "yearsLabel": "Ano",
   "items": [
     {
       "name": "3:10 to Yuma",
+      "years": "1957",
       "aliases": [
         "Os Indomáveis",
         "Galante e Sanguinário"
@@ -20,18 +22,21 @@
     },
     {
       "name": "A Balada de Buster Scruggs",
+      "years": "2018",
       "aliases": [
         "The Ballad of Buster Scruggs"
       ]
     },
     {
       "name": "A Conquista do Oeste",
+      "years": "1962",
       "aliases": [
         "How the West Was Won"
       ]
     },
     {
       "name": "A Morte Anda a Cavalo",
+      "years": "1967",
       "aliases": [
         "Da uomo a uomo",
         "Death Rides a Horse"
@@ -39,12 +44,14 @@
     },
     {
       "name": "A Proposta",
+      "years": "2005",
       "aliases": [
         "The Proposition"
       ]
     },
     {
       "name": "A Vingança de Jesse James",
+      "years": "2007",
       "aliases": [
         "O Assassinato de Jesse James pelo Covarde Robert Ford",
         "The Assassination of Jesse James by the Coward Robert Ford"
@@ -52,6 +59,7 @@
     },
     {
       "name": "Alamo",
+      "years": "1960",
       "aliases": [
         "O Álamo",
         "The Alamo"
@@ -59,6 +67,7 @@
     },
     {
       "name": "Alta Tensão",
+      "years": "2015",
       "aliases": [
         "Ouro e Sangue",
         "Bone Tomahawk",
@@ -67,12 +76,14 @@
     },
     {
       "name": "Appaloosa",
+      "years": "2008",
       "aliases": [
         "Appaloosa: Uma Cidade Sem Lei"
       ]
     },
     {
       "name": "As Aventuras de Jeremiah Johnson",
+      "years": "1972",
       "aliases": [
         "Mais Forte que a Vingança",
         "Jeremiah Johnson"
@@ -80,12 +91,14 @@
     },
     {
       "name": "Assassinos da Lua das Flores",
+      "years": "2023",
       "aliases": [
         "Killers of the Flower Moon"
       ]
     },
     {
       "name": "Ataque dos Cães",
+      "years": "2021",
       "aliases": [
         "O Poder do Cão",
         "Ataque dos Cães",
@@ -94,24 +107,28 @@
     },
     {
       "name": "Austrália",
+      "years": "2008",
       "aliases": [
         "Australia"
       ]
     },
     {
       "name": "Bacurau",
+      "years": "2019",
       "aliases": [
         "Bacurau Kleber Mendonça"
       ]
     },
     {
       "name": "Banzé no Oeste",
+      "years": "1974",
       "aliases": [
         "Blazing Saddles"
       ]
     },
     {
       "name": "Batalha no Forte",
+      "years": "1948",
       "aliases": [
         "Forte Apache",
         "Fort Apache"
@@ -119,6 +136,7 @@
     },
     {
       "name": "Billy the Kid",
+      "years": "1973",
       "aliases": [
         "Pat Garrett e Billy the Kid",
         "Pat Garrett and Billy the Kid"
@@ -126,18 +144,21 @@
     },
     {
       "name": "Bravura Indômita",
+      "years": "1969",
       "aliases": [
         "True Grit"
       ]
     },
     {
       "name": "Broken Trail",
+      "years": "2006",
       "aliases": [
         "Trilha Sem Fim"
       ]
     },
     {
       "name": "Búfalo Bill",
+      "years": "1976",
       "aliases": [
         "Buffalo Bill e os Índios",
         "Buffalo Bill and the Indians"
@@ -145,12 +166,14 @@
     },
     {
       "name": "Butch Cassidy",
+      "years": "1969",
       "aliases": [
         "Butch Cassidy and the Sundance Kid"
       ]
     },
     {
       "name": "Caminho do Sucesso",
+      "years": "1979",
       "aliases": [
         "O Cavaleiro Elétrico",
         "The Electric Horseman"
@@ -158,24 +181,28 @@
     },
     {
       "name": "Cat Ballou",
+      "years": "1965",
       "aliases": [
         "Dívida de Sangue"
       ]
     },
     {
       "name": "Cavalgada dos Proscritos",
+      "years": "1980",
       "aliases": [
         "The Long Riders"
       ]
     },
     {
       "name": "Céu Amarelo",
+      "years": "1948",
       "aliases": [
         "Yellow Sky"
       ]
     },
     {
       "name": "Cidade do Medo",
+      "years": "1973",
       "aliases": [
         "O Estranho Sem Nome",
         "High Plains Drifter"
@@ -183,12 +210,14 @@
     },
     {
       "name": "Cimarron",
+      "years": "1931",
       "aliases": [
         "Cimarron 1931"
       ]
     },
     {
       "name": "Conduzido pelo Ódio",
+      "years": "1954",
       "aliases": [
         "O Rastro da Pantera",
         "Track of the Cat"
@@ -196,42 +225,49 @@
     },
     {
       "name": "Cowboys & Aliens",
+      "years": "2011",
       "aliases": [
         "Cowboys e Aliens"
       ]
     },
     {
       "name": "Dança com Lobos",
+      "years": "1990",
       "aliases": [
         "Dances with Wolves"
       ]
     },
     {
       "name": "De Volta para o Futuro III",
+      "years": "1990",
       "aliases": [
         "Back to the Future Part III"
       ]
     },
     {
       "name": "Dead Man",
+      "years": "1995",
       "aliases": [
         "Dead Man Jim Jarmusch"
       ]
     },
     {
       "name": "Desaparecidas",
+      "years": "2003",
       "aliases": [
         "The Missing"
       ]
     },
     {
       "name": "Deus Perdoa, Eu Não!",
+      "years": "1967",
       "aliases": [
         "Dio perdona... io no!"
       ]
     },
     {
       "name": "Diabo a Quatro",
+      "years": "1966",
       "aliases": [
         "Os Profissionais",
         "The Professionals"
@@ -239,24 +275,28 @@
     },
     {
       "name": "Django",
+      "years": "1966",
       "aliases": [
         "Django 1966"
       ]
     },
     {
       "name": "Django Livre",
+      "years": "2012",
       "aliases": [
         "Django Unchained"
       ]
     },
     {
       "name": "Duelo ao Sol",
+      "years": "1946",
       "aliases": [
         "Duel in the Sun"
       ]
     },
     {
       "name": "Duelo de Titãs",
+      "years": "1959",
       "aliases": [
         "Last Train from Gun Hill",
         "O Último Trem de Gun Hill"
@@ -264,18 +304,21 @@
     },
     {
       "name": "El Dorado",
+      "years": "1966",
       "aliases": [
         "El Dorado Howard Hawks"
       ]
     },
     {
       "name": "El Topo",
+      "years": "1970",
       "aliases": [
         "El Topo Alejandro Jodorowsky"
       ]
     },
     {
       "name": "Era Uma Vez no Oeste",
+      "years": "1968",
       "aliases": [
         "Once Upon a Time in the West",
         "C'era una volta il West"
@@ -283,48 +326,56 @@
     },
     {
       "name": "Faroeste Caboclo",
+      "years": "2013",
       "aliases": [
         "Faroeste Caboclo 2013"
       ]
     },
     {
       "name": "Gerônimo",
+      "years": "1993",
       "aliases": [
         "Geronimo: Uma Lenda Americana"
       ]
     },
     {
       "name": "Hombre",
+      "years": "1967",
       "aliases": [
         "Hombre Paul Newman"
       ]
     },
     {
       "name": "Hostis",
+      "years": "2017",
       "aliases": [
         "Hostiles"
       ]
     },
     {
       "name": "Hud, o Mais Forte",
+      "years": "1963",
       "aliases": [
         "Hud"
       ]
     },
     {
       "name": "Johnny Guitar",
+      "years": "1954",
       "aliases": [
         "Johnny Guitar Nicholas Ray"
       ]
     },
     {
       "name": "Josey Wales, o Fora-da-Lei",
+      "years": "1976",
       "aliases": [
         "The Outlaw Josey Wales"
       ]
     },
     {
       "name": "Laços de Fogo",
+      "years": "1969",
       "aliases": [
         "O Ouro de Mackenna",
         "Mackenna's Gold"
@@ -332,30 +383,35 @@
     },
     {
       "name": "Legião Invencível",
+      "years": "1949",
       "aliases": [
         "She Wore a Yellow Ribbon"
       ]
     },
     {
       "name": "Lonesome Dove",
+      "years": "1989",
       "aliases": [
         "Os Pistoleiros do Oeste"
       ]
     },
     {
       "name": "Matar ou Morrer",
+      "years": "1952",
       "aliases": [
         "High Noon"
       ]
     },
     {
       "name": "Maverick",
+      "years": "1994",
       "aliases": [
         "Maverick 1994"
       ]
     },
     {
       "name": "Meu Nome é Ninguém",
+      "years": "1973",
       "aliases": [
         "Il mio nome è Nessuno",
         "My Name Is Nobody"
@@ -363,30 +419,35 @@
     },
     {
       "name": "Meu Ódio Será Tua Herança",
+      "years": "1969",
       "aliases": [
         "The Wild Bunch"
       ]
     },
     {
       "name": "No Tempo das Diligências",
+      "years": "1939",
       "aliases": [
         "Stagecoach"
       ]
     },
     {
       "name": "O Cavaleiro Pálido",
+      "years": "1985",
       "aliases": [
         "Pale Rider"
       ]
     },
     {
       "name": "O Cavaleiro Solitário",
+      "years": "2013",
       "aliases": [
         "The Lone Ranger"
       ]
     },
     {
       "name": "O Grande Silêncio",
+      "years": "1968",
       "aliases": [
         "Il grande silenzio",
         "The Great Silence"
@@ -394,60 +455,70 @@
     },
     {
       "name": "O Homem do Oeste",
+      "years": "1958",
       "aliases": [
         "Man of the West"
       ]
     },
     {
       "name": "O Homem que Matou o Facínora",
+      "years": "1962",
       "aliases": [
         "The Man Who Shot Liberty Valance"
       ]
     },
     {
       "name": "O Matador",
+      "years": "1950",
       "aliases": [
         "The Gunfighter"
       ]
     },
     {
       "name": "O Pequeno Grande Homem",
+      "years": "1970",
       "aliases": [
         "Little Big Man"
       ]
     },
     {
       "name": "O Preço de um Homem",
+      "years": "1953",
       "aliases": [
         "The Naked Spur"
       ]
     },
     {
       "name": "O Regresso",
+      "years": "2015",
       "aliases": [
         "The Revenant"
       ]
     },
     {
       "name": "O Tesouro de Sierra Madre",
+      "years": "1948",
       "aliases": [
         "The Treasure of the Sierra Madre"
       ]
     },
     {
       "name": "O Vale da Vingança",
+      "years": "1951",
       "aliases": [
         "Vengeance Valley"
       ]
     },
     {
       "name": "Onde os Fracos Não Têm Vez",
+      "years": "2007",
       "aliases": [
         "No Country for Old Men"
       ]
     },
     {
       "name": "Os 7 Magníficos",
+      "years": "1960",
       "aliases": [
         "Sete Homens e um Destino",
         "The Magnificent Seven"
@@ -455,54 +526,63 @@
     },
     {
       "name": "Os Brutos Também Amam",
+      "years": "1953",
       "aliases": [
         "Shane"
       ]
     },
     {
       "name": "Os Desajustados",
+      "years": "1961",
       "aliases": [
         "The Misfits"
       ]
     },
     {
       "name": "Os Imperdoáveis",
+      "years": "1992",
       "aliases": [
         "Unforgiven"
       ]
     },
     {
       "name": "Os Irmãos Sisters",
+      "years": "2018",
       "aliases": [
         "The Sisters Brothers"
       ]
     },
     {
       "name": "Os Jovens Pistoleiros",
+      "years": "1988",
       "aliases": [
         "Young Guns"
       ]
     },
     {
       "name": "Os Oito Odiados",
+      "years": "2015",
       "aliases": [
         "The Hateful Eight"
       ]
     },
     {
       "name": "Pacto de Justiça",
+      "years": "2003",
       "aliases": [
         "Open Range"
       ]
     },
     {
       "name": "Paixão dos Fortes",
+      "years": "1946",
       "aliases": [
         "My Darling Clementine"
       ]
     },
     {
       "name": "Por um Punhado de Dólares",
+      "years": "1964",
       "aliases": [
         "Per un pugno di dollari",
         "A Fistful of Dollars"
@@ -510,6 +590,7 @@
     },
     {
       "name": "Por Uns Dólares a Mais",
+      "years": "1965",
       "aliases": [
         "Per qualche dollaro in più",
         "For a Few Dollars More"
@@ -517,6 +598,7 @@
     },
     {
       "name": "Quando Explode a Vingança",
+      "years": "1971",
       "aliases": [
         "Giù la testa",
         "Duck, You Sucker!"
@@ -524,90 +606,105 @@
     },
     {
       "name": "Quando os Homens São Homens",
+      "years": "1971",
       "aliases": [
         "McCabe & Mrs. Miller"
       ]
     },
     {
       "name": "Rango",
+      "years": "2011",
       "aliases": [
         "Rango 2011"
       ]
     },
     {
       "name": "Rápida e Mortal",
+      "years": "1995",
       "aliases": [
         "The Quick and the Dead"
       ]
     },
     {
       "name": "Rastros de Ódio",
+      "years": "1956",
       "aliases": [
         "The Searchers"
       ]
     },
     {
       "name": "Rio Bravo",
+      "years": "1959",
       "aliases": [
         "Onde Começa o Inferno"
       ]
     },
     {
       "name": "Rio Grande",
+      "years": "1950",
       "aliases": [
         "Rio Grande John Ford"
       ]
     },
     {
       "name": "Rio Lobo",
+      "years": "1970",
       "aliases": [
         "Rio Lobo Howard Hawks"
       ]
     },
     {
       "name": "Rio Vermelho",
+      "years": "1948",
       "aliases": [
         "Red River"
       ]
     },
     {
       "name": "Sem Lei, Sem Alma",
+      "years": "1957",
       "aliases": [
         "Gunfight at the O.K. Corral"
       ]
     },
     {
       "name": "Seraphim Falls",
+      "years": "2006",
       "aliases": [
         "À Procura de Vingança"
       ]
     },
     {
       "name": "Silverado",
+      "years": "1985",
       "aliases": [
         "Silverado Lawrence Kasdan"
       ]
     },
     {
       "name": "Soldado Azul",
+      "years": "1970",
       "aliases": [
         "Soldier Blue"
       ]
     },
     {
       "name": "Tombstone",
+      "years": "1993",
       "aliases": [
         "Tombstone: A Justiça Está Chegando"
       ]
     },
     {
       "name": "Três Enterros",
+      "years": "2005",
       "aliases": [
         "The Three Burials of Melquiades Estrada"
       ]
     },
     {
       "name": "Três Homens em Conflito",
+      "years": "1966",
       "aliases": [
         "O Bom, o Mau e o Feio",
         "The Good, the Bad and the Ugly"
@@ -615,6 +712,7 @@
     },
     {
       "name": "Trinity",
+      "years": "1970",
       "aliases": [
         "Chamam-me Trinity",
         "They Call Me Trinity",
@@ -623,18 +721,21 @@
     },
     {
       "name": "Um Pistoleiro Chamado Papaco",
+      "years": "1986",
       "aliases": [
         "Papaco"
       ]
     },
     {
       "name": "Winchester '73",
+      "years": "1950",
       "aliases": [
         "Winchester 73"
       ]
     },
     {
       "name": "Wyatt Earp",
+      "years": "1994",
       "aliases": [
         "Wyatt Earp Kevin Costner"
       ]

@@ -614,7 +614,18 @@ test('sports, celebrities, and music lists validate exact counts, year bounds, a
     ['200-celebridades-estadunidenses-mais-famosas', 'Nascimento', /^\d{4}$/],
     ['200-celebridades-europeias-mais-famosas', 'Nascimento', /^\d{4}$/],
     ['atores-com-mais-premios-oscar', 'Nasc./Falec.', /^\d{4}(–\d{4})?$/],
-    ['atrizes-com-mais-premios-oscar', 'Nasc./Falec.', /^\d{4}(–\d{4})?$/]
+    ['atrizes-com-mais-premios-oscar', 'Nasc./Falec.', /^\d{4}(–\d{4})?$/],
+    ['100-filmes-franquias-de-acao', 'Ano', /^\d{4}$/],
+    ['100-filmes-franquias-de-comedia', 'Ano', /^\d{4}$/],
+    ['100-filmes-franquias-de-drama', 'Ano', /^\d{4}$/],
+    ['100-filmes-franquias-de-faroeste', 'Ano', /^\d{4}$/],
+    ['100-filmes-franquias-de-ficcao-cientifica', 'Ano', /^\d{4}$/],
+    ['100-filmes-franquias-de-terror', 'Ano', /^\d{4}$/],
+    ['100-filmes-franquias-brasileiros', 'Ano', /^\d{4}$/],
+    ['100-filmes-franquias-europeus', 'Ano', /^\d{4}$/],
+    ['100-filmes-maior-bilheteria-da-historia', 'Ano', /^\d{4}$/],
+    ['200-filmes-franquias-de-animacao', 'Ano', /^\d{4}$/],
+    ['filmes-com-mais-premios-oscar', 'Ano', /^\d{4}$/]
   ];
   for (const [slug, expectedLabel, pattern] of yearsExpected) {
     const list = bySlug.get(slug);
@@ -623,6 +634,10 @@ test('sports, celebrities, and music lists validate exact counts, year bounds, a
     assert.equal(list.yearsLabel, expectedLabel, `${slug} must use yearsLabel "${expectedLabel}"`);
     for (const item of list.items) {
       assert.match(item.years, pattern, `${slug}: invalid years on "${item.name}": "${item.years}"`);
+      if (expectedLabel === 'Ano') {
+        const y = Number(item.years);
+        assert.ok(y >= 1895 && y <= 2026, `${slug}: year ${y} out of range for "${item.name}"`);
+      }
     }
   }
   const euCelebs = bySlug.get('200-celebridades-europeias-mais-famosas');

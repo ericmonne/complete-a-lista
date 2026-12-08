@@ -2,6 +2,7 @@
   "slug": "100-filmes-franquias-de-comedia",
   "title": "100 filmes e franquias de comédia mais famosos",
   "category": "Cinema",
+  "yearsLabel": "Ano",
   "description": "Os 100 filmes e franquias de comédia mais famosos do cinema (sequências agrupadas na franquia).",
   "tags": [
     "comédia",
@@ -13,126 +14,147 @@
   "items": [
     {
       "name": "10 Coisas que Eu Odeio em Você",
+      "years": "1999",
       "aliases": [
         "10 Things I Hate About You"
       ]
     },
     {
       "name": "A Era do Gelo",
+      "years": "2002",
       "aliases": [
         "Ice Age"
       ]
     },
     {
       "name": "A Escolha Perfeita",
+      "years": "2012",
       "aliases": [
         "Pitch Perfect"
       ]
     },
     {
       "name": "A Família Addams",
+      "years": "1991",
       "aliases": [
         "The Addams Family"
       ]
     },
     {
       "name": "A Morte Lhe Cai Bem",
+      "years": "1992",
       "aliases": [
         "Death Becomes Her"
       ]
     },
     {
       "name": "A Pantera Cor-de-Rosa",
+      "years": "1963",
       "aliases": [
         "The Pink Panther"
       ]
     },
     {
       "name": "A Vida de Brian",
+      "years": "1979",
       "aliases": [
         "Monty Python's Life of Brian"
       ]
     },
     {
       "name": "A Vida Secreta de Walter Mitty",
+      "years": "2013",
       "aliases": [
         "The Secret Life of Walter Mitty"
       ]
     },
     {
       "name": "Ace Ventura",
+      "years": "1994",
       "aliases": [
         "Ace Ventura: Um Detetive Diferente"
       ]
     },
     {
       "name": "Alguém Tem que Ceder",
+      "years": "2003",
       "aliases": [
         "Something's Gotta Give"
       ]
     },
     {
       "name": "American Pie",
+      "years": "1999",
       "aliases": [
         "American Pie: A Primeira Vez é Inesquecível"
       ]
     },
     {
       "name": "Anjos da Lei",
+      "years": "2012",
       "aliases": [
         "21 Jump Street"
       ]
     },
     {
       "name": "Apertem os Cintos... O Piloto Sumiu!",
+      "years": "1980",
       "aliases": [
         "Airplane!"
       ]
     },
     {
       "name": "As Branquelas",
+      "years": "2004",
       "aliases": [
         "White Chicks"
       ]
     },
     {
       "name": "As Férias da Minha Vida",
+      "years": "2006",
       "aliases": [
         "Last Holiday"
       ]
     },
     {
       "name": "As Patricinhas de Beverly Hills",
+      "years": "1995",
       "aliases": [
         "Clueless"
       ]
     },
     {
       "name": "Austin Powers",
+      "years": "1997",
       "aliases": [
         "Austin Powers: Um Agente Nada Discreto"
       ]
     },
     {
       "name": "Barbie",
+      "years": "2023",
       "aliases": [
         "Barbie Greta Gerwig"
       ]
     },
     {
       "name": "Beetlejuice",
+      "years": "1988",
       "aliases": [
         "Os Fantasmas se Divertem"
       ]
     },
     {
       "name": "Borat",
+      "years": "2006",
       "aliases": [
         "Borat: O Segundo Melhor Repórter"
       ]
     },
     {
       "name": "Caça-Fantasmas",
+      "years": "1984",
       "aliases": [
         "Os Caça-Fantasmas",
         "Ghostbusters"
@@ -140,42 +162,49 @@
     },
     {
       "name": "Click",
+      "years": "2006",
       "aliases": [
         "Click Adam Sandler"
       ]
     },
     {
       "name": "Como se Fosse a Primeira Vez",
+      "years": "2004",
       "aliases": [
         "50 First Dates"
       ]
     },
     {
       "name": "Corra que a Polícia Vem Aí!",
+      "years": "1988",
       "aliases": [
         "The Naked Gun"
       ]
     },
     {
       "name": "Curtindo a Vida Adoidado",
+      "years": "1986",
       "aliases": [
         "Ferris Bueller's Day Off"
       ]
     },
     {
       "name": "De Volta para o Futuro",
+      "years": "1985",
       "aliases": [
         "Back to the Future"
       ]
     },
     {
       "name": "Debi & Lóide",
+      "years": "1994",
       "aliases": [
         "Dumb and Dumber"
       ]
     },
     {
       "name": "Diário de uma Princesa",
+      "years": "2001",
       "aliases": [
         "O Diário da Princesa",
         "The Princess Diaries"
@@ -183,432 +212,504 @@
     },
     {
       "name": "Doze é Demais",
+      "years": "2003",
       "aliases": [
         "Cheaper by the Dozen"
       ]
     },
     {
       "name": "Dr. Fantástico",
+      "years": "1964",
       "aliases": [
         "Dr. Strangelove"
       ]
     },
     {
       "name": "Ela é Demais",
+      "years": "1999",
       "aliases": [
         "She's All That"
       ]
     },
     {
       "name": "Entrando Numa Fria",
+      "years": "2000",
       "aliases": [
         "Meet the Parents"
       ]
     },
     {
       "name": "Escola de Rock",
+      "years": "2003",
       "aliases": [
         "School of Rock"
       ]
     },
     {
       "name": "Esqueceram de Mim",
+      "years": "1990",
       "aliases": [
         "Home Alone"
       ]
     },
     {
       "name": "Eu, Eu Mesmo e Irene",
+      "years": "2000",
       "aliases": [
         "Me, Myself & Irene"
       ]
     },
     {
       "name": "Eurotrip",
+      "years": "2004",
       "aliases": [
         "EuroTrip: Passaporte para a Confusão"
       ]
     },
     {
       "name": "Feitiço do Tempo",
+      "years": "1993",
       "aliases": [
         "Groundhog Day"
       ]
     },
     {
       "name": "Gente Grande",
+      "years": "2010",
       "aliases": [
         "Grown Ups"
       ]
     },
     {
       "name": "Golpe Baixo",
+      "years": "2005",
       "aliases": [
         "The Longest Yard"
       ]
     },
     {
       "name": "Juno",
+      "years": "2007",
       "aliases": [
         "Juno Jason Reitman"
       ]
     },
     {
       "name": "Legalmente Loira",
+      "years": "2001",
       "aliases": [
         "Legally Blonde"
       ]
     },
     {
       "name": "Loucademia de Polícia",
+      "years": "1984",
       "aliases": [
         "Police Academy"
       ]
     },
     {
       "name": "Mamma Mia!",
+      "years": "2008",
       "aliases": [
         "Mamma Mia"
       ]
     },
     {
       "name": "Mary Poppins",
+      "years": "1964",
       "aliases": [
         "Mary Poppins 1964"
       ]
     },
     {
       "name": "Meninas Malvadas",
+      "years": "2004",
       "aliases": [
         "Mean Girls"
       ]
     },
     {
       "name": "Minha Mãe é uma Peça",
+      "years": "2013",
       "aliases": [
         "Dona Hermínia"
       ]
     },
     {
       "name": "Miss Simpatia",
+      "years": "2000",
       "aliases": [
         "Miss Congeniality"
       ]
     },
     {
       "name": "Monty Python em Busca do Cálice Sagrado",
+      "years": "1975",
       "aliases": [
         "Monty Python and the Holy Grail"
       ]
     },
     {
       "name": "Mr. Bean",
+      "years": "1997",
       "aliases": [
         "As Férias de Mr. Bean"
       ]
     },
     {
       "name": "Mudança de Hábito",
+      "years": "1992",
       "aliases": [
         "Sister Act"
       ]
     },
     {
       "name": "Napoleon Dynamite",
+      "years": "2004",
       "aliases": [
         "Napoleon Dynamite 2004"
       ]
     },
     {
       "name": "Noivo Neurótico, Noiva Nervosa",
+      "years": "1977",
       "aliases": [
         "Annie Hall"
       ]
     },
     {
       "name": "Norbit",
+      "years": "2007",
       "aliases": [
         "Norbit Eddie Murphy"
       ]
     },
     {
       "name": "O Amor Não Tira Férias",
+      "years": "2006",
       "aliases": [
         "The Holiday"
       ]
     },
     {
       "name": "O Âncora",
+      "years": "2004",
       "aliases": [
         "Anchorman: The Legend of Ron Burgundy"
       ]
     },
     {
       "name": "O Auto da Compadecida",
+      "years": "2000",
       "aliases": [
         "A Dog's Will"
       ]
     },
     {
       "name": "O Diabo Veste Prada",
+      "years": "2006",
       "aliases": [
         "The Devil Wears Prada"
       ]
     },
     {
       "name": "O Diário de Bridget Jones",
+      "years": "2001",
       "aliases": [
         "Bridget Jones's Diary"
       ]
     },
     {
       "name": "O Ditador",
+      "years": "2012",
       "aliases": [
         "The Dictator"
       ]
     },
     {
       "name": "O Grande Hotel Budapeste",
+      "years": "2014",
       "aliases": [
         "The Grand Budapest Hotel"
       ]
     },
     {
       "name": "O Grande Lebowski",
+      "years": "1998",
       "aliases": [
         "The Big Lebowski"
       ]
     },
     {
       "name": "O Máskara",
+      "years": "1994",
       "aliases": [
         "The Mask"
       ]
     },
     {
       "name": "O Mentiroso",
+      "years": "1997",
       "aliases": [
         "Liar Liar"
       ]
     },
     {
       "name": "O Pai da Noiva",
+      "years": "1991",
       "aliases": [
         "Father of the Bride"
       ]
     },
     {
       "name": "O Paizão",
+      "years": "1999",
       "aliases": [
         "Big Daddy"
       ]
     },
     {
       "name": "O Pequenino",
+      "years": "2006",
       "aliases": [
         "Little Man"
       ]
     },
     {
       "name": "O Professor Aloprado",
+      "years": "1996",
       "aliases": [
         "The Nutty Professor"
       ]
     },
     {
       "name": "O Show de Truman",
+      "years": "1998",
       "aliases": [
         "The Truman Show"
       ]
     },
     {
       "name": "O Terminal",
+      "years": "2004",
       "aliases": [
         "The Terminal"
       ]
     },
     {
       "name": "O Todo Poderoso",
+      "years": "2003",
       "aliases": [
         "Bruce Almighty"
       ]
     },
     {
       "name": "O Virgem de 40 Anos",
+      "years": "2005",
       "aliases": [
         "The 40-Year-Old Virgin"
       ]
     },
     {
       "name": "Operação Cupido",
+      "years": "1998",
       "aliases": [
         "The Parent Trap"
       ]
     },
     {
       "name": "Os Excêntricos Tenenbaums",
+      "years": "2001",
       "aliases": [
         "The Royal Tenenbaums"
       ]
     },
     {
       "name": "Os Muppets",
+      "years": "2011",
       "aliases": [
         "The Muppets"
       ]
     },
     {
       "name": "Pequena Miss Sunshine",
+      "years": "2006",
       "aliases": [
         "Little Miss Sunshine"
       ]
     },
     {
       "name": "Quanto Mais Quente Melhor",
+      "years": "1959",
       "aliases": [
         "Some Like It Hot"
       ]
     },
     {
       "name": "Quero Ficar com Polly",
+      "years": "2004",
       "aliases": [
         "Along Came Polly"
       ]
     },
     {
       "name": "Quero Ser Grande",
+      "years": "1988",
       "aliases": [
         "Big"
       ]
     },
     {
       "name": "Se Beber, Não Case!",
+      "years": "2009",
       "aliases": [
         "The Hangover"
       ]
     },
     {
       "name": "Sexta-Feira Muito Louca",
+      "years": "2003",
       "aliases": [
         "Freaky Friday"
       ]
     },
     {
       "name": "Shaun of the Dead",
+      "years": "2004",
       "aliases": [
         "Todo Mundo Quase Morto"
       ]
     },
     {
       "name": "Shrek",
+      "years": "2001",
       "aliases": [
         "Shrek DreamWorks"
       ]
     },
     {
       "name": "Simplesmente Amor",
+      "years": "2003",
       "aliases": [
         "Love Actually"
       ]
     },
     {
       "name": "Superbad: É Hoje",
+      "years": "2007",
       "aliases": [
         "Superbad"
       ]
     },
     {
       "name": "Ted",
+      "years": "2012",
       "aliases": [
         "Ted Seth MacFarlane"
       ]
     },
     {
       "name": "Tempos Modernos",
+      "years": "1936",
       "aliases": [
         "Modern Times"
       ]
     },
     {
       "name": "Todo Mundo em Pânico",
+      "years": "2000",
       "aliases": [
         "Scary Movie"
       ]
     },
     {
       "name": "Tootsie",
+      "years": "1982",
       "aliases": [
         "Tootsie Dustin Hoffman"
       ]
     },
     {
       "name": "Trovão Tropical",
+      "years": "2008",
       "aliases": [
         "Tropic Thunder"
       ]
     },
     {
       "name": "Um Dia a Casa Cai",
+      "years": "1986",
       "aliases": [
         "The Money Pit"
       ]
     },
     {
       "name": "Um Morto Muito Louco",
+      "years": "1989",
       "aliases": [
         "Weekend at Bernie's"
       ]
     },
     {
       "name": "Um Príncipe em Nova York",
+      "years": "1988",
       "aliases": [
         "Coming to America"
       ]
     },
     {
       "name": "Um Tira da Pesada",
+      "years": "1984",
       "aliases": [
         "Beverly Hills Cop"
       ]
     },
     {
       "name": "Uma Babá Quase Perfeita",
+      "years": "1993",
       "aliases": [
         "Mrs. Doubtfire"
       ]
     },
     {
       "name": "Uma Linda Mulher",
+      "years": "1990",
       "aliases": [
         "Pretty Woman"
       ]
     },
     {
       "name": "Uma Noite no Museu",
+      "years": "2006",
       "aliases": [
         "Night at the Museum"
       ]
     },
     {
       "name": "Vizinhos",
+      "years": "2014",
       "aliases": [
         "Neighbors"
       ]
     },
     {
       "name": "Vovó... Zona",
+      "years": "2000",
       "aliases": [
         "Big Momma's House"
       ]
     },
     {
       "name": "Zoolander",
+      "years": "2001",
       "aliases": [
         "Zoolander Ben Stiller"
       ]
     },
     {
       "name": "Zumbilândia",
+      "years": "2009",
       "aliases": [
         "Zombieland"
       ]

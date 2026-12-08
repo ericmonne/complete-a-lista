@@ -2,6 +2,7 @@
   "slug": "100-filmes-franquias-de-acao",
   "title": "100 filmes e franquias de ação mais famosos",
   "category": "Cinema",
+  "yearsLabel": "Ano",
   "description": "Os 100 filmes e franquias de ação mais famosos do cinema (sequências agrupadas na franquia, aceitando título em português e no original).",
   "tags": [
     "ação",
@@ -13,18 +14,21 @@
   "items": [
     {
       "name": "007",
+      "years": "1962",
       "aliases": [
         "James Bond"
       ]
     },
     {
       "name": "300",
+      "years": "2006",
       "aliases": [
         "300 de Esparta"
       ]
     },
     {
       "name": "A Lenda do Zorro",
+      "years": "1998",
       "aliases": [
         "Zorro",
         "A Máscara do Zorro"
@@ -32,42 +36,49 @@
     },
     {
       "name": "A Múmia",
+      "years": "1999",
       "aliases": [
         "The Mummy"
       ]
     },
     {
       "name": "A Outra Face",
+      "years": "1997",
       "aliases": [
         "Face/Off"
       ]
     },
     {
       "name": "A Rocha",
+      "years": "1996",
       "aliases": [
         "The Rock"
       ]
     },
     {
       "name": "Alita: Anjo de Combate",
+      "years": "2019",
       "aliases": [
         "Alita: Battle Angel"
       ]
     },
     {
       "name": "Anônimo",
+      "years": "2021",
       "aliases": [
         "Nobody"
       ]
     },
     {
       "name": "Aquaman",
+      "years": "2018",
       "aliases": [
         "Aquaman DC"
       ]
     },
     {
       "name": "Arma Letal",
+      "years": "1987",
       "aliases": [
         "Máquina Mortífera",
         "Lethal Weapon"
@@ -75,30 +86,35 @@
     },
     {
       "name": "Atômica",
+      "years": "2017",
       "aliases": [
         "Atomic Blonde"
       ]
     },
     {
       "name": "Avatar",
+      "years": "2009",
       "aliases": [
         "Avatar James Cameron"
       ]
     },
     {
       "name": "Baby Driver",
+      "years": "2017",
       "aliases": [
         "Em Ritmo de Fuga"
       ]
     },
     {
       "name": "Bad Boys",
+      "years": "1995",
       "aliases": [
         "Os Bad Boys"
       ]
     },
     {
       "name": "Batman",
+      "years": "1989",
       "aliases": [
         "O Cavaleiro das Trevas",
         "The Dark Knight"
@@ -106,12 +122,14 @@
     },
     {
       "name": "Blade",
+      "years": "1998",
       "aliases": [
         "Blade, o Caçador de Vampiros"
       ]
     },
     {
       "name": "Bourne",
+      "years": "2002",
       "aliases": [
         "A Identidade Bourne",
         "The Bourne Identity",
@@ -120,108 +138,126 @@
     },
     {
       "name": "Busca Implacável",
+      "years": "2008",
       "aliases": [
         "Taken"
       ]
     },
     {
       "name": "Caçadores da Arca Perdida",
+      "years": "1981",
       "aliases": [
         "Indiana Jones"
       ]
     },
     {
       "name": "Capitão América",
+      "years": "2011",
       "aliases": [
         "Captain America"
       ]
     },
     {
       "name": "Carga Explosiva",
+      "years": "2002",
       "aliases": [
         "The Transporter"
       ]
     },
     {
       "name": "Cobra",
+      "years": "1986",
       "aliases": [
         "Stallone Cobra"
       ]
     },
     {
       "name": "Comando para Matar",
+      "years": "1985",
       "aliases": [
         "Commando"
       ]
     },
     {
       "name": "Con Air",
+      "years": "1997",
       "aliases": [
         "Con Air: A Rota da Fuga"
       ]
     },
     {
       "name": "Conan, o Bárbaro",
+      "years": "1982",
       "aliases": [
         "Conan the Barbarian"
       ]
     },
     {
       "name": "Coração Valente",
+      "years": "1995",
       "aliases": [
         "Braveheart"
       ]
     },
     {
       "name": "Deadpool",
+      "years": "2016",
       "aliases": [
         "Deadpool & Wolverine"
       ]
     },
     {
       "name": "Dia de Treinamento",
+      "years": "2001",
       "aliases": [
         "Training Day"
       ]
     },
     {
       "name": "Django Livre",
+      "years": "2012",
       "aliases": [
         "Django Unchained"
       ]
     },
     {
       "name": "Dredd",
+      "years": "2012",
       "aliases": [
         "Juiz Dredd"
       ]
     },
     {
       "name": "Duro de Matar",
+      "years": "1988",
       "aliases": [
         "Die Hard"
       ]
     },
     {
       "name": "Esquadrão Suicida",
+      "years": "2016",
       "aliases": [
         "Suicide Squad"
       ]
     },
     {
       "name": "Eu Sou a Lenda",
+      "years": "2007",
       "aliases": [
         "I Am Legend"
       ]
     },
     {
       "name": "Eu, Robô",
+      "years": "2004",
       "aliases": [
         "I, Robot"
       ]
     },
     {
       "name": "Exterminador do Futuro",
+      "years": "1984",
       "aliases": [
         "O Exterminador do Futuro",
         "The Terminator"
@@ -229,66 +265,77 @@
     },
     {
       "name": "Fogo contra Fogo",
+      "years": "1995",
       "aliases": [
         "Heat"
       ]
     },
     {
       "name": "Fuga de Nova York",
+      "years": "1981",
       "aliases": [
         "Escape from New York"
       ]
     },
     {
       "name": "Fúria de Titãs",
+      "years": "1981",
       "aliases": [
         "Clash of the Titans"
       ]
     },
     {
       "name": "G.I. Joe",
+      "years": "2009",
       "aliases": [
         "Comandos em Ação"
       ]
     },
     {
       "name": "Gladiador",
+      "years": "2000",
       "aliases": [
         "Gladiator"
       ]
     },
     {
       "name": "Guardiões da Galáxia",
+      "years": "2014",
       "aliases": [
         "Guardians of the Galaxy"
       ]
     },
     {
       "name": "Guerra Mundial Z",
+      "years": "2013",
       "aliases": [
         "World War Z"
       ]
     },
     {
       "name": "Highlander",
+      "years": "1986",
       "aliases": [
         "Highlander: O Guerreiro Imortal"
       ]
     },
     {
       "name": "Homem de Ferro",
+      "years": "2008",
       "aliases": [
         "Iron Man"
       ]
     },
     {
       "name": "Homem-Aranha",
+      "years": "2002",
       "aliases": [
         "Spider-Man"
       ]
     },
     {
       "name": "Hora do Rush",
+      "years": "1998",
       "aliases": [
         "A Hora do Rush",
         "Rush Hour"
@@ -296,36 +343,42 @@
     },
     {
       "name": "Independence Day",
+      "years": "1996",
       "aliases": [
         "O Dia da Independência"
       ]
     },
     {
       "name": "Ip Man",
+      "years": "2008",
       "aliases": [
         "O Grande Mestre"
       ]
     },
     {
       "name": "Jack Reacher",
+      "years": "2012",
       "aliases": [
         "Jack Reacher: O Último Tiro"
       ]
     },
     {
       "name": "John Wick",
+      "years": "2014",
       "aliases": [
         "De Volta ao Jogo"
       ]
     },
     {
       "name": "Jumanji",
+      "years": "1995",
       "aliases": [
         "Jumanji: Bem-Vindo à Selva"
       ]
     },
     {
       "name": "Jurassic Park",
+      "years": "1993",
       "aliases": [
         "Parque dos Dinossauros",
         "Jurassic World"
@@ -333,54 +386,63 @@
     },
     {
       "name": "Karate Kid",
+      "years": "1984",
       "aliases": [
         "Karatê Kid"
       ]
     },
     {
       "name": "Kick-Ass",
+      "years": "2010",
       "aliases": [
         "Kick-Ass: Quebrando Tudo"
       ]
     },
     {
       "name": "Kill Bill",
+      "years": "2003",
       "aliases": [
         "Kill Bill: Volume 1"
       ]
     },
     {
       "name": "King Kong",
+      "years": "1933",
       "aliases": [
         "Kong"
       ]
     },
     {
       "name": "Kingsman",
+      "years": "2014",
       "aliases": [
         "Kingsman: Serviço Secreto"
       ]
     },
     {
       "name": "Lara Croft: Tomb Raider",
+      "years": "2001",
       "aliases": [
         "Tomb Raider"
       ]
     },
     {
       "name": "Mad Max",
+      "years": "1979",
       "aliases": [
         "Mad Max: Estrada da Fúria"
       ]
     },
     {
       "name": "Matrix",
+      "years": "1999",
       "aliases": [
         "The Matrix"
       ]
     },
     {
       "name": "MIB: Homens de Preto",
+      "years": "1997",
       "aliases": [
         "Men in Black",
         "Homens de Preto"
@@ -388,66 +450,77 @@
     },
     {
       "name": "Missão Impossível",
+      "years": "1996",
       "aliases": [
         "Mission: Impossible"
       ]
     },
     {
       "name": "Mulher-Maravilha",
+      "years": "2017",
       "aliases": [
         "Wonder Woman"
       ]
     },
     {
       "name": "O Conde de Monte Cristo",
+      "years": "2002",
       "aliases": [
         "The Count of Monte Cristo"
       ]
     },
     {
       "name": "O Grande Dragão Branco",
+      "years": "1988",
       "aliases": [
         "Bloodsport"
       ]
     },
     {
       "name": "O Homem de Aço",
+      "years": "2013",
       "aliases": [
         "Superman"
       ]
     },
     {
       "name": "O Implacável",
+      "years": "2000",
       "aliases": [
         "Get Carter"
       ]
     },
     {
       "name": "O Profissional",
+      "years": "1994",
       "aliases": [
         "Léon: The Professional"
       ]
     },
     {
       "name": "O Protetor",
+      "years": "2014",
       "aliases": [
         "The Equalizer"
       ]
     },
     {
       "name": "O Quinto Elemento",
+      "years": "1997",
       "aliases": [
         "The Fifth Element"
       ]
     },
     {
       "name": "O Regresso",
+      "years": "2015",
       "aliases": [
         "The Revenant"
       ]
     },
     {
       "name": "O Resgate",
+      "years": "2020",
       "aliases": [
         "Extraction",
         "Resgate"
@@ -455,36 +528,42 @@
     },
     {
       "name": "O Tigre e o Dragão",
+      "years": "2000",
       "aliases": [
         "Crouching Tiger, Hidden Dragon"
       ]
     },
     {
       "name": "Operação Invasão",
+      "years": "2011",
       "aliases": [
         "The Raid"
       ]
     },
     {
       "name": "Os Mercenários",
+      "years": "2010",
       "aliases": [
         "The Expendables"
       ]
     },
     {
       "name": "Pantera Negra",
+      "years": "2018",
       "aliases": [
         "Black Panther"
       ]
     },
     {
       "name": "Piratas do Caribe",
+      "years": "2003",
       "aliases": [
         "Pirates of the Caribbean"
       ]
     },
     {
       "name": "Predador",
+      "years": "1987",
       "aliases": [
         "O Predador",
         "Predator"
@@ -492,6 +571,7 @@
     },
     {
       "name": "Rambo",
+      "years": "1982",
       "aliases": [
         "First Blood",
         "Rambo: Programado para Matar"
@@ -499,18 +579,21 @@
     },
     {
       "name": "RED: Aposentados e Perigosos",
+      "years": "2010",
       "aliases": [
         "RED"
       ]
     },
     {
       "name": "RoboCop",
+      "years": "1987",
       "aliases": [
         "RoboCop: O Policial do Futuro"
       ]
     },
     {
       "name": "Rocky",
+      "years": "1976",
       "aliases": [
         "Rocky, um Lutador",
         "Creed"
@@ -518,90 +601,105 @@
     },
     {
       "name": "RRR",
+      "years": "2022",
       "aliases": [
         "Revolta, Rebelião, Revolução"
       ]
     },
     {
       "name": "Salt",
+      "years": "2010",
       "aliases": [
         "Salt Angelina Jolie"
       ]
     },
     {
       "name": "Scarface",
+      "years": "1983",
       "aliases": [
         "Scarface 1983"
       ]
     },
     {
       "name": "Sicario",
+      "years": "2015",
       "aliases": [
         "Sicario: Terra de Ninguém"
       ]
     },
     {
       "name": "Sr. e Sra. Smith",
+      "years": "2005",
       "aliases": [
         "Mr. & Mrs. Smith"
       ]
     },
     {
       "name": "Star Wars",
+      "years": "1977",
       "aliases": [
         "Guerra nas Estrelas"
       ]
     },
     {
       "name": "Thor",
+      "years": "2011",
       "aliases": [
         "Thor Marvel"
       ]
     },
     {
       "name": "Top Gun",
+      "years": "1986",
       "aliases": [
         "Top Gun: Ases Indomáveis"
       ]
     },
     {
       "name": "Transformers",
+      "years": "2007",
       "aliases": [
         "Transformers Michael Bay"
       ]
     },
     {
       "name": "Troia",
+      "years": "2004",
       "aliases": [
         "Troy"
       ]
     },
     {
       "name": "Tropa de Elite",
+      "years": "2007",
       "aliases": [
         "Elite Squad"
       ]
     },
     {
       "name": "True Lies",
+      "years": "1994",
       "aliases": [
         "True Lies James Cameron"
       ]
     },
     {
       "name": "V de Vingança",
+      "years": "2005",
       "aliases": [
         "V for Vendetta"
       ]
     },
     {
       "name": "Velocidade Máxima",
+      "years": "1994",
       "aliases": [
         "Speed"
       ]
     },
     {
       "name": "Velozes e Furiosos",
+      "years": "2001",
       "aliases": [
         "The Fast and the Furious",
         "Fast & Furious"
@@ -609,6 +707,7 @@
     },
     {
       "name": "Vingadores",
+      "years": "2012",
       "aliases": [
         "Os Vingadores",
         "The Avengers"
@@ -616,6 +715,7 @@
     },
     {
       "name": "Wolverine",
+      "years": "2009",
       "aliases": [
         "Logan",
         "X-Men"
@@ -623,6 +723,7 @@
     },
     {
       "name": "X-Men",
+      "years": "2000",
       "aliases": [
         "X-Men: O Filme"
       ]

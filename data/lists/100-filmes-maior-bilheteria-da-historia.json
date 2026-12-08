@@ -10,21 +10,25 @@
     "recordes",
     "filmes"
   ],
+  "yearsLabel": "Ano",
   "items": [
     {
       "name": "007 contra Spectre",
+      "years": "2015",
       "aliases": [
         "Spectre"
       ]
     },
     {
       "name": "007: Operação Skyfall",
+      "years": "2012",
       "aliases": [
         "Skyfall"
       ]
     },
     {
       "name": "A Bela e a Fera",
+      "years": "2017",
       "aliases": [
         "Beauty and the Beast",
         "A Bela e a Fera 2017"
@@ -32,6 +36,7 @@
     },
     {
       "name": "A Era do Gelo 3",
+      "years": "2009",
       "aliases": [
         "Ice Age: Dawn of the Dinosaurs",
         "A Era do Gelo: Despertar dos Dinossauros"
@@ -39,6 +44,7 @@
     },
     {
       "name": "A Era do Gelo 4",
+      "years": "2012",
       "aliases": [
         "Ice Age: Continental Drift",
         "A Era do Gelo: Deriva Continental"
@@ -46,66 +52,77 @@
     },
     {
       "name": "A Origem",
+      "years": "2010",
       "aliases": [
         "Inception"
       ]
     },
     {
       "name": "A Saga Crepúsculo: Amanhecer - Parte 2",
+      "years": "2012",
       "aliases": [
         "The Twilight Saga: Breaking Dawn - Part 2"
       ]
     },
     {
       "name": "Aladdin",
+      "years": "2019",
       "aliases": [
         "Aladdin 2019"
       ]
     },
     {
       "name": "Alice no País das Maravilhas",
+      "years": "2010",
       "aliases": [
         "Alice in Wonderland"
       ]
     },
     {
       "name": "Aquaman",
+      "years": "2018",
       "aliases": [
         "Aquaman DC"
       ]
     },
     {
       "name": "Avatar",
+      "years": "2009",
       "aliases": [
         "Avatar 2009"
       ]
     },
     {
       "name": "Avatar: Fogo e Cinzas",
+      "years": "2025",
       "aliases": [
         "Avatar: Fire and Ash"
       ]
     },
     {
       "name": "Avatar: O Caminho da Água",
+      "years": "2022",
       "aliases": [
         "Avatar: The Way of Water"
       ]
     },
     {
       "name": "Barbie",
+      "years": "2023",
       "aliases": [
         "Barbie 2023"
       ]
     },
     {
       "name": "Batman vs Superman: A Origem da Justiça",
+      "years": "2016",
       "aliases": [
         "Batman v Superman: Dawn of Justice"
       ]
     },
     {
       "name": "Batman: O Cavaleiro das Trevas",
+      "years": "2008",
       "aliases": [
         "The Dark Knight",
         "O Cavaleiro das Trevas"
@@ -113,6 +130,7 @@
     },
     {
       "name": "Batman: O Cavaleiro das Trevas Ressurge",
+      "years": "2012",
       "aliases": [
         "The Dark Knight Rises",
         "O Cavaleiro das Trevas Ressurge"
@@ -120,60 +138,70 @@
     },
     {
       "name": "Bohemian Rhapsody",
+      "years": "2018",
       "aliases": [
         "Bohemian Rhapsody Queen"
       ]
     },
     {
       "name": "Capitã Marvel",
+      "years": "2019",
       "aliases": [
         "Captain Marvel"
       ]
     },
     {
       "name": "Capitão América: Guerra Civil",
+      "years": "2016",
       "aliases": [
         "Captain America: Civil War"
       ]
     },
     {
       "name": "Coco",
+      "years": "2017",
       "aliases": [
         "Viva: A Vida é uma Festa"
       ]
     },
     {
       "name": "Coringa",
+      "years": "2019",
       "aliases": [
         "Joker"
       ]
     },
     {
       "name": "Deadpool & Wolverine",
+      "years": "2024",
       "aliases": [
         "Deadpool e Wolverine"
       ]
     },
     {
       "name": "Divertida Mente",
+      "years": "2015",
       "aliases": [
         "Inside Out"
       ]
     },
     {
       "name": "Divertida Mente 2",
+      "years": "2024",
       "aliases": [
         "Inside Out 2"
       ]
     },
     {
       "name": "Doutor Estranho no Multiverso da Loucura",
+      "years": "2022",
       "aliases": [
         "Doctor Strange in the Multiverse of Madness"
       ]
     },
     {
       "name": "E.T. O Extraterrestre",
+      "years": "1982",
       "aliases": [
         "E.T.",
         "E.T. the Extra-Terrestrial"
@@ -181,42 +209,49 @@
     },
     {
       "name": "Frozen",
+      "years": "2013",
       "aliases": [
         "Frozen: Uma Aventura Congelante"
       ]
     },
     {
       "name": "Frozen II",
+      "years": "2019",
       "aliases": [
         "Frozen 2"
       ]
     },
     {
       "name": "Guardiões da Galáxia Vol. 2",
+      "years": "2017",
       "aliases": [
         "Guardians of the Galaxy Vol. 2"
       ]
     },
     {
       "name": "Guardiões da Galáxia Vol. 3",
+      "years": "2023",
       "aliases": [
         "Guardians of the Galaxy Vol. 3"
       ]
     },
     {
       "name": "Harry Potter e a Câmara Secreta",
+      "years": "2002",
       "aliases": [
         "Harry Potter and the Chamber of Secrets"
       ]
     },
     {
       "name": "Harry Potter e a Ordem da Fênix",
+      "years": "2007",
       "aliases": [
         "Harry Potter and the Order of the Phoenix"
       ]
     },
     {
       "name": "Harry Potter e a Pedra Filosofal",
+      "years": "2001",
       "aliases": [
         "Harry Potter and the Philosopher's Stone",
         "Harry Potter and the Sorcerer's Stone"
@@ -224,102 +259,119 @@
     },
     {
       "name": "Harry Potter e as Relíquias da Morte: Parte 1",
+      "years": "2010",
       "aliases": [
         "Harry Potter and the Deathly Hallows - Part 1"
       ]
     },
     {
       "name": "Harry Potter e as Relíquias da Morte: Parte 2",
+      "years": "2011",
       "aliases": [
         "Harry Potter and the Deathly Hallows - Part 2"
       ]
     },
     {
       "name": "Harry Potter e o Cálice de Fogo",
+      "years": "2005",
       "aliases": [
         "Harry Potter and the Goblet of Fire"
       ]
     },
     {
       "name": "Harry Potter e o Enigma do Príncipe",
+      "years": "2009",
       "aliases": [
         "Harry Potter and the Half-Blood Prince"
       ]
     },
     {
       "name": "Homem de Ferro 3",
+      "years": "2013",
       "aliases": [
         "Iron Man 3"
       ]
     },
     {
       "name": "Homem-Aranha 3",
+      "years": "2007",
       "aliases": [
         "Spider-Man 3"
       ]
     },
     {
       "name": "Homem-Aranha: De Volta ao Lar",
+      "years": "2017",
       "aliases": [
         "Spider-Man: Homecoming"
       ]
     },
     {
       "name": "Homem-Aranha: Longe de Casa",
+      "years": "2019",
       "aliases": [
         "Spider-Man: Far From Home"
       ]
     },
     {
       "name": "Homem-Aranha: Sem Volta para Casa",
+      "years": "2021",
       "aliases": [
         "Spider-Man: No Way Home"
       ]
     },
     {
       "name": "Jogos Vorazes: Em Chamas",
+      "years": "2013",
       "aliases": [
         "The Hunger Games: Catching Fire"
       ]
     },
     {
       "name": "Jumanji: Bem-Vindo à Selva",
+      "years": "2017",
       "aliases": [
         "Jumanji: Welcome to the Jungle"
       ]
     },
     {
       "name": "Jurassic Park",
+      "years": "1993",
       "aliases": [
         "Parque dos Dinossauros"
       ]
     },
     {
       "name": "Jurassic World",
+      "years": "2015",
       "aliases": [
         "Jurassic World: O Mundo dos Dinossauros"
       ]
     },
     {
       "name": "Jurassic World: Domínio",
+      "years": "2022",
       "aliases": [
         "Jurassic World Dominion"
       ]
     },
     {
       "name": "Jurassic World: Recomeço",
+      "years": "2025",
       "aliases": [
         "Jurassic World Rebirth"
       ]
     },
     {
       "name": "Jurassic World: Reino Ameaçado",
+      "years": "2018",
       "aliases": [
         "Jurassic World: Fallen Kingdom"
       ]
     },
     {
       "name": "Lilo & Stitch",
+      "years": "2025",
       "aliases": [
         "Lilo & Stitch 2025",
         "Lilo e Stitch"
@@ -327,72 +379,84 @@
     },
     {
       "name": "Meu Malvado Favorito 2",
+      "years": "2013",
       "aliases": [
         "Despicable Me 2"
       ]
     },
     {
       "name": "Meu Malvado Favorito 3",
+      "years": "2017",
       "aliases": [
         "Despicable Me 3"
       ]
     },
     {
       "name": "Meu Malvado Favorito 4",
+      "years": "2024",
       "aliases": [
         "Despicable Me 4"
       ]
     },
     {
       "name": "Minions",
+      "years": "2015",
       "aliases": [
         "Minions 2015"
       ]
     },
     {
       "name": "Minions 2: A Origem de Gru",
+      "years": "2022",
       "aliases": [
         "Minions: The Rise of Gru"
       ]
     },
     {
       "name": "Moana 2",
+      "years": "2024",
       "aliases": [
         "Moana 2 Disney"
       ]
     },
     {
       "name": "Mulher-Maravilha",
+      "years": "2017",
       "aliases": [
         "Wonder Woman"
       ]
     },
     {
       "name": "Ne Zha 2",
+      "years": "2025",
       "aliases": [
         "Ne Zha II"
       ]
     },
     {
       "name": "O Hobbit: A Batalha dos Cinco Exércitos",
+      "years": "2014",
       "aliases": [
         "The Hobbit: The Battle of the Five Armies"
       ]
     },
     {
       "name": "O Hobbit: A Desolação de Smaug",
+      "years": "2013",
       "aliases": [
         "The Hobbit: The Desolation of Smaug"
       ]
     },
     {
       "name": "O Hobbit: Uma Jornada Inesperada",
+      "years": "2012",
       "aliases": [
         "The Hobbit: An Unexpected Journey"
       ]
     },
     {
       "name": "O Rei Leão",
+      "years": "1994",
       "aliases": [
         "The Lion King",
         "O Rei Leão 1994"
@@ -400,42 +464,49 @@
     },
     {
       "name": "O Rei Leão (2019)",
+      "years": "2019",
       "aliases": [
         "The Lion King 2019"
       ]
     },
     {
       "name": "O Senhor dos Anéis: As Duas Torres",
+      "years": "2002",
       "aliases": [
         "The Lord of the Rings: The Two Towers"
       ]
     },
     {
       "name": "O Senhor dos Anéis: O Retorno do Rei",
+      "years": "2003",
       "aliases": [
         "The Lord of the Rings: The Return of the King"
       ]
     },
     {
       "name": "O Senhor dos Anéis: Sociedade do Anel",
+      "years": "2001",
       "aliases": [
         "The Lord of the Rings: The Fellowship of the Ring"
       ]
     },
     {
       "name": "Oppenheimer",
+      "years": "2023",
       "aliases": [
         "Oppenheimer 2023"
       ]
     },
     {
       "name": "Os Incríveis 2",
+      "years": "2018",
       "aliases": [
         "Incredibles 2"
       ]
     },
     {
       "name": "Os Vingadores",
+      "years": "2012",
       "aliases": [
         "The Avengers",
         "Vingadores"
@@ -443,180 +514,210 @@
     },
     {
       "name": "Pantera Negra",
+      "years": "2018",
       "aliases": [
         "Black Panther"
       ]
     },
     {
       "name": "Pantera Negra: Wakanda para Sempre",
+      "years": "2022",
       "aliases": [
         "Black Panther: Wakanda Forever"
       ]
     },
     {
       "name": "Pets: A Vida Secreta dos Bichos",
+      "years": "2016",
       "aliases": [
         "The Secret Life of Pets"
       ]
     },
     {
       "name": "Piratas do Caribe: Navegando em Águas Misteriosas",
+      "years": "2011",
       "aliases": [
         "Pirates of the Caribbean: On Stranger Tides"
       ]
     },
     {
       "name": "Piratas do Caribe: No Fim do Mundo",
+      "years": "2007",
       "aliases": [
         "Pirates of the Caribbean: At World's End"
       ]
     },
     {
       "name": "Piratas do Caribe: O Baú da Morte",
+      "years": "2006",
       "aliases": [
         "Pirates of the Caribbean: Dead Man's Chest"
       ]
     },
     {
       "name": "Procurando Dory",
+      "years": "2016",
       "aliases": [
         "Finding Dory"
       ]
     },
     {
       "name": "Procurando Nemo",
+      "years": "2003",
       "aliases": [
         "Finding Nemo"
       ]
     },
     {
       "name": "Rogue One: Uma História Star Wars",
+      "years": "2016",
       "aliases": [
         "Rogue One: A Star Wars Story"
       ]
     },
     {
       "name": "Shrek 2",
+      "years": "2004",
       "aliases": [
         "Shrek II"
       ]
     },
     {
       "name": "Star Wars: A Ascensão Skywalker",
+      "years": "2019",
       "aliases": [
         "Star Wars: The Rise of Skywalker"
       ]
     },
     {
       "name": "Star Wars: Episódio I - A Ameaça Fantasma",
+      "years": "1999",
       "aliases": [
         "Star Wars: The Phantom Menace"
       ]
     },
     {
       "name": "Star Wars: O Despertar da Força",
+      "years": "2015",
       "aliases": [
         "Star Wars: The Force Awakens"
       ]
     },
     {
       "name": "Star Wars: Os Últimos Jedi",
+      "years": "2017",
       "aliases": [
         "Star Wars: The Last Jedi"
       ]
     },
     {
       "name": "Super Mario Bros. O Filme",
+      "years": "2023",
       "aliases": [
         "The Super Mario Bros. Movie"
       ]
     },
     {
       "name": "Thor: Ragnarok",
+      "years": "2017",
       "aliases": [
         "Thor Ragnarok"
       ]
     },
     {
       "name": "Titanic",
+      "years": "1997",
       "aliases": [
         "Titanic 1997"
       ]
     },
     {
       "name": "Top Gun: Maverick",
+      "years": "2022",
       "aliases": [
         "Top Gun 2"
       ]
     },
     {
       "name": "Toy Story 3",
+      "years": "2010",
       "aliases": [
         "Toy Story III"
       ]
     },
     {
       "name": "Toy Story 4",
+      "years": "2019",
       "aliases": [
         "Toy Story IV"
       ]
     },
     {
       "name": "Transformers: A Era da Extinção",
+      "years": "2014",
       "aliases": [
         "Transformers: Age of Extinction"
       ]
     },
     {
       "name": "Transformers: O Lado Oculto da Lua",
+      "years": "2011",
       "aliases": [
         "Transformers: Dark of the Moon"
       ]
     },
     {
       "name": "Um Filme Minecraft",
+      "years": "2025",
       "aliases": [
         "A Minecraft Movie"
       ]
     },
     {
       "name": "Velozes e Furiosos 7",
+      "years": "2015",
       "aliases": [
         "Furious 7"
       ]
     },
     {
       "name": "Velozes e Furiosos 8",
+      "years": "2017",
       "aliases": [
         "The Fate of the Furious"
       ]
     },
     {
       "name": "Vingadores: Era de Ultron",
+      "years": "2015",
       "aliases": [
         "Avengers: Age of Ultron"
       ]
     },
     {
       "name": "Vingadores: Guerra Infinita",
+      "years": "2018",
       "aliases": [
         "Avengers: Infinity War"
       ]
     },
     {
       "name": "Vingadores: Ultimato",
+      "years": "2019",
       "aliases": [
         "Avengers: Endgame"
       ]
     },
     {
       "name": "Zootopia",
+      "years": "2016",
       "aliases": [
         "Zootropolis"
       ]
     },
     {
       "name": "Zootopia 2",
+      "years": "2025",
       "aliases": [
         "Zootropolis 2"
       ]

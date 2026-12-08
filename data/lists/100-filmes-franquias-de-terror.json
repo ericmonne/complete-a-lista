@@ -10,9 +10,11 @@
     "franquias",
     "cinema"
   ],
+  "yearsLabel": "Ano",
   "items": [
     {
       "name": "A Bruxa",
+      "years": "2015",
       "aliases": [
         "The Witch",
         "The VVitch"
@@ -20,24 +22,28 @@
     },
     {
       "name": "A Bruxa de Blair",
+      "years": "1999",
       "aliases": [
         "The Blair Witch Project"
       ]
     },
     {
       "name": "A Casa de Cera",
+      "years": "1953",
       "aliases": [
         "House of Wax"
       ]
     },
     {
       "name": "A Casa Monstro",
+      "years": "2006",
       "aliases": [
         "Monster House"
       ]
     },
     {
       "name": "A Coisa",
+      "years": "1982",
       "aliases": [
         "The Thing",
         "O Enigma de Outro Mundo"
@@ -45,24 +51,28 @@
     },
     {
       "name": "A Entidade",
+      "years": "2012",
       "aliases": [
         "Sinister"
       ]
     },
     {
       "name": "A Freira",
+      "years": "2018",
       "aliases": [
         "The Nun"
       ]
     },
     {
       "name": "A Hora do Espanto",
+      "years": "1985",
       "aliases": [
         "Fright Night"
       ]
     },
     {
       "name": "A Hora do Pesadelo",
+      "years": "1984",
       "aliases": [
         "A Nightmare on Elm Street",
         "Freddy Krueger"
@@ -70,6 +80,7 @@
     },
     {
       "name": "A Morte do Demônio",
+      "years": "1981",
       "aliases": [
         "Evil Dead",
         "Uma Noite Alucinante"
@@ -77,54 +88,63 @@
     },
     {
       "name": "A Morte Te Dá Parabéns",
+      "years": "2017",
       "aliases": [
         "Happy Death Day"
       ]
     },
     {
       "name": "A Mosca",
+      "years": "1958",
       "aliases": [
         "The Fly"
       ]
     },
     {
       "name": "A Múmia",
+      "years": "1932",
       "aliases": [
         "The Mummy"
       ]
     },
     {
       "name": "A Noite dos Mortos-Vivos",
+      "years": "1968",
       "aliases": [
         "Night of the Living Dead"
       ]
     },
     {
       "name": "A Órfã",
+      "years": "2009",
       "aliases": [
         "Orphan"
       ]
     },
     {
       "name": "A Profecia",
+      "years": "1976",
       "aliases": [
         "The Omen"
       ]
     },
     {
       "name": "A Substância",
+      "years": "2024",
       "aliases": [
         "The Substance"
       ]
     },
     {
       "name": "Alien",
+      "years": "1979",
       "aliases": [
         "Alien, o Oitavo Passageiro"
       ]
     },
     {
       "name": "Amityville",
+      "years": "1979",
       "aliases": [
         "The Amityville Horror",
         "Horror em Amityville"
@@ -132,54 +152,63 @@
     },
     {
       "name": "Annabelle",
+      "years": "2014",
       "aliases": [
         "Annabelle Conjuring"
       ]
     },
     {
       "name": "Arrasta-me para o Inferno",
+      "years": "2009",
       "aliases": [
         "Drag Me to Hell"
       ]
     },
     {
       "name": "Atividade Paranormal",
+      "years": "2007",
       "aliases": [
         "Paranormal Activity"
       ]
     },
     {
       "name": "Babadook",
+      "years": "2014",
       "aliases": [
         "The Babadook"
       ]
     },
     {
       "name": "Candyman",
+      "years": "1992",
       "aliases": [
         "O Mistério de Candyman"
       ]
     },
     {
       "name": "Carrie, a Estranha",
+      "years": "1976",
       "aliases": [
         "Carrie"
       ]
     },
     {
       "name": "Casamento Sangrento",
+      "years": "2019",
       "aliases": [
         "Ready or Not"
       ]
     },
     {
       "name": "Cemitério Maldito",
+      "years": "1989",
       "aliases": [
         "Pet Sematary"
       ]
     },
     {
       "name": "Chucky",
+      "years": "1988",
       "aliases": [
         "Brinquedo Assassino",
         "Child's Play"
@@ -187,18 +216,21 @@
     },
     {
       "name": "Corra!",
+      "years": "2017",
       "aliases": [
         "Get Out"
       ]
     },
     {
       "name": "Creep",
+      "years": "2014",
       "aliases": [
         "Creep Mark Duplass"
       ]
     },
     {
       "name": "Deixa Ela Entrar",
+      "years": "2008",
       "aliases": [
         "Låt den rätte komma in",
         "Let the Right One In"
@@ -206,6 +238,7 @@
     },
     {
       "name": "Despertar dos Mortos",
+      "years": "1978",
       "aliases": [
         "Dawn of the Dead",
         "Madrugada dos Mortos"
@@ -213,132 +246,154 @@
     },
     {
       "name": "Drácula",
+      "years": "1931",
       "aliases": [
         "Dracula"
       ]
     },
     {
       "name": "Entrevista com o Vampiro",
+      "years": "1994",
       "aliases": [
         "Interview with the Vampire"
       ]
     },
     {
       "name": "Eu Sei o que Vocês Fizeram no Verão Passado",
+      "years": "1997",
       "aliases": [
         "I Know What You Did Last Summer"
       ]
     },
     {
       "name": "Extermínio",
+      "years": "2002",
       "aliases": [
         "28 Days Later"
       ]
     },
     {
       "name": "Fale Comigo",
+      "years": "2022",
       "aliases": [
         "Talk to Me"
       ]
     },
     {
       "name": "Five Nights at Freddy's",
+      "years": "2023",
       "aliases": [
         "FNAF"
       ]
     },
     {
       "name": "Frankenstein",
+      "years": "1931",
       "aliases": [
         "Frankenstein 1931"
       ]
     },
     {
       "name": "Garota Infernal",
+      "years": "2009",
       "aliases": [
         "Jennifer's Body"
       ]
     },
     {
       "name": "Gremlins",
+      "years": "1984",
       "aliases": [
         "Gremlins Joe Dante"
       ]
     },
     {
       "name": "Halloween",
+      "years": "1978",
       "aliases": [
         "Halloween: A Noite do Terror"
       ]
     },
     {
       "name": "Hellraiser",
+      "years": "1987",
       "aliases": [
         "Hellraiser: Renascido do Inferno"
       ]
     },
     {
       "name": "Hereditário",
+      "years": "2018",
       "aliases": [
         "Hereditary"
       ]
     },
     {
       "name": "Hostel",
+      "years": "2005",
       "aliases": [
         "O Albergue"
       ]
     },
     {
       "name": "Invasão Zumbi",
+      "years": "2016",
       "aliases": [
         "Train to Busan"
       ]
     },
     {
       "name": "Invocação do Mal",
+      "years": "2013",
       "aliases": [
         "The Conjuring"
       ]
     },
     {
       "name": "It: A Coisa",
+      "years": "2017",
       "aliases": [
         "It"
       ]
     },
     {
       "name": "Jogos Mortais",
+      "years": "2004",
       "aliases": [
         "Saw"
       ]
     },
     {
       "name": "Krampus",
+      "years": "2015",
       "aliases": [
         "Krampus: O Terror do Natal"
       ]
     },
     {
       "name": "Louca Obsessão",
+      "years": "1990",
       "aliases": [
         "Misery"
       ]
     },
     {
       "name": "M3GAN",
+      "years": "2022",
       "aliases": [
         "Megan"
       ]
     },
     {
       "name": "Martyrs",
+      "years": "2008",
       "aliases": [
         "Mártires"
       ]
     },
     {
       "name": "Maxxxine",
+      "years": "2022",
       "aliases": [
         "X",
         "Pearl"
@@ -346,30 +401,35 @@
     },
     {
       "name": "Midsommar",
+      "years": "2019",
       "aliases": [
         "Midsommar: O Mal Não Espera a Noite"
       ]
     },
     {
       "name": "Nós",
+      "years": "2019",
       "aliases": [
         "Us"
       ]
     },
     {
       "name": "Nosferatu",
+      "years": "1922",
       "aliases": [
         "Nosferatu, uma Sinfonia de Horror"
       ]
     },
     {
       "name": "O Bebê de Rosemary",
+      "years": "1968",
       "aliases": [
         "Rosemary's Baby"
       ]
     },
     {
       "name": "O Chamado",
+      "years": "1998",
       "aliases": [
         "The Ring",
         "Ringu"
@@ -377,24 +437,28 @@
     },
     {
       "name": "O Exorcismo de Emily Rose",
+      "years": "2005",
       "aliases": [
         "The Exorcism of Emily Rose"
       ]
     },
     {
       "name": "O Exorcista",
+      "years": "1973",
       "aliases": [
         "The Exorcist"
       ]
     },
     {
       "name": "O Farol",
+      "years": "2019",
       "aliases": [
         "The Lighthouse"
       ]
     },
     {
       "name": "O Grito",
+      "years": "2000",
       "aliases": [
         "The Grudge",
         "Ju-on"
@@ -402,18 +466,21 @@
     },
     {
       "name": "O Homem Invisível",
+      "years": "1933",
       "aliases": [
         "The Invisible Man"
       ]
     },
     {
       "name": "O Iluminado",
+      "years": "1980",
       "aliases": [
         "The Shining"
       ]
     },
     {
       "name": "O Labirinto do Fauno",
+      "years": "2006",
       "aliases": [
         "El Laberinto del Fauno",
         "Pan's Labyrinth"
@@ -421,24 +488,28 @@
     },
     {
       "name": "O Massacre da Serra Elétrica",
+      "years": "1974",
       "aliases": [
         "The Texas Chain Saw Massacre"
       ]
     },
     {
       "name": "O Menu",
+      "years": "2022",
       "aliases": [
         "The Menu"
       ]
     },
     {
       "name": "O Nevoeiro",
+      "years": "2007",
       "aliases": [
         "The Mist"
       ]
     },
     {
       "name": "O Orfanato",
+      "years": "2007",
       "aliases": [
         "El Orfanato",
         "The Orphanage"
@@ -446,6 +517,7 @@
     },
     {
       "name": "O Poço",
+      "years": "2019",
       "aliases": [
         "El Hoyo",
         "The Platform"
@@ -453,96 +525,112 @@
     },
     {
       "name": "O Sexto Sentido",
+      "years": "1999",
       "aliases": [
         "The Sixth Sense"
       ]
     },
     {
       "name": "O Silêncio dos Inocentes",
+      "years": "1991",
       "aliases": [
         "The Silence of the Lambs"
       ]
     },
     {
       "name": "O Telefone Preto",
+      "years": "2021",
       "aliases": [
         "The Black Phone"
       ]
     },
     {
       "name": "Olhos Famintos",
+      "years": "2001",
       "aliases": [
         "Jeepers Creepers"
       ]
     },
     {
       "name": "Os Outros",
+      "years": "2001",
       "aliases": [
         "The Others"
       ]
     },
     {
       "name": "Os Pássaros",
+      "years": "1963",
       "aliases": [
         "The Birds"
       ]
     },
     {
       "name": "Pânico",
+      "years": "1996",
       "aliases": [
         "Scream"
       ]
     },
     {
       "name": "Pecadores",
+      "years": "2025",
       "aliases": [
         "Sinners"
       ]
     },
     {
       "name": "Phantasm",
+      "years": "1979",
       "aliases": [
         "Fantasma"
       ]
     },
     {
       "name": "Poltergeist",
+      "years": "1982",
       "aliases": [
         "Poltergeist: O Fenômeno"
       ]
     },
     {
       "name": "Premonição",
+      "years": "2000",
       "aliases": [
         "Final Destination"
       ]
     },
     {
       "name": "Psicopata Americano",
+      "years": "2000",
       "aliases": [
         "American Psycho"
       ]
     },
     {
       "name": "Psicose",
+      "years": "1960",
       "aliases": [
         "Psycho"
       ]
     },
     {
       "name": "REC",
+      "years": "2007",
       "aliases": [
         "[REC]"
       ]
     },
     {
       "name": "Resident Evil",
+      "years": "2002",
       "aliases": [
         "Resident Evil: O Hóspede Maldito"
       ]
     },
     {
       "name": "Rua Cloverfield, 10",
+      "years": "2016",
       "aliases": [
         "Cloverfield",
         "10 Cloverfield Lane"
@@ -550,78 +638,91 @@
     },
     {
       "name": "Sexta-Feira 13",
+      "years": "1980",
       "aliases": [
         "Friday the 13th"
       ]
     },
     {
       "name": "Sobrenatural",
+      "years": "2010",
       "aliases": [
         "Insidious"
       ]
     },
     {
       "name": "Sorria",
+      "years": "2022",
       "aliases": [
         "Smile"
       ]
     },
     {
       "name": "Suspiria",
+      "years": "1977",
       "aliases": [
         "Suspíria"
       ]
     },
     {
       "name": "Terrifier",
+      "years": "2016",
       "aliases": [
         "Art, o Palhaço"
       ]
     },
     {
       "name": "Terror em Silent Hill",
+      "years": "2006",
       "aliases": [
         "Silent Hill"
       ]
     },
     {
       "name": "Tubarão",
+      "years": "1975",
       "aliases": [
         "Jaws"
       ]
     },
     {
       "name": "Um Drink no Inferno",
+      "years": "1996",
       "aliases": [
         "From Dusk Till Dawn"
       ]
     },
     {
       "name": "Um Lobisomem Americano em Londres",
+      "years": "1981",
       "aliases": [
         "An American Werewolf in London"
       ]
     },
     {
       "name": "Um Lugar Silencioso",
+      "years": "2018",
       "aliases": [
         "A Quiet Place"
       ]
     },
     {
       "name": "Uma Noite de Crime",
+      "years": "2013",
       "aliases": [
         "The Purge"
       ]
     },
     {
       "name": "V/H/S",
+      "years": "2012",
       "aliases": [
         "VHS"
       ]
     },
     {
       "name": "Zumbilândia",
+      "years": "2009",
       "aliases": [
         "Zombieland"
       ]

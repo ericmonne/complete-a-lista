@@ -10,9 +10,11 @@
     "franquias",
     "cinema"
   ],
+  "yearsLabel": "Ano",
   "items": [
     {
       "name": "12 Macacos",
+      "years": "1995",
       "aliases": [
         "Os 12 Macacos",
         "Twelve Monkeys"
@@ -20,18 +22,21 @@
     },
     {
       "name": "2001: Uma Odisseia no Espaço",
+      "years": "1968",
       "aliases": [
         "2001: A Space Odyssey"
       ]
     },
     {
       "name": "A Chegada",
+      "years": "2016",
       "aliases": [
         "Arrival"
       ]
     },
     {
       "name": "A Coisa",
+      "years": "1982",
       "aliases": [
         "The Thing",
         "O Enigma de Outro Mundo"
@@ -39,6 +44,7 @@
     },
     {
       "name": "A Guerra dos Mundos",
+      "years": "1953",
       "aliases": [
         "Guerra dos Mundos",
         "War of the Worlds"
@@ -46,102 +52,119 @@
     },
     {
       "name": "A Ilha",
+      "years": "2005",
       "aliases": [
         "The Island"
       ]
     },
     {
       "name": "A Mosca",
+      "years": "1958",
       "aliases": [
         "The Fly"
       ]
     },
     {
       "name": "A Origem",
+      "years": "2010",
       "aliases": [
         "Inception"
       ]
     },
     {
       "name": "Akira",
+      "years": "1988",
       "aliases": [
         "Akira 1988"
       ]
     },
     {
       "name": "Alien",
+      "years": "1979",
       "aliases": [
         "Alien, o Oitavo Passageiro"
       ]
     },
     {
       "name": "Alita: Anjo de Combate",
+      "years": "2019",
       "aliases": [
         "Alita: Battle Angel"
       ]
     },
     {
       "name": "Aniquilação",
+      "years": "2018",
       "aliases": [
         "Annihilation"
       ]
     },
     {
       "name": "Armageddon",
+      "years": "1998",
       "aliases": [
         "Armagedom"
       ]
     },
     {
       "name": "Avatar",
+      "years": "2009",
       "aliases": [
         "Avatar James Cameron"
       ]
     },
     {
       "name": "Blade Runner",
+      "years": "1982",
       "aliases": [
         "Blade Runner, o Caçador de Androides"
       ]
     },
     {
       "name": "Brilho Eterno de uma Mente sem Lembranças",
+      "years": "2004",
       "aliases": [
         "Eternal Sunshine of the Spotless Mind"
       ]
     },
     {
       "name": "Chappie",
+      "years": "2015",
       "aliases": [
         "Chappie Neill Blomkamp"
       ]
     },
     {
       "name": "Círculo de Fogo",
+      "years": "2013",
       "aliases": [
         "Pacific Rim"
       ]
     },
     {
       "name": "Cloverfield",
+      "years": "2008",
       "aliases": [
         "Cloverfield: Monstro"
       ]
     },
     {
       "name": "Contato",
+      "years": "1997",
       "aliases": [
         "Contact"
       ]
     },
     {
       "name": "De Volta para o Futuro",
+      "years": "1985",
       "aliases": [
         "Back to the Future"
       ]
     },
     {
       "name": "Demolidor do Futuro",
+      "years": "1993",
       "aliases": [
         "O Demolidor",
         "Demolition Man"
@@ -149,30 +172,35 @@
     },
     {
       "name": "Distrito 9",
+      "years": "2009",
       "aliases": [
         "District 9"
       ]
     },
     {
       "name": "Donnie Darko",
+      "years": "2001",
       "aliases": [
         "Donnie Darko Richard Kelly"
       ]
     },
     {
       "name": "Dredd",
+      "years": "2012",
       "aliases": [
         "Juiz Dredd"
       ]
     },
     {
       "name": "Duna",
+      "years": "1984",
       "aliases": [
         "Dune"
       ]
     },
     {
       "name": "E.T. O Extraterrestre",
+      "years": "1982",
       "aliases": [
         "E.T.",
         "E.T. the Extra-Terrestrial"
@@ -180,6 +208,7 @@
     },
     {
       "name": "Efeito Borboleta",
+      "years": "2004",
       "aliases": [
         "O Efeito Borboleta",
         "The Butterfly Effect"
@@ -187,36 +216,42 @@
     },
     {
       "name": "Ela",
+      "years": "2013",
       "aliases": [
         "Her"
       ]
     },
     {
       "name": "Elysium",
+      "years": "2013",
       "aliases": [
         "Elysium Neill Blomkamp"
       ]
     },
     {
       "name": "Eu, Robô",
+      "years": "2004",
       "aliases": [
         "I, Robot"
       ]
     },
     {
       "name": "Ex Machina",
+      "years": "2014",
       "aliases": [
         "Ex_Machina: Instinto Artificial"
       ]
     },
     {
       "name": "Expresso do Amanhã",
+      "years": "2013",
       "aliases": [
         "Snowpiercer"
       ]
     },
     {
       "name": "Exterminador do Futuro",
+      "years": "1984",
       "aliases": [
         "O Exterminador do Futuro",
         "The Terminator"
@@ -224,102 +259,119 @@
     },
     {
       "name": "Extermínio",
+      "years": "2002",
       "aliases": [
         "28 Days Later"
       ]
     },
     {
       "name": "Fahrenheit 451",
+      "years": "1966",
       "aliases": [
         "Fahrenheit 451 1966"
       ]
     },
     {
       "name": "Filhos da Esperança",
+      "years": "2006",
       "aliases": [
         "Children of Men"
       ]
     },
     {
       "name": "Flash Gordon",
+      "years": "1980",
       "aliases": [
         "Flash Gordon 1980"
       ]
     },
     {
       "name": "Gattaca",
+      "years": "1997",
       "aliases": [
         "Gattaca: Experiência Genética"
       ]
     },
     {
       "name": "Ghost in the Shell",
+      "years": "1995",
       "aliases": [
         "O Fantasma do Futuro"
       ]
     },
     {
       "name": "Gravidade",
+      "years": "2013",
       "aliases": [
         "Gravity"
       ]
     },
     {
       "name": "Guardiões da Galáxia",
+      "years": "2014",
       "aliases": [
         "Guardians of the Galaxy"
       ]
     },
     {
       "name": "Guerra Mundial Z",
+      "years": "2013",
       "aliases": [
         "World War Z"
       ]
     },
     {
       "name": "Homem-Aranha no Aranhaverso",
+      "years": "2018",
       "aliases": [
         "Spider-Man: Into the Spider-Verse"
       ]
     },
     {
       "name": "I.A. Inteligência Artificial",
+      "years": "2001",
       "aliases": [
         "A.I. Artificial Intelligence"
       ]
     },
     {
       "name": "Independence Day",
+      "years": "1996",
       "aliases": [
         "O Dia da Independência"
       ]
     },
     {
       "name": "Interestelar",
+      "years": "2014",
       "aliases": [
         "Interstellar"
       ]
     },
     {
       "name": "Jogador Nº 1",
+      "years": "2018",
       "aliases": [
         "Ready Player One"
       ]
     },
     {
       "name": "Jogos Vorazes",
+      "years": "2012",
       "aliases": [
         "The Hunger Games"
       ]
     },
     {
       "name": "Jornada nas Estrelas",
+      "years": "1979",
       "aliases": [
         "Star Trek"
       ]
     },
     {
       "name": "Jurassic Park",
+      "years": "1993",
       "aliases": [
         "Parque dos Dinossauros",
         "Jurassic World"
@@ -327,48 +379,56 @@
     },
     {
       "name": "K-PAX",
+      "years": "2001",
       "aliases": [
         "K-PAX: O Caminho da Luz"
       ]
     },
     {
       "name": "Laranja Mecânica",
+      "years": "1971",
       "aliases": [
         "A Clockwork Orange"
       ]
     },
     {
       "name": "Looper",
+      "years": "2012",
       "aliases": [
         "Looper: Assassinos do Futuro"
       ]
     },
     {
       "name": "Lunar",
+      "years": "2009",
       "aliases": [
         "Moon"
       ]
     },
     {
       "name": "Mad Max",
+      "years": "1979",
       "aliases": [
         "Mad Max: Estrada da Fúria"
       ]
     },
     {
       "name": "Matrix",
+      "years": "1999",
       "aliases": [
         "The Matrix"
       ]
     },
     {
       "name": "Metrópolis",
+      "years": "1927",
       "aliases": [
         "Metropolis"
       ]
     },
     {
       "name": "MIB: Homens de Preto",
+      "years": "1997",
       "aliases": [
         "Men in Black",
         "Homens de Preto"
@@ -376,60 +436,70 @@
     },
     {
       "name": "Minority Report",
+      "years": "2002",
       "aliases": [
         "Minority Report: A Nova Lei"
       ]
     },
     {
       "name": "Não Olhe para Cima",
+      "years": "2021",
       "aliases": [
         "Don't Look Up"
       ]
     },
     {
       "name": "Não! Não Olhe!",
+      "years": "2022",
       "aliases": [
         "Nope"
       ]
     },
     {
       "name": "No Limite do Amanhã",
+      "years": "2014",
       "aliases": [
         "Edge of Tomorrow"
       ]
     },
     {
       "name": "O Dia em que a Terra Parou",
+      "years": "1951",
       "aliases": [
         "The Day the Earth Stood Still"
       ]
     },
     {
       "name": "O Guia do Mochileiro das Galáxias",
+      "years": "2005",
       "aliases": [
         "The Hitchhiker's Guide to the Galaxy"
       ]
     },
     {
       "name": "O Homem Bicentenário",
+      "years": "1999",
       "aliases": [
         "Bicentennial Man"
       ]
     },
     {
       "name": "O Homem do Futuro",
+      "years": "2011",
       "aliases": [
         "O Homem do Futuro Brasil"
       ]
     },
     {
       "name": "O Homem Invisível",
+      "years": "1933",
       "aliases": [
         "The Invisible Man"
       ]
     },
     {
       "name": "O Poço",
+      "years": "2019",
       "aliases": [
         "El Hoyo",
         "The Platform"
@@ -437,6 +507,7 @@
     },
     {
       "name": "O Predador",
+      "years": "1987",
       "aliases": [
         "Predador",
         "Predator"
@@ -444,156 +515,182 @@
     },
     {
       "name": "O Quinto Elemento",
+      "years": "1997",
       "aliases": [
         "The Fifth Element"
       ]
     },
     {
       "name": "O Show de Truman",
+      "years": "1998",
       "aliases": [
         "The Truman Show"
       ]
     },
     {
       "name": "O Sobrevivente",
+      "years": "1987",
       "aliases": [
         "The Running Man"
       ]
     },
     {
       "name": "O Vingador do Futuro",
+      "years": "1990",
       "aliases": [
         "Total Recall"
       ]
     },
     {
       "name": "Oblivion",
+      "years": "2013",
       "aliases": [
         "Oblivion Joseph Kosinski"
       ]
     },
     {
       "name": "Perdido em Marte",
+      "years": "2015",
       "aliases": [
         "The Martian"
       ]
     },
     {
       "name": "Planeta dos Macacos",
+      "years": "1968",
       "aliases": [
         "Planet of the Apes"
       ]
     },
     {
       "name": "Planeta Proibido",
+      "years": "1956",
       "aliases": [
         "Forbidden Planet"
       ]
     },
     {
       "name": "Predestinado",
+      "years": "2014",
       "aliases": [
         "Predestination"
       ]
     },
     {
       "name": "Primer",
+      "years": "2004",
       "aliases": [
         "Primer Shane Carruth"
       ]
     },
     {
       "name": "Prometheus",
+      "years": "2012",
       "aliases": [
         "Prometeu"
       ]
     },
     {
       "name": "RoboCop",
+      "years": "1987",
       "aliases": [
         "RoboCop: O Policial do Futuro"
       ]
     },
     {
       "name": "Rogue One",
+      "years": "2016",
       "aliases": [
         "Star Wars"
       ]
     },
     {
       "name": "Sem Limites",
+      "years": "2011",
       "aliases": [
         "Limitless"
       ]
     },
     {
       "name": "Sinais",
+      "years": "2002",
       "aliases": [
         "Signs"
       ]
     },
     {
       "name": "Solaris",
+      "years": "1972",
       "aliases": [
         "Solyaris"
       ]
     },
     {
       "name": "Stalker",
+      "years": "1979",
       "aliases": [
         "Stalker Tarkovsky"
       ]
     },
     {
       "name": "Star Wars",
+      "years": "1977",
       "aliases": [
         "Guerra nas Estrelas"
       ]
     },
     {
       "name": "Tenet",
+      "years": "2020",
       "aliases": [
         "Tenet Christopher Nolan"
       ]
     },
     {
       "name": "Tron",
+      "years": "1982",
       "aliases": [
         "Tron: Uma Odisseia Eletrônica"
       ]
     },
     {
       "name": "Tropas Estelares",
+      "years": "1997",
       "aliases": [
         "Starship Troopers"
       ]
     },
     {
       "name": "Tudo em Todo o Lugar ao Mesmo Tempo",
+      "years": "2022",
       "aliases": [
         "Everything Everywhere All at Once"
       ]
     },
     {
       "name": "Um Lugar Silencioso",
+      "years": "2018",
       "aliases": [
         "A Quiet Place"
       ]
     },
     {
       "name": "Uma Noite de Crime",
+      "years": "2013",
       "aliases": [
         "The Purge"
       ]
     },
     {
       "name": "Vanilla Sky",
+      "years": "2001",
       "aliases": [
         "Abre los Ojos"
       ]
     },
     {
       "name": "Viagem à Lua",
+      "years": "1902",
       "aliases": [
         "Le Voyage dans la Lune",
         "A Trip to the Moon"
@@ -601,6 +698,7 @@
     },
     {
       "name": "Vingadores",
+      "years": "2012",
       "aliases": [
         "Os Vingadores",
         "The Avengers"
@@ -608,18 +706,21 @@
     },
     {
       "name": "WALL-E",
+      "years": "2008",
       "aliases": [
         "Wall E"
       ]
     },
     {
       "name": "Watchmen",
+      "years": "2009",
       "aliases": [
         "Watchmen: O Filme"
       ]
     },
     {
       "name": "X-Men",
+      "years": "2000",
       "aliases": [
         "X-Men: O Filme"
       ]
