@@ -553,7 +553,10 @@ test('sports, celebrities, and music lists validate exact counts, year bounds, a
   for (const slug of [
     '200-maiores-jogadores-futebol-masculino',
     '200-melhores-jogadores-futebol-seculo-xxi',
-    '200-celebridades-europeias-mais-famosas'
+    '200-celebridades-europeias-mais-famosas',
+    '200-bandas-musicais-mais-famosas',
+    '200-bandas-de-rock-mais-famosas',
+    '200-artistas-mais-streamings-spotify'
   ]) {
     const list = bySlug.get(slug);
     assert.ok(list, `Missing country-clue list: ${slug}`);
@@ -606,10 +609,32 @@ test('sports, celebrities, and music lists validate exact counts, year bounds, a
     }
   }
 
+  const yearsExpected = [
+    ['200-celebridades-brasileiras-mais-famosas', 'Nascimento', /^\d{4}$/],
+    ['200-celebridades-estadunidenses-mais-famosas', 'Nascimento', /^\d{4}$/],
+    ['200-celebridades-europeias-mais-famosas', 'Nascimento', /^\d{4}$/],
+    ['atores-com-mais-premios-oscar', 'Nasc./Falec.', /^\d{4}(–\d{4})?$/],
+    ['atrizes-com-mais-premios-oscar', 'Nasc./Falec.', /^\d{4}(–\d{4})?$/]
+  ];
+  for (const [slug, expectedLabel, pattern] of yearsExpected) {
+    const list = bySlug.get(slug);
+    assert.ok(list, `Missing years list: ${slug}`);
+    assert.equal(list.hasYears, true, `${slug} must have hasYears`);
+    assert.equal(list.yearsLabel, expectedLabel, `${slug} must use yearsLabel "${expectedLabel}"`);
+    for (const item of list.items) {
+      assert.match(item.years, pattern, `${slug}: invalid years on "${item.name}": "${item.years}"`);
+    }
+  }
+  const euCelebs = bySlug.get('200-celebridades-europeias-mais-famosas');
+  assert.equal(euCelebs.hasClues, true);
+  assert.equal(euCelebs.hasYears, true);
+
   const appJs = fs.readFileSync(path.join(PUBLIC_DIR, 'app.js'), 'utf8');
   assert.ok(appJs.includes('list.hasClues'), 'app.js must support optional list.hasClues');
   assert.ok(appJs.includes('list.clueLabel'), 'app.js must render custom list.clueLabel');
   assert.match(appJs, /showTranslationHint:\s*false/, 'Optional clue toggle must remain OFF by default');
+  assert.ok(appJs.includes('id="btn-toggle-years"'), 'Optional years toggle button must exist in game view');
+  assert.match(appJs, /showYearsHint:\s*false/, 'Optional years toggle must remain OFF by default');
 });
 
 test('themed categories, nature, letter-excluded names, and country dishes satisfy schema rules', () => {

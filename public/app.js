@@ -49,6 +49,7 @@ const state = {
   foundIds: new Set(),
   revealedAll: false,
   showTranslationHint: false,
+  showYearsHint: false,
   extraHintIndices: new Map(), // itemId -> Set<charIndex>
   elapsedSeconds: 0,
   timerHandle: null,
@@ -510,6 +511,8 @@ function renderListCard(list) {
   const isPracticeLang = list.language && list.language !== 'pt';
   const hasOptionalClue = Boolean(list.hasTranslations || list.hasClues);
   const clueLabel = list.clueLabel || (list.hasTranslations ? 'Tradução' : 'Dica');
+  const hasYears = Boolean(list.hasYears);
+  const yearsLabel = list.yearsLabel || 'Nascimento';
 
   return `
     <article class="list-card">
@@ -831,13 +834,17 @@ function renderGameItemsGrid() {
 
       const itemClue = item.translation || item.clue || '';
       const showClue = Boolean(itemClue) && (isFound || isMissed || state.showTranslationHint);
+      const showYears = Boolean(item.years) && (isFound || isMissed || state.showYearsHint);
+      const metaParts = [];
+      if (showClue) metaParts.push(itemClue);
+      if (showYears) metaParts.push(item.years);
 
       return `
         <div class="${classes.join(' ')}" data-item-id="${item.id}">
           <span class="item-index">${item.id}.</span>
           <div class="item-content">
             <span class="item-text">${escapeHtml(displayText)}</span>
-            ${showClue ? `<span class="item-translation">${escapeHtml(itemClue)}</span>` : ''}
+            ${metaParts.length > 0 ? `<span class="item-translation">${escapeHtml(metaParts.join(' · '))}</span>` : ''}
           </div>
         </div>
       `;
@@ -909,8 +916,10 @@ function handleFoundItem(item) {
     renderGameView(state.currentList);
   } else {
     const label = item.displayName || item.name;
-    const extra = item.translation || item.clue;
-    const msg = extra ? `${label} (${extra})` : label;
+    const extraParts = [];
+    if (item.translation || item.clue) extraParts.push(item.translation || item.clue);
+    if (item.years) extraParts.push(item.years);
+    const msg = extraParts.length > 0 ? `${label} (${extraParts.join(' · ')})` : label;
     setFeedback(`Acertou: ${msg}!`, 'success');
   }
 }
@@ -925,6 +934,8 @@ function renderGameView(list) {
   const isPracticeLang = list.language && list.language !== 'pt';
   const hasOptionalClue = Boolean(list.hasTranslations || list.hasClues);
   const clueLabel = list.clueLabel || (list.hasTranslations ? 'Tradução' : 'Dica');
+  const hasYears = Boolean(list.hasYears);
+  const yearsLabel = list.yearsLabel || 'Nascimento';
 
   mainContent.innerHTML = `
     <nav class="breadcrumb" aria-label="Caminho">
@@ -998,6 +1009,19 @@ function renderGameView(list) {
                   title="Mostrar ou ocultar ${escapeHtml(clueLabel.toLowerCase())} como dica opcional"
                 >
                   ${escapeHtml(clueLabel)}: ${state.showTranslationHint ? 'ON' : 'OFF'}
+                </button>`
+              : ''
+          }
+          ${
+            hasYears
+              ? `<button
+                  id="btn-toggle-years"
+                  type="button"
+                  class="btn-neutral ${state.showYearsHint ? 'btn-translation-on' : ''}"
+                  aria-pressed="${String(state.showYearsHint)}"
+                  title="Mostrar ou ocultar ${escapeHtml(yearsLabel.toLowerCase())} como dica opcional"
+                >
+                  ${escapeHtml(yearsLabel)}: ${state.showYearsHint ? 'ON' : 'OFF'}
                 </button>`
               : ''
           }
@@ -1089,6 +1113,26 @@ function renderGameView(list) {
         state.showTranslationHint
           ? `Dica de ${clueLabel.toLowerCase()} ativada.`
           : `Dica de ${clueLabel.toLowerCase()} ocultada.`,
+        ''
+      );
+    });
+  }
+
+  const btnToggleYears = document.getElementById('btn-toggle-years');
+  if (btnToggleYears) {
+    btnToggleYears.addEventListener('click', () => {
+      state.showYearsHint = !state.showYearsHint;
+      btnToggleYears.textContent = `${yearsLabel}: ${state.showYearsHint ? 'ON' : 'OFF'}`;
+      btnToggleYears.classList.toggle('btn-translation-on', state.showYearsHint);
+      btnToggleYears.setAttribute('aria-pressed', String(state.showYearsHint));
+      const grid = document.getElementById('game-items-grid');
+      if (grid) {
+        grid.innerHTML = renderGameItemsGrid();
+      }
+      setFeedback(
+        state.showYearsHint
+          ? `Dica de ${yearsLabel.toLowerCase()} ativada.`
+          : `Dica de ${yearsLabel.toLowerCase()} ocultada.`,
         ''
       );
     });
@@ -1199,6 +1243,7 @@ async function openGameBySlug(slug) {
     state.elapsedSeconds = saved.elapsedSeconds;
     state.revealedAll = saved.revealedAll;
     state.showTranslationHint = false;
+    state.showYearsHint = false;
     state.extraHintIndices = new Map();
     state.lastMatchedId = null;
 

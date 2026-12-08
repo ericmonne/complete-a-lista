@@ -2,6 +2,7 @@
   "slug": "200-bandas-musicais-mais-famosas",
   "title": "200 bandas musicais mais famosas",
   "category": "Música",
+  "clueLabel": "País",
   "description": "As 200 bandas, grupos e duplas musicais mais famosas do mundo em gêneros como rock, pop, eletrônica, hip-hop, R&B, K-pop, música latina e brasileira.",
   "tags": [
     "música",
@@ -14,205 +15,984 @@
     "k-pop"
   ],
   "items": [
-    { "name": "A Tribe Called Quest", "aliases": ["Tribe Called Quest"] },
-    "ABBA",
-    { "name": "AC/DC", "aliases": ["ACDC", "AC DC"] },
-    "Aerosmith",
-    { "name": "a-ha", "aliases": ["A Ha", "Aha"] },
-    "Alice in Chains",
-    "Arctic Monkeys",
-    "Audioslave",
-    "Avenged Sevenfold",
-    "Backstreet Boys",
-    "Barão Vermelho",
-    "Beastie Boys",
-    "Bee Gees",
-    { "name": "Black Eyed Peas", "aliases": ["The Black Eyed Peas"] },
-    "Black Sabbath",
-    { "name": "BLACKPINK", "aliases": ["Black Pink"] },
-    { "name": "Blink-182", "aliases": ["Blink 182"] },
-    "Blondie",
-    "Blur",
-    "Bon Jovi",
-    "BTS",
-    { "name": "Café Tacvba", "aliases": ["Cafe Tacuba"] },
-    "Capital Inicial",
-    { "name": "Charlie Brown Jr.", "aliases": ["Charlie Brown Jr", "CBJR"] },
-    "Chicago",
-    "Chitãozinho & Xororó",
-    "Coldplay",
-    { "name": "Creedence Clearwater Revival", "aliases": ["Creedence", "CCR"] },
-    "Cypress Hill",
-    "Daft Punk",
-    "De La Soul",
-    "Deep Purple",
-    "Def Leppard",
-    "Depeche Mode",
-    { "name": "Destiny's Child", "aliases": ["Destinys Child"] },
-    "Dire Straits",
-    "Duran Duran",
-    { "name": "Eagles", "aliases": ["The Eagles"] },
-    { "name": "Earth, Wind & Fire", "aliases": ["Earth Wind and Fire"] },
-    { "name": "Electric Light Orchestra", "aliases": ["ELO"] },
-    "Engenheiros do Hawaii",
-    "Eurythmics",
-    "Evanescence",
-    "Exaltasamba",
-    "EXO",
-    "Fall Out Boy",
-    "Fleetwood Mac",
-    { "name": "Florence + the Machine", "aliases": ["Florence and the Machine"] },
-    "Foo Fighters",
-    "Foreigner",
-    "Franz Ferdinand",
-    { "name": "Fugees", "aliases": ["The Fugees"] },
-    "Fundo de Quintal",
-    "Genesis",
-    "Gipsy Kings",
-    "Gorillaz",
-    "Green Day",
-    { "name": "Guns N' Roses", "aliases": ["Guns N Roses", "Guns"] },
-    { "name": "Hall & Oates", "aliases": ["Daryl Hall & John Oates"] },
-    "Heart",
-    "Henrique & Juliano",
-    "Imagine Dragons",
-    "INXS",
-    "Iron Maiden",
-    "Jamiroquai",
-    "Jorge & Mateus",
-    "Journey",
-    "Joy Division",
-    "Judas Priest",
-    "Kansas",
-    "Kid Abelha",
-    "Kings of Leon",
-    "Kiss",
-    { "name": "Kool & the Gang", "aliases": ["Kool and the Gang"] },
-    "Korn",
-    "Kraftwerk",
-    "Led Zeppelin",
-    "Legião Urbana",
-    "Limp Bizkit",
-    "Linkin Park",
-    "Los Fabulosos Cadillacs",
-    "Los Hermanos",
-    "Lynyrd Skynyrd",
-    "Major Lazer",
-    "Mamonas Assassinas",
-    "Maná",
-    "Måneskin",
-    "Maroon 5",
-    "Massive Attack",
-    "Megadeth",
-    "Metallica",
-    { "name": "Mötley Crüe", "aliases": ["Motley Crue"] },
-    "Mumford & Sons",
-    "Muse",
-    "My Chemical Romance",
-    { "name": "N.W.A", "aliases": ["NWA"] },
-    "New Order",
-    "NewJeans",
-    "Nickelback",
-    { "name": "Nine Inch Nails", "aliases": ["NIN"] },
-    "Nirvana",
-    "No Doubt",
-    { "name": "NSYNC", "aliases": ["N Sync", "*NSYNC"] },
-    "O Rappa",
-    "Oasis",
-    "One Direction",
-    "OneRepublic",
-    { "name": "Os Mutantes", "aliases": ["Mutantes"] },
-    { "name": "Os Paralamas do Sucesso", "aliases": ["Paralamas do Sucesso", "Paralamas"] },
-    "Outkast",
-    { "name": "Panic! at the Disco", "aliases": ["Panic at the Disco"] },
-    "Pantera",
-    "Paramore",
-    "Pearl Jam",
-    "Pet Shop Boys",
-    "Pink Floyd",
-    { "name": "Pixies", "aliases": ["The Pixies"] },
-    "Public Enemy",
-    "Queen",
-    "Queens of the Stone Age",
-    { "name": "R.E.M.", "aliases": ["REM"] },
-    "Raça Negra",
-    "Radiohead",
-    { "name": "Rage Against the Machine", "aliases": ["RATM"] },
-    "Raimundos",
-    "Rammstein",
-    { "name": "Ramones", "aliases": ["The Ramones"] },
-    "RBD",
-    { "name": "Red Hot Chili Peppers", "aliases": ["RHCP"] },
-    "Red Velvet",
-    "Revelação",
-    "Roupa Nova",
-    "Roxette",
-    { "name": "Run-D.M.C.", "aliases": ["Run DMC", "Run-DMC"] },
-    "Rush",
-    "Sandy & Junior",
-    "Scorpions",
-    "Sepultura",
-    "SEVENTEEN",
-    "Sex Pistols",
-    "Simon & Garfunkel",
-    "Simple Plan",
-    "Skank",
-    "Slayer",
-    "Slipknot",
-    { "name": "Smashing Pumpkins", "aliases": ["The Smashing Pumpkins"] },
-    { "name": "Só Pra Contrariar", "aliases": ["SPC"] },
-    "Soda Stereo",
-    "Sonic Youth",
-    "Sorriso Maroto",
-    "Soundgarden",
-    "Spice Girls",
-    "Stray Kids",
-    "Sum 41",
-    "Supertramp",
-    "Survivor",
-    { "name": "System of a Down", "aliases": ["SOAD"] },
-    "Talking Heads",
-    "Tears for Fears",
-    { "name": "The Beach Boys", "aliases": ["Beach Boys"] },
-    { "name": "The Beatles", "aliases": ["Beatles"] },
-    { "name": "The Chainsmokers", "aliases": ["Chainsmokers"] },
-    { "name": "The Chemical Brothers", "aliases": ["Chemical Brothers"] },
-    { "name": "The Clash", "aliases": ["Clash"] },
-    { "name": "The Cranberries", "aliases": ["Cranberries"] },
-    { "name": "The Cure", "aliases": ["Cure"] },
-    { "name": "The Doors", "aliases": ["Doors"] },
-    { "name": "The Jackson 5", "aliases": ["Jackson 5"] },
-    { "name": "The Killers", "aliases": ["Killers"] },
-    { "name": "The Kinks", "aliases": ["Kinks"] },
-    { "name": "The Offspring", "aliases": ["Offspring"] },
-    { "name": "The Police", "aliases": ["Police"] },
-    { "name": "The Prodigy", "aliases": ["Prodigy"] },
-    { "name": "The Pussycat Dolls", "aliases": ["Pussycat Dolls"] },
-    { "name": "The Rolling Stones", "aliases": ["Rolling Stones"] },
-    { "name": "The Smiths", "aliases": ["Smiths"] },
-    { "name": "The Strokes", "aliases": ["Strokes"] },
-    { "name": "The Verve", "aliases": ["Verve"] },
-    { "name": "The White Stripes", "aliases": ["White Stripes"] },
-    { "name": "The Who", "aliases": ["Who"] },
-    "Titãs",
-    "TLC",
-    "Tool",
-    "Toto",
-    "Train",
-    "Tribalistas",
-    { "name": "Twenty One Pilots", "aliases": ["21 Pilots"] },
-    "Twice",
-    "U2",
-    "UB40",
-    "Vampire Weekend",
-    "Van Halen",
-    "Village People",
-    "Weezer",
-    "Westlife",
-    { "name": "Wham!", "aliases": ["Wham"] },
-    "Whitesnake",
-    "Wu-Tang Clan",
-    "Yes",
-    "ZZ Top"
+    {
+      "name": "A Tribe Called Quest",
+      "aliases": [
+        "Tribe Called Quest"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "ABBA",
+      "clue": "SWE"
+    },
+    {
+      "name": "AC/DC",
+      "aliases": [
+        "ACDC",
+        "AC DC"
+      ],
+      "clue": "AUS"
+    },
+    {
+      "name": "Aerosmith",
+      "clue": "USA"
+    },
+    {
+      "name": "a-ha",
+      "aliases": [
+        "A Ha",
+        "Aha"
+      ],
+      "clue": "NOR"
+    },
+    {
+      "name": "Alice in Chains",
+      "clue": "USA"
+    },
+    {
+      "name": "Arctic Monkeys",
+      "clue": "GBR"
+    },
+    {
+      "name": "Audioslave",
+      "clue": "USA"
+    },
+    {
+      "name": "Avenged Sevenfold",
+      "clue": "USA"
+    },
+    {
+      "name": "Backstreet Boys",
+      "clue": "USA"
+    },
+    {
+      "name": "Barão Vermelho",
+      "clue": "BRA"
+    },
+    {
+      "name": "Beastie Boys",
+      "clue": "USA"
+    },
+    {
+      "name": "Bee Gees",
+      "clue": "AUS"
+    },
+    {
+      "name": "Black Eyed Peas",
+      "aliases": [
+        "The Black Eyed Peas"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Black Sabbath",
+      "clue": "GBR"
+    },
+    {
+      "name": "BLACKPINK",
+      "aliases": [
+        "Black Pink"
+      ],
+      "clue": "KOR"
+    },
+    {
+      "name": "Blink-182",
+      "aliases": [
+        "Blink 182"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Blondie",
+      "clue": "USA"
+    },
+    {
+      "name": "Blur",
+      "clue": "GBR"
+    },
+    {
+      "name": "Bon Jovi",
+      "clue": "USA"
+    },
+    {
+      "name": "BTS",
+      "clue": "KOR"
+    },
+    {
+      "name": "Café Tacvba",
+      "aliases": [
+        "Cafe Tacuba"
+      ],
+      "clue": "MEX"
+    },
+    {
+      "name": "Capital Inicial",
+      "clue": "BRA"
+    },
+    {
+      "name": "Charlie Brown Jr.",
+      "aliases": [
+        "Charlie Brown Jr",
+        "CBJR"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Chicago",
+      "clue": "USA"
+    },
+    {
+      "name": "Chitãozinho & Xororó",
+      "clue": "BRA"
+    },
+    {
+      "name": "Coldplay",
+      "clue": "GBR"
+    },
+    {
+      "name": "Creedence Clearwater Revival",
+      "aliases": [
+        "Creedence",
+        "CCR"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Cypress Hill",
+      "clue": "USA"
+    },
+    {
+      "name": "Daft Punk",
+      "clue": "FRA"
+    },
+    {
+      "name": "De La Soul",
+      "clue": "USA"
+    },
+    {
+      "name": "Deep Purple",
+      "clue": "GBR"
+    },
+    {
+      "name": "Def Leppard",
+      "clue": "GBR"
+    },
+    {
+      "name": "Depeche Mode",
+      "clue": "GBR"
+    },
+    {
+      "name": "Destiny's Child",
+      "aliases": [
+        "Destinys Child"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Dire Straits",
+      "clue": "GBR"
+    },
+    {
+      "name": "Duran Duran",
+      "clue": "GBR"
+    },
+    {
+      "name": "Eagles",
+      "aliases": [
+        "The Eagles"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Earth, Wind & Fire",
+      "aliases": [
+        "Earth Wind and Fire"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Electric Light Orchestra",
+      "aliases": [
+        "ELO"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "Engenheiros do Hawaii",
+      "clue": "BRA"
+    },
+    {
+      "name": "Eurythmics",
+      "clue": "GBR"
+    },
+    {
+      "name": "Evanescence",
+      "clue": "USA"
+    },
+    {
+      "name": "Exaltasamba",
+      "clue": "BRA"
+    },
+    {
+      "name": "EXO",
+      "clue": "KOR"
+    },
+    {
+      "name": "Fall Out Boy",
+      "clue": "USA"
+    },
+    {
+      "name": "Fleetwood Mac",
+      "clue": "GBR"
+    },
+    {
+      "name": "Florence + the Machine",
+      "aliases": [
+        "Florence and the Machine"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "Foo Fighters",
+      "clue": "USA"
+    },
+    {
+      "name": "Foreigner",
+      "clue": "USA"
+    },
+    {
+      "name": "Franz Ferdinand",
+      "clue": "GBR"
+    },
+    {
+      "name": "Fugees",
+      "aliases": [
+        "The Fugees"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Fundo de Quintal",
+      "clue": "BRA"
+    },
+    {
+      "name": "Genesis",
+      "clue": "GBR"
+    },
+    {
+      "name": "Gipsy Kings",
+      "clue": "FRA"
+    },
+    {
+      "name": "Gorillaz",
+      "clue": "GBR"
+    },
+    {
+      "name": "Green Day",
+      "clue": "USA"
+    },
+    {
+      "name": "Guns N' Roses",
+      "aliases": [
+        "Guns N Roses",
+        "Guns"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Hall & Oates",
+      "aliases": [
+        "Daryl Hall & John Oates"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Heart",
+      "clue": "USA"
+    },
+    {
+      "name": "Henrique & Juliano",
+      "clue": "BRA"
+    },
+    {
+      "name": "Imagine Dragons",
+      "clue": "USA"
+    },
+    {
+      "name": "INXS",
+      "clue": "AUS"
+    },
+    {
+      "name": "Iron Maiden",
+      "clue": "GBR"
+    },
+    {
+      "name": "Jamiroquai",
+      "clue": "GBR"
+    },
+    {
+      "name": "Jorge & Mateus",
+      "clue": "BRA"
+    },
+    {
+      "name": "Journey",
+      "clue": "USA"
+    },
+    {
+      "name": "Joy Division",
+      "clue": "GBR"
+    },
+    {
+      "name": "Judas Priest",
+      "clue": "GBR"
+    },
+    {
+      "name": "Kansas",
+      "clue": "USA"
+    },
+    {
+      "name": "Kid Abelha",
+      "clue": "BRA"
+    },
+    {
+      "name": "Kings of Leon",
+      "clue": "USA"
+    },
+    {
+      "name": "Kiss",
+      "clue": "USA"
+    },
+    {
+      "name": "Kool & the Gang",
+      "aliases": [
+        "Kool and the Gang"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Korn",
+      "clue": "USA"
+    },
+    {
+      "name": "Kraftwerk",
+      "clue": "GER"
+    },
+    {
+      "name": "Led Zeppelin",
+      "clue": "GBR"
+    },
+    {
+      "name": "Legião Urbana",
+      "clue": "BRA"
+    },
+    {
+      "name": "Limp Bizkit",
+      "clue": "USA"
+    },
+    {
+      "name": "Linkin Park",
+      "clue": "USA"
+    },
+    {
+      "name": "Los Fabulosos Cadillacs",
+      "clue": "ARG"
+    },
+    {
+      "name": "Los Hermanos",
+      "clue": "BRA"
+    },
+    {
+      "name": "Lynyrd Skynyrd",
+      "clue": "USA"
+    },
+    {
+      "name": "Major Lazer",
+      "clue": "USA"
+    },
+    {
+      "name": "Mamonas Assassinas",
+      "clue": "BRA"
+    },
+    {
+      "name": "Maná",
+      "clue": "MEX"
+    },
+    {
+      "name": "Måneskin",
+      "clue": "ITA"
+    },
+    {
+      "name": "Maroon 5",
+      "clue": "USA"
+    },
+    {
+      "name": "Massive Attack",
+      "clue": "GBR"
+    },
+    {
+      "name": "Megadeth",
+      "clue": "USA"
+    },
+    {
+      "name": "Metallica",
+      "clue": "USA"
+    },
+    {
+      "name": "Mötley Crüe",
+      "aliases": [
+        "Motley Crue"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Mumford & Sons",
+      "clue": "GBR"
+    },
+    {
+      "name": "Muse",
+      "clue": "GBR"
+    },
+    {
+      "name": "My Chemical Romance",
+      "clue": "USA"
+    },
+    {
+      "name": "N.W.A",
+      "aliases": [
+        "NWA"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "New Order",
+      "clue": "GBR"
+    },
+    {
+      "name": "NewJeans",
+      "clue": "KOR"
+    },
+    {
+      "name": "Nickelback",
+      "clue": "CAN"
+    },
+    {
+      "name": "Nine Inch Nails",
+      "aliases": [
+        "NIN"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Nirvana",
+      "clue": "USA"
+    },
+    {
+      "name": "No Doubt",
+      "clue": "USA"
+    },
+    {
+      "name": "NSYNC",
+      "aliases": [
+        "N Sync",
+        "*NSYNC"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "O Rappa",
+      "clue": "BRA"
+    },
+    {
+      "name": "Oasis",
+      "clue": "GBR"
+    },
+    {
+      "name": "One Direction",
+      "clue": "GBR"
+    },
+    {
+      "name": "OneRepublic",
+      "clue": "USA"
+    },
+    {
+      "name": "Os Mutantes",
+      "aliases": [
+        "Mutantes"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Os Paralamas do Sucesso",
+      "aliases": [
+        "Paralamas do Sucesso",
+        "Paralamas"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Outkast",
+      "clue": "USA"
+    },
+    {
+      "name": "Panic! at the Disco",
+      "aliases": [
+        "Panic at the Disco"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Pantera",
+      "clue": "USA"
+    },
+    {
+      "name": "Paramore",
+      "clue": "USA"
+    },
+    {
+      "name": "Pearl Jam",
+      "clue": "USA"
+    },
+    {
+      "name": "Pet Shop Boys",
+      "clue": "GBR"
+    },
+    {
+      "name": "Pink Floyd",
+      "clue": "GBR"
+    },
+    {
+      "name": "Pixies",
+      "aliases": [
+        "The Pixies"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Public Enemy",
+      "clue": "USA"
+    },
+    {
+      "name": "Queen",
+      "clue": "GBR"
+    },
+    {
+      "name": "Queens of the Stone Age",
+      "clue": "USA"
+    },
+    {
+      "name": "R.E.M.",
+      "aliases": [
+        "REM"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Raça Negra",
+      "clue": "BRA"
+    },
+    {
+      "name": "Radiohead",
+      "clue": "GBR"
+    },
+    {
+      "name": "Rage Against the Machine",
+      "aliases": [
+        "RATM"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Raimundos",
+      "clue": "BRA"
+    },
+    {
+      "name": "Rammstein",
+      "clue": "GER"
+    },
+    {
+      "name": "Ramones",
+      "aliases": [
+        "The Ramones"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "RBD",
+      "clue": "MEX"
+    },
+    {
+      "name": "Red Hot Chili Peppers",
+      "aliases": [
+        "RHCP"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Red Velvet",
+      "clue": "KOR"
+    },
+    {
+      "name": "Revelação",
+      "clue": "BRA"
+    },
+    {
+      "name": "Roupa Nova",
+      "clue": "BRA"
+    },
+    {
+      "name": "Roxette",
+      "clue": "SWE"
+    },
+    {
+      "name": "Run-D.M.C.",
+      "aliases": [
+        "Run DMC",
+        "Run-DMC"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Rush",
+      "clue": "CAN"
+    },
+    {
+      "name": "Sandy & Junior",
+      "clue": "BRA"
+    },
+    {
+      "name": "Scorpions",
+      "clue": "GER"
+    },
+    {
+      "name": "Sepultura",
+      "clue": "BRA"
+    },
+    {
+      "name": "SEVENTEEN",
+      "clue": "KOR"
+    },
+    {
+      "name": "Sex Pistols",
+      "clue": "GBR"
+    },
+    {
+      "name": "Simon & Garfunkel",
+      "clue": "USA"
+    },
+    {
+      "name": "Simple Plan",
+      "clue": "CAN"
+    },
+    {
+      "name": "Skank",
+      "clue": "BRA"
+    },
+    {
+      "name": "Slayer",
+      "clue": "USA"
+    },
+    {
+      "name": "Slipknot",
+      "clue": "USA"
+    },
+    {
+      "name": "Smashing Pumpkins",
+      "aliases": [
+        "The Smashing Pumpkins"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Só Pra Contrariar",
+      "aliases": [
+        "SPC"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Soda Stereo",
+      "clue": "ARG"
+    },
+    {
+      "name": "Sonic Youth",
+      "clue": "USA"
+    },
+    {
+      "name": "Sorriso Maroto",
+      "clue": "BRA"
+    },
+    {
+      "name": "Soundgarden",
+      "clue": "USA"
+    },
+    {
+      "name": "Spice Girls",
+      "clue": "GBR"
+    },
+    {
+      "name": "Stray Kids",
+      "clue": "KOR"
+    },
+    {
+      "name": "Sum 41",
+      "clue": "CAN"
+    },
+    {
+      "name": "Supertramp",
+      "clue": "GBR"
+    },
+    {
+      "name": "Survivor",
+      "clue": "USA"
+    },
+    {
+      "name": "System of a Down",
+      "aliases": [
+        "SOAD"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Talking Heads",
+      "clue": "USA"
+    },
+    {
+      "name": "Tears for Fears",
+      "clue": "GBR"
+    },
+    {
+      "name": "The Beach Boys",
+      "aliases": [
+        "Beach Boys"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "The Beatles",
+      "aliases": [
+        "Beatles"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The Chainsmokers",
+      "aliases": [
+        "Chainsmokers"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "The Chemical Brothers",
+      "aliases": [
+        "Chemical Brothers"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The Clash",
+      "aliases": [
+        "Clash"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The Cranberries",
+      "aliases": [
+        "Cranberries"
+      ],
+      "clue": "IRL"
+    },
+    {
+      "name": "The Cure",
+      "aliases": [
+        "Cure"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The Doors",
+      "aliases": [
+        "Doors"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "The Jackson 5",
+      "aliases": [
+        "Jackson 5"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "The Killers",
+      "aliases": [
+        "Killers"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "The Kinks",
+      "aliases": [
+        "Kinks"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The Offspring",
+      "aliases": [
+        "Offspring"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "The Police",
+      "aliases": [
+        "Police"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The Prodigy",
+      "aliases": [
+        "Prodigy"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The Pussycat Dolls",
+      "aliases": [
+        "Pussycat Dolls"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "The Rolling Stones",
+      "aliases": [
+        "Rolling Stones"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The Smiths",
+      "aliases": [
+        "Smiths"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The Strokes",
+      "aliases": [
+        "Strokes"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "The Verve",
+      "aliases": [
+        "Verve"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The White Stripes",
+      "aliases": [
+        "White Stripes"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "The Who",
+      "aliases": [
+        "Who"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "Titãs",
+      "clue": "BRA"
+    },
+    {
+      "name": "TLC",
+      "clue": "USA"
+    },
+    {
+      "name": "Tool",
+      "clue": "USA"
+    },
+    {
+      "name": "Toto",
+      "clue": "USA"
+    },
+    {
+      "name": "Train",
+      "clue": "USA"
+    },
+    {
+      "name": "Tribalistas",
+      "clue": "BRA"
+    },
+    {
+      "name": "Twenty One Pilots",
+      "aliases": [
+        "21 Pilots"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Twice",
+      "clue": "KOR"
+    },
+    {
+      "name": "U2",
+      "clue": "IRL"
+    },
+    {
+      "name": "UB40",
+      "clue": "GBR"
+    },
+    {
+      "name": "Vampire Weekend",
+      "clue": "USA"
+    },
+    {
+      "name": "Van Halen",
+      "clue": "USA"
+    },
+    {
+      "name": "Village People",
+      "clue": "USA"
+    },
+    {
+      "name": "Weezer",
+      "clue": "USA"
+    },
+    {
+      "name": "Westlife",
+      "clue": "IRL"
+    },
+    {
+      "name": "Wham!",
+      "aliases": [
+        "Wham"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "Whitesnake",
+      "clue": "GBR"
+    },
+    {
+      "name": "Wu-Tang Clan",
+      "clue": "USA"
+    },
+    {
+      "name": "Yes",
+      "clue": "GBR"
+    },
+    {
+      "name": "ZZ Top",
+      "clue": "USA"
+    }
   ]
 }

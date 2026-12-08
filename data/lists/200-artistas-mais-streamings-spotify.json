@@ -2,6 +2,7 @@
   "slug": "200-artistas-mais-streamings-spotify",
   "title": "200 bandas e artistas com mais streamings no Spotify",
   "category": "Música",
+  "clueLabel": "País",
   "description": "As 200 bandas e artistas solo com mais reproduções acumuladas na história do Spotify, abrangendo pop, hip-hop, música latina, R&B, rock, eletrônica, K-pop, música indiana e brasileira.",
   "tags": [
     "música",
@@ -14,205 +15,887 @@
     "rock"
   ],
   "items": [
-    "21 Savage",
-    "50 Cent",
-    { "name": "A.R. Rahman", "aliases": ["AR Rahman"] },
-    { "name": "A$AP Rocky", "aliases": ["ASAP Rocky"] },
-    { "name": "AC/DC", "aliases": ["ACDC", "AC DC"] },
-    "Adele",
-    "Aerosmith",
-    "Alan Walker",
-    "Alicia Keys",
-    "Alok",
-    "Anirudh Ravichander",
-    "Anitta",
-    "Anuel AA",
-    "Arcángel",
-    "Arctic Monkeys",
-    "Ariana Grande",
-    "Arijit Singh",
-    "Avicii",
-    "Bad Bunny",
-    "Benson Boone",
-    "Beyoncé",
-    "Billie Eilish",
-    "Billy Joel",
-    "Bizarrap",
-    { "name": "BLACKPINK", "aliases": ["Black Pink"] },
-    { "name": "Blink-182", "aliases": ["Blink 182"] },
-    "Bon Jovi",
-    "Brent Faiyaz",
-    "Britney Spears",
-    "Bruno Mars",
-    "Bryson Tiller",
-    "BTS",
-    "Calvin Harris",
-    "Camila Cabello",
-    "Carin León",
-    "Central Cee",
-    "Chappell Roan",
-    "Charli XCX",
-    "Charlie Puth",
-    "Chris Brown",
-    "Coldplay",
-    "Conan Gray",
-    "DaBaby",
-    "Daddy Yankee",
-    "Daniel Caesar",
-    "David Guetta",
-    "Demi Lovato",
-    "Doja Cat",
-    "Don Toliver",
-    { "name": "Dr. Dre", "aliases": ["Dr Dre"] },
-    "Drake",
-    "Dua Lipa",
-    "Duki",
-    { "name": "Eagles", "aliases": ["The Eagles"] },
-    "Ed Sheeran",
-    "Elton John",
-    "Eminem",
-    "Enrique Iglesias",
-    "Fall Out Boy",
-    "Farruko",
-    "Feid",
-    "Fleetwood Mac",
-    "Foo Fighters",
-    "Frank Ocean",
-    "French Montana",
-    "Fuerza Regida",
-    "Future",
-    "Gracie Abrams",
-    "Green Day",
-    "Grupo Frontera",
-    "Gunna",
-    { "name": "Guns N' Roses", "aliases": ["Guns N Roses", "Guns"] },
-    "Gusttavo Lima",
-    "Halsey",
-    "Harry Styles",
-    "Henrique & Juliano",
-    "Hozier",
-    "Imagine Dragons",
-    { "name": "J. Cole", "aliases": ["J Cole"] },
-    "J Balvin",
-    "Jack Harlow",
-    "James Arthur",
-    "John Legend",
-    "John Mayer",
-    "Jorge & Mateus",
-    "Juice WRLD",
-    { "name": "Jung Kook", "aliases": ["Jungkook"] },
-    "Junior H",
-    "Justin Bieber",
-    "Kali Uchis",
-    { "name": "Kanye West", "aliases": ["Ye"] },
-    "Karol G",
-    "Katy Perry",
-    "Kehlani",
-    "Kendrick Lamar",
-    "Khalid",
-    "Kid Cudi",
-    "Kodak Black",
-    "Kygo",
-    "Lady Gaga",
-    "Lana Del Rey",
-    "Led Zeppelin",
-    "Lewis Capaldi",
-    "Lil Baby",
-    "Lil Durk",
-    "Lil Uzi Vert",
-    "Lil Wayne",
-    "Linkin Park",
-    "Lorde",
-    "Luis Fonsi",
-    "Luke Combs",
-    "Mac Miller",
-    "Madonna",
-    "Maluma",
-    "Mariah Carey",
-    "Marília Mendonça",
-    "Maroon 5",
-    "Marshmello",
-    "Martin Garrix",
-    "MC Ryan SP",
-    "Metallica",
-    "Metro Boomin",
-    "Michael Jackson",
-    "Miley Cyrus",
-    "Mora",
-    "Morgan Wallen",
-    "My Chemical Romance",
-    "Myke Towers",
-    "Natanael Cano",
-    "NewJeans",
-    "Nicki Minaj",
-    "Nicky Jam",
-    "Nirvana",
-    "Noah Kahan",
-    "Oasis",
-    "Olivia Rodrigo",
-    "One Direction",
-    "OneRepublic",
-    "Ozuna",
-    { "name": "P!nk", "aliases": ["Pink"] },
-    { "name": "Panic! at the Disco", "aliases": ["Panic at the Disco"] },
-    "Peso Pluma",
-    "Pink Floyd",
-    "Pitbull",
-    "Playboi Carti",
-    "Polo G",
-    "Pop Smoke",
-    "Post Malone",
-    "Pritam",
-    "Queen",
-    "Quevedo",
-    "Radiohead",
-    "Rauw Alejandro",
-    { "name": "Red Hot Chili Peppers", "aliases": ["RHCP"] },
-    "Rihanna",
-    "Rod Wave",
-    "Sabrina Carpenter",
-    "Sam Smith",
-    "Sech",
-    "Selena Gomez",
-    "SEVENTEEN",
-    "Shakira",
-    "Shawn Mendes",
-    "Shreya Ghoshal",
-    "Sia",
-    "Slipknot",
-    "Snoop Dogg",
-    "Stevie Wonder",
-    "Stray Kids",
-    "Summer Walker",
-    { "name": "System of a Down", "aliases": ["SOAD"] },
-    "SZA",
-    "Tate McRae",
-    "Taylor Swift",
-    { "name": "The Beatles", "aliases": ["Beatles"] },
-    { "name": "The Chainsmokers", "aliases": ["Chainsmokers"] },
-    { "name": "The Notorious B.I.G.", "aliases": ["Notorious BIG", "Biggie Smalls"] },
-    { "name": "The Rolling Stones", "aliases": ["Rolling Stones"] },
-    { "name": "The Weeknd", "aliases": ["Weeknd"] },
-    "Tiësto",
-    "Travis Scott",
-    "Trippie Redd",
-    "Troye Sivan",
-    { "name": "Tupac", "aliases": ["2Pac", "Tupac Shakur"] },
-    { "name": "Twenty One Pilots", "aliases": ["21 Pilots"] },
-    { "name": "Ty Dolla $ign", "aliases": ["Ty Dolla Sign"] },
-    "Tyga",
-    { "name": "Tyler, the Creator", "aliases": ["Tyler the Creator"] },
-    "U2",
-    "Usher",
-    "Whitney Houston",
-    "Wiz Khalifa",
-    "XXXTENTACION",
-    "Yeat",
-    "Young Thug",
-    { "name": "YoungBoy Never Broke Again", "aliases": ["NBA YoungBoy"] },
-    "Zach Bryan",
-    { "name": "Zayn", "aliases": ["Zayn Malik"] },
-    "Zé Neto & Cristiano",
-    "Zedd"
+    {
+      "name": "21 Savage",
+      "clue": "GBR"
+    },
+    {
+      "name": "50 Cent",
+      "clue": "USA"
+    },
+    {
+      "name": "A.R. Rahman",
+      "aliases": [
+        "AR Rahman"
+      ],
+      "clue": "IND"
+    },
+    {
+      "name": "A$AP Rocky",
+      "aliases": [
+        "ASAP Rocky"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "AC/DC",
+      "aliases": [
+        "ACDC",
+        "AC DC"
+      ],
+      "clue": "AUS"
+    },
+    {
+      "name": "Adele",
+      "clue": "GBR"
+    },
+    {
+      "name": "Aerosmith",
+      "clue": "USA"
+    },
+    {
+      "name": "Alan Walker",
+      "clue": "NOR"
+    },
+    {
+      "name": "Alicia Keys",
+      "clue": "USA"
+    },
+    {
+      "name": "Alok",
+      "clue": "BRA"
+    },
+    {
+      "name": "Anirudh Ravichander",
+      "clue": "IND"
+    },
+    {
+      "name": "Anitta",
+      "clue": "BRA"
+    },
+    {
+      "name": "Anuel AA",
+      "clue": "PRI"
+    },
+    {
+      "name": "Arcángel",
+      "clue": "PRI"
+    },
+    {
+      "name": "Arctic Monkeys",
+      "clue": "GBR"
+    },
+    {
+      "name": "Ariana Grande",
+      "clue": "USA"
+    },
+    {
+      "name": "Arijit Singh",
+      "clue": "IND"
+    },
+    {
+      "name": "Avicii",
+      "clue": "SWE"
+    },
+    {
+      "name": "Bad Bunny",
+      "clue": "PRI"
+    },
+    {
+      "name": "Benson Boone",
+      "clue": "USA"
+    },
+    {
+      "name": "Beyoncé",
+      "clue": "USA"
+    },
+    {
+      "name": "Billie Eilish",
+      "clue": "USA"
+    },
+    {
+      "name": "Billy Joel",
+      "clue": "USA"
+    },
+    {
+      "name": "Bizarrap",
+      "clue": "ARG"
+    },
+    {
+      "name": "BLACKPINK",
+      "aliases": [
+        "Black Pink"
+      ],
+      "clue": "KOR"
+    },
+    {
+      "name": "Blink-182",
+      "aliases": [
+        "Blink 182"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Bon Jovi",
+      "clue": "USA"
+    },
+    {
+      "name": "Brent Faiyaz",
+      "clue": "USA"
+    },
+    {
+      "name": "Britney Spears",
+      "clue": "USA"
+    },
+    {
+      "name": "Bruno Mars",
+      "clue": "USA"
+    },
+    {
+      "name": "Bryson Tiller",
+      "clue": "USA"
+    },
+    {
+      "name": "BTS",
+      "clue": "KOR"
+    },
+    {
+      "name": "Calvin Harris",
+      "clue": "GBR"
+    },
+    {
+      "name": "Camila Cabello",
+      "clue": "CUB"
+    },
+    {
+      "name": "Carin León",
+      "clue": "MEX"
+    },
+    {
+      "name": "Central Cee",
+      "clue": "GBR"
+    },
+    {
+      "name": "Chappell Roan",
+      "clue": "USA"
+    },
+    {
+      "name": "Charli XCX",
+      "clue": "GBR"
+    },
+    {
+      "name": "Charlie Puth",
+      "clue": "USA"
+    },
+    {
+      "name": "Chris Brown",
+      "clue": "USA"
+    },
+    {
+      "name": "Coldplay",
+      "clue": "GBR"
+    },
+    {
+      "name": "Conan Gray",
+      "clue": "USA"
+    },
+    {
+      "name": "DaBaby",
+      "clue": "USA"
+    },
+    {
+      "name": "Daddy Yankee",
+      "clue": "PRI"
+    },
+    {
+      "name": "Daniel Caesar",
+      "clue": "CAN"
+    },
+    {
+      "name": "David Guetta",
+      "clue": "FRA"
+    },
+    {
+      "name": "Demi Lovato",
+      "clue": "USA"
+    },
+    {
+      "name": "Doja Cat",
+      "clue": "USA"
+    },
+    {
+      "name": "Don Toliver",
+      "clue": "USA"
+    },
+    {
+      "name": "Dr. Dre",
+      "aliases": [
+        "Dr Dre"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Drake",
+      "clue": "CAN"
+    },
+    {
+      "name": "Dua Lipa",
+      "clue": "GBR"
+    },
+    {
+      "name": "Duki",
+      "clue": "ARG"
+    },
+    {
+      "name": "Eagles",
+      "aliases": [
+        "The Eagles"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Ed Sheeran",
+      "clue": "GBR"
+    },
+    {
+      "name": "Elton John",
+      "clue": "GBR"
+    },
+    {
+      "name": "Eminem",
+      "clue": "USA"
+    },
+    {
+      "name": "Enrique Iglesias",
+      "clue": "ESP"
+    },
+    {
+      "name": "Fall Out Boy",
+      "clue": "USA"
+    },
+    {
+      "name": "Farruko",
+      "clue": "PRI"
+    },
+    {
+      "name": "Feid",
+      "clue": "COL"
+    },
+    {
+      "name": "Fleetwood Mac",
+      "clue": "GBR"
+    },
+    {
+      "name": "Foo Fighters",
+      "clue": "USA"
+    },
+    {
+      "name": "Frank Ocean",
+      "clue": "USA"
+    },
+    {
+      "name": "French Montana",
+      "clue": "MAR"
+    },
+    {
+      "name": "Fuerza Regida",
+      "clue": "USA"
+    },
+    {
+      "name": "Future",
+      "clue": "USA"
+    },
+    {
+      "name": "Gracie Abrams",
+      "clue": "USA"
+    },
+    {
+      "name": "Green Day",
+      "clue": "USA"
+    },
+    {
+      "name": "Grupo Frontera",
+      "clue": "USA"
+    },
+    {
+      "name": "Gunna",
+      "clue": "USA"
+    },
+    {
+      "name": "Guns N' Roses",
+      "aliases": [
+        "Guns N Roses",
+        "Guns"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Gusttavo Lima",
+      "clue": "BRA"
+    },
+    {
+      "name": "Halsey",
+      "clue": "USA"
+    },
+    {
+      "name": "Harry Styles",
+      "clue": "GBR"
+    },
+    {
+      "name": "Henrique & Juliano",
+      "clue": "BRA"
+    },
+    {
+      "name": "Hozier",
+      "clue": "IRL"
+    },
+    {
+      "name": "Imagine Dragons",
+      "clue": "USA"
+    },
+    {
+      "name": "J. Cole",
+      "aliases": [
+        "J Cole"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "J Balvin",
+      "clue": "COL"
+    },
+    {
+      "name": "Jack Harlow",
+      "clue": "USA"
+    },
+    {
+      "name": "James Arthur",
+      "clue": "GBR"
+    },
+    {
+      "name": "John Legend",
+      "clue": "USA"
+    },
+    {
+      "name": "John Mayer",
+      "clue": "USA"
+    },
+    {
+      "name": "Jorge & Mateus",
+      "clue": "BRA"
+    },
+    {
+      "name": "Juice WRLD",
+      "clue": "USA"
+    },
+    {
+      "name": "Jung Kook",
+      "aliases": [
+        "Jungkook"
+      ],
+      "clue": "KOR"
+    },
+    {
+      "name": "Junior H",
+      "clue": "MEX"
+    },
+    {
+      "name": "Justin Bieber",
+      "clue": "CAN"
+    },
+    {
+      "name": "Kali Uchis",
+      "clue": "USA"
+    },
+    {
+      "name": "Kanye West",
+      "aliases": [
+        "Ye"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Karol G",
+      "clue": "COL"
+    },
+    {
+      "name": "Katy Perry",
+      "clue": "USA"
+    },
+    {
+      "name": "Kehlani",
+      "clue": "USA"
+    },
+    {
+      "name": "Kendrick Lamar",
+      "clue": "USA"
+    },
+    {
+      "name": "Khalid",
+      "clue": "USA"
+    },
+    {
+      "name": "Kid Cudi",
+      "clue": "USA"
+    },
+    {
+      "name": "Kodak Black",
+      "clue": "USA"
+    },
+    {
+      "name": "Kygo",
+      "clue": "NOR"
+    },
+    {
+      "name": "Lady Gaga",
+      "clue": "USA"
+    },
+    {
+      "name": "Lana Del Rey",
+      "clue": "USA"
+    },
+    {
+      "name": "Led Zeppelin",
+      "clue": "GBR"
+    },
+    {
+      "name": "Lewis Capaldi",
+      "clue": "GBR"
+    },
+    {
+      "name": "Lil Baby",
+      "clue": "USA"
+    },
+    {
+      "name": "Lil Durk",
+      "clue": "USA"
+    },
+    {
+      "name": "Lil Uzi Vert",
+      "clue": "USA"
+    },
+    {
+      "name": "Lil Wayne",
+      "clue": "USA"
+    },
+    {
+      "name": "Linkin Park",
+      "clue": "USA"
+    },
+    {
+      "name": "Lorde",
+      "clue": "NZL"
+    },
+    {
+      "name": "Luis Fonsi",
+      "clue": "PRI"
+    },
+    {
+      "name": "Luke Combs",
+      "clue": "USA"
+    },
+    {
+      "name": "Mac Miller",
+      "clue": "USA"
+    },
+    {
+      "name": "Madonna",
+      "clue": "USA"
+    },
+    {
+      "name": "Maluma",
+      "clue": "COL"
+    },
+    {
+      "name": "Mariah Carey",
+      "clue": "USA"
+    },
+    {
+      "name": "Marília Mendonça",
+      "clue": "BRA"
+    },
+    {
+      "name": "Maroon 5",
+      "clue": "USA"
+    },
+    {
+      "name": "Marshmello",
+      "clue": "USA"
+    },
+    {
+      "name": "Martin Garrix",
+      "clue": "NED"
+    },
+    {
+      "name": "MC Ryan SP",
+      "clue": "BRA"
+    },
+    {
+      "name": "Metallica",
+      "clue": "USA"
+    },
+    {
+      "name": "Metro Boomin",
+      "clue": "USA"
+    },
+    {
+      "name": "Michael Jackson",
+      "clue": "USA"
+    },
+    {
+      "name": "Miley Cyrus",
+      "clue": "USA"
+    },
+    {
+      "name": "Mora",
+      "clue": "PRI"
+    },
+    {
+      "name": "Morgan Wallen",
+      "clue": "USA"
+    },
+    {
+      "name": "My Chemical Romance",
+      "clue": "USA"
+    },
+    {
+      "name": "Myke Towers",
+      "clue": "PRI"
+    },
+    {
+      "name": "Natanael Cano",
+      "clue": "MEX"
+    },
+    {
+      "name": "NewJeans",
+      "clue": "KOR"
+    },
+    {
+      "name": "Nicki Minaj",
+      "clue": "TTO"
+    },
+    {
+      "name": "Nicky Jam",
+      "clue": "USA"
+    },
+    {
+      "name": "Nirvana",
+      "clue": "USA"
+    },
+    {
+      "name": "Noah Kahan",
+      "clue": "USA"
+    },
+    {
+      "name": "Oasis",
+      "clue": "GBR"
+    },
+    {
+      "name": "Olivia Rodrigo",
+      "clue": "USA"
+    },
+    {
+      "name": "One Direction",
+      "clue": "GBR"
+    },
+    {
+      "name": "OneRepublic",
+      "clue": "USA"
+    },
+    {
+      "name": "Ozuna",
+      "clue": "PRI"
+    },
+    {
+      "name": "P!nk",
+      "aliases": [
+        "Pink"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Panic! at the Disco",
+      "aliases": [
+        "Panic at the Disco"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Peso Pluma",
+      "clue": "MEX"
+    },
+    {
+      "name": "Pink Floyd",
+      "clue": "GBR"
+    },
+    {
+      "name": "Pitbull",
+      "clue": "USA"
+    },
+    {
+      "name": "Playboi Carti",
+      "clue": "USA"
+    },
+    {
+      "name": "Polo G",
+      "clue": "USA"
+    },
+    {
+      "name": "Pop Smoke",
+      "clue": "USA"
+    },
+    {
+      "name": "Post Malone",
+      "clue": "USA"
+    },
+    {
+      "name": "Pritam",
+      "clue": "IND"
+    },
+    {
+      "name": "Queen",
+      "clue": "GBR"
+    },
+    {
+      "name": "Quevedo",
+      "clue": "ESP"
+    },
+    {
+      "name": "Radiohead",
+      "clue": "GBR"
+    },
+    {
+      "name": "Rauw Alejandro",
+      "clue": "PRI"
+    },
+    {
+      "name": "Red Hot Chili Peppers",
+      "aliases": [
+        "RHCP"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Rihanna",
+      "clue": "BRB"
+    },
+    {
+      "name": "Rod Wave",
+      "clue": "USA"
+    },
+    {
+      "name": "Sabrina Carpenter",
+      "clue": "USA"
+    },
+    {
+      "name": "Sam Smith",
+      "clue": "GBR"
+    },
+    {
+      "name": "Sech",
+      "clue": "PAN"
+    },
+    {
+      "name": "Selena Gomez",
+      "clue": "USA"
+    },
+    {
+      "name": "SEVENTEEN",
+      "clue": "KOR"
+    },
+    {
+      "name": "Shakira",
+      "clue": "COL"
+    },
+    {
+      "name": "Shawn Mendes",
+      "clue": "CAN"
+    },
+    {
+      "name": "Shreya Ghoshal",
+      "clue": "IND"
+    },
+    {
+      "name": "Sia",
+      "clue": "AUS"
+    },
+    {
+      "name": "Slipknot",
+      "clue": "USA"
+    },
+    {
+      "name": "Snoop Dogg",
+      "clue": "USA"
+    },
+    {
+      "name": "Stevie Wonder",
+      "clue": "USA"
+    },
+    {
+      "name": "Stray Kids",
+      "clue": "KOR"
+    },
+    {
+      "name": "Summer Walker",
+      "clue": "USA"
+    },
+    {
+      "name": "System of a Down",
+      "aliases": [
+        "SOAD"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "SZA",
+      "clue": "USA"
+    },
+    {
+      "name": "Tate McRae",
+      "clue": "CAN"
+    },
+    {
+      "name": "Taylor Swift",
+      "clue": "USA"
+    },
+    {
+      "name": "The Beatles",
+      "aliases": [
+        "Beatles"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The Chainsmokers",
+      "aliases": [
+        "Chainsmokers"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "The Notorious B.I.G.",
+      "aliases": [
+        "Notorious BIG",
+        "Biggie Smalls"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "The Rolling Stones",
+      "aliases": [
+        "Rolling Stones"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "The Weeknd",
+      "aliases": [
+        "Weeknd"
+      ],
+      "clue": "CAN"
+    },
+    {
+      "name": "Tiësto",
+      "clue": "NED"
+    },
+    {
+      "name": "Travis Scott",
+      "clue": "USA"
+    },
+    {
+      "name": "Trippie Redd",
+      "clue": "USA"
+    },
+    {
+      "name": "Troye Sivan",
+      "clue": "AUS"
+    },
+    {
+      "name": "Tupac",
+      "aliases": [
+        "2Pac",
+        "Tupac Shakur"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Twenty One Pilots",
+      "aliases": [
+        "21 Pilots"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Ty Dolla $ign",
+      "aliases": [
+        "Ty Dolla Sign"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Tyga",
+      "clue": "USA"
+    },
+    {
+      "name": "Tyler, the Creator",
+      "aliases": [
+        "Tyler the Creator"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "U2",
+      "clue": "IRL"
+    },
+    {
+      "name": "Usher",
+      "clue": "USA"
+    },
+    {
+      "name": "Whitney Houston",
+      "clue": "USA"
+    },
+    {
+      "name": "Wiz Khalifa",
+      "clue": "USA"
+    },
+    {
+      "name": "XXXTENTACION",
+      "clue": "USA"
+    },
+    {
+      "name": "Yeat",
+      "clue": "USA"
+    },
+    {
+      "name": "Young Thug",
+      "clue": "USA"
+    },
+    {
+      "name": "YoungBoy Never Broke Again",
+      "aliases": [
+        "NBA YoungBoy"
+      ],
+      "clue": "USA"
+    },
+    {
+      "name": "Zach Bryan",
+      "clue": "USA"
+    },
+    {
+      "name": "Zayn",
+      "aliases": [
+        "Zayn Malik"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "Zé Neto & Cristiano",
+      "clue": "BRA"
+    },
+    {
+      "name": "Zedd",
+      "clue": "GER"
+    }
   ]
 }
