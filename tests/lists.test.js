@@ -163,6 +163,11 @@ test('loadAllLists loads all 178 lists sorted alphabetically and validates item 
   }
 
   for (const list of lists) {
+    assert.equal(
+      /^\d+\s+/.test(list.title),
+      false,
+      `${list.slug} title should not start with item count: ${list.title}`
+    );
     assert.ok(list.items.length > 0, `${list.slug} should have items`);
     if (list.slug === '200-clubes-de-futebol-do-mundo') {
       assert.ok(list.items.length > 200, `${list.slug} should allow more than 200 clubs`);
