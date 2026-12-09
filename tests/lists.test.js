@@ -741,6 +741,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(indexHtml.includes('src="./app.js"'));
     assert.ok(indexHtml.includes('href="#/listas"'));
     assert.ok(indexHtml.includes('href="#/idiomas"'));
+    assert.ok(indexHtml.includes('src="https://static.cloudflareinsights.com/beacon.min.js"'));
+    assert.ok(indexHtml.includes('data-cf-beacon=\'{"token":"f1fcef5d88764252b19e6c233bd0fe08"}\''));
 
     assert.ok(fs.existsSync(path.join(tempOut, '.nojekyll')));
     assert.ok(fs.existsSync(path.join(tempOut, '404.html')));
@@ -772,6 +774,20 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     );
     assert.equal(clubs.slug, '200-clubes-de-futebol-do-mundo');
     assert.equal(clubs.items.length, 239);
+  } finally {
+    fs.rmSync(tempOut, { recursive: true, force: true });
+  }
+});
+
+test('buildPages injects Cloudflare Web Analytics only in static output and allows disabling it', () => {
+  const publicHtml = fs.readFileSync(path.join(PUBLIC_DIR, 'index.html'), 'utf8');
+  assert.equal(publicHtml.includes('cloudflareinsights.com'), false);
+
+  const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-no-analytics-'));
+  try {
+    buildPages({ rootDir: ROOT_DIR, outDir: tempOut, cloudflareAnalyticsToken: 'off' });
+    const indexHtml = fs.readFileSync(path.join(tempOut, 'index.html'), 'utf8');
+    assert.equal(indexHtml.includes('cloudflareinsights.com'), false);
   } finally {
     fs.rmSync(tempOut, { recursive: true, force: true });
   }

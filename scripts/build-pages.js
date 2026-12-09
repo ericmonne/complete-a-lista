@@ -6,10 +6,29 @@ import { groupByCategory, groupByLanguage, loadAllLists, toListSummary } from '.
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const DEFAULT_ROOT = path.resolve(__dirname, '..');
+const DEFAULT_CLOUDFLARE_ANALYTICS_TOKEN = 'f1fcef5d88764252b19e6c233bd0fe08';
+
+function resolveCloudflareAnalyticsToken(options = {}) {
+  const raw =
+    options.cloudflareAnalyticsToken !== undefined
+      ? options.cloudflareAnalyticsToken
+      : process.env.CLOUDFLARE_ANALYTICS_TOKEN || DEFAULT_CLOUDFLARE_ANALYTICS_TOKEN;
+  const clean = String(raw || '').trim();
+  if (!clean || clean === 'off' || clean === 'false') {
+    return '';
+  }
+  return clean;
+}
+
+function buildCloudflareAnalyticsTag(token) {
+  if (!token) return '';
+  const beaconJson = JSON.stringify({ token }).replace(/'/g, '&#39;');
+  return `  <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='${beaconJson}'></script><!-- End Cloudflare Web Analytics -->\n`;
+}
 
 /**
  * Builds a static GitHub Pages bundle into `outDir` without modifying `public/` or `data/`.
- * @param {{ rootDir?: string, outDir?: string }} [options]
+ * @param {{ rootDir?: string, outDir?: string, cloudflareAnalyticsToken?: string }} [options]
  */
 export function buildPages(options = {}) {
   const rootDir = options.rootDir || DEFAULT_ROOT;
@@ -61,6 +80,7 @@ export function buildPages(options = {}) {
 
   // 3. Transform index.html for static subpath + hash routing
   const rawHtml = fs.readFileSync(path.join(publicDir, 'index.html'), 'utf8');
+  const analyticsTag = buildCloudflareAnalyticsTag(resolveCloudflareAnalyticsToken(options));
   const staticHtml = rawHtml
     .replace('<html lang="pt-BR" data-theme="light">', '<html lang="pt-BR" data-theme="light" data-static="true">')
     .replace('href="/favicon.svg"', 'href="./favicon.svg"')
@@ -68,7 +88,8 @@ export function buildPages(options = {}) {
     .replace('src="/app.js"', 'src="./app.js"')
     .replaceAll('href="/"', 'href="#/"')
     .replaceAll('href="/listas"', 'href="#/listas"')
-    .replaceAll('href="/idiomas"', 'href="#/idiomas"');
+    .replaceAll('href="/idiomas"', 'href="#/idiomas"')
+    .replace('</body>', `${analyticsTag}</body>`);
 
   fs.writeFileSync(path.join(outDir, 'index.html'), staticHtml, 'utf8');
 
