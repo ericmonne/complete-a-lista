@@ -1,0 +1,494 @@
+{
+  "slug": "es-verduras-y-hortalizas",
+  "title": "Verduras y Hortalizas",
+  "category": "Natureza",
+  "language": "es",
+  "description": "Verduras, hortalizas, hojas verdes, raíces, tubérculos y legumbres comunes en español.",
+  "tags": [
+    "espanhol",
+    "español",
+    "verduras",
+    "hortalizas",
+    "legumes",
+    "natureza",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Acedera",
+      "translation": "Azedinha"
+    },
+    {
+      "name": "Acelga",
+      "translation": "Acelga"
+    },
+    {
+      "name": "Achicoria",
+      "translation": "Chicória"
+    },
+    {
+      "name": "Ajo",
+      "translation": "Alho"
+    },
+    {
+      "name": "Alcachofa",
+      "aliases": [
+        "Alcaucil"
+      ],
+      "translation": "Alcachofra"
+    },
+    {
+      "name": "Apio",
+      "translation": "Salsão / Aipo"
+    },
+    {
+      "name": "Apionabo",
+      "aliases": [
+        "Apio nabo"
+      ],
+      "translation": "Aipo-rábano"
+    },
+    {
+      "name": "Arveja",
+      "aliases": [
+        "Chícharo",
+        "Guisante"
+      ],
+      "translation": "Ervilha"
+    },
+    {
+      "name": "Berenjena",
+      "translation": "Berinjela"
+    },
+    {
+      "name": "Berro",
+      "translation": "Agrião"
+    },
+    {
+      "name": "Brócoli",
+      "aliases": [
+        "Brécol"
+      ],
+      "translation": "Brócolis"
+    },
+    {
+      "name": "Brote de bambú",
+      "aliases": [
+        "Brotes de bambú"
+      ],
+      "translation": "Broto de bambu"
+    },
+    {
+      "name": "Brote de soja",
+      "aliases": [
+        "Brotes de soja",
+        "Diente de dragón",
+        "Germinado de soya"
+      ],
+      "translation": "Broto de feijão / Moyashi"
+    },
+    {
+      "name": "Calabacín",
+      "aliases": [
+        "Calabacita",
+        "Zapallito",
+        "Zucchini"
+      ],
+      "translation": "Abobrinha"
+    },
+    {
+      "name": "Calabaza",
+      "aliases": [
+        "Ahuyama",
+        "Auyama",
+        "Zapallo"
+      ],
+      "translation": "Abóbora"
+    },
+    {
+      "name": "Camote",
+      "aliases": [
+        "Batata",
+        "Boniato",
+        "Papa dulce"
+      ],
+      "translation": "Batata-doce"
+    },
+    {
+      "name": "Canónigos",
+      "aliases": [
+        "Canónigo"
+      ],
+      "translation": "Alface-de-cordeiro"
+    },
+    {
+      "name": "Cardo",
+      "translation": "Cardo"
+    },
+    {
+      "name": "Cebolla",
+      "translation": "Cebola"
+    },
+    {
+      "name": "Cebollín",
+      "aliases": [
+        "Cebolla cambray",
+        "Cebolla de verdeo",
+        "Cebolleta"
+      ],
+      "translation": "Cebolinha"
+    },
+    {
+      "name": "Chalote",
+      "aliases": [
+        "Chalota",
+        "Echalote"
+      ],
+      "translation": "Chalota"
+    },
+    {
+      "name": "Chayote",
+      "aliases": [
+        "Chayota",
+        "Guatila",
+        "Papa del aire"
+      ],
+      "translation": "Chuchu"
+    },
+    {
+      "name": "Chile",
+      "aliases": [
+        "Ají",
+        "Guindilla"
+      ],
+      "translation": "Pimenta"
+    },
+    {
+      "name": "Chirivía",
+      "aliases": [
+        "Pastinaca"
+      ],
+      "translation": "Pastinaca / Chirívia"
+    },
+    {
+      "name": "Cilantro",
+      "aliases": [
+        "Culantro"
+      ],
+      "translation": "Coentro"
+    },
+    {
+      "name": "Col",
+      "aliases": [
+        "Repollo"
+      ],
+      "translation": "Repolho"
+    },
+    {
+      "name": "Col china",
+      "aliases": [
+        "Bok choy",
+        "Pak choi"
+      ],
+      "translation": "Acelga chinesa / Pak choi"
+    },
+    {
+      "name": "Col de Bruselas",
+      "aliases": [
+        "Coles de Bruselas",
+        "Repollito de Bruselas"
+      ],
+      "translation": "Couve-de-bruxelas"
+    },
+    {
+      "name": "Col rizada",
+      "aliases": [
+        "Berza",
+        "Kale"
+      ],
+      "translation": "Couve"
+    },
+    {
+      "name": "Coliflor",
+      "translation": "Couve-flor"
+    },
+    {
+      "name": "Colinabo",
+      "translation": "Couve-rábano"
+    },
+    {
+      "name": "Edamame",
+      "translation": "Edamame"
+    },
+    {
+      "name": "Endibia",
+      "aliases": [
+        "Endivia"
+      ],
+      "translation": "Endívia"
+    },
+    {
+      "name": "Escarola",
+      "translation": "Escarola"
+    },
+    {
+      "name": "Espárrago",
+      "translation": "Aspargo"
+    },
+    {
+      "name": "Espinaca",
+      "translation": "Espinafre"
+    },
+    {
+      "name": "Frijol",
+      "aliases": [
+        "Alubia",
+        "Caraota",
+        "Habichuela",
+        "Judía",
+        "Poroto"
+      ],
+      "translation": "Feijão"
+    },
+    {
+      "name": "Garbanzo",
+      "translation": "Grão-de-bico"
+    },
+    {
+      "name": "Grelos",
+      "aliases": [
+        "Nabiza"
+      ],
+      "translation": "Nabiça"
+    },
+    {
+      "name": "Haba",
+      "aliases": [
+        "Habas"
+      ],
+      "translation": "Fava"
+    },
+    {
+      "name": "Hinojo",
+      "translation": "Erva-doce / Funcho"
+    },
+    {
+      "name": "Hoja de mostaza",
+      "aliases": [
+        "Mostaza"
+      ],
+      "translation": "Folha de mostarda"
+    },
+    {
+      "name": "Jalapeño",
+      "aliases": [
+        "Chile jalapeño"
+      ],
+      "translation": "Pimenta jalapeño"
+    },
+    {
+      "name": "Jícama",
+      "translation": "Jícama"
+    },
+    {
+      "name": "Judía verde",
+      "aliases": [
+        "Chaucha",
+        "Ejote",
+        "Habichuela verde",
+        "Poroto verde",
+        "Vainita"
+      ],
+      "translation": "Vagem"
+    },
+    {
+      "name": "Lechuga",
+      "translation": "Alface"
+    },
+    {
+      "name": "Lenteja",
+      "translation": "Lentilha"
+    },
+    {
+      "name": "Maíz",
+      "aliases": [
+        "Choclo",
+        "Elote"
+      ],
+      "translation": "Milho"
+    },
+    {
+      "name": "Malanga",
+      "aliases": [
+        "Ocumo",
+        "Taro"
+      ],
+      "translation": "Taro / Inhame"
+    },
+    {
+      "name": "Nabo",
+      "translation": "Nabo"
+    },
+    {
+      "name": "Nabo daikon",
+      "aliases": [
+        "Daikon",
+        "Rábano blanco"
+      ],
+      "translation": "Nabo japonês / Daikon"
+    },
+    {
+      "name": "Nopal",
+      "translation": "Palma / Nopal"
+    },
+    {
+      "name": "Ñame",
+      "translation": "Inhame / Cará"
+    },
+    {
+      "name": "Palmito",
+      "translation": "Palmito"
+    },
+    {
+      "name": "Papa",
+      "aliases": [
+        "Patata"
+      ],
+      "translation": "Batata"
+    },
+    {
+      "name": "Pepino",
+      "translation": "Pepino"
+    },
+    {
+      "name": "Perejil",
+      "translation": "Salsinha / Salsa"
+    },
+    {
+      "name": "Pimiento",
+      "aliases": [
+        "Ají dulce",
+        "Chile morrón",
+        "Morrón",
+        "Pimentón"
+      ],
+      "translation": "Pimentão"
+    },
+    {
+      "name": "Puerro",
+      "aliases": [
+        "Porro"
+      ],
+      "translation": "Alho-poró"
+    },
+    {
+      "name": "Quimbombó",
+      "aliases": [
+        "Gombo",
+        "Molondrón",
+        "Okra"
+      ],
+      "translation": "Quiabo"
+    },
+    {
+      "name": "Rabanito",
+      "aliases": [
+        "Rábano"
+      ],
+      "translation": "Rabanete"
+    },
+    {
+      "name": "Rábano picante",
+      "aliases": [
+        "Rábano rusticano"
+      ],
+      "translation": "Raiz-forte"
+    },
+    {
+      "name": "Radicchio",
+      "aliases": [
+        "Achicoria roja"
+      ],
+      "translation": "Radicchio"
+    },
+    {
+      "name": "Remolacha",
+      "aliases": [
+        "Betabel",
+        "Betarraga"
+      ],
+      "translation": "Beterraba"
+    },
+    {
+      "name": "Rúcula",
+      "aliases": [
+        "Arúgula",
+        "Rúgula"
+      ],
+      "translation": "Rúcula"
+    },
+    {
+      "name": "Ruibarbo",
+      "translation": "Ruibarbo"
+    },
+    {
+      "name": "Rutabaga",
+      "aliases": [
+        "Colinabo sueco"
+      ],
+      "translation": "Nabo-sueco / Rutabaga"
+    },
+    {
+      "name": "Soja",
+      "aliases": [
+        "Soya"
+      ],
+      "translation": "Soja"
+    },
+    {
+      "name": "Tirabeque",
+      "translation": "Ervilha-torta"
+    },
+    {
+      "name": "Tomate",
+      "aliases": [
+        "Jitomate"
+      ],
+      "translation": "Tomate"
+    },
+    {
+      "name": "Tomatillo",
+      "aliases": [
+        "Tomate verde"
+      ],
+      "translation": "Tomatillo"
+    },
+    {
+      "name": "Tupinambo",
+      "aliases": [
+        "Aguaturma"
+      ],
+      "translation": "Alcachofra-de-jerusalém"
+    },
+    {
+      "name": "Verdolaga",
+      "translation": "Beldroega"
+    },
+    {
+      "name": "Yacón",
+      "translation": "Batata-yacon"
+    },
+    {
+      "name": "Yuca",
+      "aliases": [
+        "Casava",
+        "Mandioca"
+      ],
+      "translation": "Mandioca"
+    },
+    {
+      "name": "Zanahoria",
+      "translation": "Cenoura"
+    }
+  ]
+}

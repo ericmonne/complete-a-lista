@@ -1,0 +1,880 @@
+{
+  "slug": "autores-de-ficcao-mais-vendidos",
+  "title": "Autores de ficção mais vendidos de todos os tempos",
+  "category": "Literatura",
+  "clueLabel": "País",
+  "yearsLabel": "Nasc./Falec.",
+  "description": "Os 100 autores de ficção mais vendidos de todos os tempos — romances, fantasia, mistério, suspense, terror, ficção científica, teatro e literatura infantojuvenil — com sigla do país e anos de nascimento e falecimento.",
+  "tags": [
+    "autores",
+    "ficção",
+    "literatura",
+    "romances",
+    "best-sellers",
+    "escritores"
+  ],
+  "items": [
+    {
+      "name": "Agatha Christie",
+      "clue": "GBR",
+      "years": "1890–1976",
+      "aliases": [
+        "Agatha Mary Clarissa Miller",
+        "Mary Westmacott",
+        "Christie"
+      ]
+    },
+    {
+      "name": "Aldous Huxley",
+      "clue": "GBR",
+      "years": "1894–1963",
+      "aliases": [
+        "Huxley"
+      ]
+    },
+    {
+      "name": "Alexandre Dumas",
+      "clue": "FRA",
+      "years": "1802–1870",
+      "aliases": [
+        "Alexander Dumas",
+        "Alexandre Dumas Pai",
+        "Dumas"
+      ]
+    },
+    {
+      "name": "Alistair MacLean",
+      "clue": "GBR",
+      "years": "1922–1987",
+      "aliases": [
+        "Ian Stuart",
+        "MacLean"
+      ]
+    },
+    {
+      "name": "Ann M. Martin",
+      "clue": "USA",
+      "years": "1955",
+      "aliases": [
+        "Ann Matthews Martin"
+      ]
+    },
+    {
+      "name": "Antoine de Saint-Exupéry",
+      "clue": "FRA",
+      "years": "1900–1944",
+      "aliases": [
+        "Saint-Exupéry"
+      ]
+    },
+    {
+      "name": "Arthur Conan Doyle",
+      "clue": "GBR",
+      "years": "1859–1930",
+      "aliases": [
+        "Conan Doyle",
+        "Sir Arthur Conan Doyle"
+      ]
+    },
+    {
+      "name": "Astrid Lindgren",
+      "clue": "SWE",
+      "years": "1907–2002",
+      "aliases": [
+        "Lindgren"
+      ]
+    },
+    {
+      "name": "Barbara Cartland",
+      "clue": "GBR",
+      "years": "1901–2000",
+      "aliases": [
+        "Cartland"
+      ]
+    },
+    {
+      "name": "Beatrix Potter",
+      "clue": "GBR",
+      "years": "1866–1943",
+      "aliases": [
+        "Helen Beatrix Potter"
+      ]
+    },
+    {
+      "name": "Bram Stoker",
+      "clue": "IRL",
+      "years": "1847–1912",
+      "aliases": [
+        "Abraham Stoker",
+        "Stoker"
+      ]
+    },
+    {
+      "name": "C.S. Lewis",
+      "clue": "GBR",
+      "years": "1898–1963",
+      "aliases": [
+        "CS Lewis",
+        "Clive Staples Lewis"
+      ]
+    },
+    {
+      "name": "Cassandra Clare",
+      "clue": "USA",
+      "years": "1973",
+      "aliases": [
+        "Judith Lewis",
+        "Judith Rumelt"
+      ]
+    },
+    {
+      "name": "Catherine Cookson",
+      "clue": "GBR",
+      "years": "1906–1998",
+      "aliases": [
+        "Catherine McMullen",
+        "Cookson"
+      ]
+    },
+    {
+      "name": "Charles Dickens",
+      "clue": "GBR",
+      "years": "1812–1870",
+      "aliases": [
+        "Dickens",
+        "Boz"
+      ]
+    },
+    {
+      "name": "Charlotte Brontë",
+      "clue": "GBR",
+      "years": "1816–1855",
+      "aliases": [
+        "Currer Bell"
+      ]
+    },
+    {
+      "name": "Clarice Lispector",
+      "clue": "BRA",
+      "years": "1920–1977",
+      "aliases": [
+        "Chaya Pinkhasivna Lispector",
+        "Lispector"
+      ]
+    },
+    {
+      "name": "Clive Cussler",
+      "clue": "USA",
+      "years": "1931–2020",
+      "aliases": [
+        "Cussler"
+      ]
+    },
+    {
+      "name": "Colleen Hoover",
+      "clue": "USA",
+      "years": "1979",
+      "aliases": [
+        "Margaret Colleen Fennell"
+      ]
+    },
+    {
+      "name": "Corín Tellado",
+      "clue": "ESP",
+      "years": "1927–2009",
+      "aliases": [
+        "María del Socorro Tellado López"
+      ]
+    },
+    {
+      "name": "Dan Brown",
+      "clue": "USA",
+      "years": "1964",
+      "aliases": [
+        "Daniel Gerhard Brown"
+      ]
+    },
+    {
+      "name": "Danielle Steel",
+      "clue": "USA",
+      "years": "1947",
+      "aliases": [
+        "Danielle Fernandes Dominique Schuelein-Steel"
+      ]
+    },
+    {
+      "name": "David Baldacci",
+      "clue": "USA",
+      "years": "1960",
+      "aliases": [
+        "Baldacci"
+      ]
+    },
+    {
+      "name": "Dean Koontz",
+      "clue": "USA",
+      "years": "1945",
+      "aliases": [
+        "Dean Ray Koontz",
+        "Koontz"
+      ]
+    },
+    {
+      "name": "Dr. Seuss",
+      "clue": "USA",
+      "years": "1904–1991",
+      "aliases": [
+        "Doctor Seuss",
+        "Theodor Seuss Geisel",
+        "Theodor Geisel"
+      ]
+    },
+    {
+      "name": "E.L. James",
+      "clue": "GBR",
+      "years": "1963",
+      "aliases": [
+        "EL James",
+        "Erika Mitchell",
+        "Erika Leonard"
+      ]
+    },
+    {
+      "name": "Edgar Allan Poe",
+      "clue": "USA",
+      "years": "1809–1849",
+      "aliases": [
+        "Poe",
+        "Edgar Poe"
+      ]
+    },
+    {
+      "name": "Enid Blyton",
+      "clue": "GBR",
+      "years": "1897–1968",
+      "aliases": [
+        "Enid Mary Blyton",
+        "Mary Pollock"
+      ]
+    },
+    {
+      "name": "Eric Carle",
+      "clue": "USA",
+      "years": "1929–2021",
+      "aliases": [
+        "Carle"
+      ]
+    },
+    {
+      "name": "Erle Stanley Gardner",
+      "clue": "USA",
+      "years": "1889–1970",
+      "aliases": [
+        "A.A. Fair"
+      ]
+    },
+    {
+      "name": "Ernest Hemingway",
+      "clue": "USA",
+      "years": "1899–1961",
+      "aliases": [
+        "Hemingway"
+      ]
+    },
+    {
+      "name": "F. Scott Fitzgerald",
+      "clue": "USA",
+      "years": "1896–1940",
+      "aliases": [
+        "Francis Scott Fitzgerald",
+        "Scott Fitzgerald",
+        "Fitzgerald"
+      ]
+    },
+    {
+      "name": "Fiódor Dostoiévski",
+      "clue": "RUS",
+      "years": "1821–1881",
+      "aliases": [
+        "Fyodor Dostoevsky",
+        "Dostoiévski",
+        "Dostoevsky"
+      ]
+    },
+    {
+      "name": "Frank Herbert",
+      "clue": "USA",
+      "years": "1920–1986",
+      "aliases": [
+        "Franklin Patrick Herbert"
+      ]
+    },
+    {
+      "name": "Franz Kafka",
+      "clue": "CZE",
+      "years": "1883–1924",
+      "aliases": [
+        "Kafka"
+      ]
+    },
+    {
+      "name": "Gabriel García Márquez",
+      "clue": "COL",
+      "years": "1927–2014",
+      "aliases": [
+        "Gabo",
+        "García Márquez"
+      ]
+    },
+    {
+      "name": "George Orwell",
+      "clue": "GBR",
+      "years": "1903–1950",
+      "aliases": [
+        "Eric Arthur Blair",
+        "Orwell"
+      ]
+    },
+    {
+      "name": "George R.R. Martin",
+      "clue": "USA",
+      "years": "1948",
+      "aliases": [
+        "George RR Martin",
+        "George Raymond Richard Martin"
+      ]
+    },
+    {
+      "name": "Georges Simenon",
+      "clue": "BEL",
+      "years": "1903–1989",
+      "aliases": [
+        "Georges Joseph Christian Simenon",
+        "Simenon"
+      ]
+    },
+    {
+      "name": "H.G. Wells",
+      "clue": "GBR",
+      "years": "1866–1946",
+      "aliases": [
+        "HG Wells",
+        "Herbert George Wells"
+      ]
+    },
+    {
+      "name": "H.P. Lovecraft",
+      "clue": "USA",
+      "years": "1890–1937",
+      "aliases": [
+        "HP Lovecraft",
+        "Howard Phillips Lovecraft",
+        "Lovecraft"
+      ]
+    },
+    {
+      "name": "Harlan Coben",
+      "clue": "USA",
+      "years": "1962",
+      "aliases": [
+        "Coben"
+      ]
+    },
+    {
+      "name": "Harold Robbins",
+      "clue": "USA",
+      "years": "1916–1997",
+      "aliases": [
+        "Harold Rubin",
+        "Robbins"
+      ]
+    },
+    {
+      "name": "Harper Lee",
+      "clue": "USA",
+      "years": "1926–2016",
+      "aliases": [
+        "Nelle Harper Lee"
+      ]
+    },
+    {
+      "name": "Haruki Murakami",
+      "clue": "JPN",
+      "years": "1949",
+      "aliases": [
+        "Murakami"
+      ]
+    },
+    {
+      "name": "Ian Fleming",
+      "clue": "GBR",
+      "years": "1908–1964",
+      "aliases": [
+        "Ian Lancaster Fleming"
+      ]
+    },
+    {
+      "name": "Isaac Asimov",
+      "clue": "USA",
+      "years": "1920–1992",
+      "aliases": [
+        "Asimov"
+      ]
+    },
+    {
+      "name": "Isabel Allende",
+      "clue": "CHL",
+      "years": "1942",
+      "aliases": [
+        "Allende"
+      ]
+    },
+    {
+      "name": "J.D. Salinger",
+      "clue": "USA",
+      "years": "1919–2010",
+      "aliases": [
+        "JD Salinger",
+        "Jerome David Salinger",
+        "Salinger"
+      ]
+    },
+    {
+      "name": "J.K. Rowling",
+      "clue": "GBR",
+      "years": "1965",
+      "aliases": [
+        "JK Rowling",
+        "Joanne Rowling",
+        "Robert Galbraith",
+        "Rowling"
+      ]
+    },
+    {
+      "name": "J.R.R. Tolkien",
+      "clue": "GBR",
+      "years": "1892–1973",
+      "aliases": [
+        "JRR Tolkien",
+        "John Ronald Reuel Tolkien",
+        "Tolkien"
+      ]
+    },
+    {
+      "name": "Jackie Collins",
+      "clue": "GBR",
+      "years": "1937–2015",
+      "aliases": [
+        "Jacqueline Jill Collins"
+      ]
+    },
+    {
+      "name": "James Patterson",
+      "clue": "USA",
+      "years": "1947",
+      "aliases": [
+        "Patterson"
+      ]
+    },
+    {
+      "name": "Jane Austen",
+      "clue": "GBR",
+      "years": "1775–1817",
+      "aliases": [
+        "Austen"
+      ]
+    },
+    {
+      "name": "Jeffrey Archer",
+      "clue": "GBR",
+      "years": "1940–2026",
+      "aliases": [
+        "Jeffrey Howard Archer"
+      ]
+    },
+    {
+      "name": "Jin Yong",
+      "clue": "CHN",
+      "years": "1924–2018",
+      "aliases": [
+        "Louis Cha",
+        "Cha Leung-yung"
+      ]
+    },
+    {
+      "name": "John Green",
+      "clue": "USA",
+      "years": "1977",
+      "aliases": [
+        "John Michael Green"
+      ]
+    },
+    {
+      "name": "John Grisham",
+      "clue": "USA",
+      "years": "1955",
+      "aliases": [
+        "Grisham"
+      ]
+    },
+    {
+      "name": "John le Carré",
+      "clue": "GBR",
+      "years": "1931–2020",
+      "aliases": [
+        "David John Moore Cornwell",
+        "le Carré"
+      ]
+    },
+    {
+      "name": "John Steinbeck",
+      "clue": "USA",
+      "years": "1902–1968",
+      "aliases": [
+        "Steinbeck"
+      ]
+    },
+    {
+      "name": "Jorge Amado",
+      "clue": "BRA",
+      "years": "1912–2001",
+      "aliases": [
+        "Amado"
+      ]
+    },
+    {
+      "name": "José Saramago",
+      "clue": "PRT",
+      "years": "1922–2010",
+      "aliases": [
+        "Saramago"
+      ]
+    },
+    {
+      "name": "Júlio Verne",
+      "clue": "FRA",
+      "years": "1828–1905",
+      "aliases": [
+        "Jules Verne",
+        "Verne"
+      ]
+    },
+    {
+      "name": "Karl May",
+      "clue": "DEU",
+      "years": "1842–1912",
+      "aliases": [
+        "Karl Friedrich May"
+      ]
+    },
+    {
+      "name": "Ken Follett",
+      "clue": "GBR",
+      "years": "1949",
+      "aliases": [
+        "Kenneth Martin Follett",
+        "Follett"
+      ]
+    },
+    {
+      "name": "Lee Child",
+      "clue": "GBR",
+      "years": "1954",
+      "aliases": [
+        "James Dover Grant",
+        "Jim Grant"
+      ]
+    },
+    {
+      "name": "Lewis Carroll",
+      "clue": "GBR",
+      "years": "1832–1898",
+      "aliases": [
+        "Charles Lutwidge Dodgson"
+      ]
+    },
+    {
+      "name": "Liev Tolstói",
+      "clue": "RUS",
+      "years": "1828–1910",
+      "aliases": [
+        "Leo Tolstoy",
+        "Tolstói",
+        "Tolstoy"
+      ]
+    },
+    {
+      "name": "Louis L'Amour",
+      "clue": "USA",
+      "years": "1908–1988",
+      "aliases": [
+        "Louis Dearborn LaMoore"
+      ]
+    },
+    {
+      "name": "Louisa May Alcott",
+      "clue": "USA",
+      "years": "1832–1888",
+      "aliases": [
+        "Alcott"
+      ]
+    },
+    {
+      "name": "Machado de Assis",
+      "clue": "BRA",
+      "years": "1839–1908",
+      "aliases": [
+        "Joaquim Maria Machado de Assis"
+      ]
+    },
+    {
+      "name": "Mario Puzo",
+      "clue": "USA",
+      "years": "1920–1999",
+      "aliases": [
+        "Mario Gianluigi Puzo",
+        "Puzo"
+      ]
+    },
+    {
+      "name": "Mark Twain",
+      "clue": "USA",
+      "years": "1835–1910",
+      "aliases": [
+        "Samuel Langhorne Clemens",
+        "Samuel Clemens",
+        "Twain"
+      ]
+    },
+    {
+      "name": "Mary Higgins Clark",
+      "clue": "USA",
+      "years": "1927–2020",
+      "aliases": [
+        "Mary Theresa Eleanor Higgins"
+      ]
+    },
+    {
+      "name": "Mary Shelley",
+      "clue": "GBR",
+      "years": "1797–1851",
+      "aliases": [
+        "Mary Wollstonecraft Shelley",
+        "Shelley"
+      ]
+    },
+    {
+      "name": "Michael Crichton",
+      "clue": "USA",
+      "years": "1942–2008",
+      "aliases": [
+        "John Michael Crichton",
+        "Crichton"
+      ]
+    },
+    {
+      "name": "Mickey Spillane",
+      "clue": "USA",
+      "years": "1918–2006",
+      "aliases": [
+        "Frank Morrison Spillane",
+        "Spillane"
+      ]
+    },
+    {
+      "name": "Miguel de Cervantes",
+      "clue": "ESP",
+      "years": "1547–1616",
+      "aliases": [
+        "Cervantes",
+        "Miguel de Cervantes Saavedra"
+      ]
+    },
+    {
+      "name": "Nicholas Sparks",
+      "clue": "USA",
+      "years": "1965",
+      "aliases": [
+        "Sparks"
+      ]
+    },
+    {
+      "name": "Nora Roberts",
+      "clue": "USA",
+      "years": "1950",
+      "aliases": [
+        "Eleanor Marie Robertson",
+        "J.D. Robb"
+      ]
+    },
+    {
+      "name": "Patricia Cornwell",
+      "clue": "USA",
+      "years": "1956",
+      "aliases": [
+        "Patricia Carroll Daniels",
+        "Cornwell"
+      ]
+    },
+    {
+      "name": "Paulo Coelho",
+      "clue": "BRA",
+      "years": "1947",
+      "aliases": [
+        "Paulo Coelho de Souza"
+      ]
+    },
+    {
+      "name": "R.L. Stine",
+      "clue": "USA",
+      "years": "1943",
+      "aliases": [
+        "RL Stine",
+        "Robert Lawrence Stine",
+        "Stine"
+      ]
+    },
+    {
+      "name": "Ray Bradbury",
+      "clue": "USA",
+      "years": "1920–2012",
+      "aliases": [
+        "Ray Douglas Bradbury",
+        "Bradbury"
+      ]
+    },
+    {
+      "name": "Rick Riordan",
+      "clue": "USA",
+      "years": "1964",
+      "aliases": [
+        "Richard Russell Riordan Jr.",
+        "Riordan"
+      ]
+    },
+    {
+      "name": "Roald Dahl",
+      "clue": "GBR",
+      "years": "1916–1990",
+      "aliases": [
+        "Dahl"
+      ]
+    },
+    {
+      "name": "Robert Ludlum",
+      "clue": "USA",
+      "years": "1927–2001",
+      "aliases": [
+        "Ludlum"
+      ]
+    },
+    {
+      "name": "Sarah J. Maas",
+      "clue": "USA",
+      "years": "1986",
+      "aliases": [
+        "Sarah Janet Maas"
+      ]
+    },
+    {
+      "name": "Sidney Sheldon",
+      "clue": "USA",
+      "years": "1917–2007",
+      "aliases": [
+        "Sidney Schechtel",
+        "Sheldon"
+      ]
+    },
+    {
+      "name": "Stephen King",
+      "clue": "USA",
+      "years": "1947",
+      "aliases": [
+        "Richard Bachman",
+        "Stephen Edwin King"
+      ]
+    },
+    {
+      "name": "Stephenie Meyer",
+      "clue": "USA",
+      "years": "1973",
+      "aliases": [
+        "Stephenie Morgan"
+      ]
+    },
+    {
+      "name": "Stieg Larsson",
+      "clue": "SWE",
+      "years": "1954–2004",
+      "aliases": [
+        "Karl Stig-Erland Larsson"
+      ]
+    },
+    {
+      "name": "Suzanne Collins",
+      "clue": "USA",
+      "years": "1962",
+      "aliases": [
+        "Suzanne Marie Collins"
+      ]
+    },
+    {
+      "name": "Tom Clancy",
+      "clue": "USA",
+      "years": "1947–2013",
+      "aliases": [
+        "Thomas Leo Clancy Jr.",
+        "Clancy"
+      ]
+    },
+    {
+      "name": "Veronica Roth",
+      "clue": "USA",
+      "years": "1988",
+      "aliases": [
+        "Veronica Anne Roth"
+      ]
+    },
+    {
+      "name": "Victor Hugo",
+      "clue": "FRA",
+      "years": "1802–1885",
+      "aliases": [
+        "Victor Marie Hugo"
+      ]
+    },
+    {
+      "name": "Virginia Woolf",
+      "clue": "GBR",
+      "years": "1882–1941",
+      "aliases": [
+        "Adeline Virginia Stephen",
+        "Woolf"
+      ]
+    },
+    {
+      "name": "Wilbur Smith",
+      "clue": "ZAF",
+      "years": "1933–2021",
+      "aliases": [
+        "Wilbur Addison Smith"
+      ]
+    },
+    {
+      "name": "William Shakespeare",
+      "clue": "GBR",
+      "years": "1564–1616",
+      "aliases": [
+        "Shakespeare"
+      ]
+    },
+    {
+      "name": "Zane Grey",
+      "clue": "USA",
+      "years": "1872–1939",
+      "aliases": [
+        "Pearl Zane Grey"
+      ]
+    }
+  ]
+}

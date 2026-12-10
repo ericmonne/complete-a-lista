@@ -1,0 +1,214 @@
+{
+  "slug": "churrasco-me-lembra",
+  "title": "Churrasco me lembra",
+  "category": "Isso me lembra",
+  "description": "Cortes de carne, acompanhamentos, bebidas, utensílios, músicas e momentos clássicos de um churrasco brasileiro.",
+  "tags": [
+    "churrasco",
+    "carne",
+    "culinária",
+    "lazer",
+    "associações"
+  ],
+  "items": [
+    {
+      "name": "Abacaxi assado",
+      "aliases": [
+        "Abacaxi na brasa"
+      ]
+    },
+    "Acendedor",
+    {
+      "name": "Água mineral",
+      "aliases": [
+        "Água"
+      ]
+    },
+    "Alcatra",
+    "Álcool",
+    "Amigos",
+    {
+      "name": "Amolador",
+      "aliases": [
+        "Afiador"
+      ]
+    },
+    {
+      "name": "Arroz branco",
+      "aliases": [
+        "Arroz"
+      ]
+    },
+    {
+      "name": "Asinha de frango",
+      "aliases": [
+        "Tulipa",
+        "Meio da asa"
+      ]
+    },
+    "Avental",
+    "Azeite",
+    {
+      "name": "Banana na brasa",
+      "aliases": [
+        "Banana assada"
+      ]
+    },
+    "Brasa",
+    "Caipirinha",
+    "Caixa de som",
+    "Carvão",
+    {
+      "name": "Cerveja gelada",
+      "aliases": [
+        "Cerveja"
+      ]
+    },
+    "Chaira",
+    "Chaminé",
+    "Chimichurri",
+    {
+      "name": "Chopp",
+      "aliases": [
+        "Chope"
+      ]
+    },
+    "Churrasqueira",
+    "Churrasqueiro",
+    "Contrafilé",
+    {
+      "name": "Cooler",
+      "aliases": [
+        "Caixa térmica"
+      ]
+    },
+    {
+      "name": "Copo americano",
+      "aliases": [
+        "Copo"
+      ]
+    },
+    {
+      "name": "Coração de frango",
+      "aliases": [
+        "Coraçãozinho"
+      ]
+    },
+    "Costela",
+    {
+      "name": "Costelinha de porco",
+      "aliases": [
+        "Costelinha suína"
+      ]
+    },
+    "Cupim",
+    "Domingo",
+    "Espetinho",
+    "Espeto",
+    {
+      "name": "Faca de churrasco",
+      "aliases": [
+        "Faca"
+      ]
+    },
+    {
+      "name": "Família reunida",
+      "aliases": [
+        "Família"
+      ]
+    },
+    "Farofa",
+    "Feijão tropeiro",
+    "Feriado",
+    "Fim de semana",
+    {
+      "name": "Fogo",
+      "aliases": [
+        "Chama"
+      ]
+    },
+    "Fósforo",
+    "Fraldinha",
+    "Fumaça",
+    {
+      "name": "Futebol na TV",
+      "aliases": [
+        "Futebol"
+      ]
+    },
+    "Garrafa térmica",
+    "Gelo",
+    "Grelha",
+    "Guaraná",
+    "Guardanapo",
+    "Isqueiro",
+    "Limão",
+    {
+      "name": "Linguiça",
+      "aliases": [
+        "Linguiça toscana"
+      ]
+    },
+    {
+      "name": "Maionese",
+      "aliases": [
+        "Salada de maionese"
+      ]
+    },
+    "Maminha",
+    {
+      "name": "Mandioca cozida",
+      "aliases": [
+        "Mandioca",
+        "Aipim",
+        "Macaxeira"
+      ]
+    },
+    {
+      "name": "Mesa posta",
+      "aliases": [
+        "Mesa"
+      ]
+    },
+    "Molho barbecue",
+    "Mostarda",
+    "Pagode",
+    "Palito de dente",
+    {
+      "name": "Panceta",
+      "aliases": [
+        "Barriga de porco"
+      ]
+    },
+    "Pão de alho",
+    "Papel-alumínio",
+    "Pegador",
+    "Picanha",
+    "Pimenta",
+    "Piscina",
+    "Prato",
+    "Queijo coalho",
+    "Quintal",
+    "Refrigerante",
+    "Sal grosso",
+    "Samba",
+    "Sertanejo",
+    "Suco",
+    {
+      "name": "Tábua de corte",
+      "aliases": [
+        "Tábua de carne",
+        "Tábua"
+      ]
+    },
+    "Talher",
+    {
+      "name": "Tira-gosto",
+      "aliases": [
+        "Petisco"
+      ]
+    },
+    "Torresmo",
+    "Vinagrete"
+  ]
+}

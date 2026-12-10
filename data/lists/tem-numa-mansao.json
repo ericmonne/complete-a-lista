@@ -1,0 +1,331 @@
+{
+  "slug": "tem-numa-mansao",
+  "title": "Tem numa mansão",
+  "category": "Tem em...",
+  "description": "Cômodos suntuosos, áreas de lazer, itens de luxo e excentricidades encontradas em uma mansão.",
+  "tags": [
+    "mansão",
+    "luxo",
+    "casa",
+    "arquitetura",
+    "excentricidades"
+  ],
+  "items": [
+    {
+      "name": "Academia particular",
+      "aliases": [
+        "Academia"
+      ]
+    },
+    {
+      "name": "Adega climatizada",
+      "aliases": [
+        "Adega"
+      ]
+    },
+    "Ala dos funcionários",
+    {
+      "name": "Alarme",
+      "aliases": [
+        "Sistema de alarme"
+      ]
+    },
+    {
+      "name": "Aquário gigante",
+      "aliases": [
+        "Aquário"
+      ]
+    },
+    "Ar-condicionado central",
+    {
+      "name": "Automação residencial",
+      "aliases": [
+        "Casa inteligente"
+      ]
+    },
+    "Balcão de mármore",
+    {
+      "name": "Banheira de hidromassagem",
+      "aliases": [
+        "Hidromassagem",
+        "Jacuzzi"
+      ]
+    },
+    "Bar molhado",
+    {
+      "name": "Bar privativo",
+      "aliases": [
+        "Bar"
+      ]
+    },
+    {
+      "name": "Biblioteca particular",
+      "aliases": [
+        "Biblioteca"
+      ]
+    },
+    {
+      "name": "Boate particular",
+      "aliases": [
+        "Boate",
+        "Danceteria"
+      ]
+    },
+    {
+      "name": "Cabeleireiro particular",
+      "aliases": [
+        "Salão de beleza particular"
+      ]
+    },
+    {
+      "name": "Câmeras de segurança",
+      "aliases": [
+        "Circuito de segurança",
+        "Câmera"
+      ]
+    },
+    "Campo de golfe",
+    "Candelabro",
+    "Canil",
+    {
+      "name": "Capela particular",
+      "aliases": [
+        "Capela"
+      ]
+    },
+    "Casa de hóspedes",
+    {
+      "name": "Cascata artificial",
+      "aliases": [
+        "Cascata"
+      ]
+    },
+    {
+      "name": "Chef particular",
+      "aliases": [
+        "Chef de cozinha"
+      ]
+    },
+    {
+      "name": "Churrasqueira gourmet",
+      "aliases": [
+        "Área gourmet"
+      ]
+    },
+    {
+      "name": "Cinema particular",
+      "aliases": [
+        "Sala de cinema",
+        "Home theater"
+      ]
+    },
+    {
+      "name": "Closet gigante",
+      "aliases": [
+        "Closet"
+      ]
+    },
+    "Cofre",
+    "Coleção de carros",
+    {
+      "name": "Cozinha industrial",
+      "aliases": [
+        "Cozinha gourmet"
+      ]
+    },
+    "Despensa",
+    "Ducha escocesa",
+    {
+      "name": "Elevador privativo",
+      "aliases": [
+        "Elevador"
+      ]
+    },
+    {
+      "name": "Escadaria de mármore",
+      "aliases": [
+        "Escadaria"
+      ]
+    },
+    {
+      "name": "Escritório particular",
+      "aliases": [
+        "Escritório"
+      ]
+    },
+    "Espelho d'água",
+    {
+      "name": "Estátua",
+      "aliases": [
+        "Escultura"
+      ]
+    },
+    {
+      "name": "Estúdio de gravação",
+      "aliases": [
+        "Estúdio"
+      ]
+    },
+    "Estufa",
+    {
+      "name": "Fonte de água",
+      "aliases": [
+        "Chafariz"
+      ]
+    },
+    "Galeria de arte",
+    {
+      "name": "Garagem subterrânea",
+      "aliases": [
+        "Garagem"
+      ]
+    },
+    "Gazebo",
+    {
+      "name": "Gramado",
+      "aliases": [
+        "Jardim"
+      ]
+    },
+    "Guarita",
+    "Hall de entrada",
+    "Hangar",
+    {
+      "name": "Heliponto",
+      "aliases": [
+        "Heliporto"
+      ]
+    },
+    "Iate",
+    "Jardim de inverno",
+    "Jardineiro",
+    {
+      "name": "Lago de carpas",
+      "aliases": [
+        "Lago artificial"
+      ]
+    },
+    {
+      "name": "Lareira de mármore",
+      "aliases": [
+        "Lareira"
+      ]
+    },
+    {
+      "name": "Lavanderia industrial",
+      "aliases": [
+        "Lavanderia"
+      ]
+    },
+    {
+      "name": "Lustre de cristal",
+      "aliases": [
+        "Lustre"
+      ]
+    },
+    "Marina",
+    "Mordomo",
+    {
+      "name": "Obra de arte",
+      "aliases": [
+        "Quadro famoso"
+      ]
+    },
+    "Ofurô",
+    "Orquidário",
+    "Passagem secreta",
+    {
+      "name": "Piano de cauda",
+      "aliases": [
+        "Piano"
+      ]
+    },
+    {
+      "name": "Píer particular",
+      "aliases": [
+        "Píer"
+      ]
+    },
+    "Piscina aquecida",
+    "Piscina coberta",
+    {
+      "name": "Piscina de borda infinita",
+      "aliases": [
+        "Piscina"
+      ]
+    },
+    {
+      "name": "Pista de boliche",
+      "aliases": [
+        "Boliche"
+      ]
+    },
+    "Pista de corrida",
+    "Pista de pouso",
+    {
+      "name": "Pomar particular",
+      "aliases": [
+        "Pomar"
+      ]
+    },
+    {
+      "name": "Portão eletrônico",
+      "aliases": [
+        "Portão automático"
+      ]
+    },
+    "Quadra de tênis",
+    "Quadra poliesportiva",
+    "Quarto de hóspedes",
+    {
+      "name": "Sala de bilhar",
+      "aliases": [
+        "Sinuca"
+      ]
+    },
+    "Sala de jantar",
+    "Sala de jogos",
+    "Sala de massagem",
+    {
+      "name": "Sala de pânico",
+      "aliases": [
+        "Quarto do pânico",
+        "Bunker"
+      ]
+    },
+    "Sala de troféus",
+    "Salão de baile",
+    "Salão de festas",
+    "Sauna",
+    {
+      "name": "Segurança privada",
+      "aliases": [
+        "Segurança",
+        "Guarda-costas"
+      ]
+    },
+    "Simulador de golfe",
+    "Solário",
+    "Spa",
+    {
+      "name": "Suíte máster",
+      "aliases": [
+        "Suíte principal"
+      ]
+    },
+    "Tapete persa",
+    {
+      "name": "Terraço panorâmico",
+      "aliases": [
+        "Terraço"
+      ]
+    },
+    {
+      "name": "Torre de observação",
+      "aliases": [
+        "Mirante"
+      ]
+    },
+    "Varanda gourmet"
+  ]
+}

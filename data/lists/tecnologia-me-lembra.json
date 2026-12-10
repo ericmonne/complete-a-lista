@@ -1,0 +1,498 @@
+{
+  "slug": "tecnologia-me-lembra",
+  "title": "Tecnologia me lembra",
+  "category": "Isso me lembra",
+  "description": "Hardware, software, internet, inteligência artificial, redes sociais, jogos, robótica e inovações do dia a dia.",
+  "tags": [
+    "tecnologia",
+    "informática",
+    "internet",
+    "inovação",
+    "associações"
+  ],
+  "items": [
+    {
+      "name": "5G",
+      "aliases": [
+        "Rede 5G"
+      ]
+    },
+    "Adaptador",
+    "Alexa",
+    "Algoritmo",
+    {
+      "name": "Alto-falante",
+      "aliases": [
+        "Caixa de som"
+      ]
+    },
+    "Android",
+    "Antena",
+    "Antivírus",
+    "API",
+    {
+      "name": "Aplicativo",
+      "aliases": [
+        "App"
+      ]
+    },
+    "Arquivo",
+    "Assistente virtual",
+    {
+      "name": "Atualização",
+      "aliases": [
+        "Update"
+      ]
+    },
+    "Automação",
+    "Avatar",
+    {
+      "name": "Backup",
+      "aliases": [
+        "Cópia de segurança"
+      ]
+    },
+    "Banco de dados",
+    "Banda larga",
+    "Bateria",
+    "Big Data",
+    "Biometria",
+    "Bitcoin",
+    "Blockchain",
+    "Blog",
+    "Bluetooth",
+    "Bug",
+    "Byte",
+    {
+      "name": "Cabo de rede",
+      "aliases": [
+        "Cabo Ethernet"
+      ]
+    },
+    "Cabo USB",
+    "Câmera digital",
+    "Carregador",
+    {
+      "name": "Carregador portátil",
+      "aliases": [
+        "Power bank"
+      ]
+    },
+    "Carro autônomo",
+    "Carro elétrico",
+    {
+      "name": "Casa inteligente",
+      "aliases": [
+        "Smart home"
+      ]
+    },
+    "ChatGPT",
+    {
+      "name": "Chip",
+      "aliases": [
+        "Microchip"
+      ]
+    },
+    {
+      "name": "Cibersegurança",
+      "aliases": [
+        "Segurança digital"
+      ]
+    },
+    {
+      "name": "Código",
+      "aliases": [
+        "Código-fonte"
+      ]
+    },
+    "Computação quântica",
+    {
+      "name": "Computador",
+      "aliases": [
+        "PC",
+        "Computador de mesa",
+        "Desktop"
+      ]
+    },
+    {
+      "name": "Console",
+      "aliases": [
+        "Videogame"
+      ]
+    },
+    "Controle remoto",
+    "Cookies",
+    "Criptografia",
+    "Criptomoeda",
+    {
+      "name": "Cursor",
+      "aliases": [
+        "Ponteiro"
+      ]
+    },
+    "Data center",
+    "Domínio",
+    "Download",
+    "Driver",
+    "Drone",
+    {
+      "name": "E-book",
+      "aliases": [
+        "Livro digital"
+      ]
+    },
+    {
+      "name": "E-commerce",
+      "aliases": [
+        "Comércio eletrônico"
+      ]
+    },
+    {
+      "name": "E-mail",
+      "aliases": [
+        "Correio eletrônico"
+      ]
+    },
+    "Emoji",
+    {
+      "name": "Endereço IP",
+      "aliases": [
+        "IP"
+      ]
+    },
+    "Energia solar",
+    "Estação espacial",
+    {
+      "name": "Fake news",
+      "aliases": [
+        "Notícia falsa"
+      ]
+    },
+    "Feed",
+    {
+      "name": "Fibra óptica",
+      "aliases": [
+        "Fibra ótica"
+      ]
+    },
+    "Firewall",
+    "Foguete",
+    {
+      "name": "Fone de ouvido",
+      "aliases": [
+        "Headset",
+        "Headphone"
+      ]
+    },
+    "Gabinete",
+    "Gamer",
+    {
+      "name": "Gigabyte",
+      "aliases": [
+        "GB"
+      ]
+    },
+    "GPS",
+    "Hacker",
+    "Hardware",
+    "Hashtag",
+    {
+      "name": "HD",
+      "aliases": [
+        "Disco rígido"
+      ]
+    },
+    {
+      "name": "HDMI",
+      "aliases": [
+        "Cabo HDMI"
+      ]
+    },
+    "Holograma",
+    "HTML",
+    "Impressora",
+    "Impressora 3D",
+    {
+      "name": "Inteligência artificial",
+      "aliases": [
+        "IA"
+      ]
+    },
+    "Internet",
+    {
+      "name": "Internet das Coisas",
+      "aliases": [
+        "IoT"
+      ]
+    },
+    "iOS",
+    "JavaScript",
+    {
+      "name": "Jogo eletrônico",
+      "aliases": [
+        "Game"
+      ]
+    },
+    {
+      "name": "Joystick",
+      "aliases": [
+        "Controle de videogame"
+      ]
+    },
+    {
+      "name": "Kindle",
+      "aliases": [
+        "Leitor digital"
+      ]
+    },
+    "Lâmpada inteligente",
+    "Laser",
+    "LED",
+    "Link",
+    "Linux",
+    {
+      "name": "Live",
+      "aliases": [
+        "Transmissão ao vivo"
+      ]
+    },
+    "Login",
+    {
+      "name": "Machine Learning",
+      "aliases": [
+        "Aprendizado de máquina"
+      ]
+    },
+    "Malware",
+    "Meme",
+    {
+      "name": "Memória RAM",
+      "aliases": [
+        "RAM"
+      ]
+    },
+    "Metaverso",
+    "Microfone",
+    "Modem",
+    "Monitor",
+    "Mouse",
+    "Nanotecnologia",
+    {
+      "name": "Navegador",
+      "aliases": [
+        "Browser"
+      ]
+    },
+    "NFT",
+    "Nobreak",
+    {
+      "name": "Notebook",
+      "aliases": [
+        "Laptop"
+      ]
+    },
+    "Notificação",
+    {
+      "name": "Nuvem",
+      "aliases": [
+        "Cloud",
+        "Computação em nuvem"
+      ]
+    },
+    {
+      "name": "Open source",
+      "aliases": [
+        "Código aberto"
+      ]
+    },
+    "Painel solar",
+    "PDF",
+    {
+      "name": "Pen drive",
+      "aliases": [
+        "Pendrive"
+      ]
+    },
+    "Perfil",
+    "Phishing",
+    "Pixel",
+    {
+      "name": "Placa de vídeo",
+      "aliases": [
+        "GPU"
+      ]
+    },
+    "Placa-mãe",
+    "Podcast",
+    {
+      "name": "Print",
+      "aliases": [
+        "Captura de tela",
+        "Screenshot"
+      ]
+    },
+    "Privacidade",
+    {
+      "name": "Processador",
+      "aliases": [
+        "CPU",
+        "Microprocessador"
+      ]
+    },
+    "Programação",
+    {
+      "name": "Programador",
+      "aliases": [
+        "Desenvolvedor",
+        "Dev"
+      ]
+    },
+    {
+      "name": "Projetor",
+      "aliases": [
+        "Datashow"
+      ]
+    },
+    "Prompt",
+    {
+      "name": "QR Code",
+      "aliases": [
+        "Código QR"
+      ]
+    },
+    "Ransomware",
+    {
+      "name": "Realidade aumentada",
+      "aliases": [
+        "RA"
+      ]
+    },
+    {
+      "name": "Realidade virtual",
+      "aliases": [
+        "RV"
+      ]
+    },
+    "Reconhecimento facial",
+    "Rede",
+    "Rede social",
+    "Robô",
+    "Robótica",
+    {
+      "name": "Roteador",
+      "aliases": [
+        "Router"
+      ]
+    },
+    "Satélite",
+    {
+      "name": "Scanner",
+      "aliases": [
+        "Digitalizador"
+      ]
+    },
+    "Selfie",
+    "Semicondutor",
+    "Senha",
+    "Sensor",
+    "Servidor",
+    "Sistema operacional",
+    {
+      "name": "Site",
+      "aliases": [
+        "Website"
+      ]
+    },
+    "Smart TV",
+    {
+      "name": "Smartphone",
+      "aliases": [
+        "Celular",
+        "Telefone celular"
+      ]
+    },
+    {
+      "name": "Smartwatch",
+      "aliases": [
+        "Relógio inteligente"
+      ]
+    },
+    "Software",
+    "Spam",
+    "SSD",
+    "Startup",
+    "Streaming",
+    "Tablet",
+    "Teclado",
+    {
+      "name": "Tela sensível ao toque",
+      "aliases": [
+        "Touchscreen"
+      ]
+    },
+    "Telescópio espacial",
+    {
+      "name": "Teletrabalho",
+      "aliases": [
+        "Home office"
+      ]
+    },
+    {
+      "name": "Terabyte",
+      "aliases": [
+        "TB"
+      ]
+    },
+    {
+      "name": "Timeline",
+      "aliases": [
+        "Linha do tempo"
+      ]
+    },
+    "Token",
+    "Torrent",
+    "Transistor",
+    "Upload",
+    "URL",
+    "Usuário",
+    "Vale do Silício",
+    {
+      "name": "Ventoinha",
+      "aliases": [
+        "Cooler"
+      ]
+    },
+    {
+      "name": "Videoconferência",
+      "aliases": [
+        "Videochamada"
+      ]
+    },
+    "Vírus",
+    "Vlog",
+    "VPN",
+    {
+      "name": "Wearable",
+      "aliases": [
+        "Dispositivo vestível"
+      ]
+    },
+    "Webcam",
+    {
+      "name": "Wi-Fi",
+      "aliases": [
+        "WiFi"
+      ]
+    },
+    "Windows",
+    "Xbox",
+    "YouTube",
+    {
+      "name": "Zip",
+      "aliases": [
+        "Arquivo compactado"
+      ]
+    },
+    "Zoom"
+  ]
+}

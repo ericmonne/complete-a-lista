@@ -1,0 +1,435 @@
+{
+  "slug": "en-vegetables",
+  "title": "Vegetables",
+  "category": "Natureza",
+  "language": "en",
+  "description": "Common vegetables, leafy greens, roots, tubers, and legumes in English.",
+  "tags": [
+    "inglês",
+    "english",
+    "vegetables",
+    "legumes",
+    "verduras",
+    "natureza",
+    "vocabulário"
+  ],
+  "items": [
+    {
+      "name": "Artichoke",
+      "translation": "Alcachofra"
+    },
+    {
+      "name": "Arugula",
+      "aliases": [
+        "Rocket"
+      ],
+      "translation": "Rúcula"
+    },
+    {
+      "name": "Asparagus",
+      "translation": "Aspargo"
+    },
+    {
+      "name": "Bamboo shoot",
+      "aliases": [
+        "Bamboo shoots"
+      ],
+      "translation": "Broto de bambu"
+    },
+    {
+      "name": "Bean",
+      "aliases": [
+        "Beans"
+      ],
+      "translation": "Feijão"
+    },
+    {
+      "name": "Bean sprout",
+      "aliases": [
+        "Bean sprouts",
+        "Moyashi"
+      ],
+      "translation": "Broto de feijão"
+    },
+    {
+      "name": "Beet",
+      "aliases": [
+        "Beetroot"
+      ],
+      "translation": "Beterraba"
+    },
+    {
+      "name": "Bell pepper",
+      "aliases": [
+        "Capsicum",
+        "Sweet pepper"
+      ],
+      "translation": "Pimentão"
+    },
+    {
+      "name": "Bok choy",
+      "aliases": [
+        "Pak choi"
+      ],
+      "translation": "Pak choi / Couve chinesa"
+    },
+    {
+      "name": "Broad bean",
+      "aliases": [
+        "Fava bean"
+      ],
+      "translation": "Fava"
+    },
+    {
+      "name": "Broccoli",
+      "translation": "Brócolis"
+    },
+    {
+      "name": "Brussels sprout",
+      "aliases": [
+        "Brussels sprouts"
+      ],
+      "translation": "Couve-de-bruxelas"
+    },
+    {
+      "name": "Butternut squash",
+      "translation": "Abóbora-manteiga"
+    },
+    {
+      "name": "Cabbage",
+      "translation": "Repolho"
+    },
+    {
+      "name": "Carrot",
+      "translation": "Cenoura"
+    },
+    {
+      "name": "Cassava",
+      "aliases": [
+        "Manioc",
+        "Yuca"
+      ],
+      "translation": "Mandioca"
+    },
+    {
+      "name": "Cauliflower",
+      "translation": "Couve-flor"
+    },
+    {
+      "name": "Celeriac",
+      "aliases": [
+        "Celery root"
+      ],
+      "translation": "Aipo-rábano"
+    },
+    {
+      "name": "Celery",
+      "translation": "Salsão / Aipo"
+    },
+    {
+      "name": "Chard",
+      "aliases": [
+        "Swiss chard"
+      ],
+      "translation": "Acelga"
+    },
+    {
+      "name": "Chayote",
+      "translation": "Chuchu"
+    },
+    {
+      "name": "Chickpea",
+      "aliases": [
+        "Chickpeas",
+        "Garbanzo bean"
+      ],
+      "translation": "Grão-de-bico"
+    },
+    {
+      "name": "Chicory",
+      "translation": "Chicória"
+    },
+    {
+      "name": "Chili pepper",
+      "aliases": [
+        "Chili",
+        "Chilli pepper"
+      ],
+      "translation": "Pimenta"
+    },
+    {
+      "name": "Chives",
+      "translation": "Cebolinha-francesa / Ciboulette"
+    },
+    {
+      "name": "Cilantro",
+      "aliases": [
+        "Coriander"
+      ],
+      "translation": "Coentro"
+    },
+    {
+      "name": "Collard greens",
+      "aliases": [
+        "Collards"
+      ],
+      "translation": "Couve"
+    },
+    {
+      "name": "Corn",
+      "aliases": [
+        "Maize",
+        "Sweet corn",
+        "Sweetcorn"
+      ],
+      "translation": "Milho"
+    },
+    {
+      "name": "Cucumber",
+      "translation": "Pepino"
+    },
+    {
+      "name": "Daikon",
+      "aliases": [
+        "Daikon radish",
+        "White radish"
+      ],
+      "translation": "Nabo japonês / Daikon"
+    },
+    {
+      "name": "Edamame",
+      "translation": "Edamame"
+    },
+    {
+      "name": "Eggplant",
+      "aliases": [
+        "Aubergine"
+      ],
+      "translation": "Berinjela"
+    },
+    {
+      "name": "Endive",
+      "translation": "Endívia"
+    },
+    {
+      "name": "Fennel",
+      "translation": "Erva-doce / Funcho"
+    },
+    {
+      "name": "Garlic",
+      "translation": "Alho"
+    },
+    {
+      "name": "Green bean",
+      "aliases": [
+        "French bean",
+        "Snap bean",
+        "String bean"
+      ],
+      "translation": "Vagem"
+    },
+    {
+      "name": "Heart of palm",
+      "aliases": [
+        "Hearts of palm"
+      ],
+      "translation": "Palmito"
+    },
+    {
+      "name": "Horseradish",
+      "translation": "Raiz-forte"
+    },
+    {
+      "name": "Jalapeño",
+      "aliases": [
+        "Jalapeno"
+      ],
+      "translation": "Pimenta jalapeño"
+    },
+    {
+      "name": "Jerusalem artichoke",
+      "aliases": [
+        "Sunchoke"
+      ],
+      "translation": "Alcachofra-de-jerusalém"
+    },
+    {
+      "name": "Jicama",
+      "aliases": [
+        "Mexican turnip"
+      ],
+      "translation": "Jícama"
+    },
+    {
+      "name": "Kale",
+      "translation": "Couve-de-folhas"
+    },
+    {
+      "name": "Kohlrabi",
+      "translation": "Couve-rábano"
+    },
+    {
+      "name": "Leek",
+      "translation": "Alho-poró"
+    },
+    {
+      "name": "Lentil",
+      "aliases": [
+        "Lentils"
+      ],
+      "translation": "Lentilha"
+    },
+    {
+      "name": "Lettuce",
+      "translation": "Alface"
+    },
+    {
+      "name": "Lima bean",
+      "aliases": [
+        "Butter bean"
+      ],
+      "translation": "Feijão-de-lima"
+    },
+    {
+      "name": "Mustard greens",
+      "translation": "Folha de mostarda"
+    },
+    {
+      "name": "Napa cabbage",
+      "aliases": [
+        "Chinese cabbage",
+        "Chinese leaf"
+      ],
+      "translation": "Acelga chinesa"
+    },
+    {
+      "name": "Okra",
+      "aliases": [
+        "Ladies' finger",
+        "Lady's finger"
+      ],
+      "translation": "Quiabo"
+    },
+    {
+      "name": "Onion",
+      "translation": "Cebola"
+    },
+    {
+      "name": "Parsley",
+      "translation": "Salsinha / Salsa"
+    },
+    {
+      "name": "Parsnip",
+      "translation": "Pastinaca / Chirívia"
+    },
+    {
+      "name": "Pea",
+      "aliases": [
+        "Green pea",
+        "Peas"
+      ],
+      "translation": "Ervilha"
+    },
+    {
+      "name": "Potato",
+      "translation": "Batata"
+    },
+    {
+      "name": "Pumpkin",
+      "translation": "Abóbora / Moranga"
+    },
+    {
+      "name": "Radicchio",
+      "translation": "Radicchio"
+    },
+    {
+      "name": "Radish",
+      "translation": "Rabanete"
+    },
+    {
+      "name": "Rhubarb",
+      "translation": "Ruibarbo"
+    },
+    {
+      "name": "Rutabaga",
+      "aliases": [
+        "Swede"
+      ],
+      "translation": "Nabo-sueco / Rutabaga"
+    },
+    {
+      "name": "Scallion",
+      "aliases": [
+        "Green onion",
+        "Spring onion"
+      ],
+      "translation": "Cebolinha"
+    },
+    {
+      "name": "Shallot",
+      "translation": "Chalota"
+    },
+    {
+      "name": "Snow pea",
+      "aliases": [
+        "Mangetout"
+      ],
+      "translation": "Ervilha-torta"
+    },
+    {
+      "name": "Sorrel",
+      "translation": "Azedinha"
+    },
+    {
+      "name": "Soybean",
+      "aliases": [
+        "Soya bean",
+        "Soybeans"
+      ],
+      "translation": "Soja"
+    },
+    {
+      "name": "Spinach",
+      "translation": "Espinafre"
+    },
+    {
+      "name": "Squash",
+      "translation": "Abóbora"
+    },
+    {
+      "name": "Sweet potato",
+      "translation": "Batata-doce"
+    },
+    {
+      "name": "Taro",
+      "translation": "Taro / Inhame"
+    },
+    {
+      "name": "Tomatillo",
+      "translation": "Tomatillo"
+    },
+    {
+      "name": "Tomato",
+      "translation": "Tomate"
+    },
+    {
+      "name": "Turnip",
+      "translation": "Nabo"
+    },
+    {
+      "name": "Watercress",
+      "translation": "Agrião"
+    },
+    {
+      "name": "Yam",
+      "translation": "Inhame / Cará"
+    },
+    {
+      "name": "Zucchini",
+      "aliases": [
+        "Courgette"
+      ],
+      "translation": "Abobrinha"
+    }
+  ]
+}

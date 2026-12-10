@@ -1,0 +1,492 @@
+{
+  "slug": "tipos-de-carnes",
+  "title": "Tipos de carnes",
+  "category": "Comidas e Bebidas",
+  "clueLabel": "Animal",
+  "description": "Cortes, preparos tradicionais e tipos de carnes de diferentes animais.",
+  "tags": [
+    "carnes",
+    "cortes",
+    "churrasco",
+    "gastronomia",
+    "comidas",
+    "culinária",
+    "alimentos"
+  ],
+  "items": [
+    {
+      "name": "Acém",
+      "clue": "Boi"
+    },
+    {
+      "name": "Alcatra",
+      "clue": "Boi"
+    },
+    {
+      "name": "Asa de frango",
+      "clue": "Frango"
+    },
+    {
+      "name": "Asa de peru",
+      "clue": "Peru"
+    },
+    {
+      "name": "Assado de tira",
+      "aliases": [
+        "Asado de tira"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Baby beef",
+      "aliases": [
+        "Miolo da alcatra"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Bacon",
+      "clue": "Porco"
+    },
+    {
+      "name": "Barriga de porco",
+      "aliases": [
+        "Barriga suína"
+      ],
+      "clue": "Porco"
+    },
+    {
+      "name": "Bife ancho",
+      "aliases": [
+        "Ancho",
+        "Filé de costela",
+        "Ribeye"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Bife de chorizo",
+      "aliases": [
+        "Chorizo",
+        "New York strip"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Bife de lomo",
+      "clue": "Boi"
+    },
+    {
+      "name": "Bisteca suína",
+      "aliases": [
+        "Bisteca de porco",
+        "Carré suíno"
+      ],
+      "clue": "Porco"
+    },
+    {
+      "name": "Capa de filé",
+      "clue": "Boi"
+    },
+    {
+      "name": "Carne de búfalo",
+      "clue": "Búfalo"
+    },
+    {
+      "name": "Carne de coelho",
+      "clue": "Coelho"
+    },
+    {
+      "name": "Carne de javali",
+      "clue": "Javali"
+    },
+    {
+      "name": "Carne de sol",
+      "clue": "Boi"
+    },
+    {
+      "name": "Carne-seca",
+      "aliases": [
+        "Jabá"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Carré de cordeiro",
+      "clue": "Cordeiro"
+    },
+    {
+      "name": "Charque",
+      "clue": "Boi"
+    },
+    {
+      "name": "Confit de pato",
+      "clue": "Pato"
+    },
+    {
+      "name": "Contrafilé",
+      "clue": "Boi"
+    },
+    {
+      "name": "Copa lombo",
+      "aliases": [
+        "Sobrepaleta"
+      ],
+      "clue": "Porco"
+    },
+    {
+      "name": "Coração de frango",
+      "clue": "Frango"
+    },
+    {
+      "name": "Costela",
+      "aliases": [
+        "Costela bovina",
+        "Costela de boi"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Costela de cordeiro",
+      "clue": "Cordeiro"
+    },
+    {
+      "name": "Costelinha suína",
+      "aliases": [
+        "Costela suína",
+        "Costelinha de porco"
+      ],
+      "clue": "Porco"
+    },
+    {
+      "name": "Coxa de frango",
+      "clue": "Frango"
+    },
+    {
+      "name": "Coxa de pato",
+      "clue": "Pato"
+    },
+    {
+      "name": "Coxa de peru",
+      "clue": "Peru"
+    },
+    {
+      "name": "Coxa de rã",
+      "aliases": [
+        "Carne de rã"
+      ],
+      "clue": "Rã"
+    },
+    {
+      "name": "Coxão duro",
+      "aliases": [
+        "Chã de fora"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Coxão mole",
+      "aliases": [
+        "Chã de dentro"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Coxinha da asa",
+      "aliases": [
+        "Drumete"
+      ],
+      "clue": "Frango"
+    },
+    {
+      "name": "Cupim",
+      "clue": "Boi"
+    },
+    {
+      "name": "Entranha",
+      "aliases": [
+        "Entraña"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Fígado bovino",
+      "aliases": [
+        "Fígado de boi"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Fígado de frango",
+      "clue": "Frango"
+    },
+    {
+      "name": "Filé de merluza",
+      "clue": "Peixe"
+    },
+    {
+      "name": "Filé de pescada",
+      "clue": "Peixe"
+    },
+    {
+      "name": "Filé de salmão",
+      "aliases": [
+        "Salmão"
+      ],
+      "clue": "Peixe"
+    },
+    {
+      "name": "Filé de tilápia",
+      "aliases": [
+        "Tilápia"
+      ],
+      "clue": "Peixe"
+    },
+    {
+      "name": "Filé mignon",
+      "clue": "Boi"
+    },
+    {
+      "name": "Filé mignon suíno",
+      "aliases": [
+        "Lombinho suíno"
+      ],
+      "clue": "Porco"
+    },
+    {
+      "name": "Fraldinha",
+      "clue": "Boi"
+    },
+    {
+      "name": "Joelho de porco",
+      "aliases": [
+        "Eisbein",
+        "Joelho suíno"
+      ],
+      "clue": "Porco"
+    },
+    {
+      "name": "Lagarto",
+      "clue": "Boi"
+    },
+    {
+      "name": "Língua",
+      "aliases": [
+        "Língua bovina",
+        "Língua de boi"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Lombo de bacalhau",
+      "aliases": [
+        "Bacalhau"
+      ],
+      "clue": "Peixe"
+    },
+    {
+      "name": "Lombo suíno",
+      "aliases": [
+        "Lombo de porco"
+      ],
+      "clue": "Porco"
+    },
+    {
+      "name": "Magret de pato",
+      "aliases": [
+        "Peito de pato"
+      ],
+      "clue": "Pato"
+    },
+    {
+      "name": "Maminha",
+      "clue": "Boi"
+    },
+    {
+      "name": "Meio da asa",
+      "aliases": [
+        "Tulipa"
+      ],
+      "clue": "Frango"
+    },
+    {
+      "name": "Moela",
+      "aliases": [
+        "Moela de frango"
+      ],
+      "clue": "Frango"
+    },
+    {
+      "name": "Músculo",
+      "aliases": [
+        "Músculo bovino"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Ossobuco",
+      "clue": "Boi"
+    },
+    {
+      "name": "Paleta bovina",
+      "aliases": [
+        "Pá"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Paleta de cabrito",
+      "clue": "Cabrito"
+    },
+    {
+      "name": "Paleta de cordeiro",
+      "clue": "Cordeiro"
+    },
+    {
+      "name": "Paleta suína",
+      "aliases": [
+        "Paleta de porco"
+      ],
+      "clue": "Porco"
+    },
+    {
+      "name": "Panceta",
+      "aliases": [
+        "Pancetta"
+      ],
+      "clue": "Porco"
+    },
+    {
+      "name": "Patinho",
+      "clue": "Boi"
+    },
+    {
+      "name": "Peito bovino",
+      "aliases": [
+        "Brisket",
+        "Maçã do peito"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Peito de frango",
+      "clue": "Frango"
+    },
+    {
+      "name": "Peito de peru",
+      "clue": "Peru"
+    },
+    {
+      "name": "Pernil",
+      "aliases": [
+        "Pernil de porco",
+        "Pernil suíno"
+      ],
+      "clue": "Porco"
+    },
+    {
+      "name": "Pernil de cabrito",
+      "clue": "Cabrito"
+    },
+    {
+      "name": "Pernil de cordeiro",
+      "clue": "Cordeiro"
+    },
+    {
+      "name": "Picanha",
+      "clue": "Boi"
+    },
+    {
+      "name": "Picanha de cordeiro",
+      "clue": "Cordeiro"
+    },
+    {
+      "name": "Picanha suína",
+      "aliases": [
+        "Picanha de porco"
+      ],
+      "clue": "Porco"
+    },
+    {
+      "name": "Ponta de agulha",
+      "clue": "Boi"
+    },
+    {
+      "name": "Posta de atum",
+      "aliases": [
+        "Atum"
+      ],
+      "clue": "Peixe"
+    },
+    {
+      "name": "Posta de cação",
+      "aliases": [
+        "Cação"
+      ],
+      "clue": "Peixe"
+    },
+    {
+      "name": "Prime rib",
+      "clue": "Boi"
+    },
+    {
+      "name": "Rabada",
+      "aliases": [
+        "Rabo bovino"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Sassami",
+      "aliases": [
+        "Filézinho sassami"
+      ],
+      "clue": "Frango"
+    },
+    {
+      "name": "Short rib",
+      "clue": "Boi"
+    },
+    {
+      "name": "Shoulder",
+      "aliases": [
+        "Raquete"
+      ],
+      "clue": "Boi"
+    },
+    {
+      "name": "Sobrecoxa",
+      "aliases": [
+        "Sobrecoxa de frango"
+      ],
+      "clue": "Frango"
+    },
+    {
+      "name": "Stinco de cordeiro",
+      "aliases": [
+        "Jarrete de cordeiro"
+      ],
+      "clue": "Cordeiro"
+    },
+    {
+      "name": "T-bone",
+      "clue": "Boi"
+    },
+    {
+      "name": "T-bone de cordeiro",
+      "clue": "Cordeiro"
+    },
+    {
+      "name": "Tomahawk",
+      "clue": "Boi"
+    },
+    {
+      "name": "Toucinho",
+      "clue": "Porco"
+    },
+    {
+      "name": "Vazio",
+      "clue": "Boi"
+    }
+  ]
+}

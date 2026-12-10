@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 213 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 223 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 213, 'Should load all 213 lists (149 PT + 32 EN + 32 ES)');
+  assert.equal(lists.length, 223, 'Should load all 223 lists (157 PT + 33 EN + 33 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -431,12 +431,12 @@ test('HTTP server serves API endpoints, SPA routes, and 404 responses', async ()
     const enRes = await fetch(`${baseUrl}/api/lists?lang=en`);
     assert.equal(enRes.status, 200);
     const enJson = await enRes.json();
-    assert.equal(enJson.total, 32);
+    assert.equal(enJson.total, 33);
 
     const esRes = await fetch(`${baseUrl}/api/lists?lang=es`);
     assert.equal(esRes.status, 200);
     const esJson = await esRes.json();
-    assert.equal(esJson.total, 32);
+    assert.equal(esJson.total, 33);
 
     // SPA routes
     for (const route of ['/', '/listas', '/idiomas', '/jogo/tem-na-bolsa-de-mulher', '/jogo/en-animals']) {
@@ -492,7 +492,8 @@ test('language practice lists include English and Spanish with Portuguese transl
     'en-capitals-of-the-americas',
     'en-capitals-of-asia',
     'en-capitals-of-europe',
-    'en-capitals-of-oceania'
+    'en-capitals-of-oceania',
+    'en-vegetables'
   ];
   const expectedEsSlugs = [
     'es-animales',
@@ -526,7 +527,8 @@ test('language practice lists include English and Spanish with Portuguese transl
     'es-capitales-de-america',
     'es-capitales-de-asia',
     'es-capitales-de-europa',
-    'es-capitales-de-oceania'
+    'es-capitales-de-oceania',
+    'es-verduras-y-hortalizas'
   ];
 
   const bySlug = new Map(lists.map((l) => [l.slug, l]));
@@ -842,11 +844,68 @@ test('objects starting with T, 100 largest Brazilian cities, and A-Z cities sati
   }
 });
 
+test('authors, vegetables, meats, bbq, tech, mansion, and haters lists validate', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+
+  for (const slug of ['autores-mais-vendidos-de-todos-os-tempos', 'autores-de-ficcao-mais-vendidos']) {
+    const list = bySlug.get(slug);
+    assert.ok(list, `Missing author list: ${slug}`);
+    assert.equal(list.category, 'Literatura');
+    assert.equal(list.itemCount, 100);
+    assert.equal(list.hasClues, true);
+    assert.equal(list.clueLabel, 'País');
+    assert.equal(list.hasYears, true);
+    assert.equal(list.yearsLabel, 'Nasc./Falec.');
+    for (const item of list.items) {
+      assert.match(item.clue, /^[A-Z]{3}$/);
+      assert.match(item.years, /^\d{4}(–\d{4})?$/);
+    }
+  }
+
+  const veg = bySlug.get('legumes-e-verduras');
+  assert.ok(veg && veg.itemCount >= 60);
+  assert.equal(veg.category, 'Natureza');
+
+  const meats = bySlug.get('tipos-de-carnes');
+  assert.ok(meats && meats.itemCount >= 60);
+  assert.equal(meats.category, 'Comidas e Bebidas');
+  assert.equal(meats.hasClues, true);
+  assert.equal(meats.clueLabel, 'Animal');
+  for (const item of meats.items) {
+    assert.ok(item.clue.length > 0, `Missing animal clue on "${item.name}"`);
+  }
+
+  const tech = bySlug.get('tecnologia-me-lembra');
+  assert.ok(tech && tech.itemCount >= 100 && tech.itemCount <= 200);
+  assert.equal(tech.category, 'Isso me lembra');
+
+  const bbq = bySlug.get('churrasco-me-lembra');
+  assert.ok(bbq && bbq.itemCount >= 50);
+  assert.equal(bbq.category, 'Isso me lembra');
+
+  const mansion = bySlug.get('tem-numa-mansao');
+  assert.ok(mansion && mansion.itemCount >= 60);
+  assert.equal(mansion.category, 'Tem em...');
+
+  const haters = bySlug.get('celebridades-com-mais-haters');
+  assert.ok(haters && haters.itemCount >= 60 && haters.itemCount <= 100);
+  assert.equal(haters.category, 'Celebridades');
+  assert.equal(haters.hasClues, true);
+  assert.equal(haters.clueLabel, 'País');
+  assert.equal(haters.hasYears, true);
+  assert.equal(haters.yearsLabel, 'Nascimento');
+  for (const item of haters.items) {
+    assert.match(item.clue, /^[A-Z]{3}$/);
+    assert.match(item.years, /^\d{4}$/);
+  }
+});
+
 test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 213);
+    assert.equal(result.totalLists, 223);
     assert.ok(result.totalCategories >= 17);
     assert.equal(result.totalLanguages, 2);
 
@@ -865,8 +924,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 213);
-    assert.equal(listsJson.lists.length, 213);
+    assert.equal(listsJson.total, 223);
+    assert.equal(listsJson.lists.length, 223);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);

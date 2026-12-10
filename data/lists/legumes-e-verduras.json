@@ -1,0 +1,326 @@
+{
+  "slug": "legumes-e-verduras",
+  "title": "Legumes e verduras",
+  "category": "Natureza",
+  "description": "Legumes, verduras, hortaliças, raízes, tubérculos e leguminosas comuns no Brasil e no mundo.",
+  "tags": [
+    "legumes",
+    "verduras",
+    "hortaliças",
+    "alimentos",
+    "comida",
+    "hortifrúti",
+    "natureza"
+  ],
+  "items": [
+    {
+      "name": "Abóbora",
+      "aliases": [
+        "Jerimum",
+        "Moranga"
+      ]
+    },
+    {
+      "name": "Abobrinha"
+    },
+    {
+      "name": "Acelga"
+    },
+    {
+      "name": "Agrião"
+    },
+    {
+      "name": "Alcachofra"
+    },
+    {
+      "name": "Alface"
+    },
+    {
+      "name": "Alho"
+    },
+    {
+      "name": "Alho-poró"
+    },
+    {
+      "name": "Almeirão"
+    },
+    {
+      "name": "Aspargo"
+    },
+    {
+      "name": "Azedinha"
+    },
+    {
+      "name": "Batata",
+      "aliases": [
+        "Batata-inglesa"
+      ]
+    },
+    {
+      "name": "Batata-doce"
+    },
+    {
+      "name": "Batata-yacon",
+      "aliases": [
+        "Yacon"
+      ]
+    },
+    {
+      "name": "Beldroega"
+    },
+    {
+      "name": "Berinjela"
+    },
+    {
+      "name": "Bertalha"
+    },
+    {
+      "name": "Beterraba"
+    },
+    {
+      "name": "Brócolis"
+    },
+    {
+      "name": "Broto de bambu"
+    },
+    {
+      "name": "Broto de feijão",
+      "aliases": [
+        "Brotos de feijão",
+        "Moyashi"
+      ]
+    },
+    {
+      "name": "Cará"
+    },
+    {
+      "name": "Catalonha"
+    },
+    {
+      "name": "Cebola"
+    },
+    {
+      "name": "Cebolinha"
+    },
+    {
+      "name": "Cenoura"
+    },
+    {
+      "name": "Chalota",
+      "aliases": [
+        "Echalota"
+      ]
+    },
+    {
+      "name": "Cheiro-verde"
+    },
+    {
+      "name": "Chicória"
+    },
+    {
+      "name": "Chuchu"
+    },
+    {
+      "name": "Coentro"
+    },
+    {
+      "name": "Couve",
+      "aliases": [
+        "Couve-manteiga"
+      ]
+    },
+    {
+      "name": "Couve-de-bruxelas",
+      "aliases": [
+        "Couve de bruxelas"
+      ]
+    },
+    {
+      "name": "Couve-flor"
+    },
+    {
+      "name": "Couve-rábano"
+    },
+    {
+      "name": "Edamame"
+    },
+    {
+      "name": "Endívia"
+    },
+    {
+      "name": "Erva-doce",
+      "aliases": [
+        "Funcho"
+      ]
+    },
+    {
+      "name": "Ervilha"
+    },
+    {
+      "name": "Escarola"
+    },
+    {
+      "name": "Espinafre"
+    },
+    {
+      "name": "Fava"
+    },
+    {
+      "name": "Feijão"
+    },
+    {
+      "name": "Grão-de-bico"
+    },
+    {
+      "name": "Inhame"
+    },
+    {
+      "name": "Jambu"
+    },
+    {
+      "name": "Jiló"
+    },
+    {
+      "name": "Lentilha"
+    },
+    {
+      "name": "Mandioca",
+      "aliases": [
+        "Aipim",
+        "Macaxeira"
+      ]
+    },
+    {
+      "name": "Mandioquinha",
+      "aliases": [
+        "Batata-baroa",
+        "Mandioquinha-salsa"
+      ]
+    },
+    {
+      "name": "Maxixe"
+    },
+    {
+      "name": "Milho",
+      "aliases": [
+        "Milho-verde"
+      ]
+    },
+    {
+      "name": "Mostarda",
+      "aliases": [
+        "Folha de mostarda"
+      ]
+    },
+    {
+      "name": "Nabiça"
+    },
+    {
+      "name": "Nabo"
+    },
+    {
+      "name": "Ora-pro-nóbis"
+    },
+    {
+      "name": "Pak choi",
+      "aliases": [
+        "Acelga chinesa",
+        "Bok choy"
+      ]
+    },
+    {
+      "name": "Palmito"
+    },
+    {
+      "name": "Pastinaca",
+      "aliases": [
+        "Chirívia"
+      ]
+    },
+    {
+      "name": "Pepino"
+    },
+    {
+      "name": "Pimenta"
+    },
+    {
+      "name": "Pimenta-biquinho"
+    },
+    {
+      "name": "Pimenta-dedo-de-moça"
+    },
+    {
+      "name": "Pimentão"
+    },
+    {
+      "name": "Quiabo"
+    },
+    {
+      "name": "Rabanete"
+    },
+    {
+      "name": "Rábano",
+      "aliases": [
+        "Daikon",
+        "Nabo japonês"
+      ]
+    },
+    {
+      "name": "Radicchio"
+    },
+    {
+      "name": "Raiz-forte",
+      "aliases": [
+        "Rábano-picante"
+      ]
+    },
+    {
+      "name": "Repolho"
+    },
+    {
+      "name": "Rúcula"
+    },
+    {
+      "name": "Rutabaga",
+      "aliases": [
+        "Nabo-sueco"
+      ]
+    },
+    {
+      "name": "Salsão",
+      "aliases": [
+        "Aipo"
+      ]
+    },
+    {
+      "name": "Salsinha",
+      "aliases": [
+        "Salsa"
+      ]
+    },
+    {
+      "name": "Serralha"
+    },
+    {
+      "name": "Soja"
+    },
+    {
+      "name": "Taioba"
+    },
+    {
+      "name": "Taro"
+    },
+    {
+      "name": "Tomate"
+    },
+    {
+      "name": "Tremoço"
+    },
+    {
+      "name": "Vagem"
+    },
+    {
+      "name": "Vinagreira"
+    }
+  ]
+}
