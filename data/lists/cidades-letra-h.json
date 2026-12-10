@@ -1,0 +1,282 @@
+{
+  "slug": "cidades-letra-h",
+  "title": "Cidades que começam com a letra H",
+  "category": "Geografia",
+  "subcategory": "Cidades por Letra",
+  "clueLabel": "País",
+  "description": "Principais cidades do Brasil e do mundo que começam com a letra H, com a sigla do país.",
+  "tags": [
+    "cidades",
+    "geografia",
+    "letra h",
+    "brasil",
+    "mundo"
+  ],
+  "items": [
+    {
+      "name": "Haarlem",
+      "clue": "NED",
+      "aliases": []
+    },
+    {
+      "name": "Haia",
+      "clue": "NED",
+      "aliases": [
+        "A Haia",
+        "Den Haag",
+        "The Hague"
+      ]
+    },
+    {
+      "name": "Haifa",
+      "clue": "ISR",
+      "aliases": []
+    },
+    {
+      "name": "Haiphong",
+      "clue": "VNM",
+      "aliases": []
+    },
+    {
+      "name": "Hakodate",
+      "clue": "JPN",
+      "aliases": []
+    },
+    {
+      "name": "Halifax",
+      "clue": "CAN",
+      "aliases": []
+    },
+    {
+      "name": "Halle",
+      "clue": "GER",
+      "aliases": [
+        "Halle an der Saale"
+      ]
+    },
+    {
+      "name": "Hamamatsu",
+      "clue": "JPN",
+      "aliases": []
+    },
+    {
+      "name": "Hamburgo",
+      "clue": "GER",
+      "aliases": [
+        "Hamburg"
+      ]
+    },
+    {
+      "name": "Hamilton",
+      "clue": "CAN",
+      "aliases": []
+    },
+    {
+      "name": "Handan",
+      "clue": "CHN",
+      "aliases": []
+    },
+    {
+      "name": "Hangzhou",
+      "clue": "CHN",
+      "aliases": [
+        "Hancheu"
+      ]
+    },
+    {
+      "name": "Hanói",
+      "clue": "VNM",
+      "aliases": []
+    },
+    {
+      "name": "Hanôver",
+      "clue": "GER",
+      "aliases": [
+        "Hannover",
+        "Hanover"
+      ]
+    },
+    {
+      "name": "Harare",
+      "clue": "ZWE",
+      "aliases": []
+    },
+    {
+      "name": "Harbin",
+      "clue": "CHN",
+      "aliases": []
+    },
+    {
+      "name": "Harrisburg",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Hartford",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Havana",
+      "clue": "CUB",
+      "aliases": [
+        "La Habana"
+      ]
+    },
+    {
+      "name": "Hefei",
+      "clue": "CHN",
+      "aliases": []
+    },
+    {
+      "name": "Heidelberg",
+      "clue": "GER",
+      "aliases": []
+    },
+    {
+      "name": "Helsingborg",
+      "clue": "SWE",
+      "aliases": []
+    },
+    {
+      "name": "Helsinque",
+      "clue": "FIN",
+      "aliases": [
+        "Helsinki",
+        "Helsínquia"
+      ]
+    },
+    {
+      "name": "Henderson",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Heraklion",
+      "clue": "GRE",
+      "aliases": [
+        "Heraclião",
+        "Iraklion"
+      ]
+    },
+    {
+      "name": "Herat",
+      "clue": "AFG",
+      "aliases": []
+    },
+    {
+      "name": "Hermosillo",
+      "clue": "MEX",
+      "aliases": []
+    },
+    {
+      "name": "Himeji",
+      "clue": "JPN",
+      "aliases": []
+    },
+    {
+      "name": "Hiroshima",
+      "clue": "JPN",
+      "aliases": [
+        "Hiroxima"
+      ]
+    },
+    {
+      "name": "Hobart",
+      "clue": "AUS",
+      "aliases": []
+    },
+    {
+      "name": "Hohhot",
+      "clue": "CHN",
+      "aliases": []
+    },
+    {
+      "name": "Holambra",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Homs",
+      "clue": "SYR",
+      "aliases": []
+    },
+    {
+      "name": "Hong Kong",
+      "clue": "CHN",
+      "aliases": []
+    },
+    {
+      "name": "Honiara",
+      "clue": "SLB",
+      "aliases": []
+    },
+    {
+      "name": "Honolulu",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Hortolândia",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Houston",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Hsinchu",
+      "clue": "TWN",
+      "aliases": []
+    },
+    {
+      "name": "Huambo",
+      "clue": "AGO",
+      "aliases": []
+    },
+    {
+      "name": "Huancayo",
+      "clue": "PER",
+      "aliases": []
+    },
+    {
+      "name": "Huelva",
+      "clue": "ESP",
+      "aliases": []
+    },
+    {
+      "name": "Huizhou",
+      "clue": "CHN",
+      "aliases": []
+    },
+    {
+      "name": "Hull",
+      "clue": "GBR",
+      "aliases": [
+        "Kingston upon Hull"
+      ]
+    },
+    {
+      "name": "Humaitá",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Huntsville",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Hurghada",
+      "clue": "EGY",
+      "aliases": []
+    },
+    {
+      "name": "Hyderabad",
+      "clue": "IND",
+      "aliases": []
+    }
+  ]
+}

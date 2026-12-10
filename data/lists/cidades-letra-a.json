@@ -1,0 +1,301 @@
+{
+  "slug": "cidades-letra-a",
+  "title": "Cidades que começam com a letra A",
+  "category": "Geografia",
+  "subcategory": "Cidades por Letra",
+  "clueLabel": "País",
+  "description": "As 50 cidades brasileiras e mundiais mais famosas que começam com a letra A, com a sigla do país.",
+  "tags": [
+    "cidades",
+    "geografia",
+    "letra a",
+    "brasil",
+    "mundo"
+  ],
+  "items": [
+    {
+      "name": "Aberdeen",
+      "clue": "GBR",
+      "aliases": []
+    },
+    {
+      "name": "Abidjan",
+      "clue": "CIV",
+      "aliases": [
+        "Abidjã"
+      ]
+    },
+    {
+      "name": "Abu Dhabi",
+      "clue": "UAE",
+      "aliases": []
+    },
+    {
+      "name": "Abuja",
+      "clue": "NGA",
+      "aliases": []
+    },
+    {
+      "name": "Acapulco",
+      "clue": "MEX",
+      "aliases": []
+    },
+    {
+      "name": "Acra",
+      "clue": "GHA",
+      "aliases": [
+        "Accra"
+      ]
+    },
+    {
+      "name": "Adelaide",
+      "clue": "AUS",
+      "aliases": []
+    },
+    {
+      "name": "Adis Abeba",
+      "clue": "ETH",
+      "aliases": [
+        "Addis Ababa"
+      ]
+    },
+    {
+      "name": "Agra",
+      "clue": "IND",
+      "aliases": []
+    },
+    {
+      "name": "Aguascalientes",
+      "clue": "MEX",
+      "aliases": []
+    },
+    {
+      "name": "Albuquerque",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Alepo",
+      "clue": "SYR",
+      "aliases": [
+        "Aleppo"
+      ]
+    },
+    {
+      "name": "Alexandria",
+      "clue": "EGY",
+      "aliases": []
+    },
+    {
+      "name": "Alicante",
+      "clue": "ESP",
+      "aliases": []
+    },
+    {
+      "name": "Almaty",
+      "clue": "KAZ",
+      "aliases": []
+    },
+    {
+      "name": "Amã",
+      "clue": "JOR",
+      "aliases": [
+        "Amman"
+      ]
+    },
+    {
+      "name": "Americana",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Amsterdã",
+      "clue": "NED",
+      "aliases": [
+        "Amsterdam",
+        "Amsterdão"
+      ]
+    },
+    {
+      "name": "Anaheim",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Ananindeua",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Anápolis",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Ancara",
+      "clue": "TUR",
+      "aliases": [
+        "Ankara"
+      ]
+    },
+    {
+      "name": "Anchorage",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Andorra-a-Velha",
+      "clue": "AND",
+      "aliases": [
+        "Andorra la Vella"
+      ]
+    },
+    {
+      "name": "Angra dos Reis",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Antália",
+      "clue": "TUR",
+      "aliases": [
+        "Antalya"
+      ]
+    },
+    {
+      "name": "Antofagasta",
+      "clue": "CHI",
+      "aliases": []
+    },
+    {
+      "name": "Antuérpia",
+      "clue": "BEL",
+      "aliases": [
+        "Antwerp",
+        "Antwerpen",
+        "Anvers"
+      ]
+    },
+    {
+      "name": "Aparecida de Goiânia",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Apucarana",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Aracaju",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Araçatuba",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Araguaína",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Arapiraca",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Araraquara",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Araxá",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Arequipa",
+      "clue": "PER",
+      "aliases": []
+    },
+    {
+      "name": "Argel",
+      "clue": "ALG",
+      "aliases": [
+        "Algiers",
+        "Alger"
+      ]
+    },
+    {
+      "name": "Arica",
+      "clue": "CHI",
+      "aliases": []
+    },
+    {
+      "name": "Arles",
+      "clue": "FRA",
+      "aliases": []
+    },
+    {
+      "name": "Aspen",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Assunção",
+      "clue": "PAR",
+      "aliases": [
+        "Asunción"
+      ]
+    },
+    {
+      "name": "Astana",
+      "clue": "KAZ",
+      "aliases": [
+        "Nur-Sultan"
+      ]
+    },
+    {
+      "name": "Atenas",
+      "clue": "GRE",
+      "aliases": [
+        "Athens"
+      ]
+    },
+    {
+      "name": "Atibaia",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Atlanta",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Auckland",
+      "clue": "NZL",
+      "aliases": []
+    },
+    {
+      "name": "Austin",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Aveiro",
+      "clue": "POR",
+      "aliases": []
+    },
+    {
+      "name": "Avignon",
+      "clue": "FRA",
+      "aliases": [
+        "Avinhão"
+      ]
+    }
+  ]
+}

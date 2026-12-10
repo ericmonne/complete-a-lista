@@ -1,0 +1,138 @@
+{
+  "slug": "cidades-letra-z",
+  "title": "Cidades que começam com a letra Z",
+  "category": "Geografia",
+  "subcategory": "Cidades por Letra",
+  "clueLabel": "País",
+  "description": "Cidades brasileiras e mundiais conhecidas ou populosas que começam com a letra Z.",
+  "tags": [
+    "cidades",
+    "geografia",
+    "letra z",
+    "mundo"
+  ],
+  "items": [
+    {
+      "name": "Zacatecas",
+      "clue": "MEX"
+    },
+    {
+      "name": "Zacatecoluca",
+      "clue": "SLV"
+    },
+    {
+      "name": "Zadar",
+      "clue": "HRV"
+    },
+    {
+      "name": "Zagreb",
+      "clue": "HRV"
+    },
+    {
+      "name": "Zamboanga",
+      "clue": "PHL"
+    },
+    {
+      "name": "Zanzibar",
+      "clue": "TZA"
+    },
+    {
+      "name": "Zapopan",
+      "clue": "MEX"
+    },
+    {
+      "name": "Zaporíjia",
+      "clue": "UKR",
+      "aliases": [
+        "Zaporizhzhia",
+        "Zaporojie"
+      ]
+    },
+    {
+      "name": "Zaragoza",
+      "clue": "ESP",
+      "aliases": [
+        "Saragoça"
+      ]
+    },
+    {
+      "name": "Zaria",
+      "clue": "NGA"
+    },
+    {
+      "name": "Zé Doca",
+      "clue": "BRA"
+    },
+    {
+      "name": "Zeebrugge",
+      "clue": "BEL"
+    },
+    {
+      "name": "Zermatt",
+      "clue": "CHE"
+    },
+    {
+      "name": "Zhangjiakou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhangzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhanjiang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhengzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhenjiang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhongshan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhuhai",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zibo",
+      "clue": "CHN"
+    },
+    {
+      "name": "Ziguinchor",
+      "clue": "SEN"
+    },
+    {
+      "name": "Zinder",
+      "clue": "NER"
+    },
+    {
+      "name": "Zomba",
+      "clue": "MWI"
+    },
+    {
+      "name": "Zug",
+      "clue": "CHE"
+    },
+    {
+      "name": "Zurique",
+      "clue": "CHE",
+      "aliases": [
+        "Zürich"
+      ]
+    },
+    {
+      "name": "Zwickau",
+      "clue": "DEU"
+    },
+    {
+      "name": "Zwolle",
+      "clue": "NLD"
+    }
+  ]
+}

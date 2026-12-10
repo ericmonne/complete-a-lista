@@ -1,0 +1,282 @@
+{
+  "slug": "cidades-letra-r",
+  "title": "Cidades que começam com a letra R",
+  "category": "Geografia",
+  "subcategory": "Cidades por Letra",
+  "clueLabel": "País",
+  "description": "Cidades famosas e populosas do Brasil e do mundo que começam com a letra R.",
+  "tags": [
+    "cidades",
+    "geografia",
+    "letra r",
+    "cidades por letra"
+  ],
+  "items": [
+    {
+      "name": "Rabat",
+      "clue": "MAR",
+      "aliases": []
+    },
+    {
+      "name": "Rajkot",
+      "clue": "IND",
+      "aliases": []
+    },
+    {
+      "name": "Raleigh",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Ramallah",
+      "clue": "PSE",
+      "aliases": []
+    },
+    {
+      "name": "Rancagua",
+      "clue": "CHL",
+      "aliases": []
+    },
+    {
+      "name": "Ranchi",
+      "clue": "IND",
+      "aliases": []
+    },
+    {
+      "name": "Ravena",
+      "clue": "ITA",
+      "aliases": [
+        "Ravenna"
+      ]
+    },
+    {
+      "name": "Rawalpindi",
+      "clue": "PAK",
+      "aliases": []
+    },
+    {
+      "name": "Reading",
+      "clue": "GBR",
+      "aliases": []
+    },
+    {
+      "name": "Recife",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Regensburg",
+      "clue": "DEU",
+      "aliases": []
+    },
+    {
+      "name": "Reggio Calabria",
+      "clue": "ITA",
+      "aliases": []
+    },
+    {
+      "name": "Regina",
+      "clue": "CAN",
+      "aliases": []
+    },
+    {
+      "name": "Registro",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Reims",
+      "clue": "FRA",
+      "aliases": []
+    },
+    {
+      "name": "Rennes",
+      "clue": "FRA",
+      "aliases": []
+    },
+    {
+      "name": "Reno",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Resende",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Reykjavík",
+      "clue": "ISL",
+      "aliases": [
+        "Reiquiavique"
+      ]
+    },
+    {
+      "name": "Reynosa",
+      "clue": "MEX",
+      "aliases": []
+    },
+    {
+      "name": "Riade",
+      "clue": "SAU",
+      "aliases": [
+        "Riad",
+        "Riyadh"
+      ]
+    },
+    {
+      "name": "Ribeirão das Neves",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Ribeirão Pires",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Ribeirão Preto",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Richmond",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Riga",
+      "clue": "LVA",
+      "aliases": []
+    },
+    {
+      "name": "Rijeka",
+      "clue": "HRV",
+      "aliases": []
+    },
+    {
+      "name": "Rimini",
+      "clue": "ITA",
+      "aliases": []
+    },
+    {
+      "name": "Rio Branco",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Rio Claro",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Río Cuarto",
+      "clue": "ARG",
+      "aliases": []
+    },
+    {
+      "name": "Rio das Ostras",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Rio de Janeiro",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Rio do Sul",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Río Gallegos",
+      "clue": "ARG",
+      "aliases": []
+    },
+    {
+      "name": "Rio Grande",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Rio Verde",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Riverside",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Rochester",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Rolândia",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Roma",
+      "clue": "ITA",
+      "aliases": [
+        "Rome"
+      ]
+    },
+    {
+      "name": "Rondonópolis",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Rosário",
+      "clue": "ARG",
+      "aliases": []
+    },
+    {
+      "name": "Rostock",
+      "clue": "DEU",
+      "aliases": []
+    },
+    {
+      "name": "Rostov do Don",
+      "clue": "RUS",
+      "aliases": [
+        "Rostov-on-Don"
+      ]
+    },
+    {
+      "name": "Roterdã",
+      "clue": "NLD",
+      "aliases": [
+        "Rotterdam",
+        "Roterdam"
+      ]
+    },
+    {
+      "name": "Rouen",
+      "clue": "FRA",
+      "aliases": [
+        "Ruão"
+      ]
+    },
+    {
+      "name": "Rovaniemi",
+      "clue": "FIN",
+      "aliases": []
+    },
+    {
+      "name": "Rustenburg",
+      "clue": "ZAF",
+      "aliases": []
+    },
+    {
+      "name": "Rzeszów",
+      "clue": "POL",
+      "aliases": []
+    }
+  ]
+}

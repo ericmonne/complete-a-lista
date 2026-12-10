@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 185 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 213 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 185, 'Should load all 185 lists (121 PT + 32 EN + 32 ES)');
+  assert.equal(lists.length, 213, 'Should load all 213 lists (149 PT + 32 EN + 32 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -154,7 +154,10 @@ test('loadAllLists loads all 185 lists sorted alphabetically and validates item 
     '100-musicas-mais-famosas-the-beatles',
     '100-musicas-mais-famosas-queen',
     'linguagens-de-programacao',
-    '100-sobrenomes-mais-comuns-brasil'
+    '100-sobrenomes-mais-comuns-brasil',
+    'objetos-com-a-letra-t',
+    '100-maiores-cidades-do-brasil',
+    ...Array.from({ length: 26 }, (_, i) => `cidades-letra-${String.fromCharCode(97 + i)}`)
   ];
 
   const slugSet = new Set(lists.map((l) => l.slug));
@@ -799,11 +802,51 @@ test('subcategories organize Cinema and Música and new artist, tech, and surnam
   assert.ok(appJs.includes('id="catalog-subcat-pills"'), 'app.js must render catalog subcategory filter pills');
 });
 
+test('objects starting with T, 100 largest Brazilian cities, and A-Z cities satisfy rules', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+
+  const objT = bySlug.get('objetos-com-a-letra-t');
+  assert.ok(objT);
+  assert.equal(objT.category, 'Cotidiano');
+  assert.ok(objT.itemCount >= 70);
+  for (const item of objT.items) {
+    assert.equal(item.initial, 'T', `objetos-com-a-letra-t: "${item.name}" must start with T`);
+  }
+
+  const brCities = bySlug.get('100-maiores-cidades-do-brasil');
+  assert.ok(brCities);
+  assert.equal(brCities.category, 'Geografia');
+  assert.equal(brCities.itemCount, 100);
+  assert.equal(brCities.hasClues, true);
+  assert.equal(brCities.clueLabel, 'Estado');
+  for (const item of brCities.items) {
+    assert.match(item.clue, /^[A-Z]{2}$/, `100-maiores-cidades-do-brasil: invalid UF "${item.clue}" on "${item.name}"`);
+  }
+
+  for (let i = 0; i < 26; i += 1) {
+    const lower = String.fromCharCode(97 + i);
+    const upper = lower.toUpperCase();
+    const slug = `cidades-letra-${lower}`;
+    const list = bySlug.get(slug);
+    assert.ok(list, `Missing ${slug}`);
+    assert.equal(list.category, 'Geografia');
+    assert.equal(list.subcategory, 'Cidades por Letra');
+    assert.equal(list.hasClues, true);
+    assert.equal(list.clueLabel, 'País');
+    assert.ok(list.itemCount >= 10 && list.itemCount <= 50, `${slug}: unexpected count ${list.itemCount}`);
+    for (const item of list.items) {
+      assert.equal(item.initial, upper, `${slug}: "${item.name}" must start with ${upper}`);
+      assert.match(item.clue, /^[A-Z]{3}$/, `${slug}: invalid country clue on "${item.name}"`);
+    }
+  }
+});
+
 test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 185);
+    assert.equal(result.totalLists, 213);
     assert.ok(result.totalCategories >= 17);
     assert.equal(result.totalLanguages, 2);
 
@@ -822,8 +865,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 185);
-    assert.equal(listsJson.lists.length, 185);
+    assert.equal(listsJson.total, 213);
+    assert.equal(listsJson.lists.length, 213);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);

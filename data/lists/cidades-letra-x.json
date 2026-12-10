@@ -1,0 +1,125 @@
+{
+  "slug": "cidades-letra-x",
+  "title": "Cidades que começam com a letra X",
+  "category": "Geografia",
+  "subcategory": "Cidades por Letra",
+  "clueLabel": "País",
+  "description": "Cidades brasileiras e mundiais conhecidas ou populosas que começam com a letra X.",
+  "tags": [
+    "cidades",
+    "geografia",
+    "letra x",
+    "mundo"
+  ],
+  "items": [
+    {
+      "name": "Xai-Xai",
+      "clue": "MOZ"
+    },
+    {
+      "name": "Xalapa",
+      "clue": "MEX",
+      "aliases": [
+        "Jalapa"
+      ]
+    },
+    {
+      "name": "Xambioá",
+      "clue": "BRA"
+    },
+    {
+      "name": "Xambrê",
+      "clue": "BRA"
+    },
+    {
+      "name": "Xangai",
+      "clue": "CHN",
+      "aliases": [
+        "Shanghai"
+      ]
+    },
+    {
+      "name": "Xangri-lá",
+      "clue": "BRA"
+    },
+    {
+      "name": "Xanten",
+      "clue": "DEU"
+    },
+    {
+      "name": "Xanxerê",
+      "clue": "BRA"
+    },
+    {
+      "name": "Xapuri",
+      "clue": "BRA"
+    },
+    {
+      "name": "Xavantina",
+      "clue": "BRA"
+    },
+    {
+      "name": "Xaxim",
+      "clue": "BRA"
+    },
+    {
+      "name": "Xi'an",
+      "clue": "CHN",
+      "aliases": [
+        "Xian",
+        "Sian"
+      ]
+    },
+    {
+      "name": "Xiamen",
+      "clue": "CHN",
+      "aliases": [
+        "Amoy"
+      ]
+    },
+    {
+      "name": "Xiangtan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xiangyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xianyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xingtai",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xinguara",
+      "clue": "BRA"
+    },
+    {
+      "name": "Xining",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xinxiang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xinyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xique-Xique",
+      "clue": "BRA"
+    },
+    {
+      "name": "Xochimilco",
+      "clue": "MEX"
+    },
+    {
+      "name": "Xuzhou",
+      "clue": "CHN"
+    }
+  ]
+}

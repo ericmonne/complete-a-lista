@@ -1,0 +1,523 @@
+{
+  "slug": "100-maiores-cidades-do-brasil",
+  "title": "Maiores cidades do Brasil",
+  "category": "Geografia",
+  "clueLabel": "Estado",
+  "description": "Os 100 municípios mais populosos do Brasil segundo o Censo IBGE 2022, de A a Z.",
+  "tags": [
+    "brasil",
+    "cidades",
+    "municípios",
+    "população",
+    "geografia",
+    "ibge"
+  ],
+  "items": [
+    {
+      "name": "Ananindeua",
+      "clue": "PA",
+      "aliases": []
+    },
+    {
+      "name": "Anápolis",
+      "clue": "GO",
+      "aliases": []
+    },
+    {
+      "name": "Aparecida de Goiânia",
+      "clue": "GO",
+      "aliases": []
+    },
+    {
+      "name": "Aracaju",
+      "clue": "SE",
+      "aliases": []
+    },
+    {
+      "name": "Barueri",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Bauru",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Belém",
+      "clue": "PA",
+      "aliases": []
+    },
+    {
+      "name": "Belford Roxo",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Belo Horizonte",
+      "clue": "MG",
+      "aliases": [
+        "BH"
+      ]
+    },
+    {
+      "name": "Betim",
+      "clue": "MG",
+      "aliases": []
+    },
+    {
+      "name": "Blumenau",
+      "clue": "SC",
+      "aliases": []
+    },
+    {
+      "name": "Boa Vista",
+      "clue": "RR",
+      "aliases": []
+    },
+    {
+      "name": "Brasília",
+      "clue": "DF",
+      "aliases": []
+    },
+    {
+      "name": "Camaçari",
+      "clue": "BA",
+      "aliases": []
+    },
+    {
+      "name": "Campina Grande",
+      "clue": "PB",
+      "aliases": []
+    },
+    {
+      "name": "Campinas",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Campo Grande",
+      "clue": "MS",
+      "aliases": []
+    },
+    {
+      "name": "Campos dos Goytacazes",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Canoas",
+      "clue": "RS",
+      "aliases": []
+    },
+    {
+      "name": "Carapicuíba",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Cariacica",
+      "clue": "ES",
+      "aliases": []
+    },
+    {
+      "name": "Caruaru",
+      "clue": "PE",
+      "aliases": []
+    },
+    {
+      "name": "Cascavel",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Caucaia",
+      "clue": "CE",
+      "aliases": []
+    },
+    {
+      "name": "Caxias do Sul",
+      "clue": "RS",
+      "aliases": []
+    },
+    {
+      "name": "Contagem",
+      "clue": "MG",
+      "aliases": []
+    },
+    {
+      "name": "Cotia",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Cuiabá",
+      "clue": "MT",
+      "aliases": []
+    },
+    {
+      "name": "Curitiba",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Diadema",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Duque de Caxias",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Feira de Santana",
+      "clue": "BA",
+      "aliases": []
+    },
+    {
+      "name": "Florianópolis",
+      "clue": "SC",
+      "aliases": [
+        "Floripa"
+      ]
+    },
+    {
+      "name": "Fortaleza",
+      "clue": "CE",
+      "aliases": []
+    },
+    {
+      "name": "Foz do Iguaçu",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Franca",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Goiânia",
+      "clue": "GO",
+      "aliases": []
+    },
+    {
+      "name": "Guarujá",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Guarulhos",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Itaquaquecetuba",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Jaboatão dos Guararapes",
+      "clue": "PE",
+      "aliases": [
+        "Jaboatão"
+      ]
+    },
+    {
+      "name": "João Pessoa",
+      "clue": "PB",
+      "aliases": []
+    },
+    {
+      "name": "Joinville",
+      "clue": "SC",
+      "aliases": []
+    },
+    {
+      "name": "Juazeiro do Norte",
+      "clue": "CE",
+      "aliases": []
+    },
+    {
+      "name": "Juiz de Fora",
+      "clue": "MG",
+      "aliases": []
+    },
+    {
+      "name": "Jundiaí",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Limeira",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Londrina",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Macapá",
+      "clue": "AP",
+      "aliases": []
+    },
+    {
+      "name": "Maceió",
+      "clue": "AL",
+      "aliases": []
+    },
+    {
+      "name": "Manaus",
+      "clue": "AM",
+      "aliases": []
+    },
+    {
+      "name": "Maringá",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Mauá",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Mogi das Cruzes",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Montes Claros",
+      "clue": "MG",
+      "aliases": []
+    },
+    {
+      "name": "Natal",
+      "clue": "RN",
+      "aliases": []
+    },
+    {
+      "name": "Niterói",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Nova Iguaçu",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Olinda",
+      "clue": "PE",
+      "aliases": []
+    },
+    {
+      "name": "Osasco",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Palmas",
+      "clue": "TO",
+      "aliases": []
+    },
+    {
+      "name": "Paulista",
+      "clue": "PE",
+      "aliases": []
+    },
+    {
+      "name": "Pelotas",
+      "clue": "RS",
+      "aliases": []
+    },
+    {
+      "name": "Petrolina",
+      "clue": "PE",
+      "aliases": []
+    },
+    {
+      "name": "Petrópolis",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Piracicaba",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Ponta Grossa",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Porto Alegre",
+      "clue": "RS",
+      "aliases": []
+    },
+    {
+      "name": "Porto Velho",
+      "clue": "RO",
+      "aliases": []
+    },
+    {
+      "name": "Praia Grande",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Recife",
+      "clue": "PE",
+      "aliases": []
+    },
+    {
+      "name": "Ribeirão das Neves",
+      "clue": "MG",
+      "aliases": []
+    },
+    {
+      "name": "Ribeirão Preto",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Rio Branco",
+      "clue": "AC",
+      "aliases": []
+    },
+    {
+      "name": "Rio de Janeiro",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Salvador",
+      "clue": "BA",
+      "aliases": []
+    },
+    {
+      "name": "Santarém",
+      "clue": "PA",
+      "aliases": []
+    },
+    {
+      "name": "Santo André",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Santos",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "São Bernardo do Campo",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "São Gonçalo",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "São João de Meriti",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "São José do Rio Preto",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "São José dos Campos",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "São José dos Pinhais",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "São Luís",
+      "clue": "MA",
+      "aliases": []
+    },
+    {
+      "name": "São Paulo",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "São Vicente",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Serra",
+      "clue": "ES",
+      "aliases": []
+    },
+    {
+      "name": "Sorocaba",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Sumaré",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Suzano",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Taubaté",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Teresina",
+      "clue": "PI",
+      "aliases": []
+    },
+    {
+      "name": "Uberaba",
+      "clue": "MG",
+      "aliases": []
+    },
+    {
+      "name": "Uberlândia",
+      "clue": "MG",
+      "aliases": []
+    },
+    {
+      "name": "Várzea Grande",
+      "clue": "MT",
+      "aliases": []
+    },
+    {
+      "name": "Vila Velha",
+      "clue": "ES",
+      "aliases": []
+    },
+    {
+      "name": "Vitória",
+      "clue": "ES",
+      "aliases": []
+    },
+    {
+      "name": "Vitória da Conquista",
+      "clue": "BA",
+      "aliases": []
+    }
+  ]
+}

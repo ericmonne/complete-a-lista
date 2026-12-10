@@ -1,0 +1,179 @@
+{
+  "slug": "cidades-letra-w",
+  "title": "Cidades que começam com a letra W",
+  "category": "Geografia",
+  "subcategory": "Cidades por Letra",
+  "clueLabel": "País",
+  "description": "Cidades mundiais conhecidas ou populosas que começam com a letra W.",
+  "tags": [
+    "cidades",
+    "geografia",
+    "letra w",
+    "mundo"
+  ],
+  "items": [
+    {
+      "name": "Waco",
+      "clue": "USA"
+    },
+    {
+      "name": "Wagga Wagga",
+      "clue": "AUS"
+    },
+    {
+      "name": "Wakefield",
+      "clue": "GBR"
+    },
+    {
+      "name": "Walsall",
+      "clue": "GBR"
+    },
+    {
+      "name": "Warrington",
+      "clue": "GBR"
+    },
+    {
+      "name": "Washington",
+      "clue": "USA",
+      "aliases": [
+        "Washington, D.C.",
+        "Washington DC"
+      ]
+    },
+    {
+      "name": "Waterford",
+      "clue": "IRL"
+    },
+    {
+      "name": "Waterloo",
+      "clue": "CAN"
+    },
+    {
+      "name": "Watford",
+      "clue": "GBR"
+    },
+    {
+      "name": "Weifang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Weimar",
+      "clue": "DEU"
+    },
+    {
+      "name": "Wellington",
+      "clue": "NZL"
+    },
+    {
+      "name": "Wenzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "West Palm Beach",
+      "clue": "USA"
+    },
+    {
+      "name": "Whitehorse",
+      "clue": "CAN"
+    },
+    {
+      "name": "Wichita",
+      "clue": "USA"
+    },
+    {
+      "name": "Wiesbaden",
+      "clue": "DEU"
+    },
+    {
+      "name": "Willemstad",
+      "clue": "CUW"
+    },
+    {
+      "name": "Wilmington",
+      "clue": "USA"
+    },
+    {
+      "name": "Winchester",
+      "clue": "GBR"
+    },
+    {
+      "name": "Windhoek",
+      "clue": "NAM"
+    },
+    {
+      "name": "Windsor",
+      "clue": "CAN"
+    },
+    {
+      "name": "Winnipeg",
+      "clue": "CAN"
+    },
+    {
+      "name": "Winston-Salem",
+      "clue": "USA"
+    },
+    {
+      "name": "Winterthur",
+      "clue": "CHE"
+    },
+    {
+      "name": "Wittenberg",
+      "clue": "DEU",
+      "aliases": [
+        "Lutherstadt Wittenberg"
+      ]
+    },
+    {
+      "name": "Woking",
+      "clue": "GBR"
+    },
+    {
+      "name": "Wolfsburg",
+      "clue": "DEU"
+    },
+    {
+      "name": "Wollongong",
+      "clue": "AUS"
+    },
+    {
+      "name": "Wolverhampton",
+      "clue": "GBR"
+    },
+    {
+      "name": "Worcester",
+      "clue": "GBR"
+    },
+    {
+      "name": "Worms",
+      "clue": "DEU"
+    },
+    {
+      "name": "Wrocław",
+      "clue": "POL",
+      "aliases": [
+        "Breslávia",
+        "Breslau"
+      ]
+    },
+    {
+      "name": "Wuhan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Wuhu",
+      "clue": "CHN"
+    },
+    {
+      "name": "Wuppertal",
+      "clue": "DEU"
+    },
+    {
+      "name": "Würzburg",
+      "clue": "DEU"
+    },
+    {
+      "name": "Wuxi",
+      "clue": "CHN"
+    }
+  ]
+}

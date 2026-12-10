@@ -1,0 +1,313 @@
+{
+  "slug": "cidades-letra-b",
+  "title": "Cidades que começam com a letra B",
+  "category": "Geografia",
+  "subcategory": "Cidades por Letra",
+  "clueLabel": "País",
+  "description": "As 50 cidades brasileiras e mundiais mais famosas que começam com a letra B, com a sigla do país.",
+  "tags": [
+    "cidades",
+    "geografia",
+    "letra b",
+    "brasil",
+    "mundo"
+  ],
+  "items": [
+    {
+      "name": "Bagdá",
+      "clue": "IRQ",
+      "aliases": [
+        "Baghdad",
+        "Bagdad"
+      ]
+    },
+    {
+      "name": "Baku",
+      "clue": "AZE",
+      "aliases": []
+    },
+    {
+      "name": "Balneário Camboriú",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Baltimore",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Bamako",
+      "clue": "MLI",
+      "aliases": []
+    },
+    {
+      "name": "Bandung",
+      "clue": "INA",
+      "aliases": []
+    },
+    {
+      "name": "Bangalore",
+      "clue": "IND",
+      "aliases": [
+        "Bengaluru"
+      ]
+    },
+    {
+      "name": "Bangkok",
+      "clue": "THA",
+      "aliases": [
+        "Bangcoc",
+        "Banguecoque"
+      ]
+    },
+    {
+      "name": "Barcelona",
+      "clue": "ESP",
+      "aliases": []
+    },
+    {
+      "name": "Bari",
+      "clue": "ITA",
+      "aliases": []
+    },
+    {
+      "name": "Bariloche",
+      "clue": "ARG",
+      "aliases": [
+        "San Carlos de Bariloche"
+      ]
+    },
+    {
+      "name": "Barranquilla",
+      "clue": "COL",
+      "aliases": []
+    },
+    {
+      "name": "Barretos",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Barueri",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Basileia",
+      "clue": "SUI",
+      "aliases": [
+        "Basel",
+        "Bâle"
+      ]
+    },
+    {
+      "name": "Bauru",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Beirute",
+      "clue": "LBN",
+      "aliases": [
+        "Beirut"
+      ]
+    },
+    {
+      "name": "Belém",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Belfast",
+      "clue": "GBR",
+      "aliases": []
+    },
+    {
+      "name": "Belgrado",
+      "clue": "SRB",
+      "aliases": [
+        "Belgrade",
+        "Beograd"
+      ]
+    },
+    {
+      "name": "Belo Horizonte",
+      "clue": "BRA",
+      "aliases": [
+        "BH"
+      ]
+    },
+    {
+      "name": "Bento Gonçalves",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Bérgamo",
+      "clue": "ITA",
+      "aliases": []
+    },
+    {
+      "name": "Bergen",
+      "clue": "NOR",
+      "aliases": []
+    },
+    {
+      "name": "Berlim",
+      "clue": "GER",
+      "aliases": [
+        "Berlin"
+      ]
+    },
+    {
+      "name": "Berna",
+      "clue": "SUI",
+      "aliases": [
+        "Bern",
+        "Berne"
+      ]
+    },
+    {
+      "name": "Betim",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Bilbao",
+      "clue": "ESP",
+      "aliases": [
+        "Bilbau"
+      ]
+    },
+    {
+      "name": "Birmingham",
+      "clue": "GBR",
+      "aliases": []
+    },
+    {
+      "name": "Blumenau",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Boa Vista",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Bogotá",
+      "clue": "COL",
+      "aliases": []
+    },
+    {
+      "name": "Bolonha",
+      "clue": "ITA",
+      "aliases": [
+        "Bologna"
+      ]
+    },
+    {
+      "name": "Bombaim",
+      "clue": "IND",
+      "aliases": [
+        "Mumbai"
+      ]
+    },
+    {
+      "name": "Bordeaux",
+      "clue": "FRA",
+      "aliases": [
+        "Bordéus"
+      ]
+    },
+    {
+      "name": "Boston",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Botucatu",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Braga",
+      "clue": "POR",
+      "aliases": []
+    },
+    {
+      "name": "Brasília",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Bratislava",
+      "clue": "SVK",
+      "aliases": []
+    },
+    {
+      "name": "Bremen",
+      "clue": "GER",
+      "aliases": []
+    },
+    {
+      "name": "Bréscia",
+      "clue": "ITA",
+      "aliases": []
+    },
+    {
+      "name": "Brisbane",
+      "clue": "AUS",
+      "aliases": []
+    },
+    {
+      "name": "Bristol",
+      "clue": "GBR",
+      "aliases": []
+    },
+    {
+      "name": "Bruges",
+      "clue": "BEL",
+      "aliases": [
+        "Brugge"
+      ]
+    },
+    {
+      "name": "Bruxelas",
+      "clue": "BEL",
+      "aliases": [
+        "Brussels",
+        "Bruxelles",
+        "Brussel"
+      ]
+    },
+    {
+      "name": "Bucareste",
+      "clue": "ROU",
+      "aliases": [
+        "Bucharest",
+        "București"
+      ]
+    },
+    {
+      "name": "Budapeste",
+      "clue": "HUN",
+      "aliases": [
+        "Budapest"
+      ]
+    },
+    {
+      "name": "Buenos Aires",
+      "clue": "ARG",
+      "aliases": []
+    },
+    {
+      "name": "Busan",
+      "clue": "KOR",
+      "aliases": [
+        "Pusan"
+      ]
+    }
+  ]
+}

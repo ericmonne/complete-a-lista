@@ -1,0 +1,294 @@
+{
+  "slug": "cidades-letra-m",
+  "title": "Cidades que começam com a letra M",
+  "category": "Geografia",
+  "subcategory": "Cidades por Letra",
+  "clueLabel": "País",
+  "description": "Principais cidades do Brasil e do mundo que começam com a letra M, com a sigla do país.",
+  "tags": [
+    "cidades",
+    "geografia",
+    "letra m",
+    "brasil",
+    "mundo"
+  ],
+  "items": [
+    {
+      "name": "Macaé",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Macapá",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Maceió",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Madri",
+      "clue": "ESP",
+      "aliases": [
+        "Madrid"
+      ]
+    },
+    {
+      "name": "Magé",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Málaga",
+      "clue": "ESP",
+      "aliases": []
+    },
+    {
+      "name": "Malmö",
+      "clue": "SWE",
+      "aliases": []
+    },
+    {
+      "name": "Manágua",
+      "clue": "NIC",
+      "aliases": []
+    },
+    {
+      "name": "Manaus",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Manchester",
+      "clue": "GBR",
+      "aliases": []
+    },
+    {
+      "name": "Mandalay",
+      "clue": "MMR",
+      "aliases": []
+    },
+    {
+      "name": "Manila",
+      "clue": "PHL",
+      "aliases": []
+    },
+    {
+      "name": "Mannheim",
+      "clue": "GER",
+      "aliases": []
+    },
+    {
+      "name": "Maputo",
+      "clue": "MOZ",
+      "aliases": []
+    },
+    {
+      "name": "Mar del Plata",
+      "clue": "ARG",
+      "aliases": []
+    },
+    {
+      "name": "Marabá",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Maracaibo",
+      "clue": "VEN",
+      "aliases": []
+    },
+    {
+      "name": "Maracanaú",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Mariana",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Maricá",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Marília",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Maringá",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Marrakesh",
+      "clue": "MAR",
+      "aliases": [
+        "Marrakech",
+        "Marraquexe"
+      ]
+    },
+    {
+      "name": "Marselha",
+      "clue": "FRA",
+      "aliases": [
+        "Marseille"
+      ]
+    },
+    {
+      "name": "Mascate",
+      "clue": "OMN",
+      "aliases": [
+        "Muscat"
+      ]
+    },
+    {
+      "name": "Mashhad",
+      "clue": "IRN",
+      "aliases": []
+    },
+    {
+      "name": "Mauá",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Meca",
+      "clue": "SAU",
+      "aliases": [
+        "Makkah",
+        "Mecca"
+      ]
+    },
+    {
+      "name": "Medan",
+      "clue": "IDN",
+      "aliases": []
+    },
+    {
+      "name": "Medellín",
+      "clue": "COL",
+      "aliases": []
+    },
+    {
+      "name": "Medina",
+      "clue": "SAU",
+      "aliases": []
+    },
+    {
+      "name": "Melbourne",
+      "clue": "AUS",
+      "aliases": []
+    },
+    {
+      "name": "Memphis",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Mendoza",
+      "clue": "ARG",
+      "aliases": []
+    },
+    {
+      "name": "Mérida",
+      "clue": "MEX",
+      "aliases": []
+    },
+    {
+      "name": "Miami",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Milão",
+      "clue": "ITA",
+      "aliases": [
+        "Milan",
+        "Milano"
+      ]
+    },
+    {
+      "name": "Milwaukee",
+      "clue": "USA",
+      "aliases": []
+    },
+    {
+      "name": "Minneapolis",
+      "clue": "USA",
+      "aliases": [
+        "Mineápolis"
+      ]
+    },
+    {
+      "name": "Minsk",
+      "clue": "BLR",
+      "aliases": []
+    },
+    {
+      "name": "Mogadíscio",
+      "clue": "SOM",
+      "aliases": [
+        "Mogadishu"
+      ]
+    },
+    {
+      "name": "Mogi das Cruzes",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Mônaco",
+      "clue": "MCO",
+      "aliases": []
+    },
+    {
+      "name": "Monterrey",
+      "clue": "MEX",
+      "aliases": []
+    },
+    {
+      "name": "Montes Claros",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Montevidéu",
+      "clue": "URU",
+      "aliases": [
+        "Montevideo"
+      ]
+    },
+    {
+      "name": "Montreal",
+      "clue": "CAN",
+      "aliases": []
+    },
+    {
+      "name": "Moscou",
+      "clue": "RUS",
+      "aliases": [
+        "Moscow",
+        "Moskva"
+      ]
+    },
+    {
+      "name": "Mossoró",
+      "clue": "BRA",
+      "aliases": []
+    },
+    {
+      "name": "Munique",
+      "clue": "GER",
+      "aliases": [
+        "München",
+        "Munich"
+      ]
+    }
+  ]
+}

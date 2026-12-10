@@ -1,0 +1,136 @@
+{
+  "slug": "cidades-letra-y",
+  "title": "Cidades que começam com a letra Y",
+  "category": "Geografia",
+  "subcategory": "Cidades por Letra",
+  "clueLabel": "País",
+  "description": "Cidades mundiais conhecidas ou populosas que começam com a letra Y.",
+  "tags": [
+    "cidades",
+    "geografia",
+    "letra y",
+    "mundo"
+  ],
+  "items": [
+    {
+      "name": "Yakima",
+      "clue": "USA"
+    },
+    {
+      "name": "Yakutsk",
+      "clue": "RUS"
+    },
+    {
+      "name": "Yamoussoukro",
+      "clue": "CIV"
+    },
+    {
+      "name": "Yanbu",
+      "clue": "SAU"
+    },
+    {
+      "name": "Yangon",
+      "clue": "MMR",
+      "aliases": [
+        "Rangum",
+        "Rangoon"
+      ]
+    },
+    {
+      "name": "Yantai",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yaoundé",
+      "clue": "CMR",
+      "aliases": [
+        "Iaundê"
+      ]
+    },
+    {
+      "name": "Yaren",
+      "clue": "NRU"
+    },
+    {
+      "name": "Yaroslavl",
+      "clue": "RUS"
+    },
+    {
+      "name": "Yazd",
+      "clue": "IRN"
+    },
+    {
+      "name": "Yekaterinburg",
+      "clue": "RUS",
+      "aliases": [
+        "Ecaterimburgo"
+      ]
+    },
+    {
+      "name": "Yellowknife",
+      "clue": "CAN"
+    },
+    {
+      "name": "Yerevan",
+      "clue": "ARM",
+      "aliases": [
+        "Erevan",
+        "Ierevan"
+      ]
+    },
+    {
+      "name": "Yichang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yinchuan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yiwu",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yogyakarta",
+      "clue": "IDN",
+      "aliases": [
+        "Jogjakarta"
+      ]
+    },
+    {
+      "name": "Yokohama",
+      "clue": "JPN"
+    },
+    {
+      "name": "Yokosuka",
+      "clue": "JPN"
+    },
+    {
+      "name": "Yonkers",
+      "clue": "USA"
+    },
+    {
+      "name": "Yopal",
+      "clue": "COL"
+    },
+    {
+      "name": "York",
+      "clue": "GBR"
+    },
+    {
+      "name": "Ypres",
+      "clue": "BEL",
+      "aliases": [
+        "Ieper"
+      ]
+    },
+    {
+      "name": "Yueyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yuma",
+      "clue": "USA"
+    }
+  ]
+}
