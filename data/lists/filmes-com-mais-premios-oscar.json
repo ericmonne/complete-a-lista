@@ -2,6 +2,7 @@
   "slug": "filmes-com-mais-premios-oscar",
   "title": "Filmes com mais prêmios do Oscar",
   "category": "Cinema",
+  "subcategory": "Filmes",
   "yearsLabel": "Ano",
   "description": "Todos os filmes que venceram 5 ou mais Oscars competitivos na história (com o total de estatuetas entre parênteses).",
   "tags": [

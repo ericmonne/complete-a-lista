@@ -1,0 +1,23 @@
+{
+  "slug": "discos-de-the-beatles",
+  "title": "Todos os discos de The Beatles",
+  "category": "Música",
+  "subcategory": "Rock",
+  "description": "Todos os 13 álbuns de estúdio oficiais da discografia de The Beatles, lançados entre 1963 e 1970.",
+  "tags": ["the beatles", "beatles", "álbuns", "discos", "música", "rock", "discografia"],
+  "items": [
+    { "name": "A Hard Day's Night", "suffix": "(1964)", "aliases": ["Hard Day's Night"] },
+    { "name": "Abbey Road", "suffix": "(1969)", "aliases": [] },
+    { "name": "Beatles for Sale", "suffix": "(1964)", "aliases": [] },
+    { "name": "Help!", "suffix": "(1965)", "aliases": [] },
+    { "name": "Let It Be", "suffix": "(1970)", "aliases": [] },
+    { "name": "Magical Mystery Tour", "suffix": "(1967)", "aliases": [] },
+    { "name": "Please Please Me", "suffix": "(1963)", "aliases": [] },
+    { "name": "Revolver", "suffix": "(1966)", "aliases": [] },
+    { "name": "Rubber Soul", "suffix": "(1965)", "aliases": [] },
+    { "name": "Sgt. Pepper's Lonely Hearts Club Band", "suffix": "(1967)", "aliases": ["Sgt. Pepper's", "Sgt Peppers"] },
+    { "name": "The Beatles", "suffix": "(1968)", "aliases": ["The White Album", "White Album", "Álbum Branco"] },
+    { "name": "With the Beatles", "suffix": "(1963)", "aliases": [] },
+    { "name": "Yellow Submarine", "suffix": "(1969)", "aliases": [] }
+  ]
+}

@@ -2,6 +2,7 @@
   "slug": "filmes-vencedores-oscar-melhor-filme",
   "title": "Filmes vencedores do Oscar de Melhor Filme",
   "category": "Cinema",
+  "subcategory": "Filmes",
   "description": "Todos os 98 vencedores do Oscar de Melhor Filme (1927–2025), com o ano entre parênteses como dica e aceitando títulos em português e no original.",
   "tags": ["oscar", "melhor filme", "cinema", "prêmios", "academia"],
   "items": [

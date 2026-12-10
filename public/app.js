@@ -42,6 +42,7 @@ const state = {
   sidebarQuery: '',
   catalogQuery: '',
   catalogCategory: '',
+  catalogSubcategory: '',
   catalogLang: '',
   idiomasQuery: '',
   idiomasLang: '',
@@ -367,6 +368,7 @@ function filterListsLocal(lists, query) {
     const haystack = [
       list.title,
       list.category,
+      list.subcategory,
       list.language,
       list.languageLabel,
       list.description,
@@ -376,6 +378,26 @@ function filterListsLocal(lists, query) {
       .join(' ');
     return haystack.includes(q);
   });
+}
+
+function renderSidebarListLink(list, activeSlug) {
+  const progress = getListProgress(list.slug);
+  const foundCount = progress.foundIds.length;
+  const isCompleted = list.itemCount > 0 && foundCount >= list.itemCount;
+  const isActive = list.slug === activeSlug;
+  const classes = ['sidebar-list-link'];
+  if (isActive) classes.push('active');
+  if (isCompleted) classes.push('completed');
+
+  const badgeText =
+    foundCount > 0 ? `${foundCount}/${list.itemCount}` : `${list.itemCount}`;
+
+  return `
+    <a href="${toHref(`/jogo/${encodeURIComponent(list.slug)}`)}" class="${classes.join(' ')}" title="${escapeHtml(list.title)}" data-link>
+      <span class="sidebar-list-title">${escapeHtml(list.title)}</span>
+      <span class="count-pill">${escapeHtml(badgeText)}</span>
+    </a>
+  `;
 }
 
 function renderSidebarGroupHtml(groups, activeSlug, query) {
@@ -395,27 +417,36 @@ function renderSidebarGroupHtml(groups, activeSlug, query) {
     if (containsActive) containsActiveGroup = true;
     const shouldOpen = Boolean(query) || containsActive;
 
-    const itemsHtml = matchingLists
-      .map((list) => {
-        const progress = getListProgress(list.slug);
-        const foundCount = progress.foundIds.length;
-        const isCompleted = list.itemCount > 0 && foundCount >= list.itemCount;
-        const isActive = list.slug === activeSlug;
-        const classes = ['sidebar-list-link'];
-        if (isActive) classes.push('active');
-        if (isCompleted) classes.push('completed');
-
-        const badgeText =
-          foundCount > 0 ? `${foundCount}/${list.itemCount}` : `${list.itemCount}`;
-
-        return `
-          <a href="${toHref(`/jogo/${encodeURIComponent(list.slug)}`)}" class="${classes.join(' ')}" title="${escapeHtml(list.title)}" data-link>
-            <span class="sidebar-list-title">${escapeHtml(list.title)}</span>
-            <span class="count-pill">${escapeHtml(badgeText)}</span>
-          </a>
-        `;
-      })
-      .join('');
+    let innerHtml = '';
+    if (group.subcategories && group.subcategories.length > 0) {
+      const subParts = [];
+      for (const sub of group.subcategories) {
+        const subMatches = query ? filterListsLocal(sub.lists, query) : sub.lists;
+        if (subMatches.length === 0) continue;
+        const subContainsActive = subMatches.some((l) => l.slug === activeSlug);
+        const subOpen = Boolean(query) || subContainsActive;
+        subParts.push(`
+          <details class="subcategory-toggle" ${subOpen ? 'open' : ''}>
+            <summary class="subcategory-summary">
+              <span class="subcategory-summary-left">
+                <span class="subcategory-arrow" aria-hidden="true">▸</span>
+                <span>${escapeHtml(sub.name)}</span>
+              </span>
+              <span class="count-pill">${subMatches.length}</span>
+            </summary>
+            <div class="subcategory-list">
+              ${subMatches.map((list) => renderSidebarListLink(list, activeSlug)).join('')}
+            </div>
+          </details>
+        `);
+      }
+      const ungrouped = group.ungroupedLists || [];
+      const ungroupedMatches = query ? filterListsLocal(ungrouped, query) : ungrouped;
+      const ungroupedHtml = ungroupedMatches.map((list) => renderSidebarListLink(list, activeSlug)).join('');
+      innerHtml = `${subParts.join('')}${ungroupedHtml}`;
+    } else {
+      innerHtml = matchingLists.map((list) => renderSidebarListLink(list, activeSlug)).join('');
+    }
 
     html.push(`
       <details class="category-toggle" ${shouldOpen ? 'open' : ''}>
@@ -427,7 +458,7 @@ function renderSidebarGroupHtml(groups, activeSlug, query) {
           <span class="count-pill">${matchingLists.length}</span>
         </summary>
         <div class="category-list">
-          ${itemsHtml}
+          ${innerHtml}
         </div>
       </details>
     `);
@@ -519,6 +550,7 @@ function renderListCard(list) {
       <div class="list-card-top">
         <div class="badge-group">
           <span class="category-badge">${escapeHtml(list.category)}</span>
+          ${list.subcategory ? `<span class="subcategory-badge">${escapeHtml(list.subcategory)}</span>` : ''}
           ${isPracticeLang ? `<span class="lang-badge">${escapeHtml(list.languageLabel || list.language.toUpperCase())}</span>` : ''}
         </div>
         <span class="items-badge">${list.itemCount} itens</span>
@@ -603,6 +635,7 @@ function renderCatalogView() {
   const filtered = filterListsLocal(state.lists, state.catalogQuery).filter((list) => {
     if (state.catalogLang && (list.language || 'pt') !== state.catalogLang) return false;
     if (state.catalogCategory && list.category !== state.catalogCategory) return false;
+    if (state.catalogSubcategory && list.subcategory !== state.catalogSubcategory) return false;
     return true;
   });
 
@@ -629,6 +662,26 @@ function renderCatalogView() {
           (cat) => `
           <button type="button" class="filter-pill ${state.catalogCategory === cat.name ? 'active' : ''}" data-cat="${escapeHtml(cat.name)}">
             ${escapeHtml(cat.name)} (${cat.count})
+          </button>`
+        )
+      ].join('')
+    : '';
+
+  const selectedCategoryObj = state.catalogCategory
+    ? availableCategories.find((cat) => cat.name === state.catalogCategory)
+    : null;
+  const availableSubcategories =
+    selectedCategoryObj && Array.isArray(selectedCategoryObj.subcategories)
+      ? selectedCategoryObj.subcategories
+      : [];
+
+  const subcatPillsHtml = availableSubcategories.length > 0
+    ? [
+        `<button type="button" class="filter-pill ${state.catalogSubcategory === '' ? 'active' : ''}" data-subcat="">Todas em ${escapeHtml(selectedCategoryObj.name)}</button>`,
+        ...availableSubcategories.map(
+          (sub) => `
+          <button type="button" class="filter-pill ${state.catalogSubcategory === sub.name ? 'active' : ''}" data-subcat="${escapeHtml(sub.name)}">
+            ${escapeHtml(sub.name)} (${sub.count})
           </button>`
         )
       ].join('')
@@ -667,6 +720,11 @@ function renderCatalogView() {
           ? `<div class="filter-pills" id="catalog-filter-pills">${categoryPillsHtml}</div>`
           : ''
       }
+      ${
+        subcatPillsHtml
+          ? `<div class="filter-pills" id="catalog-subcat-pills">${subcatPillsHtml}</div>`
+          : ''
+      }
     </div>
 
     ${
@@ -695,6 +753,7 @@ function renderCatalogView() {
       state.catalogLang = btn.getAttribute('data-lang') || '';
       if (state.catalogLang && state.catalogLang !== 'pt') {
         state.catalogCategory = '';
+        state.catalogSubcategory = '';
       }
       renderCatalogView();
     });
@@ -703,6 +762,14 @@ function renderCatalogView() {
   document.querySelectorAll('#catalog-filter-pills .filter-pill').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.catalogCategory = btn.getAttribute('data-cat') || '';
+      state.catalogSubcategory = '';
+      renderCatalogView();
+    });
+  });
+
+  document.querySelectorAll('#catalog-subcat-pills .filter-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.catalogSubcategory = btn.getAttribute('data-subcat') || '';
       renderCatalogView();
     });
   });
@@ -944,6 +1011,7 @@ function renderGameView(list) {
       <a href="${toHref(isPracticeLang ? '/idiomas' : '/listas')}" data-link>${isPracticeLang ? 'Idiomas' : 'Todas as Listas'}</a>
       <span>/</span>
       <span>${escapeHtml(isPracticeLang ? list.languageLabel : list.category)}</span>
+      ${!isPracticeLang && list.subcategory ? `<span>/</span><span>${escapeHtml(list.subcategory)}</span>` : ''}
       <span>/</span>
       <strong>${escapeHtml(list.title)}</strong>
     </nav>
@@ -953,6 +1021,7 @@ function renderGameView(list) {
         <div>
           <div class="badge-group">
             <span class="category-badge">${escapeHtml(list.category)}</span>
+            ${list.subcategory ? `<span class="subcategory-badge">${escapeHtml(list.subcategory)}</span>` : ''}
             ${isPracticeLang ? `<span class="lang-badge">${escapeHtml(list.languageLabel)}</span>` : ''}
           </div>
           <h1 class="game-title">${escapeHtml(list.title)}</h1>

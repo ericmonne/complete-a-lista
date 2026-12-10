@@ -2,6 +2,7 @@
   "slug": "200-filmes-franquias-de-animacao",
   "title": "Filmes e franquias de animação mais famosos",
   "category": "Cinema",
+  "subcategory": "Filmes",
   "yearsLabel": "Ano",
   "description": "Os 200 filmes e franquias de animação mais famosos do cinema (Disney, Pixar, DreamWorks, Studio Ghibli, Illumination e mais, com sequências agrupadas na franquia).",
   "tags": [

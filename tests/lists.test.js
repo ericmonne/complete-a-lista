@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 178 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 185 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 178, 'Should load all 178 lists (114 PT + 32 EN + 32 ES)');
+  assert.equal(lists.length, 185, 'Should load all 185 lists (121 PT + 32 EN + 32 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -147,7 +147,14 @@ test('loadAllLists loads all 178 lists sorted alphabetically and validates item 
     'temperos',
     'jogos-de-tabuleiro',
     'comida-por-paises',
-    'lista-de-supermercado'
+    'lista-de-supermercado',
+    'discos-da-taylor-swift',
+    '100-musicas-mais-famosas-taylor-swift',
+    'discos-de-the-beatles',
+    '100-musicas-mais-famosas-the-beatles',
+    '100-musicas-mais-famosas-queen',
+    'linguagens-de-programacao',
+    '100-sobrenomes-mais-comuns-brasil'
   ];
 
   const slugSet = new Set(lists.map((l) => l.slug));
@@ -727,12 +734,77 @@ test('themed categories, nature, letter-excluded names, and country dishes satis
   }
 });
 
+test('subcategories organize Cinema and Música and new artist, tech, and surname lists validate', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const categories = groupByCategory(lists.filter((l) => l.language === 'pt'));
+  const catByName = new Map(categories.map((c) => [c.name, c]));
+
+  const cinema = catByName.get('Cinema');
+  assert.ok(cinema);
+  assert.deepEqual(
+    cinema.subcategories.map((s) => [s.name, s.count]),
+    [
+      ['Elenco e Direção', 3],
+      ['Filmes', 12],
+      ['Personagens', 5]
+    ]
+  );
+  assert.equal(cinema.ungroupedLists.length, 0);
+
+  const musica = catByName.get('Música');
+  assert.ok(musica);
+  assert.deepEqual(
+    musica.subcategories.map((s) => [s.name, s.count]),
+    [
+      ['Música Brasileira', 7],
+      ['Pop', 6],
+      ['Rock', 9]
+    ]
+  );
+  assert.equal(musica.ungroupedLists.length, 3);
+
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+  assert.equal(bySlug.get('discos-da-taylor-swift')?.itemCount, 12);
+  assert.equal(bySlug.get('discos-de-the-beatles')?.itemCount, 13);
+  assert.equal(bySlug.get('100-musicas-mais-famosas-taylor-swift')?.itemCount, 100);
+  assert.equal(bySlug.get('100-musicas-mais-famosas-the-beatles')?.itemCount, 100);
+  assert.equal(bySlug.get('100-musicas-mais-famosas-queen')?.itemCount, 100);
+  assert.ok((bySlug.get('linguagens-de-programacao')?.itemCount || 0) >= 60);
+  assert.equal(bySlug.get('linguagens-de-programacao')?.category, 'Tecnologia');
+  assert.equal(bySlug.get('100-sobrenomes-mais-comuns-brasil')?.itemCount, 100);
+  assert.equal(bySlug.get('100-sobrenomes-mais-comuns-brasil')?.category, 'Nomes');
+
+  for (const slug of ['discos-da-taylor-swift', 'discos-de-the-beatles']) {
+    for (const item of bySlug.get(slug).items) {
+      assert.match(item.suffix, /^\(\d{4}\)$/, `${slug}: invalid year suffix on "${item.name}"`);
+    }
+  }
+
+  for (const slug of [
+    '100-musicas-mais-famosas-taylor-swift',
+    '100-musicas-mais-famosas-the-beatles',
+    '100-musicas-mais-famosas-queen'
+  ]) {
+    const list = bySlug.get(slug);
+    assert.equal(list.hasClues, true);
+    assert.equal(list.clueLabel, 'Álbum');
+    for (const item of list.items) {
+      assert.match(item.suffix, /^\(\d{4}\)$/, `${slug}: invalid year suffix on "${item.name}"`);
+      assert.ok(item.clue.length > 0, `${slug}: missing album clue on "${item.name}"`);
+    }
+  }
+
+  const appJs = fs.readFileSync(path.join(PUBLIC_DIR, 'app.js'), 'utf8');
+  assert.ok(appJs.includes('subcategory-toggle'), 'app.js must render sidebar subcategory folders');
+  assert.ok(appJs.includes('id="catalog-subcat-pills"'), 'app.js must render catalog subcategory filter pills');
+});
+
 test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 178);
-    assert.ok(result.totalCategories >= 16);
+    assert.equal(result.totalLists, 185);
+    assert.ok(result.totalCategories >= 17);
     assert.equal(result.totalLanguages, 2);
 
     const indexHtml = fs.readFileSync(path.join(tempOut, 'index.html'), 'utf8');
@@ -750,8 +822,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 178);
-    assert.equal(listsJson.lists.length, 178);
+    assert.equal(listsJson.total, 185);
+    assert.equal(listsJson.lists.length, 185);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);

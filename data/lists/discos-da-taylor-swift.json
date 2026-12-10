@@ -1,0 +1,22 @@
+{
+  "slug": "discos-da-taylor-swift",
+  "title": "Todos os discos da Taylor Swift",
+  "category": "Música",
+  "subcategory": "Pop",
+  "description": "Todos os 12 álbuns de estúdio originais da carreira de Taylor Swift, do álbum de estreia em 2006 até The Life of a Showgirl em 2025.",
+  "tags": ["taylor swift", "álbuns", "discos", "música", "pop", "discografia"],
+  "items": [
+    { "name": "1989", "suffix": "(2014)", "aliases": ["1989 (Taylor's Version)", "1989 TV"] },
+    { "name": "Evermore", "suffix": "(2020)", "aliases": [] },
+    { "name": "Fearless", "suffix": "(2008)", "aliases": ["Fearless (Taylor's Version)", "Fearless TV"] },
+    { "name": "Folklore", "suffix": "(2020)", "aliases": [] },
+    { "name": "Lover", "suffix": "(2019)", "aliases": [] },
+    { "name": "Midnights", "suffix": "(2022)", "aliases": [] },
+    { "name": "Red", "suffix": "(2012)", "aliases": ["Red (Taylor's Version)", "Red TV"] },
+    { "name": "Reputation", "suffix": "(2017)", "aliases": ["Rep"] },
+    { "name": "Speak Now", "suffix": "(2010)", "aliases": ["Speak Now (Taylor's Version)", "Speak Now TV"] },
+    { "name": "Taylor Swift", "suffix": "(2006)", "aliases": ["Debut", "Taylor Swift Debut"] },
+    { "name": "The Life of a Showgirl", "suffix": "(2025)", "aliases": ["TLOAS", "Showgirl"] },
+    { "name": "The Tortured Poets Department", "suffix": "(2024)", "aliases": ["TTPD", "The Tortured Poets Department: The Anthology"] }
+  ]
+}
