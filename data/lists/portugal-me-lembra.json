@@ -1,0 +1,277 @@
+{
+  "slug": "portugal-me-lembra",
+  "title": "Portugal me lembra",
+  "category": "Isso me lembra",
+  "subcategory": "Países",
+  "language": "pt",
+  "description": "Cidades, doces, gastronomia, música, literatura, história, expressões e símbolos da cultura portuguesa.",
+  "tags": [
+    "portugal",
+    "europa",
+    "paises",
+    "cultura",
+    "associacoes"
+  ],
+  "items": [
+    "Abel Ferreira",
+    "Açores",
+    "Acordo Ortográfico",
+    "Adega",
+    "Alentejo",
+    "Alfama",
+    "Algarve",
+    "Alheira",
+    "Almeida Garrett",
+    "Amália Rodrigues",
+    "Ana Moura",
+    {
+      "name": "António de Oliveira Salazar",
+      "aliases": [
+        "Salazar"
+      ]
+    },
+    "António Guterres",
+    "António Zambujo",
+    "Arroz de pato",
+    "Autocarro",
+    "Aveiro",
+    "Azeite português",
+    "Azulejos portugueses",
+    "Baba de camelo",
+    "Bacalhau",
+    "Bacalhau à Brás",
+    "Bacalhau com natas",
+    "Bairro Alto",
+    {
+      "name": "Bandeira de Portugal",
+      "aliases": [
+        "Verde e vermelho"
+      ]
+    },
+    "Benfica",
+    "Bernardo Silva",
+    "Bica",
+    "Bifana",
+    "Bola de Berlim",
+    {
+      "name": "Bolinho de bacalhau",
+      "aliases": [
+        "Pastel de bacalhau"
+      ]
+    },
+    {
+      "name": "Bondinho de Lisboa",
+      "aliases": [
+        "Elétrico 28"
+      ]
+    },
+    "Braga",
+    "Broa de milho",
+    "Bruno Fernandes",
+    "Cabo da Roca",
+    "Calçada portuguesa",
+    "Caldo verde",
+    "Caravelas",
+    "Carlos do Carmo",
+    "Carlos Lopes",
+    "Carne de porco à alentejana",
+    "Casa de banho",
+    "Cascais",
+    "Castelo de São Jorge",
+    "Chiado",
+    "Chouriço português",
+    "Coimbra",
+    "Comboio",
+    "Convento de Cristo",
+    "Cortiça",
+    "Cozido à portuguesa",
+    "Cravo vermelho",
+    {
+      "name": "Cristiano Ronaldo",
+      "aliases": [
+        "CR7"
+      ]
+    },
+    "Cristo Rei de Almada",
+    "CTT",
+    "Deco",
+    "Descobrimentos",
+    "Diogo Jota",
+    "Dom João VI",
+    "Dom Sebastião",
+    "Douro",
+    "Dulce Pontes",
+    "Eça de Queirós",
+    "Elevador de Santa Justa",
+    "Ensaio sobre a Cegueira",
+    "Escudo português",
+    "Estádio da Luz",
+    "Estádio do Dragão",
+    "Estado Novo português",
+    "Estoril",
+    "Euro",
+    "Euro 2016",
+    "Eusébio",
+    "Évora",
+    "Fado",
+    "Faro",
+    "Fátima",
+    "FC Porto",
+    "Fernando Pessoa",
+    "Fernando Santos",
+    "Fernão de Magalhães",
+    "Filigrana portuguesa",
+    "Fixe",
+    "Florbela Espanca",
+    "Francesinha",
+    "Galo de Barcelos",
+    "Gelado",
+    "Gil Vicente",
+    "Ginjinha",
+    "Giro",
+    "Grândola Vila Morena",
+    "Guimarães",
+    "Guitarra portuguesa",
+    {
+      "name": "Hino de Portugal",
+      "aliases": [
+        "A Portuguesa"
+      ]
+    },
+    "Ilha da Madeira",
+    "Império Português",
+    "Infante D. Henrique",
+    "João Félix",
+    "Jorge Jesus",
+    {
+      "name": "José Mourinho",
+      "aliases": [
+        "Mourinho"
+      ]
+    },
+    {
+      "name": "José Saramago",
+      "aliases": [
+        "Saramago"
+      ]
+    },
+    "Leiria",
+    "Leitão da Bairrada",
+    "Lenços dos namorados",
+    "Liga das Nações",
+    "Língua portuguesa",
+    "Lisboa",
+    "Livraria Lello",
+    {
+      "name": "Luís de Camões",
+      "aliases": [
+        "Camões"
+      ]
+    },
+    "Luís Figo",
+    "Madredeus",
+    "Manoel de Oliveira",
+    "Marcelo Rebelo de Sousa",
+    "Mariza",
+    "Marquês de Pombal",
+    "Miguel Oliveira",
+    "Minho",
+    "Miúdo",
+    "Mosteiro dos Jerónimos",
+    "Nazaré",
+    "Nelson Évora",
+    "Nossa Senhora de Fátima",
+    "Óbidos",
+    "Oceanário de Lisboa",
+    "Ora pois",
+    "Os Lusíadas",
+    "Ovos moles de Aveiro",
+    "Padaria portuguesa",
+    "Padre António Vieira",
+    "Padrão dos Descobrimentos",
+    "Palácio da Pena",
+    "Pão com chouriço",
+    {
+      "name": "Pastel de nata",
+      "aliases": [
+        "Pastel de Belém"
+      ]
+    },
+    "Pastelaria",
+    "Patrícia Mamona",
+    "Paula Rego",
+    "Pedro Álvares Cabral",
+    "Pepe",
+    "Pequeno-almoço",
+    "Polvo à lagareiro",
+    "Ponte 25 de Abril",
+    "Ponte Dom Luís I",
+    "Ponte Vasco da Gama",
+    "Porto",
+    "Praça do Comércio",
+    "Prego no pão",
+    "Queijada de Sintra",
+    "Queijo Serra da Estrela",
+    "Quim Barreiros",
+    "Rafael Leão",
+    "Rainha Santa Isabel",
+    "Rapariga",
+    "Rebuçado",
+    {
+      "name": "Revolução dos Cravos",
+      "aliases": [
+        "25 de Abril"
+      ]
+    },
+    "Ricardinho",
+    "Roberto Leal",
+    "Rosa Mota",
+    "Rúben Dias",
+    "Rui Costa",
+    "Rui Veloso",
+    "Sagres",
+    "Salvador Sobral",
+    "Santo António de Lisboa",
+    "Santuário de Fátima",
+    "Sardinha assada",
+    "Saudade",
+    "Seleção Portuguesa",
+    "Serra da Estrela",
+    "Setúbal",
+    "Sintra",
+    "Sophia de Mello Breyner",
+    "Sotaque lusitano",
+    "Sporting",
+    "Sumo",
+    "Sumol",
+    "Super Bock",
+    "Taberna",
+    "TAP Air Portugal",
+    "Tasca",
+    "Telemóvel",
+    "Telma Monteiro",
+    "Terremoto de Lisboa",
+    "Tony Carreira",
+    "Torre de Belém",
+    "Torre dos Clérigos",
+    "Toucinho do céu",
+    "Trás-os-Montes",
+    "Tratado de Tordesilhas",
+    "Travesseiro de Sintra",
+    "Universidade de Coimbra",
+    "Vasco da Gama",
+    "Viana do Castelo",
+    "Vinho do Douro",
+    "Vinho do Porto",
+    "Vinho verde",
+    "Viseu",
+    "Vitória de Guimarães",
+    "Xutos & Pontapés",
+    {
+      "name": "Zeca Afonso",
+      "aliases": [
+        "José Afonso"
+      ]
+    }
+  ]
+}

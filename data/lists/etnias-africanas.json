@@ -1,0 +1,1134 @@
+{
+  "slug": "etnias-africanas",
+  "title": "Etnias africanas",
+  "category": "Sociedade e Cultura",
+  "language": "pt",
+  "clueLabel": "Região / País",
+  "description": "Principais etnias e povos tradicionais das diferentes regiões do continente africano.",
+  "tags": [
+    "africa",
+    "cultura",
+    "etnias",
+    "povos",
+    "sociedade"
+  ],
+  "items": [
+    {
+      "name": "Acholi",
+      "clue": "África Oriental (Uganda / Sudão do Sul)"
+    },
+    {
+      "name": "Afar",
+      "clue": "Chifre da África (Etiópia / Eritreia / Djibuti)",
+      "aliases": [
+        "Danakil"
+      ]
+    },
+    {
+      "name": "Africânderes",
+      "clue": "África Austral (África do Sul / Namíbia)",
+      "aliases": [
+        "Afrikaner",
+        "Bôeres"
+      ]
+    },
+    {
+      "name": "Agaw",
+      "clue": "Chifre da África (Etiópia / Eritreia)"
+    },
+    {
+      "name": "Agni",
+      "clue": "África Ocidental (Costa do Marfim / Gana)",
+      "aliases": [
+        "Anyi"
+      ]
+    },
+    {
+      "name": "Aka",
+      "clue": "África Central (República Centro-Africana / Congo)",
+      "aliases": [
+        "Biaka"
+      ]
+    },
+    {
+      "name": "Akan",
+      "clue": "África Ocidental (Gana / Costa do Marfim)",
+      "aliases": [
+        "Acãs"
+      ]
+    },
+    {
+      "name": "Akuapem",
+      "clue": "África Ocidental (Gana)"
+    },
+    {
+      "name": "Akyem",
+      "clue": "África Ocidental (Gana)"
+    },
+    {
+      "name": "Alur",
+      "clue": "África Oriental (Uganda / RD Congo)"
+    },
+    {
+      "name": "Amara",
+      "clue": "Chifre da África (Etiópia)",
+      "aliases": [
+        "Amhara"
+      ]
+    },
+    {
+      "name": "Amazighes",
+      "clue": "Norte da África (Marrocos / Argélia / Tunísia)",
+      "aliases": [
+        "Berberes",
+        "Imazighen"
+      ]
+    },
+    {
+      "name": "Ambundu",
+      "clue": "África Central (Angola)",
+      "aliases": [
+        "Mbundu",
+        "Kimbundu",
+        "Quimbundos"
+      ]
+    },
+    {
+      "name": "Antaisaka",
+      "clue": "Oceano Índico (Madagascar)"
+    },
+    {
+      "name": "Antandroy",
+      "clue": "Oceano Índico (Madagascar)"
+    },
+    {
+      "name": "Antemoro",
+      "clue": "Oceano Índico (Madagascar)"
+    },
+    {
+      "name": "Anuak",
+      "clue": "Chifre da África (Etiópia / Sudão do Sul)",
+      "aliases": [
+        "Anyuak"
+      ]
+    },
+    {
+      "name": "Ashanti",
+      "clue": "África Ocidental (Gana)",
+      "aliases": [
+        "Asante",
+        "Axântis"
+      ]
+    },
+    {
+      "name": "Attié",
+      "clue": "África Ocidental (Costa do Marfim)",
+      "aliases": [
+        "Akyé"
+      ]
+    },
+    {
+      "name": "Azande",
+      "clue": "África Central (RD Congo / Sudão do Sul / RCA)",
+      "aliases": [
+        "Zande"
+      ]
+    },
+    {
+      "name": "Baga",
+      "clue": "África Ocidental (Guiné)"
+    },
+    {
+      "name": "Baganda",
+      "clue": "África Oriental (Uganda)",
+      "aliases": [
+        "Ganda"
+      ]
+    },
+    {
+      "name": "Baggara",
+      "clue": "Norte da África / Sahel (Sudão / Chade)"
+    },
+    {
+      "name": "Baka",
+      "clue": "África Central (Camarões / Gabão / Congo)"
+    },
+    {
+      "name": "Bakiga",
+      "clue": "África Oriental (Uganda)",
+      "aliases": [
+        "Kiga"
+      ]
+    },
+    {
+      "name": "Bakongo",
+      "clue": "África Central (RD Congo / Congo / Angola)",
+      "aliases": [
+        "Kongo",
+        "Bacongos"
+      ]
+    },
+    {
+      "name": "Balanta",
+      "clue": "África Ocidental (Guiné-Bissau / Senegal)",
+      "aliases": [
+        "Balantas"
+      ]
+    },
+    {
+      "name": "Bambara",
+      "clue": "África Ocidental (Mali)",
+      "aliases": [
+        "Bamana"
+      ]
+    },
+    {
+      "name": "Bamileke",
+      "clue": "África Central (Camarões)",
+      "aliases": [
+        "Bamiléké"
+      ]
+    },
+    {
+      "name": "Bamum",
+      "clue": "África Central (Camarões)",
+      "aliases": [
+        "Bamoun"
+      ]
+    },
+    {
+      "name": "Banda",
+      "clue": "África Central (República Centro-Africana)"
+    },
+    {
+      "name": "Banyankole",
+      "clue": "África Oriental (Uganda)",
+      "aliases": [
+        "Nkole",
+        "Ankole"
+      ]
+    },
+    {
+      "name": "Banyoro",
+      "clue": "África Oriental (Uganda)",
+      "aliases": [
+        "Nyoro"
+      ]
+    },
+    {
+      "name": "Bara",
+      "clue": "Oceano Índico (Madagascar)"
+    },
+    {
+      "name": "Bari",
+      "clue": "África Oriental (Sudão do Sul)"
+    },
+    {
+      "name": "Bariba",
+      "clue": "África Ocidental (Benim / Nigéria)",
+      "aliases": [
+        "Baatonu"
+      ]
+    },
+    {
+      "name": "Basoga",
+      "clue": "África Oriental (Uganda)",
+      "aliases": [
+        "Soga"
+      ]
+    },
+    {
+      "name": "Bassa",
+      "clue": "África Ocidental (Libéria)"
+    },
+    {
+      "name": "Batoro",
+      "clue": "África Oriental (Uganda)",
+      "aliases": [
+        "Toro"
+      ]
+    },
+    {
+      "name": "Baulé",
+      "clue": "África Ocidental (Costa do Marfim)",
+      "aliases": [
+        "Baoulé"
+      ]
+    },
+    {
+      "name": "Beafada",
+      "clue": "África Ocidental (Guiné-Bissau)",
+      "aliases": [
+        "Biafada"
+      ]
+    },
+    {
+      "name": "Beja",
+      "clue": "Norte da África / Mar Vermelho (Sudão / Eritreia / Egito)"
+    },
+    {
+      "name": "Bemba",
+      "clue": "África Austral (Zâmbia / RD Congo)"
+    },
+    {
+      "name": "Beté",
+      "clue": "África Ocidental (Costa do Marfim)"
+    },
+    {
+      "name": "Beti-Pahuin",
+      "clue": "África Central (Camarões / Gabão / Guiné Equatorial)"
+    },
+    {
+      "name": "Betsileo",
+      "clue": "Oceano Índico (Madagascar)"
+    },
+    {
+      "name": "Betsimisaraka",
+      "clue": "Oceano Índico (Madagascar)"
+    },
+    {
+      "name": "Bijagó",
+      "clue": "África Ocidental (Guiné-Bissau)",
+      "aliases": [
+        "Bijagós",
+        "Bidjogo"
+      ]
+    },
+    {
+      "name": "Birom",
+      "clue": "África Ocidental (Nigéria)",
+      "aliases": [
+        "Berom"
+      ]
+    },
+    {
+      "name": "Bitonga",
+      "clue": "África Austral (Moçambique)"
+    },
+    {
+      "name": "Bobo",
+      "clue": "África Ocidental (Burkina Faso / Mali)"
+    },
+    {
+      "name": "Borana",
+      "clue": "África Oriental (Quênia / Etiópia)"
+    },
+    {
+      "name": "Bozo",
+      "clue": "África Ocidental (Mali)"
+    },
+    {
+      "name": "Bubi",
+      "clue": "África Central (Guiné Equatorial)"
+    },
+    {
+      "name": "Bulu",
+      "clue": "África Central (Camarões)"
+    },
+    {
+      "name": "Cabília",
+      "clue": "Norte da África (Argélia)",
+      "aliases": [
+        "Kabyle",
+        "Cabilas"
+      ]
+    },
+    {
+      "name": "Cabinda",
+      "clue": "África Central (Angola / Congo)",
+      "aliases": [
+        "Fiote"
+      ]
+    },
+    {
+      "name": "Chagga",
+      "clue": "África Oriental (Tanzânia)",
+      "aliases": [
+        "Chaga",
+        "Wachagga"
+      ]
+    },
+    {
+      "name": "Chaoui",
+      "clue": "Norte da África (Argélia)",
+      "aliases": [
+        "Shawiya"
+      ]
+    },
+    {
+      "name": "Chewa",
+      "clue": "África Austral (Malawi / Zâmbia / Moçambique)",
+      "aliases": [
+        "Nyanja"
+      ]
+    },
+    {
+      "name": "Chleuh",
+      "clue": "Norte da África (Marrocos)",
+      "aliases": [
+        "Shilha"
+      ]
+    },
+    {
+      "name": "Chokwe",
+      "clue": "África Central (Angola / RD Congo / Zâmbia)",
+      "aliases": [
+        "Quiocos",
+        "Tchokwe"
+      ]
+    },
+    {
+      "name": "Chopi",
+      "clue": "África Austral (Moçambique)",
+      "aliases": [
+        "Chopis"
+      ]
+    },
+    {
+      "name": "Chuabo",
+      "clue": "África Austral (Moçambique)",
+      "aliases": [
+        "Echuwabo"
+      ]
+    },
+    {
+      "name": "Coptas",
+      "clue": "Norte da África (Egito)",
+      "aliases": [
+        "Copta"
+      ]
+    },
+    {
+      "name": "Dagara",
+      "clue": "África Ocidental (Burkina Faso / Gana)"
+    },
+    {
+      "name": "Dagomba",
+      "clue": "África Ocidental (Gana)"
+    },
+    {
+      "name": "Damara",
+      "clue": "África Austral (Namíbia)"
+    },
+    {
+      "name": "Dan",
+      "clue": "África Ocidental (Costa do Marfim / Libéria)",
+      "aliases": [
+        "Yacouba"
+      ]
+    },
+    {
+      "name": "Dassanech",
+      "clue": "África Oriental (Etiópia / Quênia)"
+    },
+    {
+      "name": "Datooga",
+      "clue": "África Oriental (Tanzânia)"
+    },
+    {
+      "name": "Dida",
+      "clue": "África Ocidental (Costa do Marfim)"
+    },
+    {
+      "name": "Dinka",
+      "clue": "África Oriental (Sudão do Sul)",
+      "aliases": [
+        "Jieng"
+      ]
+    },
+    {
+      "name": "Diola",
+      "clue": "África Ocidental (Senegal / Gâmbia / Guiné-Bissau)",
+      "aliases": [
+        "Jola"
+      ]
+    },
+    {
+      "name": "Dogon",
+      "clue": "África Ocidental (Mali)",
+      "aliases": [
+        "Dogons"
+      ]
+    },
+    {
+      "name": "Duala",
+      "clue": "África Central (Camarões)",
+      "aliases": [
+        "Douala"
+      ]
+    },
+    {
+      "name": "Ebrié",
+      "clue": "África Ocidental (Costa do Marfim)",
+      "aliases": [
+        "Tchaman"
+      ]
+    },
+    {
+      "name": "Edo",
+      "clue": "África Ocidental (Nigéria)",
+      "aliases": [
+        "Bini"
+      ]
+    },
+    {
+      "name": "Efik",
+      "clue": "África Ocidental (Nigéria)"
+    },
+    {
+      "name": "Embu",
+      "clue": "África Oriental (Quênia)"
+    },
+    {
+      "name": "Ewe",
+      "clue": "África Ocidental (Gana / Togo / Benim)",
+      "aliases": [
+        "Jeje"
+      ]
+    },
+    {
+      "name": "Ewondo",
+      "clue": "África Central (Camarões)"
+    },
+    {
+      "name": "Fang",
+      "clue": "África Central (Gabão / Guiné Equatorial / Camarões)"
+    },
+    {
+      "name": "Fante",
+      "clue": "África Ocidental (Gana)",
+      "aliases": [
+        "Fanti"
+      ]
+    },
+    {
+      "name": "Felupe",
+      "clue": "África Ocidental (Guiné-Bissau)"
+    },
+    {
+      "name": "Fon",
+      "clue": "África Ocidental (Benim / Togo)"
+    },
+    {
+      "name": "Frafra",
+      "clue": "África Ocidental (Gana / Burkina Faso)",
+      "aliases": [
+        "Farefare"
+      ]
+    },
+    {
+      "name": "Fula",
+      "clue": "África Ocidental e Sahel (Nigéria / Guiné / Senegal / Mali)",
+      "aliases": [
+        "Fulani",
+        "Peul",
+        "Fulbe"
+      ]
+    },
+    {
+      "name": "Fur",
+      "clue": "Norte da África / Sahel (Sudão - Darfur)"
+    },
+    {
+      "name": "Ga",
+      "clue": "África Ocidental (Gana)",
+      "aliases": [
+        "Ga-Adangbe"
+      ]
+    },
+    {
+      "name": "Gbaya",
+      "clue": "África Central (República Centro-Africana / Camarões)"
+    },
+    {
+      "name": "Gogo",
+      "clue": "África Oriental (Tanzânia)",
+      "aliases": [
+        "Wagogo"
+      ]
+    },
+    {
+      "name": "Gola",
+      "clue": "África Ocidental (Libéria / Serra Leoa)"
+    },
+    {
+      "name": "Gonja",
+      "clue": "África Ocidental (Gana)"
+    },
+    {
+      "name": "Gouro",
+      "clue": "África Ocidental (Costa do Marfim)",
+      "aliases": [
+        "Guro"
+      ]
+    },
+    {
+      "name": "Grebo",
+      "clue": "África Ocidental (Libéria)"
+    },
+    {
+      "name": "Guanche",
+      "clue": "Norte da África / Atlântico (Ilhas Canárias)",
+      "aliases": [
+        "Guanches"
+      ]
+    },
+    {
+      "name": "Gurage",
+      "clue": "Chifre da África (Etiópia)"
+    },
+    {
+      "name": "Gurma",
+      "clue": "África Ocidental (Burkina Faso / Níger / Togo)",
+      "aliases": [
+        "Gourmantché"
+      ]
+    },
+    {
+      "name": "Gusii",
+      "clue": "África Oriental (Quênia)",
+      "aliases": [
+        "Kisii"
+      ]
+    },
+    {
+      "name": "Hadiya",
+      "clue": "Chifre da África (Etiópia)"
+    },
+    {
+      "name": "Hadza",
+      "clue": "África Oriental (Tanzânia)",
+      "aliases": [
+        "Hadzabe"
+      ]
+    },
+    {
+      "name": "Hamer",
+      "clue": "Chifre da África (Etiópia)",
+      "aliases": [
+        "Hamar"
+      ]
+    },
+    {
+      "name": "Harari",
+      "clue": "Chifre da África (Etiópia)"
+    },
+    {
+      "name": "Haratin",
+      "clue": "Norte da África / Saara (Mauritânia / Marrocos)"
+    },
+    {
+      "name": "Haussá",
+      "clue": "África Ocidental (Nigéria / Níger)",
+      "aliases": [
+        "Hausa",
+        "Hauçá"
+      ]
+    },
+    {
+      "name": "Haya",
+      "clue": "África Oriental (Tanzânia)"
+    },
+    {
+      "name": "Hehe",
+      "clue": "África Oriental (Tanzânia)",
+      "aliases": [
+        "Wahehe"
+      ]
+    },
+    {
+      "name": "Hemba",
+      "clue": "África Central (RD Congo)"
+    },
+    {
+      "name": "Herero",
+      "clue": "África Austral (Namíbia / Angola / Botsuana)",
+      "aliases": [
+        "Ovaherero"
+      ]
+    },
+    {
+      "name": "Himba",
+      "clue": "África Austral (Namíbia / Angola)",
+      "aliases": [
+        "Ovahimba"
+      ]
+    },
+    {
+      "name": "Hutu",
+      "clue": "África Oriental (Ruanda / Burundi)",
+      "aliases": [
+        "Bahutu"
+      ]
+    },
+    {
+      "name": "Ibibio",
+      "clue": "África Ocidental (Nigéria)"
+    },
+    {
+      "name": "Ibo",
+      "clue": "África Ocidental (Nigéria)",
+      "aliases": [
+        "Igbo"
+      ]
+    },
+    {
+      "name": "Idoma",
+      "clue": "África Ocidental (Nigéria)"
+    },
+    {
+      "name": "Igala",
+      "clue": "África Ocidental (Nigéria)"
+    },
+    {
+      "name": "Ijaw",
+      "clue": "África Ocidental (Nigéria)",
+      "aliases": [
+        "Izon"
+      ]
+    },
+    {
+      "name": "Iorubá",
+      "clue": "África Ocidental (Nigéria / Benim / Togo)",
+      "aliases": [
+        "Yoruba",
+        "Nagô"
+      ]
+    },
+    {
+      "name": "Iraqw",
+      "clue": "África Oriental (Tanzânia)"
+    },
+    {
+      "name": "Isoko",
+      "clue": "África Ocidental (Nigéria)"
+    },
+    {
+      "name": "Iteso",
+      "clue": "África Oriental (Uganda / Quênia)",
+      "aliases": [
+        "Teso"
+      ]
+    },
+    {
+      "name": "Itsekiri",
+      "clue": "África Ocidental (Nigéria)"
+    },
+    {
+      "name": "Jukun",
+      "clue": "África Ocidental (Nigéria)"
+    },
+    {
+      "name": "Kalanga",
+      "clue": "África Austral (Zimbábue / Botsuana)"
+    },
+    {
+      "name": "Kalenjin",
+      "clue": "África Oriental (Quênia)"
+    },
+    {
+      "name": "Kamba",
+      "clue": "África Oriental (Quênia)",
+      "aliases": [
+        "Akamba"
+      ]
+    },
+    {
+      "name": "Kambata",
+      "clue": "Chifre da África (Etiópia)"
+    },
+    {
+      "name": "Kanuri",
+      "clue": "África Ocidental e Central (Nigéria / Níger / Chade)"
+    },
+    {
+      "name": "Karamojong",
+      "clue": "África Oriental (Uganda)"
+    },
+    {
+      "name": "Kavango",
+      "clue": "África Austral (Namíbia / Angola)"
+    },
+    {
+      "name": "Khoikhoi",
+      "clue": "África Austral (África do Sul / Namíbia)",
+      "aliases": [
+        "Coicois",
+        "Khoi"
+      ]
+    },
+    {
+      "name": "Kikuyu",
+      "clue": "África Oriental (Quênia)",
+      "aliases": [
+        "Gikuyu"
+      ]
+    },
+    {
+      "name": "Kissi",
+      "clue": "África Ocidental (Guiné / Serra Leoa / Libéria)"
+    },
+    {
+      "name": "Kono",
+      "clue": "África Ocidental (Serra Leoa)"
+    },
+    {
+      "name": "Konso",
+      "clue": "Chifre da África (Etiópia)"
+    },
+    {
+      "name": "Kotoko",
+      "clue": "África Central (Camarões / Chade)"
+    },
+    {
+      "name": "Kpelle",
+      "clue": "África Ocidental (Libéria / Guiné)"
+    },
+    {
+      "name": "Kru",
+      "clue": "África Ocidental (Libéria / Costa do Marfim)",
+      "aliases": [
+        "Krumen"
+      ]
+    },
+    {
+      "name": "Kuba",
+      "clue": "África Central (RD Congo)",
+      "aliases": [
+        "Bakuba"
+      ]
+    },
+    {
+      "name": "Kuranko",
+      "clue": "África Ocidental (Serra Leoa / Guiné)",
+      "aliases": [
+        "Koranko"
+      ]
+    },
+    {
+      "name": "Langi",
+      "clue": "África Oriental (Uganda)",
+      "aliases": [
+        "Lango"
+      ]
+    },
+    {
+      "name": "Lega",
+      "clue": "África Central (RD Congo)",
+      "aliases": [
+        "Warega"
+      ]
+    },
+    {
+      "name": "Limba",
+      "clue": "África Ocidental (Serra Leoa)"
+    },
+    {
+      "name": "Lobi",
+      "clue": "África Ocidental (Burkina Faso / Costa do Marfim)"
+    },
+    {
+      "name": "Lomwe",
+      "clue": "África Austral (Moçambique / Malawi)"
+    },
+    {
+      "name": "Lozi",
+      "clue": "África Austral (Zâmbia)",
+      "aliases": [
+        "Barotse"
+      ]
+    },
+    {
+      "name": "Luba",
+      "clue": "África Central (RD Congo)",
+      "aliases": [
+        "Baluba"
+      ]
+    },
+    {
+      "name": "Lugbara",
+      "clue": "África Oriental (Uganda / RD Congo)"
+    },
+    {
+      "name": "Luhya",
+      "clue": "África Oriental (Quênia)",
+      "aliases": [
+        "Abaluhya"
+      ]
+    },
+    {
+      "name": "Lunda",
+      "clue": "África Central (Angola / RD Congo / Zâmbia)"
+    },
+    {
+      "name": "Luo",
+      "clue": "África Oriental (Quênia / Tanzânia)"
+    },
+    {
+      "name": "Luvale",
+      "clue": "África Central e Austral (Zâmbia / Angola)"
+    },
+    {
+      "name": "Macua",
+      "clue": "África Austral (Moçambique)",
+      "aliases": [
+        "Makhuwa",
+        "Macuas"
+      ]
+    },
+    {
+      "name": "Mahafaly",
+      "clue": "Oceano Índico (Madagascar)"
+    },
+    {
+      "name": "Makonde",
+      "clue": "África Austral e Oriental (Moçambique / Tanzânia)",
+      "aliases": [
+        "Maconde"
+      ]
+    },
+    {
+      "name": "Mancanha",
+      "clue": "África Ocidental (Guiné-Bissau)"
+    },
+    {
+      "name": "Mandinga",
+      "clue": "África Ocidental (Mali / Gâmbia / Guiné / Senegal)",
+      "aliases": [
+        "Mandinka",
+        "Malinké"
+      ]
+    },
+    {
+      "name": "Mangbetu",
+      "clue": "África Central (RD Congo)"
+    },
+    {
+      "name": "Manjaco",
+      "clue": "África Ocidental (Guiné-Bissau / Senegal)"
+    },
+    {
+      "name": "Manyika",
+      "clue": "África Austral (Zimbábue / Moçambique)"
+    },
+    {
+      "name": "Masalit",
+      "clue": "Norte da África / Sahel (Sudão / Chade)"
+    },
+    {
+      "name": "Massai",
+      "clue": "África Oriental (Quênia / Tanzânia)",
+      "aliases": [
+        "Maasai"
+      ]
+    },
+    {
+      "name": "Mbuti",
+      "clue": "África Central (RD Congo - Floresta de Ituri)",
+      "aliases": [
+        "Bambuti"
+      ]
+    },
+    {
+      "name": "Mende",
+      "clue": "África Ocidental (Serra Leoa)"
+    },
+    {
+      "name": "Merina",
+      "clue": "Oceano Índico (Madagascar)"
+    },
+    {
+      "name": "Meru",
+      "clue": "África Oriental (Quênia)"
+    },
+    {
+      "name": "Mijikenda",
+      "clue": "África Oriental (Quênia)"
+    },
+    {
+      "name": "Mongo",
+      "clue": "África Central (RD Congo)"
+    },
+    {
+      "name": "Mossi",
+      "clue": "África Ocidental (Burkina Faso)",
+      "aliases": [
+        "Moose"
+      ]
+    },
+    {
+      "name": "Mursi",
+      "clue": "Chifre da África (Etiópia)"
+    },
+    {
+      "name": "Nama",
+      "clue": "África Austral (Namíbia / África do Sul)",
+      "aliases": [
+        "Namaqua"
+      ]
+    },
+    {
+      "name": "Ndebele",
+      "clue": "África Austral (Zimbábue / África do Sul)",
+      "aliases": [
+        "Matabele"
+      ]
+    },
+    {
+      "name": "Ndau",
+      "clue": "África Austral (Moçambique / Zimbábue)"
+    },
+    {
+      "name": "Nganguela",
+      "clue": "África Central (Angola)"
+    },
+    {
+      "name": "Ngoni",
+      "clue": "África Austral (Malawi / Zâmbia / Tanzânia / Moçambique)"
+    },
+    {
+      "name": "Núbios",
+      "clue": "Norte da África (Egito / Sudão)",
+      "aliases": [
+        "Núbio"
+      ]
+    },
+    {
+      "name": "Nuer",
+      "clue": "África Oriental (Sudão do Sul / Etiópia)"
+    },
+    {
+      "name": "Nupe",
+      "clue": "África Ocidental (Nigéria)"
+    },
+    {
+      "name": "Nyamwezi",
+      "clue": "África Oriental (Tanzânia)"
+    },
+    {
+      "name": "Oromo",
+      "clue": "Chifre da África (Etiópia / Quênia)"
+    },
+    {
+      "name": "Ovambo",
+      "clue": "África Austral (Namíbia / Angola)",
+      "aliases": [
+        "Ambo",
+        "Aawambo"
+      ]
+    },
+    {
+      "name": "Ovimbundu",
+      "clue": "África Central (Angola)",
+      "aliases": [
+        "Umbundu"
+      ]
+    },
+    {
+      "name": "Papel",
+      "clue": "África Ocidental (Guiné-Bissau)",
+      "aliases": [
+        "Papéis",
+        "Pepel"
+      ]
+    },
+    {
+      "name": "Pedi",
+      "clue": "África Austral (África do Sul)",
+      "aliases": [
+        "Bapedi"
+      ]
+    },
+    {
+      "name": "Pende",
+      "clue": "África Central (RD Congo)",
+      "aliases": [
+        "Bapende"
+      ]
+    },
+    {
+      "name": "Pokot",
+      "clue": "África Oriental (Quênia / Uganda)"
+    },
+    {
+      "name": "Riffenho",
+      "clue": "Norte da África (Marrocos - Rife)",
+      "aliases": [
+        "Rifian",
+        "Rifenhos"
+      ]
+    },
+    {
+      "name": "Ronga",
+      "clue": "África Austral (Moçambique)"
+    },
+    {
+      "name": "Saharaui",
+      "clue": "Norte da África (Saara Ocidental)",
+      "aliases": [
+        "Saarauí"
+      ]
+    },
+    {
+      "name": "Sakalava",
+      "clue": "Oceano Índico (Madagascar)"
+    },
+    {
+      "name": "Samburu",
+      "clue": "África Oriental (Quênia)"
+    },
+    {
+      "name": "San",
+      "clue": "África Austral (Botsuana / Namíbia / África do Sul)",
+      "aliases": [
+        "Bosquímanos",
+        "Bushmen"
+      ]
+    },
+    {
+      "name": "Sara",
+      "clue": "África Central (Chade / República Centro-Africana)"
+    },
+    {
+      "name": "Sena",
+      "clue": "África Austral (Moçambique / Malawi)"
+    },
+    {
+      "name": "Senufo",
+      "clue": "África Ocidental (Costa do Marfim / Mali / Burkina Faso)"
+    },
+    {
+      "name": "Serer",
+      "clue": "África Ocidental (Senegal / Gâmbia)",
+      "aliases": [
+        "Serere"
+      ]
+    },
+    {
+      "name": "Shilluk",
+      "clue": "África Oriental (Sudão do Sul)",
+      "aliases": [
+        "Chollo"
+      ]
+    },
+    {
+      "name": "Shona",
+      "clue": "África Austral (Zimbábue / Moçambique)",
+      "aliases": [
+        "Mashona"
+      ]
+    },
+    {
+      "name": "Sidama",
+      "clue": "Chifre da África (Etiópia)"
+    },
+    {
+      "name": "Zulu",
+      "clue": "África Austral (África do Sul)",
+      "aliases": [
+        "AmaZulu",
+        "Zulus"
+      ]
+    }
+  ]
+}

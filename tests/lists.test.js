@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 256 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 283 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 256, 'Should load all 256 lists (188 PT + 34 EN + 34 ES)');
+  assert.equal(lists.length, 283, 'Should load all 283 lists (215 PT + 34 EN + 34 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -188,6 +188,33 @@ test('loadAllLists loads all 256 lists sorted alphabetically and validates item 
     '200-personagens-marvel-comics',
     '200-herois-marvel-comics',
     '200-viloes-marvel-comics',
+    'astronomia',
+    'constelacoes',
+    'etnias-indigenas-brasileiras',
+    'etnias-indigenas-das-americas',
+    'etnias-europeias',
+    'etnias-africanas',
+    'rio-de-janeiro-me-lembra',
+    'sao-paulo-me-lembra',
+    'rio-grande-do-sul-me-lembra',
+    'para-me-lembra',
+    'minas-gerais-me-lembra',
+    'pernambuco-me-lembra',
+    'bahia-me-lembra',
+    'espanha-me-lembra',
+    'china-me-lembra',
+    'franca-me-lembra',
+    'portugal-me-lembra',
+    'italia-me-lembra',
+    'japao-me-lembra',
+    'verao-me-lembra',
+    'argentina-me-lembra',
+    '200-personagens-de-harry-potter',
+    '200-personagens-de-star-wars',
+    'musicas-do-bts',
+    'grupos-de-k-pop',
+    'divas-pop',
+    '200-programas-da-tv-brasileira',
     ...Array.from({ length: 26 }, (_, i) => `cidades-letra-${String.fromCharCode(97 + i)}`)
   ];
 
@@ -789,7 +816,7 @@ test('subcategories organize Cinema and Música and new artist, tech, and surnam
     [
       ['Elenco e Direção', 3],
       ['Filmes', 19],
-      ['Personagens', 7]
+      ['Personagens', 9]
     ]
   );
   assert.equal(cinema.ungroupedLists.length, 0);
@@ -799,8 +826,9 @@ test('subcategories organize Cinema and Música and new artist, tech, and surnam
   assert.deepEqual(
     musica.subcategories.map((s) => [s.name, s.count]),
     [
+      ['K-Pop', 2],
       ['Música Brasileira', 7],
-      ['Pop', 6],
+      ['Pop', 7],
       ['Rock', 9]
     ]
   );
@@ -1052,12 +1080,102 @@ test('movie eras, landmarks, history, mythology, anime, disney, pixar, pokemon, 
   }
 });
 
+test('science, ethnicities, reminders subcategories, Harry Potter, Star Wars, BTS, K-Pop, Pop Divas, and Brazilian TV validate', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+  const categories = groupByCategory(lists.filter((l) => l.language === 'pt'));
+  const catByName = new Map(categories.map((c) => [c.name, c]));
+
+  assert.equal(catByName.get('Ciência')?.count, 2);
+  assert.equal(bySlug.get('astronomia')?.itemCount, 200);
+  const constelacoes = bySlug.get('constelacoes');
+  assert.equal(constelacoes?.itemCount, 88);
+  assert.equal(constelacoes?.clueLabel, 'Hemisfério');
+
+  assert.equal(catByName.get('Sociedade e Cultura')?.count, 4);
+  for (const slug of [
+    'etnias-indigenas-brasileiras',
+    'etnias-indigenas-das-americas',
+    'etnias-europeias',
+    'etnias-africanas'
+  ]) {
+    const list = bySlug.get(slug);
+    assert.ok(list && list.itemCount >= 170 && list.itemCount <= 200, `${slug}: unexpected count ${list?.itemCount}`);
+    assert.equal(list.hasClues, true, `${slug} must have clues`);
+  }
+
+  const isso = catByName.get('Isso me lembra');
+  assert.ok(isso);
+  assert.deepEqual(
+    isso.subcategories.map((s) => [s.name, s.count]),
+    [
+      ['Estados Brasileiros', 7],
+      ['Países', 8]
+    ]
+  );
+  assert.equal(isso.ungroupedLists.length, 12);
+
+  for (const slug of [
+    'rio-de-janeiro-me-lembra',
+    'sao-paulo-me-lembra',
+    'rio-grande-do-sul-me-lembra',
+    'para-me-lembra',
+    'minas-gerais-me-lembra',
+    'pernambuco-me-lembra',
+    'bahia-me-lembra',
+    'espanha-me-lembra',
+    'china-me-lembra',
+    'franca-me-lembra',
+    'portugal-me-lembra',
+    'italia-me-lembra',
+    'japao-me-lembra',
+    'verao-me-lembra',
+    'argentina-me-lembra',
+    '200-personagens-de-harry-potter',
+    '200-personagens-de-star-wars',
+    '200-programas-da-tv-brasileira'
+  ]) {
+    assert.equal(bySlug.get(slug)?.itemCount, 200, `${slug} must have 200 items`);
+  }
+
+  assert.equal(bySlug.get('200-programas-da-tv-brasileira')?.clueLabel, 'Emissora');
+
+  const bts = bySlug.get('musicas-do-bts');
+  assert.ok(bts && bts.itemCount >= 140 && bts.itemCount <= 200);
+  assert.equal(bts.subcategory, 'K-Pop');
+  assert.equal(bts.clueLabel, 'Álbum');
+  for (const item of bts.items) {
+    assert.match(item.suffix, /^\(\d{4}\)$/);
+    assert.ok(item.clue.length > 0);
+  }
+
+  const kpop = bySlug.get('grupos-de-k-pop');
+  assert.ok(kpop && kpop.itemCount >= 140 && kpop.itemCount <= 200);
+  assert.equal(kpop.subcategory, 'K-Pop');
+  assert.equal(kpop.clueLabel, 'Tipo');
+  assert.equal(kpop.yearsLabel, 'Estreia');
+  for (const item of kpop.items) {
+    assert.match(item.years, /^\d{4}$/);
+    assert.ok(item.clue.length > 0);
+  }
+
+  const divas = bySlug.get('divas-pop');
+  assert.ok(divas && divas.itemCount >= 170 && divas.itemCount <= 200);
+  assert.equal(divas.subcategory, 'Pop');
+  assert.equal(divas.clueLabel, 'País');
+  assert.equal(divas.yearsLabel, 'Nasc./Falec.');
+  for (const item of divas.items) {
+    assert.match(item.clue, /^[A-Z]{3}$/);
+    assert.match(item.years, /^\d{4}(–\d{4})?$/);
+  }
+});
+
 test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 256);
-    assert.ok(result.totalCategories >= 19);
+    assert.equal(result.totalLists, 283);
+    assert.ok(result.totalCategories >= 21);
     assert.equal(result.totalLanguages, 2);
 
     const indexHtml = fs.readFileSync(path.join(tempOut, 'index.html'), 'utf8');
@@ -1075,8 +1193,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 256);
-    assert.equal(listsJson.lists.length, 256);
+    assert.equal(listsJson.total, 283);
+    assert.equal(listsJson.lists.length, 283);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);

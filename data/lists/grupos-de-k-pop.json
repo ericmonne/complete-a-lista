@@ -1,0 +1,1342 @@
+{
+  "slug": "grupos-de-k-pop",
+  "title": "Grupos de K-POP",
+  "category": "Música",
+  "subcategory": "K-Pop",
+  "language": "pt",
+  "clueLabel": "Tipo",
+  "yearsLabel": "Estreia",
+  "description": "Boy groups, girl groups, duos e bandas marcantes de todas as gerações do K-Pop.",
+  "tags": [
+    "k-pop",
+    "grupos",
+    "musica",
+    "pop",
+    "coreia do sul"
+  ],
+  "items": [
+    {
+      "name": "&TEAM",
+      "clue": "Boy group",
+      "years": "2022",
+      "aliases": [
+        "andTEAM"
+      ]
+    },
+    {
+      "name": "(G)I-DLE",
+      "clue": "Girl group",
+      "years": "2018",
+      "aliases": [
+        "G-IDLE",
+        "GIDLE",
+        "i-dle"
+      ]
+    },
+    {
+      "name": "1TYM",
+      "clue": "Boy group",
+      "years": "1998",
+      "aliases": []
+    },
+    {
+      "name": "2AM",
+      "clue": "Boy group",
+      "years": "2008",
+      "aliases": []
+    },
+    {
+      "name": "2NE1",
+      "clue": "Girl group",
+      "years": "2009",
+      "aliases": [
+        "To Anyone"
+      ]
+    },
+    {
+      "name": "2PM",
+      "clue": "Boy group",
+      "years": "2008",
+      "aliases": []
+    },
+    {
+      "name": "4MINUTE",
+      "clue": "Girl group",
+      "years": "2009",
+      "aliases": [
+        "For Minute"
+      ]
+    },
+    {
+      "name": "8TURN",
+      "clue": "Boy group",
+      "years": "2023",
+      "aliases": []
+    },
+    {
+      "name": "A.C.E",
+      "clue": "Boy group",
+      "years": "2017",
+      "aliases": [
+        "ACE"
+      ]
+    },
+    {
+      "name": "AB6IX",
+      "clue": "Boy group",
+      "years": "2019",
+      "aliases": []
+    },
+    {
+      "name": "aespa",
+      "clue": "Girl group",
+      "years": "2020",
+      "aliases": []
+    },
+    {
+      "name": "AFTERSCHOOL",
+      "clue": "Girl group",
+      "years": "2009",
+      "aliases": [
+        "After School"
+      ]
+    },
+    {
+      "name": "AKMU",
+      "clue": "Duo",
+      "years": "2014",
+      "aliases": [
+        "Akdong Musician"
+      ]
+    },
+    {
+      "name": "ALLDAY PROJECT",
+      "clue": "Grupo misto",
+      "years": "2025",
+      "aliases": []
+    },
+    {
+      "name": "AOA",
+      "clue": "Girl group",
+      "years": "2012",
+      "aliases": [
+        "Ace of Angels"
+      ]
+    },
+    {
+      "name": "Apink",
+      "clue": "Girl group",
+      "years": "2011",
+      "aliases": []
+    },
+    {
+      "name": "APRIL",
+      "clue": "Girl group",
+      "years": "2015",
+      "aliases": []
+    },
+    {
+      "name": "ARTMS",
+      "clue": "Girl group",
+      "years": "2024",
+      "aliases": []
+    },
+    {
+      "name": "ASTRO",
+      "clue": "Boy group",
+      "years": "2016",
+      "aliases": []
+    },
+    {
+      "name": "ATBO",
+      "clue": "Boy group",
+      "years": "2022",
+      "aliases": []
+    },
+    {
+      "name": "ATEEZ",
+      "clue": "Boy group",
+      "years": "2018",
+      "aliases": []
+    },
+    {
+      "name": "B.A.P",
+      "clue": "Boy group",
+      "years": "2012",
+      "aliases": [
+        "BAP"
+      ]
+    },
+    {
+      "name": "B1A4",
+      "clue": "Boy group",
+      "years": "2011",
+      "aliases": []
+    },
+    {
+      "name": "Baby V.O.X",
+      "clue": "Girl group",
+      "years": "1997",
+      "aliases": [
+        "Baby VOX"
+      ]
+    },
+    {
+      "name": "BABYMONSTER",
+      "clue": "Girl group",
+      "years": "2023",
+      "aliases": [
+        "Baemon"
+      ]
+    },
+    {
+      "name": "BADVILLAIN",
+      "clue": "Girl group",
+      "years": "2024",
+      "aliases": []
+    },
+    {
+      "name": "BAE173",
+      "clue": "Boy group",
+      "years": "2020",
+      "aliases": []
+    },
+    {
+      "name": "BIGBANG",
+      "clue": "Boy group",
+      "years": "2006",
+      "aliases": [
+        "Big Bang"
+      ]
+    },
+    {
+      "name": "Billlie",
+      "clue": "Girl group",
+      "years": "2021",
+      "aliases": []
+    },
+    {
+      "name": "BLACKPINK",
+      "clue": "Girl group",
+      "years": "2016",
+      "aliases": [
+        "Black Pink"
+      ]
+    },
+    {
+      "name": "Block B",
+      "clue": "Boy group",
+      "years": "2011",
+      "aliases": []
+    },
+    {
+      "name": "BOL4",
+      "clue": "Duo",
+      "years": "2016",
+      "aliases": [
+        "Bolbbalgan4"
+      ]
+    },
+    {
+      "name": "Boyfriend",
+      "clue": "Boy group",
+      "years": "2011",
+      "aliases": []
+    },
+    {
+      "name": "BOYNEXTDOOR",
+      "clue": "Boy group",
+      "years": "2023",
+      "aliases": [
+        "BND"
+      ]
+    },
+    {
+      "name": "Brave Girls",
+      "clue": "Girl group",
+      "years": "2011",
+      "aliases": [
+        "BB Girls",
+        "BBGirls"
+      ]
+    },
+    {
+      "name": "Brown Eyed Girls",
+      "clue": "Girl group",
+      "years": "2006",
+      "aliases": [
+        "BEG"
+      ]
+    },
+    {
+      "name": "BTOB",
+      "clue": "Boy group",
+      "years": "2012",
+      "aliases": [
+        "Born to Beat"
+      ]
+    },
+    {
+      "name": "BTS",
+      "clue": "Boy group",
+      "years": "2013",
+      "aliases": [
+        "Bangtan Boys",
+        "Bangtan Sonyeondan"
+      ]
+    },
+    {
+      "name": "Busker Busker",
+      "clue": "Banda",
+      "years": "2012",
+      "aliases": []
+    },
+    {
+      "name": "Buzz",
+      "clue": "Banda",
+      "years": "2003",
+      "aliases": []
+    },
+    {
+      "name": "Chakra",
+      "clue": "Girl group",
+      "years": "2000",
+      "aliases": []
+    },
+    {
+      "name": "Cherry Bullet",
+      "clue": "Girl group",
+      "years": "2019",
+      "aliases": []
+    },
+    {
+      "name": "CIX",
+      "clue": "Boy group",
+      "years": "2019",
+      "aliases": []
+    },
+    {
+      "name": "CLASS:y",
+      "clue": "Girl group",
+      "years": "2022",
+      "aliases": [
+        "Classy"
+      ]
+    },
+    {
+      "name": "CLC",
+      "clue": "Girl group",
+      "years": "2015",
+      "aliases": [
+        "CrystaL Clear"
+      ]
+    },
+    {
+      "name": "Clon",
+      "clue": "Duo",
+      "years": "1996",
+      "aliases": []
+    },
+    {
+      "name": "CNBLUE",
+      "clue": "Banda",
+      "years": "2010",
+      "aliases": []
+    },
+    {
+      "name": "Coed School",
+      "clue": "Grupo misto",
+      "years": "2010",
+      "aliases": []
+    },
+    {
+      "name": "Cool",
+      "clue": "Grupo misto",
+      "years": "1994",
+      "aliases": []
+    },
+    {
+      "name": "CRAVITY",
+      "clue": "Boy group",
+      "years": "2020",
+      "aliases": []
+    },
+    {
+      "name": "CSR",
+      "clue": "Girl group",
+      "years": "2022",
+      "aliases": []
+    },
+    {
+      "name": "Dal Shabet",
+      "clue": "Girl group",
+      "years": "2011",
+      "aliases": []
+    },
+    {
+      "name": "Davichi",
+      "clue": "Duo",
+      "years": "2008",
+      "aliases": []
+    },
+    {
+      "name": "DAY6",
+      "clue": "Banda",
+      "years": "2015",
+      "aliases": []
+    },
+    {
+      "name": "Deux",
+      "clue": "Duo",
+      "years": "1993",
+      "aliases": []
+    },
+    {
+      "name": "Dreamcatcher",
+      "clue": "Girl group",
+      "years": "2017",
+      "aliases": []
+    },
+    {
+      "name": "DRIPPIN",
+      "clue": "Boy group",
+      "years": "2020",
+      "aliases": []
+    },
+    {
+      "name": "Dynamic Duo",
+      "clue": "Duo",
+      "years": "2004",
+      "aliases": []
+    },
+    {
+      "name": "ENHYPEN",
+      "clue": "Boy group",
+      "years": "2020",
+      "aliases": []
+    },
+    {
+      "name": "EPEX",
+      "clue": "Boy group",
+      "years": "2021",
+      "aliases": []
+    },
+    {
+      "name": "Epik High",
+      "clue": "Boy group",
+      "years": "2003",
+      "aliases": []
+    },
+    {
+      "name": "EVERGLOW",
+      "clue": "Girl group",
+      "years": "2019",
+      "aliases": []
+    },
+    {
+      "name": "EVNNE",
+      "clue": "Boy group",
+      "years": "2023",
+      "aliases": []
+    },
+    {
+      "name": "EXID",
+      "clue": "Girl group",
+      "years": "2012",
+      "aliases": []
+    },
+    {
+      "name": "EXO",
+      "clue": "Boy group",
+      "years": "2012",
+      "aliases": []
+    },
+    {
+      "name": "f(x)",
+      "clue": "Girl group",
+      "years": "2009",
+      "aliases": [
+        "fx"
+      ]
+    },
+    {
+      "name": "FIFTY FIFTY",
+      "clue": "Girl group",
+      "years": "2022",
+      "aliases": []
+    },
+    {
+      "name": "Fin.K.L",
+      "clue": "Girl group",
+      "years": "1998",
+      "aliases": [
+        "FinKL"
+      ]
+    },
+    {
+      "name": "Fly to the Sky",
+      "clue": "Duo",
+      "years": "1999",
+      "aliases": []
+    },
+    {
+      "name": "fromis_9",
+      "clue": "Girl group",
+      "years": "2018",
+      "aliases": [
+        "fromis 9",
+        "fromis9"
+      ]
+    },
+    {
+      "name": "FTISLAND",
+      "clue": "Banda",
+      "years": "2007",
+      "aliases": [
+        "F.T. Island",
+        "FT Island"
+      ]
+    },
+    {
+      "name": "g.o.d",
+      "clue": "Boy group",
+      "years": "1999",
+      "aliases": [
+        "god",
+        "Groove Over Dose"
+      ]
+    },
+    {
+      "name": "GFRIEND",
+      "clue": "Girl group",
+      "years": "2015",
+      "aliases": [
+        "G-Friend"
+      ]
+    },
+    {
+      "name": "Girl's Day",
+      "clue": "Girl group",
+      "years": "2010",
+      "aliases": [
+        "Girls Day"
+      ]
+    },
+    {
+      "name": "Girls' Generation",
+      "clue": "Girl group",
+      "years": "2007",
+      "aliases": [
+        "SNSD",
+        "So Nyeo Shi Dae"
+      ]
+    },
+    {
+      "name": "Golden Child",
+      "clue": "Boy group",
+      "years": "2017",
+      "aliases": []
+    },
+    {
+      "name": "GOT7",
+      "clue": "Boy group",
+      "years": "2014",
+      "aliases": []
+    },
+    {
+      "name": "gugudan",
+      "clue": "Girl group",
+      "years": "2016",
+      "aliases": []
+    },
+    {
+      "name": "GWSN",
+      "clue": "Girl group",
+      "years": "2018",
+      "aliases": [
+        "Girls in the Park"
+      ]
+    },
+    {
+      "name": "H.O.T.",
+      "clue": "Boy group",
+      "years": "1996",
+      "aliases": [
+        "HOT"
+      ]
+    },
+    {
+      "name": "H1-KEY",
+      "clue": "Girl group",
+      "years": "2022",
+      "aliases": [
+        "H1KEY"
+      ]
+    },
+    {
+      "name": "Hearts2Hearts",
+      "clue": "Girl group",
+      "years": "2025",
+      "aliases": [
+        "H2H"
+      ]
+    },
+    {
+      "name": "HIGHLIGHT",
+      "clue": "Boy group",
+      "years": "2009",
+      "aliases": [
+        "B2ST",
+        "BEAST"
+      ]
+    },
+    {
+      "name": "HYUKOH",
+      "clue": "Banda",
+      "years": "2014",
+      "aliases": []
+    },
+    {
+      "name": "I.O.I",
+      "clue": "Girl group",
+      "years": "2016",
+      "aliases": [
+        "IOI"
+      ]
+    },
+    {
+      "name": "iKON",
+      "clue": "Boy group",
+      "years": "2015",
+      "aliases": []
+    },
+    {
+      "name": "ILLIT",
+      "clue": "Girl group",
+      "years": "2024",
+      "aliases": []
+    },
+    {
+      "name": "INFINITE",
+      "clue": "Boy group",
+      "years": "2010",
+      "aliases": []
+    },
+    {
+      "name": "ITZY",
+      "clue": "Girl group",
+      "years": "2019",
+      "aliases": []
+    },
+    {
+      "name": "IVE",
+      "clue": "Girl group",
+      "years": "2021",
+      "aliases": []
+    },
+    {
+      "name": "IZ*ONE",
+      "clue": "Girl group",
+      "years": "2018",
+      "aliases": [
+        "IZONE"
+      ]
+    },
+    {
+      "name": "izna",
+      "clue": "Girl group",
+      "years": "2024",
+      "aliases": []
+    },
+    {
+      "name": "Jannabi",
+      "clue": "Banda",
+      "years": "2014",
+      "aliases": []
+    },
+    {
+      "name": "Jaurim",
+      "clue": "Banda",
+      "years": "1997",
+      "aliases": []
+    },
+    {
+      "name": "Jewelry",
+      "clue": "Girl group",
+      "years": "2001",
+      "aliases": []
+    },
+    {
+      "name": "Jinusean",
+      "clue": "Duo",
+      "years": "1997",
+      "aliases": []
+    },
+    {
+      "name": "KARA",
+      "clue": "Girl group",
+      "years": "2007",
+      "aliases": []
+    },
+    {
+      "name": "KARD",
+      "clue": "Grupo misto",
+      "years": "2017",
+      "aliases": [
+        "K.A.R.D"
+      ]
+    },
+    {
+      "name": "Kep1er",
+      "clue": "Girl group",
+      "years": "2022",
+      "aliases": [
+        "Kepler"
+      ]
+    },
+    {
+      "name": "KiiiKiii",
+      "clue": "Girl group",
+      "years": "2025",
+      "aliases": []
+    },
+    {
+      "name": "KINGDOM",
+      "clue": "Boy group",
+      "years": "2021",
+      "aliases": [
+        "The KingDom"
+      ]
+    },
+    {
+      "name": "KISS OF LIFE",
+      "clue": "Girl group",
+      "years": "2023",
+      "aliases": [
+        "KIOF"
+      ]
+    },
+    {
+      "name": "Koyote",
+      "clue": "Grupo misto",
+      "years": "1999",
+      "aliases": []
+    },
+    {
+      "name": "LABOUM",
+      "clue": "Girl group",
+      "years": "2014",
+      "aliases": []
+    },
+    {
+      "name": "LADIES' CODE",
+      "clue": "Girl group",
+      "years": "2013",
+      "aliases": []
+    },
+    {
+      "name": "LE SSERAFIM",
+      "clue": "Girl group",
+      "years": "2022",
+      "aliases": [
+        "Lesserafim"
+      ]
+    },
+    {
+      "name": "LIGHTSUM",
+      "clue": "Girl group",
+      "years": "2021",
+      "aliases": []
+    },
+    {
+      "name": "LOONA",
+      "clue": "Girl group",
+      "years": "2018",
+      "aliases": [
+        "Loona the World"
+      ]
+    },
+    {
+      "name": "LOVELYZ",
+      "clue": "Girl group",
+      "years": "2014",
+      "aliases": []
+    },
+    {
+      "name": "LUCY",
+      "clue": "Banda",
+      "years": "2020",
+      "aliases": []
+    },
+    {
+      "name": "MAMAMOO",
+      "clue": "Girl group",
+      "years": "2014",
+      "aliases": []
+    },
+    {
+      "name": "MBLAQ",
+      "clue": "Boy group",
+      "years": "2009",
+      "aliases": []
+    },
+    {
+      "name": "MCND",
+      "clue": "Boy group",
+      "years": "2020",
+      "aliases": []
+    },
+    {
+      "name": "MEOVV",
+      "clue": "Girl group",
+      "years": "2024",
+      "aliases": []
+    },
+    {
+      "name": "miss A",
+      "clue": "Girl group",
+      "years": "2010",
+      "aliases": []
+    },
+    {
+      "name": "MOMOLAND",
+      "clue": "Girl group",
+      "years": "2016",
+      "aliases": []
+    },
+    {
+      "name": "MONSTA X",
+      "clue": "Boy group",
+      "years": "2015",
+      "aliases": []
+    },
+    {
+      "name": "N.Flying",
+      "clue": "Banda",
+      "years": "2015",
+      "aliases": [
+        "NFlying"
+      ]
+    },
+    {
+      "name": "NATURE",
+      "clue": "Girl group",
+      "years": "2018",
+      "aliases": []
+    },
+    {
+      "name": "NCT",
+      "clue": "Boy group",
+      "years": "2016",
+      "aliases": [
+        "Neo Culture Technology"
+      ]
+    },
+    {
+      "name": "NCT 127",
+      "clue": "Boy group",
+      "years": "2016",
+      "aliases": []
+    },
+    {
+      "name": "NCT DREAM",
+      "clue": "Boy group",
+      "years": "2016",
+      "aliases": []
+    },
+    {
+      "name": "NCT WISH",
+      "clue": "Boy group",
+      "years": "2024",
+      "aliases": []
+    },
+    {
+      "name": "Nell",
+      "clue": "Banda",
+      "years": "2001",
+      "aliases": []
+    },
+    {
+      "name": "NewJeans",
+      "clue": "Girl group",
+      "years": "2022",
+      "aliases": [
+        "New Jeans"
+      ]
+    },
+    {
+      "name": "NMIXX",
+      "clue": "Girl group",
+      "years": "2022",
+      "aliases": []
+    },
+    {
+      "name": "NU'EST",
+      "clue": "Boy group",
+      "years": "2012",
+      "aliases": [
+        "NUEST"
+      ]
+    },
+    {
+      "name": "OH MY GIRL",
+      "clue": "Girl group",
+      "years": "2015",
+      "aliases": [
+        "OMG"
+      ]
+    },
+    {
+      "name": "OMEGA X",
+      "clue": "Boy group",
+      "years": "2021",
+      "aliases": []
+    },
+    {
+      "name": "ONEUS",
+      "clue": "Boy group",
+      "years": "2019",
+      "aliases": []
+    },
+    {
+      "name": "ONEWE",
+      "clue": "Banda",
+      "years": "2019",
+      "aliases": []
+    },
+    {
+      "name": "ONF",
+      "clue": "Boy group",
+      "years": "2017",
+      "aliases": []
+    },
+    {
+      "name": "P1Harmony",
+      "clue": "Boy group",
+      "years": "2020",
+      "aliases": [
+        "P1H"
+      ]
+    },
+    {
+      "name": "PENTAGON",
+      "clue": "Boy group",
+      "years": "2016",
+      "aliases": []
+    },
+    {
+      "name": "PLAVE",
+      "clue": "Boy group",
+      "years": "2023",
+      "aliases": []
+    },
+    {
+      "name": "PRISTIN",
+      "clue": "Girl group",
+      "years": "2017",
+      "aliases": []
+    },
+    {
+      "name": "PURPLE KISS",
+      "clue": "Girl group",
+      "years": "2021",
+      "aliases": []
+    },
+    {
+      "name": "QWER",
+      "clue": "Banda",
+      "years": "2023",
+      "aliases": []
+    },
+    {
+      "name": "Rainbow",
+      "clue": "Girl group",
+      "years": "2009",
+      "aliases": []
+    },
+    {
+      "name": "Red Velvet",
+      "clue": "Girl group",
+      "years": "2014",
+      "aliases": []
+    },
+    {
+      "name": "RESCENE",
+      "clue": "Girl group",
+      "years": "2024",
+      "aliases": []
+    },
+    {
+      "name": "RIIZE",
+      "clue": "Boy group",
+      "years": "2023",
+      "aliases": []
+    },
+    {
+      "name": "Rocket Punch",
+      "clue": "Girl group",
+      "years": "2019",
+      "aliases": []
+    },
+    {
+      "name": "Roo'ra",
+      "clue": "Grupo misto",
+      "years": "1994",
+      "aliases": [
+        "Roora"
+      ]
+    },
+    {
+      "name": "S.E.S.",
+      "clue": "Girl group",
+      "years": "1997",
+      "aliases": [
+        "SES"
+      ]
+    },
+    {
+      "name": "Sechs Kies",
+      "clue": "Boy group",
+      "years": "1997",
+      "aliases": [
+        "6Kies"
+      ]
+    },
+    {
+      "name": "Secret",
+      "clue": "Girl group",
+      "years": "2009",
+      "aliases": []
+    },
+    {
+      "name": "SECRET NUMBER",
+      "clue": "Girl group",
+      "years": "2020",
+      "aliases": []
+    },
+    {
+      "name": "Seo Taiji and Boys",
+      "clue": "Boy group",
+      "years": "1992",
+      "aliases": []
+    },
+    {
+      "name": "SEVENTEEN",
+      "clue": "Boy group",
+      "years": "2015",
+      "aliases": [
+        "SVT"
+      ]
+    },
+    {
+      "name": "SF9",
+      "clue": "Boy group",
+      "years": "2016",
+      "aliases": []
+    },
+    {
+      "name": "SHINee",
+      "clue": "Boy group",
+      "years": "2008",
+      "aliases": []
+    },
+    {
+      "name": "Shinhwa",
+      "clue": "Boy group",
+      "years": "1998",
+      "aliases": []
+    },
+    {
+      "name": "SISTAR",
+      "clue": "Girl group",
+      "years": "2010",
+      "aliases": []
+    },
+    {
+      "name": "SS501",
+      "clue": "Boy group",
+      "years": "2005",
+      "aliases": []
+    },
+    {
+      "name": "STAYC",
+      "clue": "Girl group",
+      "years": "2020",
+      "aliases": []
+    },
+    {
+      "name": "Stray Kids",
+      "clue": "Boy group",
+      "years": "2018",
+      "aliases": [
+        "SKZ"
+      ]
+    },
+    {
+      "name": "Super Junior",
+      "clue": "Boy group",
+      "years": "2005",
+      "aliases": [
+        "SJ",
+        "SuJu"
+      ]
+    },
+    {
+      "name": "T-ARA",
+      "clue": "Girl group",
+      "years": "2009",
+      "aliases": [
+        "Tara"
+      ]
+    },
+    {
+      "name": "Teen Top",
+      "clue": "Boy group",
+      "years": "2010",
+      "aliases": []
+    },
+    {
+      "name": "TEMPEST",
+      "clue": "Boy group",
+      "years": "2022",
+      "aliases": []
+    },
+    {
+      "name": "THE BOYZ",
+      "clue": "Boy group",
+      "years": "2017",
+      "aliases": [
+        "TBZ"
+      ]
+    },
+    {
+      "name": "The Rose",
+      "clue": "Banda",
+      "years": "2017",
+      "aliases": []
+    },
+    {
+      "name": "TNX",
+      "clue": "Boy group",
+      "years": "2022",
+      "aliases": []
+    },
+    {
+      "name": "TOMORROW X TOGETHER",
+      "clue": "Boy group",
+      "years": "2019",
+      "aliases": [
+        "TXT"
+      ]
+    },
+    {
+      "name": "TRAX",
+      "clue": "Banda",
+      "years": "2004",
+      "aliases": [
+        "TraxX"
+      ]
+    },
+    {
+      "name": "TREASURE",
+      "clue": "Boy group",
+      "years": "2020",
+      "aliases": []
+    },
+    {
+      "name": "Triple H",
+      "clue": "Grupo misto",
+      "years": "2017",
+      "aliases": []
+    },
+    {
+      "name": "tripleS",
+      "clue": "Girl group",
+      "years": "2022",
+      "aliases": []
+    },
+    {
+      "name": "Trouble Maker",
+      "clue": "Grupo misto",
+      "years": "2011",
+      "aliases": []
+    },
+    {
+      "name": "Turbo",
+      "clue": "Duo",
+      "years": "1995",
+      "aliases": []
+    },
+    {
+      "name": "Turtles",
+      "clue": "Grupo misto",
+      "years": "2001",
+      "aliases": []
+    },
+    {
+      "name": "TVXQ!",
+      "clue": "Boy group",
+      "years": "2003",
+      "aliases": [
+        "DBSK",
+        "Dong Bang Shin Ki"
+      ]
+    },
+    {
+      "name": "TWICE",
+      "clue": "Girl group",
+      "years": "2015",
+      "aliases": []
+    },
+    {
+      "name": "TWS",
+      "clue": "Boy group",
+      "years": "2024",
+      "aliases": []
+    },
+    {
+      "name": "U-KISS",
+      "clue": "Boy group",
+      "years": "2008",
+      "aliases": [
+        "UKISS"
+      ]
+    },
+    {
+      "name": "UNIS",
+      "clue": "Girl group",
+      "years": "2024",
+      "aliases": []
+    },
+    {
+      "name": "UP10TION",
+      "clue": "Boy group",
+      "years": "2015",
+      "aliases": []
+    },
+    {
+      "name": "VERIVERY",
+      "clue": "Boy group",
+      "years": "2019",
+      "aliases": []
+    },
+    {
+      "name": "VICTON",
+      "clue": "Boy group",
+      "years": "2016",
+      "aliases": []
+    },
+    {
+      "name": "VIVIZ",
+      "clue": "Girl group",
+      "years": "2022",
+      "aliases": []
+    },
+    {
+      "name": "VIXX",
+      "clue": "Boy group",
+      "years": "2012",
+      "aliases": []
+    },
+    {
+      "name": "Wanna One",
+      "clue": "Boy group",
+      "years": "2017",
+      "aliases": []
+    },
+    {
+      "name": "WayV",
+      "clue": "Boy group",
+      "years": "2019",
+      "aliases": []
+    },
+    {
+      "name": "Weeekly",
+      "clue": "Girl group",
+      "years": "2020",
+      "aliases": []
+    },
+    {
+      "name": "Weki Meki",
+      "clue": "Girl group",
+      "years": "2017",
+      "aliases": []
+    },
+    {
+      "name": "WINNER",
+      "clue": "Boy group",
+      "years": "2014",
+      "aliases": []
+    },
+    {
+      "name": "WJSN",
+      "clue": "Girl group",
+      "years": "2016",
+      "aliases": [
+        "Cosmic Girls"
+      ]
+    },
+    {
+      "name": "Wonder Girls",
+      "clue": "Girl group",
+      "years": "2007",
+      "aliases": []
+    },
+    {
+      "name": "woo!ah!",
+      "clue": "Girl group",
+      "years": "2020",
+      "aliases": [
+        "WOOAH"
+      ]
+    },
+    {
+      "name": "X1",
+      "clue": "Boy group",
+      "years": "2019",
+      "aliases": []
+    },
+    {
+      "name": "Xdinary Heroes",
+      "clue": "Banda",
+      "years": "2021",
+      "aliases": []
+    },
+    {
+      "name": "xikers",
+      "clue": "Boy group",
+      "years": "2023",
+      "aliases": []
+    },
+    {
+      "name": "YB",
+      "clue": "Banda",
+      "years": "1996",
+      "aliases": [
+        "Yoon Do-hyun Band"
+      ]
+    },
+    {
+      "name": "YOUNG POSSE",
+      "clue": "Girl group",
+      "years": "2023",
+      "aliases": []
+    },
+    {
+      "name": "ZE:A",
+      "clue": "Boy group",
+      "years": "2010",
+      "aliases": [
+        "ZEA"
+      ]
+    },
+    {
+      "name": "ZEROBASEONE",
+      "clue": "Boy group",
+      "years": "2023",
+      "aliases": [
+        "ZB1"
+      ]
+    }
+  ]
+}

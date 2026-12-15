@@ -1,0 +1,1177 @@
+{
+  "slug": "astronomia",
+  "title": "Astronomia",
+  "category": "Ciência",
+  "language": "pt",
+  "clueLabel": "Categoria",
+  "description": "Planetas, luas, estrelas, galáxias, nebulosas, missões espaciais e fenômenos da astronomia.",
+  "tags": [
+    "ciencia",
+    "astronomia",
+    "espaco",
+    "universo",
+    "planetas",
+    "estrelas"
+  ],
+  "items": [
+    {
+      "name": "51 Pegasi b",
+      "clue": "Exoplaneta",
+      "aliases": []
+    },
+    {
+      "name": "Achernar",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Afélio",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Aldebarã",
+      "clue": "Estrela",
+      "aliases": [
+        "Aldebaran"
+      ]
+    },
+    {
+      "name": "Alfa Centauri",
+      "clue": "Estrela",
+      "aliases": [
+        "Rigil Kentaurus"
+      ]
+    },
+    {
+      "name": "Algol",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Altair",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Anã Branca",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Anã Marrom",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Anã Vermelha",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Ano-Luz",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Antares",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Apollo 11",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Apolo 11"
+      ]
+    },
+    {
+      "name": "Apollo 13",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Apolo 13"
+      ]
+    },
+    {
+      "name": "Apophis",
+      "clue": "Corpo Menor",
+      "aliases": [
+        "Apófis"
+      ]
+    },
+    {
+      "name": "Arcturus",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Ariel",
+      "clue": "Satélite Natural",
+      "aliases": []
+    },
+    {
+      "name": "Arrokoth",
+      "clue": "Corpo Menor",
+      "aliases": [
+        "Ultima Thule"
+      ]
+    },
+    {
+      "name": "Aurora Austral",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Aurora Boreal",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Bellatrix",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Bennu",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Betelgeuse",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Big Bang",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Blazar",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Bólido",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Buraco de Minhoca",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Buraco Negro",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Buraco Negro Supermassivo",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Calisto",
+      "clue": "Satélite Natural",
+      "aliases": [
+        "Callisto"
+      ]
+    },
+    {
+      "name": "Canopus",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Capella",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Caronte",
+      "clue": "Satélite Natural",
+      "aliases": [
+        "Charon"
+      ]
+    },
+    {
+      "name": "Cassini-Huygens",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Cassini",
+        "Huygens"
+      ]
+    },
+    {
+      "name": "Castor",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Ceres",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Chuva de Meteoros",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Cinturão de Asteroides",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Cinturão de Kuiper",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Cometa 67P",
+      "clue": "Corpo Menor",
+      "aliases": [
+        "Churyumov-Gerasimenko"
+      ]
+    },
+    {
+      "name": "Cometa Hale-Bopp",
+      "clue": "Corpo Menor",
+      "aliases": [
+        "Hale-Bopp"
+      ]
+    },
+    {
+      "name": "Cometa Halley",
+      "clue": "Corpo Menor",
+      "aliases": [
+        "Halley"
+      ]
+    },
+    {
+      "name": "Cometa NEOWISE",
+      "clue": "Corpo Menor",
+      "aliases": [
+        "NEOWISE"
+      ]
+    },
+    {
+      "name": "Cometa Shoemaker-Levy 9",
+      "clue": "Corpo Menor",
+      "aliases": [
+        "Shoemaker-Levy 9"
+      ]
+    },
+    {
+      "name": "Coroa Solar",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Cygnus X-1",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Deimos",
+      "clue": "Satélite Natural",
+      "aliases": []
+    },
+    {
+      "name": "Deneb",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Desvio para o Vermelho",
+      "clue": "Fenômeno / Conceito",
+      "aliases": [
+        "Redshift"
+      ]
+    },
+    {
+      "name": "Diagrama de Hertzsprung-Russell",
+      "clue": "Fenômeno / Conceito",
+      "aliases": [
+        "Diagrama H-R"
+      ]
+    },
+    {
+      "name": "Disco de Acreção",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Disco Protoplanetário",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Eclipse Lunar",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Eclipse Solar",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Eclíptica",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Efeito Doppler",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Encélado",
+      "clue": "Satélite Natural",
+      "aliases": [
+        "Enceladus"
+      ]
+    },
+    {
+      "name": "Energia Escura",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Equação de Drake",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Equinócio",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Éris",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Eros",
+      "clue": "Corpo Menor",
+      "aliases": [
+        "433 Eros"
+      ]
+    },
+    {
+      "name": "Espaguetificação",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Estação Espacial Internacional",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "ISS"
+      ]
+    },
+    {
+      "name": "Estrela de Barnard",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Estrela de Nêutrons",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Eta Carinae",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Europa",
+      "clue": "Satélite Natural",
+      "aliases": []
+    },
+    {
+      "name": "Event Horizon Telescope",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "EHT"
+      ]
+    },
+    {
+      "name": "Explosão Solar",
+      "clue": "Fenômeno / Conceito",
+      "aliases": [
+        "Erupção Solar"
+      ]
+    },
+    {
+      "name": "Fobos",
+      "clue": "Satélite Natural",
+      "aliases": [
+        "Phobos"
+      ]
+    },
+    {
+      "name": "Fomalhaut",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Fusão Nuclear",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Galáxia de Andrômeda",
+      "clue": "Galáxia",
+      "aliases": [
+        "Andrômeda",
+        "M31"
+      ]
+    },
+    {
+      "name": "Galáxia do Cata-Vento",
+      "clue": "Galáxia",
+      "aliases": [
+        "M101"
+      ]
+    },
+    {
+      "name": "Galáxia do Charuto",
+      "clue": "Galáxia",
+      "aliases": [
+        "M82"
+      ]
+    },
+    {
+      "name": "Galáxia do Redemoinho",
+      "clue": "Galáxia",
+      "aliases": [
+        "M51"
+      ]
+    },
+    {
+      "name": "Galáxia do Sombreiro",
+      "clue": "Galáxia",
+      "aliases": [
+        "M104"
+      ]
+    },
+    {
+      "name": "Galáxia do Triângulo",
+      "clue": "Galáxia",
+      "aliases": [
+        "M33"
+      ]
+    },
+    {
+      "name": "Ganimedes",
+      "clue": "Satélite Natural",
+      "aliases": [
+        "Ganymede"
+      ]
+    },
+    {
+      "name": "Gigante Vermelha",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Grande Atrator",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Grande Mancha Vermelha",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Grande Nuvem de Magalhães",
+      "clue": "Galáxia",
+      "aliases": []
+    },
+    {
+      "name": "Grupo Local",
+      "clue": "Galáxia",
+      "aliases": []
+    },
+    {
+      "name": "Hadar",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Haumea",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Helicóptero Ingenuity",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Ingenuity"
+      ]
+    },
+    {
+      "name": "Heliosfera",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Hipernova",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Horizonte de Eventos",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Io",
+      "clue": "Satélite Natural",
+      "aliases": []
+    },
+    {
+      "name": "Jápeto",
+      "clue": "Satélite Natural",
+      "aliases": [
+        "Iapetus"
+      ]
+    },
+    {
+      "name": "Júpiter",
+      "clue": "Planeta",
+      "aliases": []
+    },
+    {
+      "name": "Kepler-22b",
+      "clue": "Exoplaneta",
+      "aliases": []
+    },
+    {
+      "name": "Kilonova",
+      "clue": "Fenômeno / Conceito",
+      "aliases": [
+        "Quilonova"
+      ]
+    },
+    {
+      "name": "Lei de Hubble",
+      "clue": "Fenômeno / Conceito",
+      "aliases": [
+        "Constante de Hubble"
+      ]
+    },
+    {
+      "name": "Leis de Kepler",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Lente Gravitacional",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Limite de Chandrasekhar",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Lua",
+      "clue": "Satélite Natural",
+      "aliases": []
+    },
+    {
+      "name": "Magnetar",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Makemake",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Mancha Solar",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Marte",
+      "clue": "Planeta",
+      "aliases": []
+    },
+    {
+      "name": "Matéria Escura",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Mercúrio",
+      "clue": "Planeta",
+      "aliases": []
+    },
+    {
+      "name": "Messier 87",
+      "clue": "Galáxia",
+      "aliases": [
+        "M87"
+      ]
+    },
+    {
+      "name": "Meteorito",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Mimas",
+      "clue": "Satélite Natural",
+      "aliases": []
+    },
+    {
+      "name": "Mira",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Miranda",
+      "clue": "Satélite Natural",
+      "aliases": []
+    },
+    {
+      "name": "Nebulosa Cabeça de Cavalo",
+      "clue": "Nebulosa",
+      "aliases": [
+        "Barnard 33"
+      ]
+    },
+    {
+      "name": "Nebulosa da Águia",
+      "clue": "Nebulosa",
+      "aliases": [
+        "M16"
+      ]
+    },
+    {
+      "name": "Nebulosa da Borboleta",
+      "clue": "Nebulosa",
+      "aliases": [
+        "NGC 6302"
+      ]
+    },
+    {
+      "name": "Nebulosa da Hélice",
+      "clue": "Nebulosa",
+      "aliases": [
+        "NGC 7293",
+        "Olho de Deus"
+      ]
+    },
+    {
+      "name": "Nebulosa da Tarântula",
+      "clue": "Nebulosa",
+      "aliases": [
+        "30 Doradus"
+      ]
+    },
+    {
+      "name": "Nebulosa de Carina",
+      "clue": "Nebulosa",
+      "aliases": []
+    },
+    {
+      "name": "Nebulosa de Órion",
+      "clue": "Nebulosa",
+      "aliases": [
+        "M42"
+      ]
+    },
+    {
+      "name": "Nebulosa do Anel",
+      "clue": "Nebulosa",
+      "aliases": [
+        "M57"
+      ]
+    },
+    {
+      "name": "Nebulosa do Caranguejo",
+      "clue": "Nebulosa",
+      "aliases": [
+        "M1"
+      ]
+    },
+    {
+      "name": "Nebulosa Olho de Gato",
+      "clue": "Nebulosa",
+      "aliases": [
+        "NGC 6543"
+      ]
+    },
+    {
+      "name": "Netuno",
+      "clue": "Planeta",
+      "aliases": []
+    },
+    {
+      "name": "New Horizons",
+      "clue": "Missão / Telescópio",
+      "aliases": []
+    },
+    {
+      "name": "Nuvem de Oort",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Observatório de Raios X Chandra",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Chandra"
+      ]
+    },
+    {
+      "name": "Observatório LIGO",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "LIGO"
+      ]
+    },
+    {
+      "name": "Ondas Gravitacionais",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Oumuamua",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Paradoxo de Fermi",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Parker Solar Probe",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Sonda Solar Parker"
+      ]
+    },
+    {
+      "name": "Parsec",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Pequena Nuvem de Magalhães",
+      "clue": "Galáxia",
+      "aliases": []
+    },
+    {
+      "name": "Periélio",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Perseidas",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Pilares da Criação",
+      "clue": "Nebulosa",
+      "aliases": []
+    },
+    {
+      "name": "Pioneer 10",
+      "clue": "Missão / Telescópio",
+      "aliases": []
+    },
+    {
+      "name": "Pioneer 11",
+      "clue": "Missão / Telescópio",
+      "aliases": []
+    },
+    {
+      "name": "Plêiades",
+      "clue": "Nebulosa",
+      "aliases": [
+        "M45",
+        "Sete Irmãs"
+      ]
+    },
+    {
+      "name": "Plutão",
+      "clue": "Corpo Menor",
+      "aliases": [
+        "Pluto"
+      ]
+    },
+    {
+      "name": "Polaris",
+      "clue": "Estrela",
+      "aliases": [
+        "Estrela Polar"
+      ]
+    },
+    {
+      "name": "Pollux",
+      "clue": "Estrela",
+      "aliases": [
+        "Pólux"
+      ]
+    },
+    {
+      "name": "Precessão dos Equinócios",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Prócion",
+      "clue": "Estrela",
+      "aliases": [
+        "Procyon"
+      ]
+    },
+    {
+      "name": "Proxima Centauri",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Proxima Centauri b",
+      "clue": "Exoplaneta",
+      "aliases": []
+    },
+    {
+      "name": "Pulsar",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Quasar",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Radiação Cósmica de Fundo",
+      "clue": "Fenômeno / Conceito",
+      "aliases": [
+        "CMB"
+      ]
+    },
+    {
+      "name": "Radiação Hawking",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Regulus",
+      "clue": "Estrela",
+      "aliases": [
+        "Régulo"
+      ]
+    },
+    {
+      "name": "Reia",
+      "clue": "Satélite Natural",
+      "aliases": [
+        "Rhea"
+      ]
+    },
+    {
+      "name": "Rigel",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Rover Curiosity",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Curiosity"
+      ]
+    },
+    {
+      "name": "Rover Perseverance",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Perseverance"
+      ]
+    },
+    {
+      "name": "Ryugu",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Sagitário A*",
+      "clue": "Fenômeno / Conceito",
+      "aliases": [
+        "Sagittarius A*"
+      ]
+    },
+    {
+      "name": "Saturno",
+      "clue": "Planeta",
+      "aliases": []
+    },
+    {
+      "name": "Sedna",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Singularidade",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Sirius",
+      "clue": "Estrela",
+      "aliases": [
+        "Alfa Canis Majoris"
+      ]
+    },
+    {
+      "name": "Sol",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Solstício",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Sonda DART",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "DART"
+      ]
+    },
+    {
+      "name": "Sonda Galileu",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Galileo"
+      ]
+    },
+    {
+      "name": "Sonda Juno",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Juno"
+      ]
+    },
+    {
+      "name": "Sonda OSIRIS-REx",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "OSIRIS-REx"
+      ]
+    },
+    {
+      "name": "Sonda Rosetta",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Rosetta"
+      ]
+    },
+    {
+      "name": "Spica",
+      "clue": "Estrela",
+      "aliases": [
+        "Espiga"
+      ]
+    },
+    {
+      "name": "Sputnik 1",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Sputnik"
+      ]
+    },
+    {
+      "name": "Supernova",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Tau Ceti",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Telescópio ALMA",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "ALMA"
+      ]
+    },
+    {
+      "name": "Telescópio Espacial Gaia",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Gaia"
+      ]
+    },
+    {
+      "name": "Telescópio Espacial Hubble",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Hubble"
+      ]
+    },
+    {
+      "name": "Telescópio Espacial James Webb",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "James Webb",
+        "JWST"
+      ]
+    },
+    {
+      "name": "Telescópio Espacial Kepler",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Kepler"
+      ]
+    },
+    {
+      "name": "Telescópio Espacial Spitzer",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "Spitzer"
+      ]
+    },
+    {
+      "name": "Terra",
+      "clue": "Planeta",
+      "aliases": []
+    },
+    {
+      "name": "Tétis",
+      "clue": "Satélite Natural",
+      "aliases": [
+        "Tethys"
+      ]
+    },
+    {
+      "name": "Titã",
+      "clue": "Satélite Natural",
+      "aliases": [
+        "Titan"
+      ]
+    },
+    {
+      "name": "Titânia",
+      "clue": "Satélite Natural",
+      "aliases": []
+    },
+    {
+      "name": "TRAPPIST-1e",
+      "clue": "Exoplaneta",
+      "aliases": []
+    },
+    {
+      "name": "Tritão",
+      "clue": "Satélite Natural",
+      "aliases": [
+        "Triton"
+      ]
+    },
+    {
+      "name": "Unidade Astronômica",
+      "clue": "Fenômeno / Conceito",
+      "aliases": [
+        "UA"
+      ]
+    },
+    {
+      "name": "Urano",
+      "clue": "Planeta",
+      "aliases": []
+    },
+    {
+      "name": "UY Scuti",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Vega",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Vento Solar",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Vênus",
+      "clue": "Planeta",
+      "aliases": []
+    },
+    {
+      "name": "Very Large Telescope",
+      "clue": "Missão / Telescópio",
+      "aliases": [
+        "VLT"
+      ]
+    },
+    {
+      "name": "Vesta",
+      "clue": "Corpo Menor",
+      "aliases": []
+    },
+    {
+      "name": "Via Láctea",
+      "clue": "Galáxia",
+      "aliases": []
+    },
+    {
+      "name": "Voyager 1",
+      "clue": "Missão / Telescópio",
+      "aliases": []
+    },
+    {
+      "name": "Voyager 2",
+      "clue": "Missão / Telescópio",
+      "aliases": []
+    },
+    {
+      "name": "VY Canis Majoris",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Wolf 359",
+      "clue": "Estrela",
+      "aliases": []
+    },
+    {
+      "name": "Zênite",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Zodíaco",
+      "clue": "Fenômeno / Conceito",
+      "aliases": []
+    },
+    {
+      "name": "Zona Habitável",
+      "clue": "Fenômeno / Conceito",
+      "aliases": [
+        "Zona Cachinhos Dourados"
+      ]
+    }
+  ]
+}

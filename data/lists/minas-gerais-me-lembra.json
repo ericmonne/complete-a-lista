@@ -1,0 +1,352 @@
+{
+  "slug": "minas-gerais-me-lembra",
+  "title": "Minas Gerais me lembra",
+  "category": "Isso me lembra",
+  "subcategory": "Estados Brasileiros",
+  "language": "pt",
+  "description": "Cidades históricas, queijo, pão de queijo, café, montanhas, literatura, música, futebol e tradições de Minas Gerais.",
+  "tags": [
+    "minas gerais",
+    "mineiro",
+    "brasil",
+    "estados",
+    "associacoes"
+  ],
+  "items": [
+    "Aleijadinho",
+    "Alfenas",
+    {
+      "name": "América Mineiro",
+      "aliases": [
+        "Coelho"
+      ]
+    },
+    "Angu",
+    "Araxá",
+    "Arena MRV",
+    {
+      "name": "Arquitetura barroca",
+      "aliases": [
+        "Barroco mineiro"
+      ]
+    },
+    "Arte sacra",
+    {
+      "name": "Atlético Mineiro",
+      "aliases": [
+        "Galo"
+      ]
+    },
+    "Avenida Afonso Pena",
+    "Bandeira de Minas Gerais",
+    "Barbacena",
+    {
+      "name": "Belo Horizonte",
+      "aliases": [
+        "BH"
+      ]
+    },
+    "Betim",
+    "Biscoito de polvilho",
+    "Bolo de fubá",
+    {
+      "name": "Broa de milho",
+      "aliases": [
+        "Broa de fubá"
+      ]
+    },
+    "Brumadinho",
+    "Bule de café",
+    {
+      "name": "Cachaça artesanal",
+      "aliases": [
+        "Cachaça mineira"
+      ]
+    },
+    "Café com leite",
+    "Café mineiro",
+    "Cafezinho",
+    "Caldo de feijão",
+    "Caldo de mandioca",
+    {
+      "name": "Canjiquinha",
+      "aliases": [
+        "Xerém"
+      ]
+    },
+    "Capitólio",
+    "Caratinga",
+    {
+      "name": "Carlos Drummond de Andrade",
+      "aliases": [
+        "Drummond"
+      ]
+    },
+    "Carrancas",
+    "Casa dos Contos",
+    "Cataguases",
+    "Caxambu",
+    "Cerveja artesanal",
+    "Chica da Silva",
+    "Chico Xavier",
+    "Circuito das Águas de Minas",
+    "Circuito do Ouro",
+    "Circuito Liberdade",
+    "Clube da Esquina",
+    "Comida mineira",
+    {
+      "name": "Congado",
+      "aliases": [
+        "Congada"
+      ]
+    },
+    "Congonhas",
+    "Conselheiro Lafaiete",
+    "Contagem",
+    "Copo lagoinha",
+    "Cordisburgo",
+    "Costelinha com ora-pro-nóbis",
+    "Couve refogada",
+    {
+      "name": "Cruzeiro",
+      "aliases": [
+        "Raposa"
+      ]
+    },
+    "Curvelo",
+    "Diamantina",
+    "Divinópolis",
+    "Doce de abóbora",
+    "Doce de figo",
+    {
+      "name": "Doce de leite",
+      "aliases": [
+        "Doce de leite mineiro"
+      ]
+    },
+    "Dona Beja",
+    "Estrada Real",
+    "Fazenda mineira",
+    "Feijão tropeiro",
+    "Feira Hippie de Belo Horizonte",
+    "Fernando Sabino",
+    "Ferrovia Vitória-Minas",
+    "Fogão a lenha",
+    "Frango ao molho pardo",
+    "Frango com quiabo",
+    "Goiabada cascão",
+    "Governador Valadares",
+    "Grande Hotel de Araxá",
+    "Grande Sertão: Veredas",
+    "Gruta da Lapinha",
+    "Gruta de Maquiné",
+    "Gruta do Janelão",
+    "Hospitalidade mineira",
+    {
+      "name": "Igreja da Pampulha",
+      "aliases": [
+        "Igreja de São Francisco de Assis"
+      ]
+    },
+    "Inconfidência Mineira",
+    {
+      "name": "Inhotim",
+      "aliases": [
+        "Instituto Inhotim"
+      ]
+    },
+    "Ipatinga",
+    "Itabira",
+    "Itabirito",
+    "Itajubá",
+    "Itaúna",
+    "Januária",
+    "João Bosco",
+    {
+      "name": "João Guimarães Rosa",
+      "aliases": [
+        "Guimarães Rosa"
+      ]
+    },
+    "Jota Quest",
+    "Juiz de Fora",
+    "Juscelino Kubitschek",
+    {
+      "name": "Lago de Furnas",
+      "aliases": [
+        "Furnas"
+      ]
+    },
+    "Lagoa da Pampulha",
+    "Lagoa Dourada",
+    "Lagoa Santa",
+    "Lavras",
+    "Leitão à pururuca",
+    "Libertas quae sera tamen",
+    "Lô Borges",
+    {
+      "name": "Maria Fumaça de Tiradentes",
+      "aliases": [
+        "Trem de Tiradentes"
+      ]
+    },
+    "Mariana",
+    {
+      "name": "Mercado Central de Belo Horizonte",
+      "aliases": [
+        "Mercado Central"
+      ]
+    },
+    {
+      "name": "Milton Nascimento",
+      "aliases": [
+        "Bituca"
+      ]
+    },
+    "Mina da Passagem",
+    {
+      "name": "Mineirão",
+      "aliases": [
+        "Estádio Governador Magalhães Pinto"
+      ]
+    },
+    "Mineiridade",
+    "Mineirinho",
+    "Mineração",
+    "Montanhas de Minas",
+    "Monte Verde",
+    "Montes Claros",
+    "Muriaé",
+    "Museu da Inconfidência",
+    "Museu das Minas e do Metal",
+    "Museu de Arte da Pampulha",
+    "Norte de Minas",
+    "Nova Lima",
+    "Nú",
+    "Ora-pro-nóbis",
+    "Oscar Niemeyer",
+    {
+      "name": "Ouro Preto",
+      "aliases": [
+        "Vila Rica"
+      ]
+    },
+    "Pampulha",
+    "Panela de ferro",
+    "Pão de queijo",
+    "Paracatu",
+    "Parque das Mangabeiras",
+    {
+      "name": "Parque Estadual do Ibitipoca",
+      "aliases": [
+        "Ibitipoca"
+      ]
+    },
+    "Parque Estadual do Rio Doce",
+    "Passos",
+    "Pastel de angu",
+    "Patos de Minas",
+    "Pé de moleque",
+    "Pedra Azul",
+    "Pedra-sabão",
+    "Pedro Leopoldo",
+    "Pelé",
+    "Pequi",
+    "Pico da Bandeira",
+    "Piranguinho",
+    "Poços de Caldas",
+    "Pouso Alegre",
+    "Praça da Estação",
+    "Praça da Liberdade",
+    "Praça Sete",
+    "Profetas de Aleijadinho",
+    {
+      "name": "Queijo Canastra",
+      "aliases": [
+        "Queijo da Serra da Canastra"
+      ]
+    },
+    "Queijo do Serro",
+    "Queijo minas",
+    "Requeijão moreno",
+    "Rio das Velhas",
+    "Rio Doce",
+    "Rio São Francisco",
+    "Rocambole de Lagoa Dourada",
+    "Romeu e Julieta",
+    "Sabará",
+    "Salinas",
+    "Santa Luzia",
+    "Santos Dumont",
+    "Santuário do Bom Jesus de Matosinhos",
+    {
+      "name": "Santuário do Caraça",
+      "aliases": [
+        "Serra do Caraça"
+      ]
+    },
+    "São João del-Rei",
+    "São Lourenço",
+    "São Sebastião do Paraíso",
+    "São Thomé das Letras",
+    "Savassi",
+    "Serra da Canastra",
+    "Serra da Mantiqueira",
+    "Serra da Moeda",
+    "Serra da Piedade",
+    "Serra do Cipó",
+    "Serra do Curral",
+    "Serra do Espinhaço",
+    "Serro",
+    "Sertão mineiro",
+    "Sete Lagoas",
+    "Skank",
+    "Sô",
+    "Sul de Minas",
+    "Teófilo Otoni",
+    "Timóteo",
+    "Tiradentes",
+    {
+      "name": "Torresmo",
+      "aliases": [
+        "Torresminho"
+      ]
+    },
+    "Trem",
+    "Três Corações",
+    {
+      "name": "Três Marias",
+      "aliases": [
+        "Represa de Três Marias"
+      ]
+    },
+    "Três Pontas",
+    "Triângulo Mineiro",
+    {
+      "name": "Tutu de feijão",
+      "aliases": [
+        "Tutu à mineira"
+      ]
+    },
+    "Uai",
+    "Ubá",
+    "Uberaba",
+    "Uberlândia",
+    {
+      "name": "UFMG",
+      "aliases": [
+        "Universidade Federal de Minas Gerais"
+      ]
+    },
+    "Unaí",
+    "Vaca atolada",
+    "Vale do Aço",
+    "Vale do Jequitinhonha",
+    "Varginha",
+    "Vespasiano",
+    "Vesperata",
+    "Viçosa",
+    "Ziraldo",
+    "Zona da Mata Mineira"
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "slug": "rio-grande-do-sul-me-lembra",
+  "title": "Rio Grande do Sul me lembra",
+  "category": "Isso me lembra",
+  "subcategory": "Estados Brasileiros",
+  "language": "pt",
+  "description": "Tradições gaúchas, cidades da serra e do pampa, chimarrão, churrasco, futebol, música, literatura e símbolos do Rio Grande do Sul.",
+  "tags": [
+    "rio grande do sul",
+    "gaucho",
+    "brasil",
+    "estados",
+    "associacoes"
+  ],
+  "items": [
+    "Acampamento Farroupilha",
+    "Alegrete",
+    "Alpargatas",
+    "Ambrosia",
+    "Antônio Prado",
+    "Aparados da Serra",
+    "Arena do Grêmio",
+    {
+      "name": "Arroz carreteiro",
+      "aliases": [
+        "Carreteiro"
+      ]
+    },
+    "Bagé",
+    "Bah",
+    "Baile gaúcho",
+    "Bandeira do Rio Grande do Sul",
+    "Bento Gonçalves",
+    "Boina gaúcha",
+    "Bomba de chimarrão",
+    "Bombacha",
+    "Bota campeira",
+    {
+      "name": "Brasil de Pelotas",
+      "aliases": [
+        "Xavante"
+      ]
+    },
+    "Cachoeira do Sul",
+    "Café colonial",
+    "Cambará do Sul",
+    "Campanha Gaúcha",
+    "Canela",
+    {
+      "name": "Cânion do Itaimbezinho",
+      "aliases": [
+        "Itaimbezinho"
+      ]
+    },
+    "Cânion Fortaleza",
+    "Canoas",
+    "Canto Alegretense",
+    "Capão da Canoa",
+    "Capaz",
+    "Casa de Cultura Mario Quintana",
+    "Cascata do Caracol",
+    "Catedral de Pedra",
+    "Cavalo crioulo",
+    "Caxias do Sul",
+    {
+      "name": "Chimarrão",
+      "aliases": [
+        "Mate amargo"
+      ]
+    },
+    "Chula",
+    "Churrasco gaúcho",
+    "Costela fogo de chão",
+    "Coxilha",
+    "Cruz Alta",
+    {
+      "name": "CTG",
+      "aliases": [
+        "Centro de Tradições Gaúchas"
+      ]
+    },
+    "Cuca alemã",
+    "Cuia",
+    "Cultura gaúcha",
+    "Daiane dos Santos",
+    "Doces de Pelotas",
+    "Dunga",
+    "Elis Regina",
+    "Encantado",
+    "Engenheiros do Hawaii",
+    "Erechim",
+    "Érico Veríssimo",
+    "Erva-mate",
+    "Espeto corrido",
+    "Espumante",
+    {
+      "name": "Estádio Beira-Rio",
+      "aliases": [
+        "Beira-Rio"
+      ]
+    },
+    "Estância",
+    {
+      "name": "Estátua do Laçador",
+      "aliases": [
+        "Laçador"
+      ]
+    },
+    "Esteio",
+    "Expointer",
+    "Fandango",
+    "Farroupilha",
+    "Fenadoce",
+    "Festa da Uva",
+    {
+      "name": "Frio",
+      "aliases": [
+        "Inverno gaúcho"
+      ]
+    },
+    "Fronteira Oeste",
+    {
+      "name": "Gaita",
+      "aliases": [
+        "Acordeão"
+      ]
+    },
+    "Galpão Crioulo",
+    "Garibaldi",
+    "Gaúcho",
+    "Geada",
+    "Getúlio Vargas",
+    "Gisele Bündchen",
+    "Gramado",
+    "Graxaim",
+    "Gre-Nal",
+    "Grêmio",
+    {
+      "name": "Guaraná Fruki",
+      "aliases": [
+        "Fruki"
+      ]
+    },
+    "Guri",
+    "Hino Rio-Grandense",
+    "Humberto Gessinger",
+    "Igrejinha",
+    "Ijuí",
+    "Imbé",
+    "Imigração alemã",
+    "Imigração italiana",
+    {
+      "name": "Internacional",
+      "aliases": [
+        "Inter"
+      ]
+    },
+    "João Goulart",
+    "João Simões Lopes Neto",
+    "Júpiter Maçã",
+    "Juventude",
+    "Kerb",
+    {
+      "name": "Lago Guaíba",
+      "aliases": [
+        "Guaíba"
+      ]
+    },
+    "Lago Negro",
+    "Lagoa dos Patos",
+    "Lagoa Mirim",
+    "Lenço gaúcho",
+    "Leonel Brizola",
+    "Luis Fernando Verissimo",
+    "Lupicínio Rodrigues",
+    "Maminha",
+    "Maragatos e Chimangos",
+    "Maria Fumaça",
+    "Mario Quintana",
+    "Mas bah",
+    "Matambre",
+    "Mercado Público de Porto Alegre",
+    "Mini Mundo",
+    "Montenegro",
+    {
+      "name": "Música nativista",
+      "aliases": [
+        "Nativismo"
+      ]
+    },
+    "Natal Luz",
+    "Negrinho do Pastoreio",
+    "Neve na serra",
+    "Nova Petrópolis",
+    "Novo Hamburgo",
+    "O Tempo e o Vento",
+    "Oktoberfest de Santa Cruz do Sul",
+    "Os Fagundes",
+    "Osório",
+    "Paçoca de pinhão",
+    "Palácio Piratini",
+    "Pampa",
+    {
+      "name": "Parque da Redenção",
+      "aliases": [
+        "Parque Farroupilha"
+      ]
+    },
+    "Parque do Caracol",
+    "Passo Fundo",
+    {
+      "name": "Paulo Roberto Falcão",
+      "aliases": [
+        "Falcão"
+      ]
+    },
+    "Pelego",
+    "Pelotas",
+    "Picanha",
+    "Pilcha",
+    "Pinhão",
+    "Polar",
+    {
+      "name": "Polenta frita",
+      "aliases": [
+        "Polenta"
+      ]
+    },
+    "Poncho",
+    "Porto Alegre",
+    "Praia do Cassino",
+    "Prenda",
+    "Puchero",
+    "Queijo colonial",
+    "Queijo serrano",
+    "Querência",
+    "Quero-quero",
+    "Quindim",
+    "Rádio Gaúcha",
+    "Renato Gaúcho",
+    {
+      "name": "Revolução Farroupilha",
+      "aliases": [
+        "Guerra dos Farrapos"
+      ]
+    },
+    "Rio Grande",
+    "Rio Jacuí",
+    "Rio Taquari",
+    "Rio Uruguai",
+    "Roda de chimarrão",
+    "Rodeio Crioulo",
+    "Ronaldinho Gaúcho",
+    "Rota Romântica",
+    "Rua Coberta",
+    "Rua da Praia",
+    {
+      "name": "Ruínas de São Miguel das Missões",
+      "aliases": [
+        "São Miguel das Missões"
+      ]
+    },
+    "Sagu",
+    "Salame colonial",
+    "Salto do Yucumã",
+    "Santa Cruz do Sul",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santana do Livramento",
+    "Santo Ângelo",
+    "São Borja",
+    "São Francisco de Paula",
+    "São Gabriel",
+    "São José dos Ausentes",
+    "São Leopoldo",
+    "São Lourenço do Sul",
+    "Schmier",
+    "Semana Farroupilha",
+    "Sepé Tiaraju",
+    "Serra Gaúcha",
+    "Snowland",
+    {
+      "name": "Sopa de capeletti",
+      "aliases": [
+        "Capeletti"
+      ]
+    },
+    "Taffarel",
+    "Tchê",
+    "Teatro São Pedro",
+    "Teixeirinha",
+    "Torres",
+    "Tramandaí",
+    "Trensurb",
+    "Tri",
+    "Tropeiro",
+    "Uruguaiana",
+    {
+      "name": "Usina do Gasômetro",
+      "aliases": [
+        "Gasômetro"
+      ]
+    },
+    "Vacaria",
+    "Vale dos Vinhedos",
+    "Vazio",
+    "Venâncio Aires",
+    {
+      "name": "Vento minuano",
+      "aliases": [
+        "Minuano"
+      ]
+    },
+    "Veranópolis",
+    "Viaduto 13",
+    "Viamão",
+    "Vinho gaúcho",
+    "Xis",
+    "Xuxa",
+    "Zero Hora"
+  ]
+}

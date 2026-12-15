@@ -1,0 +1,1175 @@
+{
+  "slug": "musicas-do-bts",
+  "title": "Músicas do BTS",
+  "category": "Música",
+  "subcategory": "K-Pop",
+  "language": "pt",
+  "clueLabel": "Álbum",
+  "description": "As principais músicas da discografia do grupo sul-coreano BTS.",
+  "tags": [
+    "bts",
+    "k-pop",
+    "musica",
+    "pop",
+    "coreia do sul"
+  ],
+  "items": [
+    {
+      "name": "00:00 (Zero O'Clock)",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": [
+        "00 00",
+        "Zero O Clock",
+        "Zero O'Clock"
+      ]
+    },
+    {
+      "name": "134340",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Tear",
+      "aliases": [
+        "Pluto"
+      ]
+    },
+    {
+      "name": "2! 3!",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": [
+        "2 3",
+        "Two Three"
+      ]
+    },
+    {
+      "name": "21st Century Girl",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": [
+        "21st Century Girls"
+      ]
+    },
+    {
+      "name": "24/7=Heaven",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": [
+        "24 7 Heaven"
+      ]
+    },
+    {
+      "name": "2nd Grade",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": [
+        "Second Grade"
+      ]
+    },
+    {
+      "name": "A Brand New Day",
+      "suffix": "(2019)",
+      "clue": "BTS World: Original Soundtrack",
+      "aliases": []
+    },
+    {
+      "name": "A Supplementary Story: You Never Walk Alone",
+      "suffix": "(2017)",
+      "clue": "You Never Walk Alone",
+      "aliases": [
+        "You Never Walk Alone"
+      ]
+    },
+    {
+      "name": "Airplane pt.2",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Tear",
+      "aliases": [
+        "Airplane Part 2",
+        "Airplane Pt 2"
+      ]
+    },
+    {
+      "name": "All Night",
+      "suffix": "(2019)",
+      "clue": "BTS World: Original Soundtrack",
+      "aliases": []
+    },
+    {
+      "name": "Am I Wrong",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": []
+    },
+    {
+      "name": "Anpanman",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Tear",
+      "aliases": []
+    },
+    {
+      "name": "Answer: Love Myself",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Answer",
+      "aliases": [
+        "Love Myself"
+      ]
+    },
+    {
+      "name": "Attack on Bangtan",
+      "suffix": "(2013)",
+      "clue": "O!RUL8,2?",
+      "aliases": [
+        "JinGyeokui Bangtan",
+        "The Rise of Bangtan"
+      ]
+    },
+    {
+      "name": "Autumn Leaves",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 2",
+      "aliases": [
+        "Dead Leaves"
+      ]
+    },
+    {
+      "name": "Awake",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": []
+    },
+    {
+      "name": "Baepsae",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 2",
+      "aliases": [
+        "Crow-Tit",
+        "Silver Spoon"
+      ]
+    },
+    {
+      "name": "Begin",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": []
+    },
+    {
+      "name": "Best of Me",
+      "suffix": "(2017)",
+      "clue": "Love Yourself: Her",
+      "aliases": []
+    },
+    {
+      "name": "Black Swan",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": []
+    },
+    {
+      "name": "Blood Sweat & Tears",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": [
+        "Blood Sweat and Tears",
+        "Pi Ttam Nunmul"
+      ]
+    },
+    {
+      "name": "Blue & Grey",
+      "suffix": "(2020)",
+      "clue": "BE",
+      "aliases": [
+        "Blue and Grey"
+      ]
+    },
+    {
+      "name": "Born Singer",
+      "suffix": "(2022)",
+      "clue": "Proof",
+      "aliases": []
+    },
+    {
+      "name": "Boy In Luv",
+      "suffix": "(2014)",
+      "clue": "Skool Luv Affair",
+      "aliases": [
+        "Sangnamja"
+      ]
+    },
+    {
+      "name": "Boy With Luv",
+      "suffix": "(2019)",
+      "clue": "Map of the Soul: Persona",
+      "aliases": [
+        "Jageun Geotdeureul Wihan Si"
+      ]
+    },
+    {
+      "name": "Boyz with Fun",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 1",
+      "aliases": [
+        "Heungtan Sonyeondan"
+      ]
+    },
+    {
+      "name": "BTS Cypher 4",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": [
+        "Cypher 4",
+        "Cypher Pt 4"
+      ]
+    },
+    {
+      "name": "BTS Cypher Pt. 1",
+      "suffix": "(2013)",
+      "clue": "O!RUL8,2?",
+      "aliases": [
+        "Cypher 1",
+        "Cypher Pt 1"
+      ]
+    },
+    {
+      "name": "BTS Cypher Pt. 2: Triptych",
+      "suffix": "(2014)",
+      "clue": "Skool Luv Affair",
+      "aliases": [
+        "Cypher 2",
+        "Cypher Pt 2"
+      ]
+    },
+    {
+      "name": "BTS Cypher Pt. 3: Killer",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": [
+        "Cypher 3",
+        "Cypher Pt 3"
+      ]
+    },
+    {
+      "name": "Butter",
+      "suffix": "(2021)",
+      "clue": "Butter",
+      "aliases": []
+    },
+    {
+      "name": "Butterfly",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 2",
+      "aliases": []
+    },
+    {
+      "name": "Coffee",
+      "suffix": "(2013)",
+      "clue": "O!RUL8,2?",
+      "aliases": []
+    },
+    {
+      "name": "Come Back Home",
+      "suffix": "(2017)",
+      "clue": "Seo Taiji 25th Anniversary",
+      "aliases": []
+    },
+    {
+      "name": "Converse High",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 1",
+      "aliases": []
+    },
+    {
+      "name": "Could You Turn Off Your Cell Phone",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": [
+        "Turn Off Your Cell Phone",
+        "Turn Off Your Phone"
+      ]
+    },
+    {
+      "name": "Crystal Snow",
+      "suffix": "(2017)",
+      "clue": "MIC Drop / DNA / Crystal Snow",
+      "aliases": []
+    },
+    {
+      "name": "Danger",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": []
+    },
+    {
+      "name": "Ddaeng",
+      "suffix": "(2018)",
+      "clue": "BTS Festa",
+      "aliases": []
+    },
+    {
+      "name": "Dimple",
+      "suffix": "(2017)",
+      "clue": "Love Yourself: Her",
+      "aliases": [
+        "Bojogae",
+        "Illegal"
+      ]
+    },
+    {
+      "name": "Dionysus",
+      "suffix": "(2019)",
+      "clue": "Map of the Soul: Persona",
+      "aliases": []
+    },
+    {
+      "name": "Dis-ease",
+      "suffix": "(2020)",
+      "clue": "BE",
+      "aliases": [
+        "Byeong",
+        "Disease"
+      ]
+    },
+    {
+      "name": "DNA",
+      "suffix": "(2017)",
+      "clue": "Love Yourself: Her",
+      "aliases": []
+    },
+    {
+      "name": "Don't Leave Me",
+      "suffix": "(2018)",
+      "clue": "Face Yourself",
+      "aliases": [
+        "Dont Leave Me"
+      ]
+    },
+    {
+      "name": "DOPE",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 1",
+      "aliases": [
+        "Jjeoreo"
+      ]
+    },
+    {
+      "name": "Dream Glow",
+      "suffix": "(2019)",
+      "clue": "BTS World: Original Soundtrack",
+      "aliases": []
+    },
+    {
+      "name": "Dynamite",
+      "suffix": "(2020)",
+      "clue": "BE",
+      "aliases": []
+    },
+    {
+      "name": "Embarrassed",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": [
+        "Blanket Kick",
+        "Ibulkik"
+      ]
+    },
+    {
+      "name": "EPILOGUE: Young Forever",
+      "suffix": "(2016)",
+      "clue": "The Most Beautiful Moment in Life: Young Forever",
+      "aliases": [
+        "Young Forever"
+      ]
+    },
+    {
+      "name": "Epiphany",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Answer",
+      "aliases": []
+    },
+    {
+      "name": "Euphoria",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Answer",
+      "aliases": []
+    },
+    {
+      "name": "FAKE LOVE",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Tear",
+      "aliases": []
+    },
+    {
+      "name": "Film out",
+      "suffix": "(2021)",
+      "clue": "BTS, the Best",
+      "aliases": []
+    },
+    {
+      "name": "Filter",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": []
+    },
+    {
+      "name": "Fire",
+      "suffix": "(2016)",
+      "clue": "The Most Beautiful Moment in Life: Young Forever",
+      "aliases": [
+        "Bultaoreune"
+      ]
+    },
+    {
+      "name": "First Love",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": []
+    },
+    {
+      "name": "Fly To My Room",
+      "suffix": "(2020)",
+      "clue": "BE",
+      "aliases": []
+    },
+    {
+      "name": "FOR YOU",
+      "suffix": "(2015)",
+      "clue": "For You",
+      "aliases": []
+    },
+    {
+      "name": "For Youth",
+      "suffix": "(2022)",
+      "clue": "Proof",
+      "aliases": []
+    },
+    {
+      "name": "Friends",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": [
+        "Chingu"
+      ]
+    },
+    {
+      "name": "Go Go",
+      "suffix": "(2017)",
+      "clue": "Love Yourself: Her",
+      "aliases": [
+        "Gominboda Go"
+      ]
+    },
+    {
+      "name": "Good Day",
+      "suffix": "(2016)",
+      "clue": "Youth",
+      "aliases": []
+    },
+    {
+      "name": "Heartbeat",
+      "suffix": "(2019)",
+      "clue": "BTS World: Original Soundtrack",
+      "aliases": []
+    },
+    {
+      "name": "Hip Hop Phile",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": [
+        "Hip Hop Lover"
+      ]
+    },
+    {
+      "name": "Hold Me Tight",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 1",
+      "aliases": [
+        "Jabajwo"
+      ]
+    },
+    {
+      "name": "HOME",
+      "suffix": "(2019)",
+      "clue": "Map of the Soul: Persona",
+      "aliases": []
+    },
+    {
+      "name": "I Like It",
+      "suffix": "(2013)",
+      "clue": "2 Cool 4 Skool",
+      "aliases": [
+        "Joayo"
+      ]
+    },
+    {
+      "name": "I Like It Pt. 2",
+      "suffix": "(2014)",
+      "clue": "Wake Up",
+      "aliases": [
+        "Ano Bashode",
+        "I Like It Pt 2"
+      ]
+    },
+    {
+      "name": "I NEED U",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 1",
+      "aliases": [
+        "I Need You"
+      ]
+    },
+    {
+      "name": "I'm Fine",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Answer",
+      "aliases": [
+        "Im Fine"
+      ]
+    },
+    {
+      "name": "IDOL",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Answer",
+      "aliases": []
+    },
+    {
+      "name": "If I Ruled the World",
+      "suffix": "(2013)",
+      "clue": "O!RUL8,2?",
+      "aliases": []
+    },
+    {
+      "name": "Inner Child",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": []
+    },
+    {
+      "name": "Interlude: Shadow",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": [
+        "Shadow"
+      ]
+    },
+    {
+      "name": "Intro: 2 Cool 4 Skool",
+      "suffix": "(2013)",
+      "clue": "2 Cool 4 Skool",
+      "aliases": []
+    },
+    {
+      "name": "Intro: Boy Meets Evil",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": [
+        "Boy Meets Evil"
+      ]
+    },
+    {
+      "name": "INTRO: Calling",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7 ~ The Journey ~",
+      "aliases": [
+        "Calling"
+      ]
+    },
+    {
+      "name": "Intro: Never Mind",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 2",
+      "aliases": [
+        "Never Mind"
+      ]
+    },
+    {
+      "name": "Intro: O!RUL8,2?",
+      "suffix": "(2013)",
+      "clue": "O!RUL8,2?",
+      "aliases": [
+        "O RUL8 2"
+      ]
+    },
+    {
+      "name": "Intro: Persona",
+      "suffix": "(2019)",
+      "clue": "Map of the Soul: Persona",
+      "aliases": [
+        "Persona"
+      ]
+    },
+    {
+      "name": "Intro: Ringwanderung",
+      "suffix": "(2018)",
+      "clue": "Face Yourself",
+      "aliases": [
+        "Ringwanderung"
+      ]
+    },
+    {
+      "name": "Intro: Serendipity",
+      "suffix": "(2017)",
+      "clue": "Love Yourself: Her",
+      "aliases": [
+        "Serendipity"
+      ]
+    },
+    {
+      "name": "Intro: Singularity",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Tear",
+      "aliases": [
+        "Singularity"
+      ]
+    },
+    {
+      "name": "Intro: Skool Luv Affair",
+      "suffix": "(2014)",
+      "clue": "Skool Luv Affair",
+      "aliases": []
+    },
+    {
+      "name": "Intro: The Most Beautiful Moment in Life",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 1",
+      "aliases": [
+        "Intro HYYH"
+      ]
+    },
+    {
+      "name": "Intro: What Am I to You",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": [
+        "What Am I to You"
+      ]
+    },
+    {
+      "name": "Jamais Vu",
+      "suffix": "(2019)",
+      "clue": "Map of the Soul: Persona",
+      "aliases": []
+    },
+    {
+      "name": "Jump",
+      "suffix": "(2014)",
+      "clue": "Skool Luv Affair",
+      "aliases": []
+    },
+    {
+      "name": "Just One Day",
+      "suffix": "(2014)",
+      "clue": "Skool Luv Affair",
+      "aliases": [
+        "Haruman"
+      ]
+    },
+    {
+      "name": "Let Go",
+      "suffix": "(2018)",
+      "clue": "Face Yourself",
+      "aliases": []
+    },
+    {
+      "name": "Let Me Know",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": []
+    },
+    {
+      "name": "Lie",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": []
+    },
+    {
+      "name": "Life Goes On",
+      "suffix": "(2020)",
+      "clue": "BE",
+      "aliases": []
+    },
+    {
+      "name": "Lights",
+      "suffix": "(2019)",
+      "clue": "Lights / Boy With Luv",
+      "aliases": []
+    },
+    {
+      "name": "Look Here",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": [
+        "Yeogi Bwa"
+      ]
+    },
+    {
+      "name": "Lost",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": []
+    },
+    {
+      "name": "Louder than bombs",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": []
+    },
+    {
+      "name": "Love Maze",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Tear",
+      "aliases": []
+    },
+    {
+      "name": "Ma City",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 2",
+      "aliases": []
+    },
+    {
+      "name": "Magic Shop",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Tear",
+      "aliases": []
+    },
+    {
+      "name": "Make It Right",
+      "suffix": "(2019)",
+      "clue": "Map of the Soul: Persona",
+      "aliases": []
+    },
+    {
+      "name": "MAMA",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": []
+    },
+    {
+      "name": "MIC Drop",
+      "suffix": "(2017)",
+      "clue": "Love Yourself: Her",
+      "aliases": []
+    },
+    {
+      "name": "Mikrokosmos",
+      "suffix": "(2019)",
+      "clue": "Map of the Soul: Persona",
+      "aliases": [
+        "So-uju"
+      ]
+    },
+    {
+      "name": "Miss Right",
+      "suffix": "(2014)",
+      "clue": "Skool Luv Affair Special Addition",
+      "aliases": []
+    },
+    {
+      "name": "Moon",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": []
+    },
+    {
+      "name": "Moving On",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 1",
+      "aliases": [
+        "Isa"
+      ]
+    },
+    {
+      "name": "My Time",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": [
+        "Sicha"
+      ]
+    },
+    {
+      "name": "My Universe",
+      "suffix": "(2021)",
+      "clue": "Music of the Spheres",
+      "aliases": []
+    },
+    {
+      "name": "N.O",
+      "suffix": "(2013)",
+      "clue": "O!RUL8,2?",
+      "aliases": [
+        "NO"
+      ]
+    },
+    {
+      "name": "No More Dream",
+      "suffix": "(2013)",
+      "clue": "2 Cool 4 Skool",
+      "aliases": []
+    },
+    {
+      "name": "Not Today",
+      "suffix": "(2017)",
+      "clue": "You Never Walk Alone",
+      "aliases": []
+    },
+    {
+      "name": "ON",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": []
+    },
+    {
+      "name": "Outro: Circle Room Cypher",
+      "suffix": "(2013)",
+      "clue": "2 Cool 4 Skool",
+      "aliases": [
+        "Circle Room Cypher"
+      ]
+    },
+    {
+      "name": "Outro: Crack",
+      "suffix": "(2018)",
+      "clue": "Face Yourself",
+      "aliases": [
+        "Crack"
+      ]
+    },
+    {
+      "name": "Outro: Does That Make Sense?",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": [
+        "Does That Make Sense"
+      ]
+    },
+    {
+      "name": "Outro: Ego",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": [
+        "Ego"
+      ]
+    },
+    {
+      "name": "Outro: Her",
+      "suffix": "(2017)",
+      "clue": "Love Yourself: Her",
+      "aliases": []
+    },
+    {
+      "name": "Outro: House of Cards",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 2",
+      "aliases": [
+        "House of Cards"
+      ]
+    },
+    {
+      "name": "Outro: Love Is Not Over",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 1",
+      "aliases": [
+        "Love Is Not Over"
+      ]
+    },
+    {
+      "name": "Outro: Luv in Skool",
+      "suffix": "(2013)",
+      "clue": "O!RUL8,2?",
+      "aliases": [
+        "Luv in Skool"
+      ]
+    },
+    {
+      "name": "Outro: Propose",
+      "suffix": "(2014)",
+      "clue": "Skool Luv Affair",
+      "aliases": [
+        "Propose"
+      ]
+    },
+    {
+      "name": "Outro: Tear",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Tear",
+      "aliases": [
+        "Tear"
+      ]
+    },
+    {
+      "name": "OUTRO: The Journey",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7 ~ The Journey ~",
+      "aliases": [
+        "The Journey"
+      ]
+    },
+    {
+      "name": "Outro: Wings",
+      "suffix": "(2017)",
+      "clue": "You Never Walk Alone",
+      "aliases": [
+        "Interlude: Wings",
+        "Wings"
+      ]
+    },
+    {
+      "name": "Paldogangsan",
+      "suffix": "(2013)",
+      "clue": "O!RUL8,2?",
+      "aliases": [
+        "Satoori Rap"
+      ]
+    },
+    {
+      "name": "Paradise",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Tear",
+      "aliases": [
+        "Nakwon"
+      ]
+    },
+    {
+      "name": "Permission to Dance",
+      "suffix": "(2021)",
+      "clue": "Butter",
+      "aliases": []
+    },
+    {
+      "name": "Pied Piper",
+      "suffix": "(2017)",
+      "clue": "Love Yourself: Her",
+      "aliases": []
+    },
+    {
+      "name": "Rain",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": []
+    },
+    {
+      "name": "Reflection",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": []
+    },
+    {
+      "name": "Respect",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": []
+    },
+    {
+      "name": "Run",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 2",
+      "aliases": []
+    },
+    {
+      "name": "Run BTS",
+      "suffix": "(2022)",
+      "clue": "Proof",
+      "aliases": [
+        "Dallyeora Bangtan"
+      ]
+    },
+    {
+      "name": "Save ME",
+      "suffix": "(2016)",
+      "clue": "The Most Beautiful Moment in Life: Young Forever",
+      "aliases": []
+    },
+    {
+      "name": "Sea",
+      "suffix": "(2017)",
+      "clue": "Love Yourself: Her",
+      "aliases": [
+        "Bada"
+      ]
+    },
+    {
+      "name": "So What",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Tear",
+      "aliases": []
+    },
+    {
+      "name": "Spine Breaker",
+      "suffix": "(2014)",
+      "clue": "Skool Luv Affair",
+      "aliases": [
+        "Deunggol Beureikeo"
+      ]
+    },
+    {
+      "name": "Spring Day",
+      "suffix": "(2017)",
+      "clue": "You Never Walk Alone",
+      "aliases": [
+        "Bomnal"
+      ]
+    },
+    {
+      "name": "Stay",
+      "suffix": "(2020)",
+      "clue": "BE",
+      "aliases": []
+    },
+    {
+      "name": "Stay Gold",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7 ~ The Journey ~",
+      "aliases": []
+    },
+    {
+      "name": "Stigma",
+      "suffix": "(2016)",
+      "clue": "Wings",
+      "aliases": []
+    },
+    {
+      "name": "Take Two",
+      "suffix": "(2023)",
+      "clue": "Take Two",
+      "aliases": []
+    },
+    {
+      "name": "Telepathy",
+      "suffix": "(2020)",
+      "clue": "BE",
+      "aliases": [
+        "Jamsi"
+      ]
+    },
+    {
+      "name": "The Planet",
+      "suffix": "(2023)",
+      "clue": "Bastions OST",
+      "aliases": []
+    },
+    {
+      "name": "The Stars",
+      "suffix": "(2014)",
+      "clue": "Wake Up",
+      "aliases": []
+    },
+    {
+      "name": "The Truth Untold",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Tear",
+      "aliases": [
+        "Jeonhaji Mothan Jinshim"
+      ]
+    },
+    {
+      "name": "Tomorrow",
+      "suffix": "(2014)",
+      "clue": "Skool Luv Affair",
+      "aliases": []
+    },
+    {
+      "name": "Trivia: Just Dance",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Answer",
+      "aliases": [
+        "Just Dance",
+        "Trivia Just Dance"
+      ]
+    },
+    {
+      "name": "Trivia: Love",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Answer",
+      "aliases": [
+        "Trivia Love"
+      ]
+    },
+    {
+      "name": "Trivia: Seesaw",
+      "suffix": "(2018)",
+      "clue": "Love Yourself: Answer",
+      "aliases": [
+        "Seesaw",
+        "Trivia Seesaw"
+      ]
+    },
+    {
+      "name": "UGH!",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": [
+        "Uk"
+      ]
+    },
+    {
+      "name": "Wake Up",
+      "suffix": "(2014)",
+      "clue": "Wake Up",
+      "aliases": []
+    },
+    {
+      "name": "War of Hormone",
+      "suffix": "(2014)",
+      "clue": "Dark & Wild",
+      "aliases": [
+        "Hormone Jeonjaeng"
+      ]
+    },
+    {
+      "name": "We Are Bulletproof Pt. 2",
+      "suffix": "(2013)",
+      "clue": "2 Cool 4 Skool",
+      "aliases": [
+        "We Are Bulletproof Part 2",
+        "We Are Bulletproof Pt 2"
+      ]
+    },
+    {
+      "name": "We are Bulletproof: the Eternal",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7",
+      "aliases": [
+        "The Eternal",
+        "We Are Bulletproof The Eternal"
+      ]
+    },
+    {
+      "name": "We On",
+      "suffix": "(2013)",
+      "clue": "O!RUL8,2?",
+      "aliases": []
+    },
+    {
+      "name": "Whalien 52",
+      "suffix": "(2015)",
+      "clue": "The Most Beautiful Moment in Life, Pt. 2",
+      "aliases": []
+    },
+    {
+      "name": "Where You From",
+      "suffix": "(2014)",
+      "clue": "Skool Luv Affair",
+      "aliases": [
+        "Eodieseo Wanneunji"
+      ]
+    },
+    {
+      "name": "Wishing on a Star",
+      "suffix": "(2016)",
+      "clue": "Youth",
+      "aliases": []
+    },
+    {
+      "name": "Yet To Come",
+      "suffix": "(2022)",
+      "clue": "Proof",
+      "aliases": [
+        "The Most Beautiful Moment"
+      ]
+    },
+    {
+      "name": "Your eyes tell",
+      "suffix": "(2020)",
+      "clue": "Map of the Soul: 7 ~ The Journey ~",
+      "aliases": []
+    }
+  ]
+}

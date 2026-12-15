@@ -1,0 +1,429 @@
+{
+  "slug": "rio-de-janeiro-me-lembra",
+  "title": "Rio de Janeiro me lembra",
+  "category": "Isso me lembra",
+  "subcategory": "Estados Brasileiros",
+  "language": "pt",
+  "description": "Pontos turísticos, praias, cidades, bairros, culinária, música, futebol, história e símbolos culturais do estado do Rio de Janeiro.",
+  "tags": [
+    "rio de janeiro",
+    "brasil",
+    "estados",
+    "cultura",
+    "associacoes"
+  ],
+  "items": [
+    {
+      "name": "Acadêmicos do Grande Rio",
+      "aliases": [
+        "Grande Rio"
+      ]
+    },
+    {
+      "name": "Acadêmicos do Salgueiro",
+      "aliases": [
+        "Salgueiro"
+      ]
+    },
+    {
+      "name": "Aeroporto do Galeão",
+      "aliases": [
+        "Aeroporto Internacional Tom Jobim",
+        "Galeão"
+      ]
+    },
+    {
+      "name": "Aeroporto Santos Dumont",
+      "aliases": [
+        "Santos Dumont",
+        "SDU"
+      ]
+    },
+    "Água de coco",
+    "Altinha",
+    "Angra dos Reis",
+    "Araruama",
+    {
+      "name": "Arcos da Lapa",
+      "aliases": [
+        "Aqueduto da Carioca"
+      ]
+    },
+    {
+      "name": "Armação dos Búzios",
+      "aliases": [
+        "Búzios"
+      ]
+    },
+    "Arpoador",
+    "Arraial do Cabo",
+    {
+      "name": "Aterro do Flamengo",
+      "aliases": [
+        "Parque do Flamengo"
+      ]
+    },
+    "Avenida Atlântica",
+    "Avenida Brasil",
+    "Baía de Guanabara",
+    "Baile charme",
+    "Baile funk",
+    "Baixada Fluminense",
+    "Bangu",
+    "Barra da Tijuca",
+    "Barra Mansa",
+    {
+      "name": "Beija-Flor",
+      "aliases": [
+        "Beija-Flor de Nilópolis"
+      ]
+    },
+    "Beth Carvalho",
+    {
+      "name": "Biscoito Globo",
+      "aliases": [
+        "Biscoito de polvilho Globo"
+      ]
+    },
+    {
+      "name": "Bloco de rua",
+      "aliases": [
+        "Bloco de Carnaval"
+      ]
+    },
+    {
+      "name": "Bonde de Santa Teresa",
+      "aliases": [
+        "Bondinho de Santa Teresa"
+      ]
+    },
+    {
+      "name": "Bondinho do Pão de Açúcar",
+      "aliases": [
+        "Teleférico do Pão de Açúcar"
+      ]
+    },
+    "Bossa Nova",
+    "Botafogo",
+    "Cabo Frio",
+    "Cachaça de Paraty",
+    "Caipirinha",
+    "Cais do Valongo",
+    {
+      "name": "Calçadão de Copacabana",
+      "aliases": [
+        "Pedras portuguesas"
+      ]
+    },
+    "Caldo de cana",
+    "Campos dos Goytacazes",
+    {
+      "name": "Carnaval do Rio",
+      "aliases": [
+        "Carnaval carioca"
+      ]
+    },
+    "Cartola",
+    {
+      "name": "Catedral Metropolitana do Rio",
+      "aliases": [
+        "Catedral do Rio"
+      ]
+    },
+    "Cazuza",
+    {
+      "name": "Central do Brasil",
+      "aliases": [
+        "Estação Central do Brasil"
+      ]
+    },
+    {
+      "name": "Centro Cultural Banco do Brasil",
+      "aliases": [
+        "CCBB"
+      ]
+    },
+    "Chico Buarque",
+    "Chiquinha Gonzaga",
+    {
+      "name": "Choro",
+      "aliases": [
+        "Chorinho"
+      ]
+    },
+    "Cidade de Deus",
+    "Cidade Maravilhosa",
+    "Cinelândia",
+    "Circo Voador",
+    "Comida de boteco",
+    "Confeitaria Colombo",
+    "Copacabana",
+    "Copacabana Palace",
+    "Corcovado",
+    "Cordão da Bola Preta",
+    "Cosme Velho",
+    "Cristo Redentor",
+    "Dedo de Deus",
+    "Desfile das escolas de samba",
+    "Duque de Caxias",
+    "Escadaria Selarón",
+    "Escola de samba",
+    {
+      "name": "Estação Primeira de Mangueira",
+      "aliases": [
+        "Mangueira"
+      ]
+    },
+    {
+      "name": "Estádio de São Januário",
+      "aliases": [
+        "São Januário"
+      ]
+    },
+    {
+      "name": "Estádio Nilton Santos",
+      "aliases": [
+        "Engenhão"
+      ]
+    },
+    "Feijoada carioca",
+    "Feira de São Cristóvão",
+    "Feira Hippie de Ipanema",
+    "Fernanda Montenegro",
+    {
+      "name": "Festa Literária Internacional de Paraty",
+      "aliases": [
+        "FLIP"
+      ]
+    },
+    {
+      "name": "Filé à Oswaldo Aranha",
+      "aliases": [
+        "Oswaldo Aranha"
+      ]
+    },
+    {
+      "name": "Fiocruz",
+      "aliases": [
+        "Castelo da Fiocruz"
+      ]
+    },
+    "Flamengo",
+    {
+      "name": "Floresta da Tijuca",
+      "aliases": [
+        "Parque Nacional da Tijuca"
+      ]
+    },
+    "Fluminense",
+    "Forte de Copacabana",
+    "Frescobol",
+    "Fundição Progresso",
+    "Funk carioca",
+    "Futevôlei",
+    "Garota de Ipanema",
+    "Garrincha",
+    "Gávea",
+    "Grumari",
+    "Icaraí",
+    {
+      "name": "Igreja da Candelária",
+      "aliases": [
+        "Candelária"
+      ]
+    },
+    {
+      "name": "Ilha de Paquetá",
+      "aliases": [
+        "Paquetá"
+      ]
+    },
+    "Ilha do Governador",
+    "Ilha Fiscal",
+    "Ilha Grande",
+    "Imperatriz Leopoldinense",
+    "Império Serrano",
+    "Ipanema",
+    "Itaipava",
+    {
+      "name": "Itatiaia",
+      "aliases": [
+        "Parque Nacional de Itatiaia"
+      ]
+    },
+    "Jardim Botânico",
+    "Joatinga",
+    {
+      "name": "Jockey Club Brasileiro",
+      "aliases": [
+        "Hipódromo da Gávea"
+      ]
+    },
+    "Jongo",
+    "Jorge Ben Jor",
+    "Lagoa Rodrigo de Freitas",
+    "Lapa",
+    "Laranjeiras",
+    "Leblon",
+    "Leme",
+    "Linha Amarela",
+    "Macaé",
+    "Machado de Assis",
+    "Madureira",
+    "Maracanã",
+    "Maracanãzinho",
+    "Maré",
+    "Marina da Glória",
+    {
+      "name": "Marquês de Sapucaí",
+      "aliases": [
+        "Sambódromo"
+      ]
+    },
+    "Martinho da Vila",
+    "Mate gelado na praia",
+    {
+      "name": "Mirante Dona Marta",
+      "aliases": [
+        "Dona Marta"
+      ]
+    },
+    {
+      "name": "Mocidade Independente de Padre Miguel",
+      "aliases": [
+        "Mocidade"
+      ]
+    },
+    "Morro da Urca",
+    {
+      "name": "Museu de Arte Contemporânea de Niterói",
+      "aliases": [
+        "MAC de Niterói"
+      ]
+    },
+    {
+      "name": "Museu de Arte do Rio",
+      "aliases": [
+        "MAR"
+      ]
+    },
+    "Museu do Amanhã",
+    "Museu Histórico Nacional",
+    "Museu Imperial",
+    "Museu Nacional",
+    "Niterói",
+    "Noel Rosa",
+    "Nova Friburgo",
+    "Nova Iguaçu",
+    "Paço Imperial",
+    "Pagode",
+    {
+      "name": "Palácio do Catete",
+      "aliases": [
+        "Catete"
+      ]
+    },
+    "Pão de Açúcar",
+    "Paraty",
+    "Parque Lage",
+    "Partido alto",
+    "Pedra Bonita",
+    "Pedra da Gávea",
+    "Pedra do Sal",
+    "Pedra do Telégrafo",
+    "Penedo",
+    "Petrópolis",
+    "Piscinão de Ramos",
+    "Pixinguinha",
+    "Ponte Rio-Niterói",
+    "Portela",
+    "Porto Maravilha",
+    "Praça Mauá",
+    "Praça XV",
+    "Praia Vermelha",
+    "Prainha",
+    {
+      "name": "Queijo coalho na praia",
+      "aliases": [
+        "Queijo coalho"
+      ]
+    },
+    "Quinta da Boa Vista",
+    "Real Gabinete Português de Leitura",
+    "Recreio dos Bandeirantes",
+    "Região dos Lagos",
+    "Região Serrana",
+    "Resende",
+    {
+      "name": "Réveillon de Copacabana",
+      "aliases": [
+        "Virada em Copacabana"
+      ]
+    },
+    "Rio das Ostras",
+    "Rocinha",
+    "Rock in Rio",
+    "Roda de samba",
+    "Rodoviária Novo Rio",
+    "Romário",
+    "Samba",
+    "Samba-enredo",
+    "Santa Teresa",
+    "São Cristóvão",
+    "São Gonçalo",
+    "Saquarema",
+    "Serra dos Órgãos",
+    {
+      "name": "Sítio Roberto Burle Marx",
+      "aliases": [
+        "Burle Marx"
+      ]
+    },
+    "Teresópolis",
+    {
+      "name": "Theatro Municipal do Rio",
+      "aliases": [
+        "Teatro Municipal do Rio"
+      ]
+    },
+    "Tijuca",
+    "Tim Maia",
+    "Tom Jobim",
+    "Trem do Corcovado",
+    "Três Rios",
+    "Trindade",
+    {
+      "name": "TV Globo",
+      "aliases": [
+        "Rede Globo"
+      ]
+    },
+    "Unidos da Tijuca",
+    "Urca",
+    "Valença",
+    {
+      "name": "Vasco da Gama",
+      "aliases": [
+        "Vasco"
+      ]
+    },
+    "Vassouras",
+    {
+      "name": "Vidigal",
+      "aliases": [
+        "Morro do Vidigal"
+      ]
+    },
+    "Vila do Abraão",
+    "Vila Isabel",
+    "Vinicius de Moraes",
+    "Viradouro",
+    "Visconde de Mauá",
+    "Vista Chinesa",
+    "Volta Redonda",
+    "Voo livre",
+    "Zeca Pagodinho",
+    "Zico",
+    "Zona Sul"
+  ]
+}

@@ -1,0 +1,1165 @@
+{
+  "slug": "etnias-indigenas-das-americas",
+  "title": "Etnias indígenas das Américas",
+  "category": "Sociedade e Cultura",
+  "language": "pt",
+  "clueLabel": "Região / País",
+  "description": "Povos e etnias indígenas originários das Américas do Norte, Central e do Sul.",
+  "tags": [
+    "etnias",
+    "indigenas",
+    "americas",
+    "historia",
+    "cultura"
+  ],
+  "items": [
+    {
+      "name": "Abenaki",
+      "clue": "América do Norte (EUA / Canadá)",
+      "aliases": []
+    },
+    {
+      "name": "Aché",
+      "clue": "América do Sul (Paraguai)",
+      "aliases": []
+    },
+    {
+      "name": "Aguaruna",
+      "clue": "América do Sul (Peru)",
+      "aliases": [
+        "Awajún"
+      ]
+    },
+    {
+      "name": "Aimaras",
+      "clue": "Andes (Bolívia / Peru / Chile)",
+      "aliases": [
+        "Aymara"
+      ]
+    },
+    {
+      "name": "Aleútes",
+      "clue": "América do Norte (EUA / Alasca)",
+      "aliases": [
+        "Unangan"
+      ]
+    },
+    {
+      "name": "Algonquinos",
+      "clue": "América do Norte (Canadá / EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Apache",
+      "clue": "América do Norte (EUA / México)",
+      "aliases": []
+    },
+    {
+      "name": "Arapaho",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Arikara",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Aruaque",
+      "clue": "Caribe / América do Sul",
+      "aliases": [
+        "Arawak"
+      ]
+    },
+    {
+      "name": "Asháninka",
+      "clue": "América do Sul (Peru / Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Assiniboine",
+      "clue": "América do Norte (Canadá / EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Astecas",
+      "clue": "Mesoamérica (México)",
+      "aliases": [
+        "Mexicas",
+        "Nahua",
+        "Nahuas"
+      ]
+    },
+    {
+      "name": "Atacameño",
+      "clue": "Andes (Chile / Argentina)",
+      "aliases": [
+        "Likan Antai"
+      ]
+    },
+    {
+      "name": "Ayoreo",
+      "clue": "América do Sul (Bolívia / Paraguai)",
+      "aliases": []
+    },
+    {
+      "name": "Baniwa",
+      "clue": "América do Sul (Brasil / Colômbia / Venezuela)",
+      "aliases": []
+    },
+    {
+      "name": "Barí",
+      "clue": "América do Sul (Colômbia / Venezuela)",
+      "aliases": []
+    },
+    {
+      "name": "Blackfoot",
+      "clue": "América do Norte (EUA / Canadá)",
+      "aliases": [
+        "Pés-Negros"
+      ]
+    },
+    {
+      "name": "Bororo",
+      "clue": "América do Sul (Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Bribri",
+      "clue": "América Central (Costa Rica / Panamá)",
+      "aliases": []
+    },
+    {
+      "name": "Cabécar",
+      "clue": "América Central (Costa Rica)",
+      "aliases": []
+    },
+    {
+      "name": "Caddo",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Caingangue",
+      "clue": "América do Sul (Brasil)",
+      "aliases": [
+        "Kaingang"
+      ]
+    },
+    {
+      "name": "Cañari",
+      "clue": "Andes (Equador)",
+      "aliases": []
+    },
+    {
+      "name": "Caribes",
+      "clue": "Caribe / América do Sul",
+      "aliases": [
+        "Carib",
+        "Kalinago"
+      ]
+    },
+    {
+      "name": "Catawba",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Charrúa",
+      "clue": "América do Sul (Uruguai / Argentina / Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Cherokee",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Cheyenne",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Chichimecas",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Chickasaw",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Chimú",
+      "clue": "Andes (Peru)",
+      "aliases": []
+    },
+    {
+      "name": "Chinantecas",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Chinook",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Chiquitano",
+      "clue": "América do Sul (Bolívia / Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Choctaw",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Ch'ol",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Chorotega",
+      "clue": "América Central (Nicarágua / Costa Rica)",
+      "aliases": []
+    },
+    {
+      "name": "Chortí",
+      "clue": "América Central (Guatemala / Honduras)",
+      "aliases": [
+        "Ch'orti'"
+      ]
+    },
+    {
+      "name": "Chumash",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Ciboney",
+      "clue": "Caribe (Cuba)",
+      "aliases": []
+    },
+    {
+      "name": "Cofán",
+      "clue": "América do Sul (Equador / Colômbia)",
+      "aliases": [
+        "A'i"
+      ]
+    },
+    {
+      "name": "Comanche",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Cora",
+      "clue": "Mesoamérica (México)",
+      "aliases": [
+        "Náayeri"
+      ]
+    },
+    {
+      "name": "Cree",
+      "clue": "América do Norte (Canadá / EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Creek",
+      "clue": "América do Norte (EUA)",
+      "aliases": [
+        "Muscogee"
+      ]
+    },
+    {
+      "name": "Crow",
+      "clue": "América do Norte (EUA)",
+      "aliases": [
+        "Apsáalooke"
+      ]
+    },
+    {
+      "name": "Delaware",
+      "clue": "América do Norte (EUA)",
+      "aliases": [
+        "Lenape"
+      ]
+    },
+    {
+      "name": "Dene",
+      "clue": "América do Norte (Canadá)",
+      "aliases": []
+    },
+    {
+      "name": "Diaguita",
+      "clue": "Andes (Argentina / Chile)",
+      "aliases": []
+    },
+    {
+      "name": "Emberá",
+      "clue": "América Central / Sul (Panamá / Colômbia)",
+      "aliases": []
+    },
+    {
+      "name": "Enxet",
+      "clue": "América do Sul (Paraguai)",
+      "aliases": [
+        "Lengua"
+      ]
+    },
+    {
+      "name": "Flathead",
+      "clue": "América do Norte (EUA / Canadá)",
+      "aliases": [
+        "Salish"
+      ]
+    },
+    {
+      "name": "Fox",
+      "clue": "América do Norte (EUA)",
+      "aliases": [
+        "Meskwaki"
+      ]
+    },
+    {
+      "name": "Garífuna",
+      "clue": "América Central / Caribe (Honduras / Belize / Guatemala)",
+      "aliases": []
+    },
+    {
+      "name": "Guajajara",
+      "clue": "América do Sul (Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Guambiano",
+      "clue": "Andes (Colômbia)",
+      "aliases": [
+        "Misak"
+      ]
+    },
+    {
+      "name": "Guaranis",
+      "clue": "América do Sul (Paraguai / Brasil / Bolívia / Argentina)",
+      "aliases": [
+        "Guarani"
+      ]
+    },
+    {
+      "name": "Guaycuru",
+      "clue": "América do Sul (Paraguai / Brasil / Argentina)",
+      "aliases": []
+    },
+    {
+      "name": "Guna",
+      "clue": "América Central (Panamá / Colômbia)",
+      "aliases": [
+        "Kuna"
+      ]
+    },
+    {
+      "name": "Haida",
+      "clue": "América do Norte (Canadá / EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Havasupai",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Hidatsa",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Hopi",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Huarpe",
+      "clue": "Andes (Argentina)",
+      "aliases": []
+    },
+    {
+      "name": "Huastecas",
+      "clue": "Mesoamérica (México)",
+      "aliases": [
+        "Teenek"
+      ]
+    },
+    {
+      "name": "Huave",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Huichol",
+      "clue": "Mesoamérica (México)",
+      "aliases": [
+        "Wixárika"
+      ]
+    },
+    {
+      "name": "Huron",
+      "clue": "América do Norte (Canadá / EUA)",
+      "aliases": [
+        "Wendat"
+      ]
+    },
+    {
+      "name": "Illinois",
+      "clue": "América do Norte (EUA)",
+      "aliases": [
+        "Illiniwek"
+      ]
+    },
+    {
+      "name": "Incas",
+      "clue": "Andes (Peru / Bolívia / Equador)",
+      "aliases": []
+    },
+    {
+      "name": "Innu",
+      "clue": "América do Norte (Canadá)",
+      "aliases": [
+        "Montagnais"
+      ]
+    },
+    {
+      "name": "Inuit",
+      "clue": "América do Norte (Canadá / Groenlândia / EUA)",
+      "aliases": [
+        "Inuítes"
+      ]
+    },
+    {
+      "name": "Iroqueses",
+      "clue": "América do Norte (EUA / Canadá)",
+      "aliases": [
+        "Haudenosaunee",
+        "Iroquois"
+      ]
+    },
+    {
+      "name": "Kadiwéu",
+      "clue": "América do Sul (Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Kali'na",
+      "clue": "América do Sul (Guianas / Venezuela / Brasil)",
+      "aliases": [
+        "Kariña"
+      ]
+    },
+    {
+      "name": "Kallawaya",
+      "clue": "Andes (Bolívia)",
+      "aliases": []
+    },
+    {
+      "name": "Kaqchikel",
+      "clue": "Mesoamérica (Guatemala)",
+      "aliases": []
+    },
+    {
+      "name": "Karajá",
+      "clue": "América do Sul (Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Kawésqar",
+      "clue": "América do Sul (Chile)",
+      "aliases": [
+        "Alacalufe"
+      ]
+    },
+    {
+      "name": "Kayapó",
+      "clue": "América do Sul (Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Kiowa",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Klamath",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Kogui",
+      "clue": "Andes (Colômbia)",
+      "aliases": [
+        "Kogi"
+      ]
+    },
+    {
+      "name": "Kwakwaka'wakw",
+      "clue": "América do Norte (Canadá)",
+      "aliases": [
+        "Kwakiutl"
+      ]
+    },
+    {
+      "name": "Lacandões",
+      "clue": "Mesoamérica (México)",
+      "aliases": [
+        "Lacandón"
+      ]
+    },
+    {
+      "name": "Lenca",
+      "clue": "América Central (Honduras / El Salvador)",
+      "aliases": []
+    },
+    {
+      "name": "Lucayan",
+      "clue": "Caribe (Bahamas)",
+      "aliases": []
+    },
+    {
+      "name": "Maias",
+      "clue": "Mesoamérica (México / Guatemala / Belize)",
+      "aliases": [
+        "Maya"
+      ]
+    },
+    {
+      "name": "Makuxi",
+      "clue": "América do Sul (Brasil / Guiana)",
+      "aliases": []
+    },
+    {
+      "name": "Mam",
+      "clue": "Mesoamérica (Guatemala / México)",
+      "aliases": []
+    },
+    {
+      "name": "Mandan",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Mapuches",
+      "clue": "América do Sul (Chile / Argentina)",
+      "aliases": [
+        "Araucanos",
+        "Mapuche"
+      ]
+    },
+    {
+      "name": "Matsés",
+      "clue": "América do Sul (Peru / Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Mayo",
+      "clue": "América do Norte / Mesoamérica (México)",
+      "aliases": [
+        "Yoreme"
+      ]
+    },
+    {
+      "name": "Mazahuas",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Mazatecas",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Menominee",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Mi'kmaq",
+      "clue": "América do Norte (Canadá / EUA)",
+      "aliases": [
+        "Micmac"
+      ]
+    },
+    {
+      "name": "Miskito",
+      "clue": "América Central (Nicarágua / Honduras)",
+      "aliases": []
+    },
+    {
+      "name": "Mixes",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Mixtecas",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Moche",
+      "clue": "Andes (Peru)",
+      "aliases": [
+        "Mochica"
+      ]
+    },
+    {
+      "name": "Mocoví",
+      "clue": "América do Sul (Argentina)",
+      "aliases": []
+    },
+    {
+      "name": "Modoc",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Mohave",
+      "clue": "América do Norte (EUA)",
+      "aliases": [
+        "Mojave"
+      ]
+    },
+    {
+      "name": "Mohegan",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Mohicanos",
+      "clue": "América do Norte (EUA)",
+      "aliases": [
+        "Mahican"
+      ]
+    },
+    {
+      "name": "Moxeño",
+      "clue": "América do Sul (Bolívia)",
+      "aliases": []
+    },
+    {
+      "name": "Muíscas",
+      "clue": "Andes (Colômbia)",
+      "aliases": [
+        "Chibchas",
+        "Muisca"
+      ]
+    },
+    {
+      "name": "Munduruku",
+      "clue": "América do Sul (Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Narragansett",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Nasa",
+      "clue": "Andes (Colômbia)",
+      "aliases": [
+        "Páez"
+      ]
+    },
+    {
+      "name": "Navajo",
+      "clue": "América do Norte (EUA)",
+      "aliases": [
+        "Diné"
+      ]
+    },
+    {
+      "name": "Nazca",
+      "clue": "Andes (Peru)",
+      "aliases": []
+    },
+    {
+      "name": "Nez Percé",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Ngäbe-Buglé",
+      "clue": "América Central (Panamá / Costa Rica)",
+      "aliases": [
+        "Guaymí"
+      ]
+    },
+    {
+      "name": "Nivaclé",
+      "clue": "América do Sul (Paraguai / Argentina)",
+      "aliases": []
+    },
+    {
+      "name": "Nootka",
+      "clue": "América do Norte (Canadá)",
+      "aliases": [
+        "Nuu-chah-nulth"
+      ]
+    },
+    {
+      "name": "Ojibwe",
+      "clue": "América do Norte (Canadá / EUA)",
+      "aliases": [
+        "Anishinaabe",
+        "Chippewa"
+      ]
+    },
+    {
+      "name": "Olmecas",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Omaha",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Osage",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Otavalo",
+      "clue": "Andes (Equador)",
+      "aliases": []
+    },
+    {
+      "name": "Otomis",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Ottawa",
+      "clue": "América do Norte (Canadá / EUA)",
+      "aliases": [
+        "Odawa"
+      ]
+    },
+    {
+      "name": "Paiute",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Pataxó",
+      "clue": "América do Sul (Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Pawnee",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Pemón",
+      "clue": "América do Sul (Venezuela / Brasil / Guiana)",
+      "aliases": []
+    },
+    {
+      "name": "Pequot",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Pilagá",
+      "clue": "América do Sul (Argentina)",
+      "aliases": []
+    },
+    {
+      "name": "Pima",
+      "clue": "América do Norte (EUA / México)",
+      "aliases": [
+        "Akimel O'odham"
+      ]
+    },
+    {
+      "name": "Pipil",
+      "clue": "América Central (El Salvador)",
+      "aliases": []
+    },
+    {
+      "name": "Pomo",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Ponca",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Popolucas",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Potawatomi",
+      "clue": "América do Norte (EUA / Canadá)",
+      "aliases": []
+    },
+    {
+      "name": "Powhatan",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Pueblo",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Purépecha",
+      "clue": "Mesoamérica (México)",
+      "aliases": [
+        "Tarascos"
+      ]
+    },
+    {
+      "name": "Q'eqchi'",
+      "clue": "Mesoamérica (Guatemala / Belize)",
+      "aliases": []
+    },
+    {
+      "name": "Quapaw",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Quéchuas",
+      "clue": "Andes (Peru / Bolívia / Equador)",
+      "aliases": [
+        "Quechua",
+        "Quíchuas"
+      ]
+    },
+    {
+      "name": "Quiché",
+      "clue": "Mesoamérica (Guatemala)",
+      "aliases": [
+        "K'iche'"
+      ]
+    },
+    {
+      "name": "Rama",
+      "clue": "América Central (Nicarágua)",
+      "aliases": []
+    },
+    {
+      "name": "Sateré-Mawé",
+      "clue": "América do Sul (Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Selk'nam",
+      "clue": "América do Sul (Argentina / Chile)",
+      "aliases": [
+        "Ona"
+      ]
+    },
+    {
+      "name": "Seminole",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Seris",
+      "clue": "Mesoamérica (México)",
+      "aliases": [
+        "Comcaac"
+      ]
+    },
+    {
+      "name": "Shawnee",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Shipibo-Konibo",
+      "clue": "América do Sul (Peru)",
+      "aliases": []
+    },
+    {
+      "name": "Shoshone",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Shuar",
+      "clue": "América do Sul (Equador / Peru)",
+      "aliases": [
+        "Jívaro"
+      ]
+    },
+    {
+      "name": "Sioux",
+      "clue": "América do Norte (EUA / Canadá)",
+      "aliases": [
+        "Dakota",
+        "Lakota",
+        "Nakota"
+      ]
+    },
+    {
+      "name": "Spokane",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Sumo",
+      "clue": "América Central (Nicarágua / Honduras)",
+      "aliases": [
+        "Mayangna"
+      ]
+    },
+    {
+      "name": "Taíno",
+      "clue": "Caribe (Grandes Antilhas)",
+      "aliases": []
+    },
+    {
+      "name": "Tarahumara",
+      "clue": "Mesoamérica (México)",
+      "aliases": [
+        "Rarámuri"
+      ]
+    },
+    {
+      "name": "Tehuelche",
+      "clue": "América do Sul (Argentina)",
+      "aliases": [
+        "Aonikenk"
+      ]
+    },
+    {
+      "name": "Tepehuanes",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Terena",
+      "clue": "América do Sul (Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Ticuna",
+      "clue": "América do Sul (Brasil / Peru / Colômbia)",
+      "aliases": [
+        "Tikuna"
+      ]
+    },
+    {
+      "name": "Tiwanaku",
+      "clue": "Andes (Bolívia)",
+      "aliases": []
+    },
+    {
+      "name": "Tlaxcaltecas",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Tlingit",
+      "clue": "América do Norte (EUA / Canadá)",
+      "aliases": []
+    },
+    {
+      "name": "Toba",
+      "clue": "América do Sul (Argentina / Paraguai)",
+      "aliases": [
+        "Qom"
+      ]
+    },
+    {
+      "name": "Tojolabal",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Toltecas",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Totonacas",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Triqui",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Tsimshian",
+      "clue": "América do Norte (Canadá / EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Tukano",
+      "clue": "América do Sul (Brasil / Colômbia)",
+      "aliases": []
+    },
+    {
+      "name": "Tupinambá",
+      "clue": "América do Sul (Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Tzeltal",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Tzotzil",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Uros",
+      "clue": "Andes (Peru / Bolívia)",
+      "aliases": [
+        "Uru"
+      ]
+    },
+    {
+      "name": "Ute",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Waiwai",
+      "clue": "América do Sul (Brasil / Guiana)",
+      "aliases": []
+    },
+    {
+      "name": "Wampanoag",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Waorani",
+      "clue": "América do Sul (Equador)",
+      "aliases": [
+        "Huaorani"
+      ]
+    },
+    {
+      "name": "Wapixana",
+      "clue": "América do Sul (Brasil / Guiana)",
+      "aliases": []
+    },
+    {
+      "name": "Warao",
+      "clue": "América do Sul (Venezuela / Guiana)",
+      "aliases": []
+    },
+    {
+      "name": "Wayuu",
+      "clue": "América do Sul (Colômbia / Venezuela)",
+      "aliases": [
+        "Guajiros"
+      ]
+    },
+    {
+      "name": "Wichí",
+      "clue": "América do Sul (Argentina / Bolívia)",
+      "aliases": [
+        "Mataco"
+      ]
+    },
+    {
+      "name": "Wichita",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    },
+    {
+      "name": "Winnebago",
+      "clue": "América do Norte (EUA)",
+      "aliases": [
+        "Ho-Chunk"
+      ]
+    },
+    {
+      "name": "Witoto",
+      "clue": "América do Sul (Colômbia / Peru / Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Xavante",
+      "clue": "América do Sul (Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Xinca",
+      "clue": "América Central (Guatemala)",
+      "aliases": []
+    },
+    {
+      "name": "Yakima",
+      "clue": "América do Norte (EUA)",
+      "aliases": [
+        "Yakama"
+      ]
+    },
+    {
+      "name": "Yámana",
+      "clue": "América do Sul (Chile / Argentina)",
+      "aliases": [
+        "Yaghan"
+      ]
+    },
+    {
+      "name": "Yanomami",
+      "clue": "América do Sul (Brasil / Venezuela)",
+      "aliases": [
+        "Ianomâmi"
+      ]
+    },
+    {
+      "name": "Yaqui",
+      "clue": "América do Norte / Mesoamérica (México / EUA)",
+      "aliases": [
+        "Yoeme"
+      ]
+    },
+    {
+      "name": "Ye'kuana",
+      "clue": "América do Sul (Venezuela / Brasil)",
+      "aliases": []
+    },
+    {
+      "name": "Yukpa",
+      "clue": "América do Sul (Colômbia / Venezuela)",
+      "aliases": []
+    },
+    {
+      "name": "Yupik",
+      "clue": "América do Norte (EUA / Alasca)",
+      "aliases": []
+    },
+    {
+      "name": "Zapotecas",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Zoque",
+      "clue": "Mesoamérica (México)",
+      "aliases": []
+    },
+    {
+      "name": "Zuni",
+      "clue": "América do Norte (EUA)",
+      "aliases": []
+    }
+  ]
+}

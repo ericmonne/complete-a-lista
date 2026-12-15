@@ -1,0 +1,388 @@
+{
+  "slug": "para-me-lembra",
+  "title": "Pará me lembra",
+  "category": "Isso me lembra",
+  "subcategory": "Estados Brasileiros",
+  "language": "pt",
+  "description": "Amazônia, rios, praias de água doce, culinária paraense, música, folclore, cidades e símbolos culturais do Pará.",
+  "tags": [
+    "para",
+    "norte",
+    "amazonia",
+    "brasil",
+    "estados",
+    "associacoes"
+  ],
+  "items": [
+    "Abaetetuba",
+    "Abiu",
+    "Açaí",
+    "Alenquer",
+    "Altamira",
+    "Alter do Chão",
+    "Amazônia",
+    "Ananindeua",
+    "Andiroba",
+    "Aparelhagem",
+    "Arrastão do Pavulagem",
+    "Arroz com jambu",
+    "Bacaba",
+    "Bacuri",
+    "Baía do Guajará",
+    "Baía do Marajó",
+    "Banho de cheiro",
+    "Barcarena",
+    "Barco gaiola",
+    {
+      "name": "Basílica de Nazaré",
+      "aliases": [
+        "Basílica Santuário de Nazaré"
+      ]
+    },
+    {
+      "name": "Belém",
+      "aliases": [
+        "Belém do Pará"
+      ]
+    },
+    "Belterra",
+    "Bicho-preguiça",
+    "Boto-cor-de-rosa",
+    "Bragança",
+    "Brega paraense",
+    "Breves",
+    {
+      "name": "Brinquedo de miriti",
+      "aliases": [
+        "Miriti"
+      ]
+    },
+    {
+      "name": "Búfalo do Marajó",
+      "aliases": [
+        "Búfalo"
+      ]
+    },
+    "Buriti",
+    "Cacau",
+    "Cachoeira do Arari",
+    "Caldeirada paraense",
+    "Calypso",
+    "Camarão seco",
+    "Cametá",
+    "Capanema",
+    {
+      "name": "Carajás",
+      "aliases": [
+        "Serra dos Carajás"
+      ]
+    },
+    "Caranguejo toc-toc",
+    "Carimbó",
+    "Casa das Onze Janelas",
+    {
+      "name": "Castanha-do-pará",
+      "aliases": [
+        "Castanha-do-brasil"
+      ]
+    },
+    "Castanhal",
+    "Catedral da Sé de Belém",
+    "Cerâmica de Icoaraci",
+    {
+      "name": "Cerâmica marajoara",
+      "aliases": [
+        "Arte marajoara"
+      ]
+    },
+    "Chibé",
+    "Chicória-do-pará",
+    "Chuva da tarde",
+    "Cidade das Mangueiras",
+    "Círio de Nazaré",
+    {
+      "name": "Cobra Grande",
+      "aliases": [
+        "Boiúna"
+      ]
+    },
+    "Copaíba",
+    "Corda do Círio",
+    {
+      "name": "Cuia de tacacá",
+      "aliases": [
+        "Coité"
+      ]
+    },
+    "Cumaru",
+    "Cupuaçu",
+    "Curimbó",
+    "Curupira",
+    "Dalcídio Jurandir",
+    {
+      "name": "Doca de Souza Franco",
+      "aliases": [
+        "Doca"
+      ]
+    },
+    "Doce de bacuri",
+    "Doce de cupuaçu",
+    "Dona Onete",
+    "Encontro das águas",
+    "Ervas da Amazônia",
+    "Estação das Docas",
+    {
+      "name": "Estádio da Curuzu",
+      "aliases": [
+        "Curuzu"
+      ]
+    },
+    {
+      "name": "Estádio do Baenão",
+      "aliases": [
+        "Baenão"
+      ]
+    },
+    {
+      "name": "Estádio do Mangueirão",
+      "aliases": [
+        "Mangueirão"
+      ]
+    },
+    "Fafá de Belém",
+    "Farinha d'água",
+    "Farinha de tapioca",
+    "Feira do Açaí",
+    "Festival do Çairé",
+    "Filhote",
+    "Floresta Amazônica",
+    {
+      "name": "Floresta Nacional do Tapajós",
+      "aliases": [
+        "Flona do Tapajós"
+      ]
+    },
+    "Fordlândia",
+    {
+      "name": "Forte do Presépio",
+      "aliases": [
+        "Forte do Castelo"
+      ]
+    },
+    "Gaby Amarantos",
+    "Garrafada",
+    {
+      "name": "Gavião-real",
+      "aliases": [
+        "Harpia"
+      ]
+    },
+    "Grão-Pará",
+    "Guará",
+    "Guitarrada",
+    {
+      "name": "Hidrelétrica de Belo Monte",
+      "aliases": [
+        "Belo Monte"
+      ]
+    },
+    "Hidrelétrica de Tucuruí",
+    {
+      "name": "Iara",
+      "aliases": [
+        "Mãe d'água"
+      ]
+    },
+    "Icoaraci",
+    "Igarapé",
+    "Ilha das Onças",
+    {
+      "name": "Ilha de Algodoal",
+      "aliases": [
+        "Algodoal"
+      ]
+    },
+    {
+      "name": "Ilha de Cotijuba",
+      "aliases": [
+        "Cotijuba"
+      ]
+    },
+    "Ilha de Maiandeua",
+    {
+      "name": "Ilha de Mosqueiro",
+      "aliases": [
+        "Mosqueiro"
+      ]
+    },
+    {
+      "name": "Ilha de Outeiro",
+      "aliases": [
+        "Outeiro"
+      ]
+    },
+    "Ilha do Amor",
+    {
+      "name": "Ilha do Combu",
+      "aliases": [
+        "Combu"
+      ]
+    },
+    {
+      "name": "Ilha do Marajó",
+      "aliases": [
+        "Marajó"
+      ]
+    },
+    "Itaituba",
+    "Jacaré-açu",
+    "Jambu",
+    "Joelma",
+    "Juruti",
+    "Lago Verde",
+    "Lenda do açaí",
+    "Lundu marajoara",
+    "Macaxeira",
+    "Mangal das Garças",
+    "Maniçoba",
+    "Maninho",
+    "Maniva",
+    "Mapará",
+    "Marabá",
+    {
+      "name": "Marujada de Bragança",
+      "aliases": [
+        "Marujada"
+      ]
+    },
+    "Matinta Perera",
+    "Mestre Vieira",
+    "Minério de ferro",
+    "Mingau de tapioca",
+    "Monte Alegre",
+    "Muiraquitã",
+    "Murici",
+    {
+      "name": "Museu Emílio Goeldi",
+      "aliases": [
+        "Parque Zoobotânico Emílio Goeldi"
+      ]
+    },
+    "Museu Histórico do Estado do Pará",
+    "Nazaré",
+    "Óbidos",
+    "Oriximiná",
+    "Pacu",
+    "Pai d'égua",
+    "Palácio Antônio Lemos",
+    "Paragominas",
+    "Parauapebas",
+    {
+      "name": "Parque Estadual do Utinga",
+      "aliases": [
+        "Utinga"
+      ]
+    },
+    "Pato no tucupi",
+    "Paulo Henrique Ganso",
+    "Paysandu",
+    "Peixe frito com açaí",
+    "Peixe-boi-da-amazônia",
+    "Pinduca",
+    "Piracuí",
+    "Pirarucu",
+    "Pororoca",
+    "Portal da Amazônia",
+    "Praia da Princesa",
+    "Praia de Ajuruteua",
+    "Praia de Atalaia",
+    "Praia de Marudá",
+    "Praia do Chapéu Virado",
+    "Praia do Farol",
+    "Praia do Maçarico",
+    "Priprioca",
+    "Pupunha",
+    "Queijo do Marajó",
+    "Re-Pa",
+    "Redenção",
+    {
+      "name": "Remo",
+      "aliases": [
+        "Clube do Remo"
+      ]
+    },
+    "Rio Amazonas",
+    "Rio Araguaia",
+    "Rio Guamá",
+    {
+      "name": "Rio Tapajós",
+      "aliases": [
+        "Tapajós"
+      ]
+    },
+    "Rio Tocantins",
+    {
+      "name": "Rio Xingu",
+      "aliases": [
+        "Xingu"
+      ]
+    },
+    {
+      "name": "Salinópolis",
+      "aliases": [
+        "Salinas"
+      ]
+    },
+    "Salvaterra",
+    "Samaúma",
+    "Santarém",
+    "São Félix do Xingu",
+    "São João de Pirabas",
+    "Serra das Andorinhas",
+    "Serra Pelada",
+    "Siriá",
+    "Sorvete de tapioca",
+    "Sorveteria Cairu",
+    "Soure",
+    "Tacacá",
+    "Tailândia",
+    "Tambaqui",
+    "Taperebá",
+    "Tapioca",
+    "Tecnobrega",
+    {
+      "name": "Theatro da Paz",
+      "aliases": [
+        "Teatro da Paz"
+      ]
+    },
+    "Tomé-Açu",
+    "Tucumã",
+    "Tucunaré",
+    "Tucupi",
+    "Tucuruí",
+    {
+      "name": "Tuna Luso",
+      "aliases": [
+        "Tuna Luso Brasileira"
+      ]
+    },
+    "Uirapuru",
+    "Unha de caranguejo",
+    "Uruará",
+    "Urucum",
+    "Várzea amazônica",
+    "Vatapá paraense",
+    {
+      "name": "Ver-o-Peso",
+      "aliases": [
+        "Mercado Ver-o-Peso"
+      ]
+    },
+    "Vigia",
+    "Viseu",
+    "Vitória-régia",
+    "Waldemar Henrique",
+    "Xinguara"
+  ]
+}

@@ -1,0 +1,1218 @@
+{
+  "slug": "etnias-indigenas-brasileiras",
+  "title": "Etnias indígenas brasileiras",
+  "category": "Sociedade e Cultura",
+  "language": "pt",
+  "clueLabel": "Região / UF",
+  "description": "Povos e etnias indígenas do Brasil com suas regiões e estados tradicionais.",
+  "tags": [
+    "etnias",
+    "indigenas",
+    "brasil",
+    "sociedade",
+    "cultura",
+    "povos originarios"
+  ],
+  "items": [
+    {
+      "name": "Aikanã",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Aikewara",
+      "clue": "Norte (PA)",
+      "aliases": [
+        "Suruí do Pará"
+      ]
+    },
+    {
+      "name": "Akuntsu",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Amanayé",
+      "clue": "Norte (PA)",
+      "aliases": []
+    },
+    {
+      "name": "Amondawa",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Anacé",
+      "clue": "Nordeste (CE)",
+      "aliases": []
+    },
+    {
+      "name": "Anambé",
+      "clue": "Norte (PA)",
+      "aliases": []
+    },
+    {
+      "name": "Aparai",
+      "clue": "Norte (PA)",
+      "aliases": [
+        "Apalaí"
+      ]
+    },
+    {
+      "name": "Apiaká",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Apiacá"
+      ]
+    },
+    {
+      "name": "Apinajé",
+      "clue": "Norte (TO)",
+      "aliases": [
+        "Apinayé"
+      ]
+    },
+    {
+      "name": "Apurinã",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Arapaso",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Arara",
+      "clue": "Norte (PA)",
+      "aliases": [
+        "Ukarãgmã"
+      ]
+    },
+    {
+      "name": "Araweté",
+      "clue": "Norte (PA)",
+      "aliases": []
+    },
+    {
+      "name": "Arikapu",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Aruá",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Ashaninka",
+      "clue": "Norte (AC)",
+      "aliases": [
+        "Axaninca",
+        "Kampa"
+      ]
+    },
+    {
+      "name": "Asurini do Tocantins",
+      "clue": "Norte (PA)",
+      "aliases": []
+    },
+    {
+      "name": "Asurini do Xingu",
+      "clue": "Norte (PA)",
+      "aliases": []
+    },
+    {
+      "name": "Atikum",
+      "clue": "Nordeste (PE)",
+      "aliases": []
+    },
+    {
+      "name": "Avá-Canoeiro",
+      "clue": "Centro-Oeste / Norte (GO / TO)",
+      "aliases": []
+    },
+    {
+      "name": "Aweti",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": []
+    },
+    {
+      "name": "Bakairi",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Bacairi"
+      ]
+    },
+    {
+      "name": "Banawá",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Baniwa",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Baniua"
+      ]
+    },
+    {
+      "name": "Bará",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Barasana",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Baré",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Bororo",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": []
+    },
+    {
+      "name": "Chiquitano",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": []
+    },
+    {
+      "name": "Cinta Larga",
+      "clue": "Centro-Oeste / Norte (MT / RO)",
+      "aliases": []
+    },
+    {
+      "name": "Dâw",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Deni",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Desana",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Dessana"
+      ]
+    },
+    {
+      "name": "Djeoromitxi",
+      "clue": "Norte (RO)",
+      "aliases": [
+        "Jabuti"
+      ]
+    },
+    {
+      "name": "Enawenê-Nawê",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": []
+    },
+    {
+      "name": "Fulni-ô",
+      "clue": "Nordeste (PE)",
+      "aliases": []
+    },
+    {
+      "name": "Galibi do Oiapoque",
+      "clue": "Norte (AP)",
+      "aliases": []
+    },
+    {
+      "name": "Galibi-Marworno",
+      "clue": "Norte (AP)",
+      "aliases": []
+    },
+    {
+      "name": "Gavião Parkatêjê",
+      "clue": "Norte (PA)",
+      "aliases": [
+        "Parkatêjê"
+      ]
+    },
+    {
+      "name": "Gavião Pykopjê",
+      "clue": "Nordeste (MA)",
+      "aliases": [
+        "Pykopjê"
+      ]
+    },
+    {
+      "name": "Guajá",
+      "clue": "Nordeste (MA)",
+      "aliases": [
+        "Awá-Guajá"
+      ]
+    },
+    {
+      "name": "Guajajara",
+      "clue": "Nordeste (MA)",
+      "aliases": [
+        "Tenetehara"
+      ]
+    },
+    {
+      "name": "Guarani",
+      "clue": "Sul / Sudeste (RS / SC / PR / SP / RJ)",
+      "aliases": [
+        "Mbya"
+      ]
+    },
+    {
+      "name": "Guató",
+      "clue": "Centro-Oeste (MS / MT)",
+      "aliases": []
+    },
+    {
+      "name": "Hixkaryana",
+      "clue": "Norte (PA)",
+      "aliases": []
+    },
+    {
+      "name": "Huni Kuin",
+      "clue": "Norte (AC)",
+      "aliases": [
+        "Kaxinawá"
+      ]
+    },
+    {
+      "name": "Hupda",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Ikolen",
+      "clue": "Norte (RO)",
+      "aliases": [
+        "Gavião de Rondônia"
+      ]
+    },
+    {
+      "name": "Ikpeng",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Txikão"
+      ]
+    },
+    {
+      "name": "Ingarikó",
+      "clue": "Norte (RR)",
+      "aliases": []
+    },
+    {
+      "name": "Iranxe",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Manoki"
+      ]
+    },
+    {
+      "name": "Jamamadi",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Jaminawa",
+      "clue": "Norte (AC)",
+      "aliases": [
+        "Jaminauá"
+      ]
+    },
+    {
+      "name": "Jarawara",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Javaé",
+      "clue": "Norte (TO)",
+      "aliases": []
+    },
+    {
+      "name": "Jenipapo-Kanindé",
+      "clue": "Nordeste (CE)",
+      "aliases": []
+    },
+    {
+      "name": "Jiripancó",
+      "clue": "Nordeste (AL)",
+      "aliases": []
+    },
+    {
+      "name": "Juma",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Kadiwéu",
+      "clue": "Centro-Oeste (MS)",
+      "aliases": [
+        "Cadiuéu"
+      ]
+    },
+    {
+      "name": "Kaingang",
+      "clue": "Sul / Sudeste (PR / SC / RS / SP)",
+      "aliases": [
+        "Caingangue"
+      ]
+    },
+    {
+      "name": "Kaiowá",
+      "clue": "Centro-Oeste (MS)",
+      "aliases": [
+        "Caiuá",
+        "Guarani-Kaiowá"
+      ]
+    },
+    {
+      "name": "Kalapalo",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": []
+    },
+    {
+      "name": "Kamaiurá",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Camaiurá"
+      ]
+    },
+    {
+      "name": "Kambeba",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Omágua"
+      ]
+    },
+    {
+      "name": "Kambiwá",
+      "clue": "Nordeste (PE)",
+      "aliases": []
+    },
+    {
+      "name": "Kanamari",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Kanela Apanyekrá",
+      "clue": "Nordeste (MA)",
+      "aliases": [
+        "Apanyekrá"
+      ]
+    },
+    {
+      "name": "Kanela Ramkokamekrá",
+      "clue": "Nordeste (MA)",
+      "aliases": [
+        "Ramkokamekrá"
+      ]
+    },
+    {
+      "name": "Kanoê",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Kantaruré",
+      "clue": "Nordeste (BA)",
+      "aliases": []
+    },
+    {
+      "name": "Kapinawá",
+      "clue": "Nordeste (PE)",
+      "aliases": []
+    },
+    {
+      "name": "Karajá",
+      "clue": "Centro-Oeste / Norte (TO / GO / MT)",
+      "aliases": [
+        "Carajá",
+        "Iny"
+      ]
+    },
+    {
+      "name": "Karapanã",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Karapotó",
+      "clue": "Nordeste (AL)",
+      "aliases": []
+    },
+    {
+      "name": "Karipuna de Rondônia",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Karipuna do Amapá",
+      "clue": "Norte (AP)",
+      "aliases": []
+    },
+    {
+      "name": "Kariri-Xokó",
+      "clue": "Nordeste (AL)",
+      "aliases": [
+        "Cariri-Xocó"
+      ]
+    },
+    {
+      "name": "Karitiana",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Katuquina do Biá",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Katukina"
+      ]
+    },
+    {
+      "name": "Kaxarari",
+      "clue": "Norte (AM / RO)",
+      "aliases": []
+    },
+    {
+      "name": "Kaxixó",
+      "clue": "Sudeste (MG)",
+      "aliases": []
+    },
+    {
+      "name": "Kayabi",
+      "clue": "Centro-Oeste / Norte (MT / PA)",
+      "aliases": [
+        "Caiabi",
+        "Kawaiwete"
+      ]
+    },
+    {
+      "name": "Kayapó",
+      "clue": "Norte / Centro-Oeste (PA / MT)",
+      "aliases": [
+        "Caiapó",
+        "Mebêngôkre"
+      ]
+    },
+    {
+      "name": "Kinikinau",
+      "clue": "Centro-Oeste (MS)",
+      "aliases": []
+    },
+    {
+      "name": "Kiriri",
+      "clue": "Nordeste (BA)",
+      "aliases": [
+        "Cariri"
+      ]
+    },
+    {
+      "name": "Kisêdjê",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Suyá"
+      ]
+    },
+    {
+      "name": "Kokama",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Cocama"
+      ]
+    },
+    {
+      "name": "Korubo",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Krahô",
+      "clue": "Norte (TO)",
+      "aliases": [
+        "Craô"
+      ]
+    },
+    {
+      "name": "Krenak",
+      "clue": "Sudeste (MG)",
+      "aliases": [
+        "Crenaque"
+      ]
+    },
+    {
+      "name": "Krikati",
+      "clue": "Nordeste (MA)",
+      "aliases": []
+    },
+    {
+      "name": "Kubeo",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Cubeo"
+      ]
+    },
+    {
+      "name": "Kuikuro",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Cuicuro"
+      ]
+    },
+    {
+      "name": "Kulina",
+      "clue": "Norte (AM / AC)",
+      "aliases": [
+        "Madihá"
+      ]
+    },
+    {
+      "name": "Kuruaya",
+      "clue": "Norte (PA)",
+      "aliases": []
+    },
+    {
+      "name": "Kwazá",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Machineri",
+      "clue": "Norte (AC)",
+      "aliases": [
+        "Manxineri"
+      ]
+    },
+    {
+      "name": "Macurap",
+      "clue": "Norte (RO)",
+      "aliases": [
+        "Makurap"
+      ]
+    },
+    {
+      "name": "Makuna",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Makuxi",
+      "clue": "Norte (RR)",
+      "aliases": [
+        "Macuxi"
+      ]
+    },
+    {
+      "name": "Maraguá",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Marubo",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Matipu",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": []
+    },
+    {
+      "name": "Matis",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Matsés",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Mayoruna"
+      ]
+    },
+    {
+      "name": "Maxakali",
+      "clue": "Sudeste (MG)",
+      "aliases": [
+        "Tikmũ'ũn"
+      ]
+    },
+    {
+      "name": "Mehinako",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Meinaco"
+      ]
+    },
+    {
+      "name": "Menky",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Myky"
+      ]
+    },
+    {
+      "name": "Miranha",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Miriti-Tapuia",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Munduruku",
+      "clue": "Norte (PA / AM)",
+      "aliases": [
+        "Mundurucu"
+      ]
+    },
+    {
+      "name": "Mura",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Nadöb",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Nahukwá",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": []
+    },
+    {
+      "name": "Nambikwara",
+      "clue": "Centro-Oeste / Norte (MT / RO)",
+      "aliases": [
+        "Nambiquara"
+      ]
+    },
+    {
+      "name": "Nukini",
+      "clue": "Norte (AC)",
+      "aliases": [
+        "Nuquini"
+      ]
+    },
+    {
+      "name": "Ofaié",
+      "clue": "Centro-Oeste (MS)",
+      "aliases": [
+        "Ofaié-Xavante"
+      ]
+    },
+    {
+      "name": "Oro Win",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Paiter-Suruí",
+      "clue": "Norte / Centro-Oeste (RO / MT)",
+      "aliases": [
+        "Suruí de Rondônia"
+      ]
+    },
+    {
+      "name": "Palikur",
+      "clue": "Norte (AP)",
+      "aliases": [
+        "Palicur"
+      ]
+    },
+    {
+      "name": "Panará",
+      "clue": "Centro-Oeste / Norte (MT / PA)",
+      "aliases": [
+        "Kreen-Akarore"
+      ]
+    },
+    {
+      "name": "Pankararé",
+      "clue": "Nordeste (BA)",
+      "aliases": []
+    },
+    {
+      "name": "Pankararu",
+      "clue": "Nordeste (PE)",
+      "aliases": []
+    },
+    {
+      "name": "Pankaru",
+      "clue": "Nordeste (BA)",
+      "aliases": []
+    },
+    {
+      "name": "Parakanã",
+      "clue": "Norte (PA)",
+      "aliases": [
+        "Paracanã"
+      ]
+    },
+    {
+      "name": "Paresi",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Haliti"
+      ]
+    },
+    {
+      "name": "Parintintin",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Patamona",
+      "clue": "Norte (RR)",
+      "aliases": []
+    },
+    {
+      "name": "Pataxó",
+      "clue": "Nordeste / Sudeste (BA / MG)",
+      "aliases": []
+    },
+    {
+      "name": "Pataxó Hã-Hã-Hãe",
+      "clue": "Nordeste (BA)",
+      "aliases": []
+    },
+    {
+      "name": "Paumari",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Pipipã",
+      "clue": "Nordeste (PE)",
+      "aliases": []
+    },
+    {
+      "name": "Pirahã",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Piratapuya",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Pitaguary",
+      "clue": "Nordeste (CE)",
+      "aliases": []
+    },
+    {
+      "name": "Potiguara",
+      "clue": "Nordeste (PB)",
+      "aliases": []
+    },
+    {
+      "name": "Poyanawa",
+      "clue": "Norte (AC)",
+      "aliases": [
+        "Poianaua"
+      ]
+    },
+    {
+      "name": "Puruborá",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Rikbaktsa",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Erikbaktsa"
+      ]
+    },
+    {
+      "name": "Sakurabiat",
+      "clue": "Norte (RO)",
+      "aliases": [
+        "Mekéns"
+      ]
+    },
+    {
+      "name": "Sateré-Mawé",
+      "clue": "Norte (AM / PA)",
+      "aliases": [
+        "Mawé"
+      ]
+    },
+    {
+      "name": "Shanenawa",
+      "clue": "Norte (AC)",
+      "aliases": [
+        "Xanenaua"
+      ]
+    },
+    {
+      "name": "Siriano",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Tapajó",
+      "clue": "Norte (PA)",
+      "aliases": []
+    },
+    {
+      "name": "Tapayuna",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Kajkwakratxi"
+      ]
+    },
+    {
+      "name": "Tapeba",
+      "clue": "Nordeste (CE)",
+      "aliases": []
+    },
+    {
+      "name": "Tapirapé",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Apyãwa"
+      ]
+    },
+    {
+      "name": "Tapuia",
+      "clue": "Centro-Oeste (GO)",
+      "aliases": []
+    },
+    {
+      "name": "Tariana",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Tariano"
+      ]
+    },
+    {
+      "name": "Taurepang",
+      "clue": "Norte (RR)",
+      "aliases": [
+        "Pemon"
+      ]
+    },
+    {
+      "name": "Tembé",
+      "clue": "Norte / Nordeste (PA / MA)",
+      "aliases": []
+    },
+    {
+      "name": "Tenharim",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Terena",
+      "clue": "Centro-Oeste (MS / MT)",
+      "aliases": []
+    },
+    {
+      "name": "Tikuna",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Magüta",
+        "Ticuna"
+      ]
+    },
+    {
+      "name": "Tingui-Botó",
+      "clue": "Nordeste (AL)",
+      "aliases": []
+    },
+    {
+      "name": "Tiriyó",
+      "clue": "Norte (PA)",
+      "aliases": [
+        "Trio"
+      ]
+    },
+    {
+      "name": "Torá",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Tremembé",
+      "clue": "Nordeste (CE / MA)",
+      "aliases": []
+    },
+    {
+      "name": "Truká",
+      "clue": "Nordeste (PE)",
+      "aliases": []
+    },
+    {
+      "name": "Trumai",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": []
+    },
+    {
+      "name": "Tukano",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Tucano",
+        "Ye'pâ-Masa"
+      ]
+    },
+    {
+      "name": "Tumbalalá",
+      "clue": "Nordeste (BA)",
+      "aliases": []
+    },
+    {
+      "name": "Tupari",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Tupinambá de Olivença",
+      "clue": "Nordeste (BA)",
+      "aliases": [
+        "Tupinambá"
+      ]
+    },
+    {
+      "name": "Tupiniquim",
+      "clue": "Sudeste (ES)",
+      "aliases": [
+        "Tupinikim"
+      ]
+    },
+    {
+      "name": "Turiwara",
+      "clue": "Norte (PA)",
+      "aliases": []
+    },
+    {
+      "name": "Tuxá",
+      "clue": "Nordeste (BA / PE)",
+      "aliases": []
+    },
+    {
+      "name": "Tuyuka",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Tuiuca"
+      ]
+    },
+    {
+      "name": "Umutina",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": []
+    },
+    {
+      "name": "Uru-Eu-Wau-Wau",
+      "clue": "Norte (RO)",
+      "aliases": []
+    },
+    {
+      "name": "Waiãpi",
+      "clue": "Norte (AP)",
+      "aliases": [
+        "Wajãpi",
+        "Wayampi"
+      ]
+    },
+    {
+      "name": "Waimiri-Atroari",
+      "clue": "Norte (AM / RR)",
+      "aliases": [
+        "Kinja"
+      ]
+    },
+    {
+      "name": "Waiwai",
+      "clue": "Norte (RR / PA)",
+      "aliases": [
+        "Wai-Wai"
+      ]
+    },
+    {
+      "name": "Wanano",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Kotiria"
+      ]
+    },
+    {
+      "name": "Wapixana",
+      "clue": "Norte (RR)",
+      "aliases": [
+        "Wapichana"
+      ]
+    },
+    {
+      "name": "Warekena",
+      "clue": "Norte (AM)",
+      "aliases": []
+    },
+    {
+      "name": "Wassu",
+      "clue": "Nordeste (AL)",
+      "aliases": [
+        "Wassu-Cocal"
+      ]
+    },
+    {
+      "name": "Waurá",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Waujá"
+      ]
+    },
+    {
+      "name": "Wayana",
+      "clue": "Norte (PA)",
+      "aliases": []
+    },
+    {
+      "name": "Witoto",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Huitoto"
+      ]
+    },
+    {
+      "name": "Xakriabá",
+      "clue": "Sudeste (MG)",
+      "aliases": [
+        "Chacriabá"
+      ]
+    },
+    {
+      "name": "Xambioá",
+      "clue": "Norte (TO)",
+      "aliases": [
+        "Karajá do Norte"
+      ]
+    },
+    {
+      "name": "Xavante",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "A'uwe"
+      ]
+    },
+    {
+      "name": "Xerente",
+      "clue": "Norte (TO)",
+      "aliases": [
+        "Akwe"
+      ]
+    },
+    {
+      "name": "Xetá",
+      "clue": "Sul (PR)",
+      "aliases": []
+    },
+    {
+      "name": "Xikrin",
+      "clue": "Norte (PA)",
+      "aliases": [
+        "Mebêngôkre Xikrin"
+      ]
+    },
+    {
+      "name": "Xipaya",
+      "clue": "Norte (PA)",
+      "aliases": [
+        "Shipaya"
+      ]
+    },
+    {
+      "name": "Xokleng",
+      "clue": "Sul (SC)",
+      "aliases": [
+        "Laklãnõ"
+      ]
+    },
+    {
+      "name": "Xokó",
+      "clue": "Nordeste (SE)",
+      "aliases": [
+        "Xocó"
+      ]
+    },
+    {
+      "name": "Xukuru",
+      "clue": "Nordeste (PE)",
+      "aliases": [
+        "Xucuru"
+      ]
+    },
+    {
+      "name": "Xukuru-Kariri",
+      "clue": "Nordeste (AL)",
+      "aliases": []
+    },
+    {
+      "name": "Yanomami",
+      "clue": "Norte (AM / RR)",
+      "aliases": [
+        "Ianomâmi"
+      ]
+    },
+    {
+      "name": "Yawalapiti",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": [
+        "Iaualapiti"
+      ]
+    },
+    {
+      "name": "Yawanawá",
+      "clue": "Norte (AC)",
+      "aliases": [
+        "Iauanauá"
+      ]
+    },
+    {
+      "name": "Ye'kuana",
+      "clue": "Norte (RR)",
+      "aliases": [
+        "Maiongong",
+        "Yekuana"
+      ]
+    },
+    {
+      "name": "Yudjá",
+      "clue": "Centro-Oeste / Norte (MT / PA)",
+      "aliases": [
+        "Juruna"
+      ]
+    },
+    {
+      "name": "Zo'é",
+      "clue": "Norte (PA)",
+      "aliases": [
+        "Poturu",
+        "Zoé"
+      ]
+    },
+    {
+      "name": "Zoró",
+      "clue": "Centro-Oeste (MT)",
+      "aliases": []
+    },
+    {
+      "name": "Zuruahã",
+      "clue": "Norte (AM)",
+      "aliases": [
+        "Suruwahá"
+      ]
+    }
+  ]
+}

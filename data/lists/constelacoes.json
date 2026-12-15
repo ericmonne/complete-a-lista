@@ -1,0 +1,657 @@
+{
+  "slug": "constelacoes",
+  "title": "Constelações",
+  "category": "Ciência",
+  "language": "pt",
+  "clueLabel": "Hemisfério",
+  "description": "As 88 constelações oficiais definidas pela União Astronômica Internacional (UAI).",
+  "tags": [
+    "ciencia",
+    "astronomia",
+    "constelacoes",
+    "ceu",
+    "estrelas"
+  ],
+  "items": [
+    {
+      "name": "Águia",
+      "clue": "Equatorial",
+      "aliases": [
+        "Aquila"
+      ]
+    },
+    {
+      "name": "Altar",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Ara"
+      ]
+    },
+    {
+      "name": "Andrômeda",
+      "clue": "Hemisfério Norte",
+      "aliases": []
+    },
+    {
+      "name": "Aquário",
+      "clue": "Equatorial",
+      "aliases": [
+        "Aquarius"
+      ]
+    },
+    {
+      "name": "Áries",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Carneiro"
+      ]
+    },
+    {
+      "name": "Ave-do-Paraíso",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Apus"
+      ]
+    },
+    {
+      "name": "Baleia",
+      "clue": "Equatorial",
+      "aliases": [
+        "Cetus",
+        "Monstro Marinho"
+      ]
+    },
+    {
+      "name": "Boieiro",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Boötes"
+      ]
+    },
+    {
+      "name": "Bússola",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Pyxis"
+      ]
+    },
+    {
+      "name": "Cabeleira de Berenice",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Coma Berenices"
+      ]
+    },
+    {
+      "name": "Camaleão",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Chamaeleon"
+      ]
+    },
+    {
+      "name": "Câncer",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Caranguejo"
+      ]
+    },
+    {
+      "name": "Cães de Caça",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Canes Venatici",
+        "Lebréus"
+      ]
+    },
+    {
+      "name": "Cão Maior",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Canis Major"
+      ]
+    },
+    {
+      "name": "Cão Menor",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Canis Minor"
+      ]
+    },
+    {
+      "name": "Capricórnio",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Capricornus"
+      ]
+    },
+    {
+      "name": "Cassiopeia",
+      "clue": "Hemisfério Norte",
+      "aliases": []
+    },
+    {
+      "name": "Cavalo Menor",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Equuleus",
+        "Potro"
+      ]
+    },
+    {
+      "name": "Cefeu",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Cepheus"
+      ]
+    },
+    {
+      "name": "Centauro",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Centaurus"
+      ]
+    },
+    {
+      "name": "Cinzel",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Buril",
+        "Caelum"
+      ]
+    },
+    {
+      "name": "Cisne",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Cruzeiro do Norte",
+        "Cygnus"
+      ]
+    },
+    {
+      "name": "Cocheiro",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Auriga"
+      ]
+    },
+    {
+      "name": "Compasso",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Circinus"
+      ]
+    },
+    {
+      "name": "Coroa Austral",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Corona Australis",
+        "Coroa do Sul"
+      ]
+    },
+    {
+      "name": "Coroa Boreal",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Corona Borealis",
+        "Coroa do Norte"
+      ]
+    },
+    {
+      "name": "Corvo",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Corvus"
+      ]
+    },
+    {
+      "name": "Cruzeiro do Sul",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Cruz do Sul",
+        "Crux"
+      ]
+    },
+    {
+      "name": "Dourado",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Dorado",
+        "Peixe-Espada"
+      ]
+    },
+    {
+      "name": "Dragão",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Draco"
+      ]
+    },
+    {
+      "name": "Erídano",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Eridanus",
+        "Rio Erídano"
+      ]
+    },
+    {
+      "name": "Escorpião",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Scorpio",
+        "Scorpius"
+      ]
+    },
+    {
+      "name": "Escudo",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Escudo de Sobieski",
+        "Scutum"
+      ]
+    },
+    {
+      "name": "Escultor",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Atelier do Escultor",
+        "Sculptor"
+      ]
+    },
+    {
+      "name": "Fênix",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Phoenix"
+      ]
+    },
+    {
+      "name": "Flecha",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Sagitta",
+        "Seta"
+      ]
+    },
+    {
+      "name": "Fornalha",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Fornax",
+        "Forno"
+      ]
+    },
+    {
+      "name": "Gêmeos",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Gemini"
+      ]
+    },
+    {
+      "name": "Girafa",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Camelopardalis"
+      ]
+    },
+    {
+      "name": "Golfinho",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Delfim",
+        "Delphinus"
+      ]
+    },
+    {
+      "name": "Grou",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Grus"
+      ]
+    },
+    {
+      "name": "Hércules",
+      "clue": "Hemisfério Norte",
+      "aliases": []
+    },
+    {
+      "name": "Hidra",
+      "clue": "Equatorial",
+      "aliases": [
+        "Hidra Fêmea",
+        "Hydra"
+      ]
+    },
+    {
+      "name": "Hidra Macho",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Hydrus"
+      ]
+    },
+    {
+      "name": "Índio",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Indus"
+      ]
+    },
+    {
+      "name": "Lagarto",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Lacerta"
+      ]
+    },
+    {
+      "name": "Leão",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Leo"
+      ]
+    },
+    {
+      "name": "Leão Menor",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Leo Minor"
+      ]
+    },
+    {
+      "name": "Lebre",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Lepus"
+      ]
+    },
+    {
+      "name": "Libra",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Balança"
+      ]
+    },
+    {
+      "name": "Lince",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Lynx"
+      ]
+    },
+    {
+      "name": "Lira",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Lyra"
+      ]
+    },
+    {
+      "name": "Lobo",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Lupus"
+      ]
+    },
+    {
+      "name": "Máquina Pneumática",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Antlia",
+        "Bomba de Ar"
+      ]
+    },
+    {
+      "name": "Mesa",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Mensa",
+        "Montanha da Mesa"
+      ]
+    },
+    {
+      "name": "Microscópio",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Microscopium"
+      ]
+    },
+    {
+      "name": "Mosca",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Musca"
+      ]
+    },
+    {
+      "name": "Ofiúco",
+      "clue": "Equatorial",
+      "aliases": [
+        "Ophiuchus",
+        "Serpentário"
+      ]
+    },
+    {
+      "name": "Oitante",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Octans"
+      ]
+    },
+    {
+      "name": "Órion",
+      "clue": "Equatorial",
+      "aliases": [
+        "Caçador"
+      ]
+    },
+    {
+      "name": "Pavão",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Pavo"
+      ]
+    },
+    {
+      "name": "Pégaso",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Pegasus"
+      ]
+    },
+    {
+      "name": "Peixe Austral",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Peixe do Sul",
+        "Piscis Austrinus"
+      ]
+    },
+    {
+      "name": "Peixe Voador",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Volans"
+      ]
+    },
+    {
+      "name": "Peixes",
+      "clue": "Equatorial",
+      "aliases": [
+        "Pisces"
+      ]
+    },
+    {
+      "name": "Perseu",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Perseus"
+      ]
+    },
+    {
+      "name": "Pintor",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Cavalete do Pintor",
+        "Pictor"
+      ]
+    },
+    {
+      "name": "Pomba",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Columba"
+      ]
+    },
+    {
+      "name": "Popa",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Puppis"
+      ]
+    },
+    {
+      "name": "Quilha",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Carena",
+        "Carina"
+      ]
+    },
+    {
+      "name": "Raposa",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Raposinha",
+        "Vulpecula"
+      ]
+    },
+    {
+      "name": "Régua",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Esquadro",
+        "Norma"
+      ]
+    },
+    {
+      "name": "Relógio",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Horologium"
+      ]
+    },
+    {
+      "name": "Retículo",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Reticulum"
+      ]
+    },
+    {
+      "name": "Sagitário",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Arqueiro",
+        "Sagittarius"
+      ]
+    },
+    {
+      "name": "Serpente",
+      "clue": "Equatorial",
+      "aliases": [
+        "Serpens"
+      ]
+    },
+    {
+      "name": "Sextante",
+      "clue": "Equatorial",
+      "aliases": [
+        "Sextans"
+      ]
+    },
+    {
+      "name": "Taça",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Copo",
+        "Crater"
+      ]
+    },
+    {
+      "name": "Telescópio",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Telescopium"
+      ]
+    },
+    {
+      "name": "Touro",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Taurus"
+      ]
+    },
+    {
+      "name": "Triângulo",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Triangulum"
+      ]
+    },
+    {
+      "name": "Triângulo Austral",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Triangulum Australe"
+      ]
+    },
+    {
+      "name": "Tucano",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Tucana"
+      ]
+    },
+    {
+      "name": "Unicórnio",
+      "clue": "Equatorial",
+      "aliases": [
+        "Licorne",
+        "Monoceros"
+      ]
+    },
+    {
+      "name": "Ursa Maior",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Grande Ursa",
+        "Ursa Major"
+      ]
+    },
+    {
+      "name": "Ursa Menor",
+      "clue": "Hemisfério Norte",
+      "aliases": [
+        "Pequena Ursa",
+        "Ursa Minor"
+      ]
+    },
+    {
+      "name": "Vela",
+      "clue": "Hemisfério Sul",
+      "aliases": [
+        "Velame"
+      ]
+    },
+    {
+      "name": "Virgem",
+      "clue": "Equatorial",
+      "aliases": [
+        "Virgo"
+      ]
+    }
+  ]
+}

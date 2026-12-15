@@ -1,0 +1,328 @@
+{
+  "slug": "bahia-me-lembra",
+  "title": "Bahia me lembra",
+  "category": "Isso me lembra",
+  "subcategory": "Estados Brasileiros",
+  "language": "pt",
+  "description": "Salvador, litoral, Chapada Diamantina, culinária baiana, música, religiões de matriz africana, literatura e tradições da Bahia.",
+  "tags": [
+    "bahia",
+    "baiano",
+    "nordeste",
+    "brasil",
+    "estados",
+    "associacoes"
+  ],
+  "items": [
+    "Abará",
+    "Acarajé",
+    {
+      "name": "Afoxé Filhos de Gandhy",
+      "aliases": [
+        "Filhos de Gandhy"
+      ]
+    },
+    "Alagoinhas",
+    "Alcobaça",
+    "Amargosa",
+    "Andaraí",
+    {
+      "name": "Arena Fonte Nova",
+      "aliases": [
+        "Estádio da Fonte Nova"
+      ]
+    },
+    "Arraial d'Ajuda",
+    "Atabaque",
+    "Axé",
+    {
+      "name": "Azeite de dendê",
+      "aliases": [
+        "Dendê"
+      ]
+    },
+    "Baía de Camamu",
+    "Baía de Todos-os-Santos",
+    "Baiana do acarajé",
+    "Baianidade",
+    "Banda Eva",
+    "Barreiras",
+    "Barril",
+    {
+      "name": "Basílica do Bonfim",
+      "aliases": [
+        "Igreja do Bonfim"
+      ]
+    },
+    "Bebeto",
+    "Berimbau",
+    "Bobó de camarão",
+    "Bom Jesus da Lapa",
+    "Brumado",
+    "Cachoeira",
+    "Cachoeira da Fumaça",
+    "Cachoeira do Buracão",
+    "Caetano Veloso",
+    "Cairu",
+    "Camaçari",
+    "Candeias",
+    "Candomblé",
+    "Capoeira",
+    "Caraíva",
+    "Caravelas",
+    "Carlinhos Brown",
+    "Carnaval de Salvador",
+    "Caruru",
+    "Casa do Rio Vermelho",
+    "Casquinha de siri",
+    "Castelo Garcia d'Ávila",
+    "Castro Alves",
+    "Caxixi",
+    {
+      "name": "Chapada Diamantina",
+      "aliases": [
+        "Parque Nacional da Chapada Diamantina"
+      ]
+    },
+    "Chiclete com Banana",
+    "Cidade Alta e Cidade Baixa",
+    {
+      "name": "Circuito Barra-Ondina",
+      "aliases": [
+        "Circuito Dodô"
+      ]
+    },
+    {
+      "name": "Circuito Campo Grande",
+      "aliases": [
+        "Circuito Osmar"
+      ]
+    },
+    {
+      "name": "Cocada baiana",
+      "aliases": [
+        "Cocada"
+      ]
+    },
+    "Concha Acústica do Teatro Castro Alves",
+    "Costa do Descobrimento",
+    {
+      "name": "Costa do Sauípe",
+      "aliases": [
+        "Sauípe"
+      ]
+    },
+    "Cravinho",
+    "Cruz das Almas",
+    "Culinária baiana",
+    "Cumuruxatiba",
+    "Daniela Mercury",
+    "Dique do Tororó",
+    {
+      "name": "Dois de Julho",
+      "aliases": [
+        "Independência da Bahia"
+      ]
+    },
+    "Dona Canô",
+    "Dona Flor e Seus Dois Maridos",
+    "Dorival Caymmi",
+    "Elevador Lacerda",
+    {
+      "name": "Esporte Clube Bahia",
+      "aliases": [
+        "Bahia"
+      ]
+    },
+    {
+      "name": "Esporte Clube Vitória",
+      "aliases": [
+        "Vitória"
+      ]
+    },
+    "Eunápolis",
+    "Farofa de dendê",
+    "Farol da Barra",
+    "Farol de Itapuã",
+    "Feira de Santana",
+    "Feira de São Joaquim",
+    "Festa de Iemanjá",
+    "Festa de Santa Bárbara",
+    {
+      "name": "Fita do Bonfim",
+      "aliases": [
+        "Fitinha do Bonfim"
+      ]
+    },
+    "Forró baiano",
+    "Forte de São Marcelo",
+    "Furdunço",
+    "Gabriela, Cravo e Canela",
+    "Gal Costa",
+    "Ganhadeiras de Itapuã",
+    "Gilberto Gil",
+    "Gruta da Lapa Doce",
+    "Guanambi",
+    {
+      "name": "Guerra de Canudos",
+      "aliases": [
+        "Canudos"
+      ]
+    },
+    "Ibicoara",
+    "Iemanjá",
+    "Igatu",
+    "Igreja de São Francisco",
+    {
+      "name": "Ilha de Boipeba",
+      "aliases": [
+        "Boipeba"
+      ]
+    },
+    {
+      "name": "Ilha de Itaparica",
+      "aliases": [
+        "Itaparica"
+      ]
+    },
+    "Ilha de Tinharé",
+    "Ilha dos Frades",
+    "Ilhéus",
+    {
+      "name": "Irmã Dulce",
+      "aliases": [
+        "Santa Dulce dos Pobres"
+      ]
+    },
+    "Itabuna",
+    "Itacaré",
+    "Itapuã",
+    "Ituberá",
+    "Ivete Sangalo",
+    "Jacobina",
+    "Jaguaripe",
+    "Jequié",
+    "João Gilberto",
+    "Jorge Amado",
+    "Juazeiro",
+    "Lagoa do Abaeté",
+    "Lambada",
+    "Lauro de Freitas",
+    "Lavagem do Bonfim",
+    "Lençóis",
+    "Luís Eduardo Magalhães",
+    "Maculelê",
+    "Mãe Menininha do Gantois",
+    "Mainha",
+    "Maria Bethânia",
+    "Maria Bonita",
+    "Maria Quitéria",
+    "Mariscada",
+    "Mercado Modelo",
+    "Mestre Bimba",
+    "Mestre Pastinha",
+    "Monte Pascoal",
+    "Moqueca baiana",
+    "Morro de São Paulo",
+    "Morro do Pai Inácio",
+    "Mucugê",
+    "Museu Afro-Brasileiro",
+    "Museu Náutico da Bahia",
+    "Nazaré das Farinhas",
+    "Novos Baianos",
+    "Olodum",
+    "Orixás",
+    "Oxalá",
+    "Oxe",
+    "Painho",
+    "Palácio Rio Branco",
+    {
+      "name": "Parque Nacional Marinho dos Abrolhos",
+      "aliases": [
+        "Abrolhos"
+      ]
+    },
+    "Paulo Afonso",
+    "Pelourinho",
+    {
+      "name": "Península de Maraú",
+      "aliases": [
+        "Maraú"
+      ]
+    },
+    "Piatã",
+    "Pimenta malagueta",
+    "Pitty",
+    "Pituaçu",
+    "Poço Azul",
+    "Poço Encantado",
+    "Ponta do Mutá",
+    "Porto da Barra",
+    "Porto Seguro",
+    "Prado",
+    "Praia da Paciência",
+    "Praia do Espelho",
+    "Praia do Flamengo",
+    "Praia do Forte",
+    "Projeto Tamar",
+    "Quebra-queixo",
+    "Quixabeira",
+    "Raul Seixas",
+    "Recôncavo Baiano",
+    "Rio de Contas",
+    "Rio São Francisco",
+    "Rio Vermelho",
+    "Roda de capoeira",
+    "Rui Barbosa",
+    "Salvador",
+    "Samba de roda",
+    "Samba-reggae",
+    "Santa Cruz Cabrália",
+    "Santo Amaro",
+    "São Félix",
+    "São João no Pelourinho",
+    "Sarapatel",
+    "Senhor do Bonfim",
+    "Serra Grande",
+    "Serrinha",
+    "Simões Filho",
+    "Sorveteria da Ribeira",
+    "Soteropolitano",
+    "Tabuleiro da baiana",
+    "Taipu de Fora",
+    {
+      "name": "Teatro Castro Alves",
+      "aliases": [
+        "TCA"
+      ]
+    },
+    "Teixeira de Freitas",
+    "Terreiro de candomblé",
+    "Terreiro de Jesus",
+    "Timbalada",
+    "Tomé de Sousa",
+    "Trancoso",
+    "Trio elétrico",
+    {
+      "name": "Tropicalismo",
+      "aliases": [
+        "Tropicália"
+      ]
+    },
+    {
+      "name": "UFBA",
+      "aliases": [
+        "Universidade Federal da Bahia"
+      ]
+    },
+    "Vale do Capão",
+    "Vale do Pati",
+    "Valença",
+    "Vatapá",
+    "Vera Cruz",
+    "Vitória da Conquista",
+    "Wagner Moura",
+    "Xangô",
+    "Xinxim de galinha"
+  ]
+}

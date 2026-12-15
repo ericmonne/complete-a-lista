@@ -1,0 +1,360 @@
+{
+  "slug": "espanha-me-lembra",
+  "title": "Espanha me lembra",
+  "category": "Isso me lembra",
+  "subcategory": "Países",
+  "language": "pt",
+  "description": "Cidades, gastronomia, monumentos, arte, ritmos, futebol, história e símbolos da cultura espanhola.",
+  "tags": [
+    "espanha",
+    "europa",
+    "paises",
+    "cultura",
+    "associacoes"
+  ],
+  "items": [
+    "Açafrão",
+    "Al-Ándalus",
+    "Alejandro Sanz",
+    "Alhambra",
+    "Alicante",
+    "Andaluzia",
+    "Andrés Iniesta",
+    "Antoni Gaudí",
+    "Antonio Banderas",
+    "Aqueduto de Segóvia",
+    "Athletic Bilbao",
+    "Atlético de Madrid",
+    "Azeite de oliva",
+    {
+      "name": "Bandeira da Espanha",
+      "aliases": [
+        "Vermelho e amarelo"
+      ]
+    },
+    "Barcelona",
+    "Bilbao",
+    "Bocadillo",
+    "Boina basca",
+    "C. Tangana",
+    "Cádiz",
+    "Calamares",
+    "Caminho de Santiago",
+    "Camp Nou",
+    "Capote vermelho",
+    "Caravelas",
+    "Carles Puyol",
+    "Carlos Alcaraz",
+    "Carlos Sainz",
+    "Castanholas",
+    "Castela",
+    "Catalunha",
+    "Catedral de Santiago",
+    "Cava",
+    "Chupa Chups",
+    "Churros com chocolate",
+    "Concierto de Aranjuez",
+    "Conquistadores",
+    "Copa do Mundo de 2010",
+    "Córdoba",
+    {
+      "name": "Corrida de touros",
+      "aliases": [
+        "Tourada"
+      ]
+    },
+    "Costa do Sol",
+    "Crema catalana",
+    "Cristóvão Colombo",
+    "Croquetas",
+    "David Bisbal",
+    "David Villa",
+    "Dia dos Reis Magos",
+    {
+      "name": "Diego Velázquez",
+      "aliases": [
+        "Velázquez"
+      ]
+    },
+    "Dom Quixote",
+    "El Cid",
+    "El Clásico",
+    "El Corte Inglés",
+    "El Greco",
+    "Elite",
+    "Enrique Iglesias",
+    "Estreito de Gibraltar",
+    "Euro",
+    "Fabada asturiana",
+    "Fallas de Valência",
+    {
+      "name": "FC Barcelona",
+      "aliases": [
+        "Barça"
+      ]
+    },
+    {
+      "name": "Federico García Lorca",
+      "aliases": [
+        "García Lorca"
+      ]
+    },
+    "Fernando Alonso",
+    "Fernando Torres",
+    "Flamenco",
+    {
+      "name": "Francisco Goya",
+      "aliases": [
+        "Goya"
+      ]
+    },
+    "Galícia",
+    "Gambas al ajillo",
+    "Garbiñe Muguruza",
+    "Gavi",
+    "Gazpacho",
+    "Granada",
+    "Guernica",
+    "Guerra Civil Espanhola",
+    {
+      "name": "Guitarra flamenca",
+      "aliases": [
+        "Violão espanhol"
+      ]
+    },
+    "Horchata",
+    "Iberia",
+    "Ibiza",
+    "Iker Casillas",
+    "Ilhas Canárias",
+    "Império Espanhol",
+    "Inquisição Espanhola",
+    {
+      "name": "Jamón ibérico",
+      "aliases": [
+        "Presunto ibérico",
+        "Jamón"
+      ]
+    },
+    "Jarabe de Palo",
+    "Javier Bardem",
+    "Jerez",
+    "Joan Manuel Serrat",
+    "Joan Miró",
+    "Joaquín Rodrigo",
+    {
+      "name": "Jogos Olímpicos de Barcelona",
+      "aliases": [
+        "Olimpíada de 1992"
+      ]
+    },
+    "José Carreras",
+    "Julio Iglesias",
+    "Kalimotxo",
+    "La Casa de Papel",
+    "La Liga",
+    "La Rambla",
+    {
+      "name": "La Tomatina",
+      "aliases": [
+        "Tomatina",
+        "Guerra de tomates"
+      ]
+    },
+    "Lamine Yamal",
+    "Las Meninas",
+    "Las Ventas",
+    "Leque espanhol",
+    "Letra Ñ",
+    {
+      "name": "Língua espanhola",
+      "aliases": [
+        "Espanhol",
+        "Castelhano"
+      ]
+    },
+    "Lope de Vega",
+    "Los del Río",
+    "Luis Enrique",
+    "Macarena",
+    {
+      "name": "Madri",
+      "aliases": [
+        "Madrid"
+      ]
+    },
+    "Maiorca",
+    "Málaga",
+    "Mantilha",
+    "Marbella",
+    "Marc Márquez",
+    "Mesquita de Córdoba",
+    "Mestalla",
+    {
+      "name": "Miguel de Cervantes",
+      "aliases": [
+        "Cervantes"
+      ]
+    },
+    "Moinhos de vento",
+    "Montserrat Caballé",
+    "Museu do Prado",
+    "Museu Guggenheim Bilbao",
+    "Museu Reina Sofía",
+    "O Labirinto do Fauno",
+    "Olé",
+    "Pablo Alborán",
+    {
+      "name": "Pablo Picasso",
+      "aliases": [
+        "Picasso"
+      ]
+    },
+    "Paco de Lucía",
+    "Paella",
+    "País Basco",
+    "Palácio Real de Madri",
+    "Pamplona",
+    {
+      "name": "Páprika",
+      "aliases": [
+        "Pimentão-doce"
+      ]
+    },
+    "Parque Güell",
+    "Pasodoble",
+    "Patatas bravas",
+    "Pau Gasol",
+    "Paz Vega",
+    "Pedri",
+    {
+      "name": "Pedro Almodóvar",
+      "aliases": [
+        "Almodóvar"
+      ]
+    },
+    "Penélope Cruz",
+    {
+      "name": "Pep Guardiola",
+      "aliases": [
+        "Guardiola"
+      ]
+    },
+    "Peseta",
+    "Pintxos",
+    "Pireneus",
+    "Plácido Domingo",
+    {
+      "name": "Plaza Mayor",
+      "aliases": [
+        "Praça Maior de Madri"
+      ]
+    },
+    "Ponto de exclamação invertido",
+    "Ponto de interrogação invertido",
+    "Pulpo a la gallega",
+    "Queijo manchego",
+    {
+      "name": "Rafael Nadal",
+      "aliases": [
+        "Nadal"
+      ]
+    },
+    "Rainha Isabel",
+    "Rainha Letizia",
+    "Raúl González",
+    "Real Betis",
+    "Real Madrid",
+    "Real Sociedad",
+    {
+      "name": "Rei Felipe VI",
+      "aliases": [
+        "Felipe VI"
+      ]
+    },
+    "Reis Católicos",
+    "Renfe",
+    "Rio Ebro",
+    "Rodri",
+    "Rosalía",
+    {
+      "name": "Roscón de Reyes",
+      "aliases": [
+        "Bolo de Reis"
+      ]
+    },
+    "Sagrada Família",
+    "Salamanca",
+    {
+      "name": "Salvador Dalí",
+      "aliases": [
+        "Dalí"
+      ]
+    },
+    {
+      "name": "San Fermín",
+      "aliases": [
+        "Festa de São Firmino"
+      ]
+    },
+    "San Sebastián",
+    "Sancho Panza",
+    "Sangria",
+    "Santander",
+    "Santiago Bernabéu",
+    "Santiago de Compostela",
+    "Seat",
+    "Segóvia",
+    {
+      "name": "Seleção Espanhola",
+      "aliases": [
+        "La Roja"
+      ]
+    },
+    "Semana Santa de Sevilha",
+    "Sergio Ramos",
+    {
+      "name": "Sesta",
+      "aliases": [
+        "Siesta"
+      ]
+    },
+    "Sevilha",
+    "Sevilhana",
+    "Tapas",
+    "Telefónica",
+    "Tenerife",
+    "Toledo",
+    "Torta de Santiago",
+    {
+      "name": "Tortilha espanhola",
+      "aliases": [
+        "Tortilla"
+      ]
+    },
+    "Toureiro",
+    "Touro de Osborne",
+    "Traje de flamenca",
+    "Turrón",
+    "Úrsula Corberó",
+    "Valência",
+    {
+      "name": "Vieira",
+      "aliases": [
+        "Concha de Santiago"
+      ]
+    },
+    "Vinho Rioja",
+    "Vis a Vis",
+    "Vuelta a España",
+    {
+      "name": "Xavi Hernández",
+      "aliases": [
+        "Xavi"
+      ]
+    },
+    "Zara",
+    "Zaragoza",
+    "Zarzuela"
+  ]
+}

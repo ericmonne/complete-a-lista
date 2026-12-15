@@ -1,0 +1,452 @@
+{
+  "slug": "sao-paulo-me-lembra",
+  "title": "São Paulo me lembra",
+  "category": "Isso me lembra",
+  "subcategory": "Estados Brasileiros",
+  "language": "pt",
+  "description": "Avenidas, bairros, cidades do interior e do litoral, gastronomia, esportes, cultura, história e ícones do estado de São Paulo.",
+  "tags": [
+    "sao paulo",
+    "brasil",
+    "estados",
+    "cultura",
+    "associacoes"
+  ],
+  "items": [
+    "ABC Paulista",
+    "Adoniran Barbosa",
+    {
+      "name": "Aeroporto de Congonhas",
+      "aliases": [
+        "Congonhas"
+      ]
+    },
+    {
+      "name": "Aeroporto de Guarulhos",
+      "aliases": [
+        "Cumbica"
+      ]
+    },
+    "Allianz Parque",
+    {
+      "name": "Anhembi",
+      "aliases": [
+        "Sambódromo do Anhembi"
+      ]
+    },
+    {
+      "name": "Aparecida",
+      "aliases": [
+        "Aparecida do Norte"
+      ]
+    },
+    "Araraquara",
+    "Atibaia",
+    {
+      "name": "Autódromo de Interlagos",
+      "aliases": [
+        "Interlagos"
+      ]
+    },
+    {
+      "name": "Avenida Brigadeiro Faria Lima",
+      "aliases": [
+        "Faria Lima"
+      ]
+    },
+    "Avenida Ipiranga",
+    "Avenida Nove de Julho",
+    {
+      "name": "Avenida Paulista",
+      "aliases": [
+        "Paulista"
+      ]
+    },
+    "Avenida São João",
+    "Ayrton Senna",
+    {
+      "name": "B3",
+      "aliases": [
+        "Bovespa"
+      ]
+    },
+    "Baixada Santista",
+    "Barretos",
+    {
+      "name": "Bauru",
+      "aliases": [
+        "Sanduíche bauru"
+      ]
+    },
+    "Beco do Batman",
+    "Bertioga",
+    {
+      "name": "Bienal de São Paulo",
+      "aliases": [
+        "Bienal"
+      ]
+    },
+    "Bixiga",
+    "Boituva",
+    "Bolinho caipira",
+    "Bom Retiro",
+    "Bragança Paulista",
+    "Brás",
+    "Brotas",
+    "Cachorro-quente de Osasco",
+    "Café paulista",
+    "Caipira",
+    "Campinas",
+    "Campos do Jordão",
+    "Cantina italiana",
+    "Caraguatatuba",
+    "Catedral da Sé",
+    "Centro Histórico de São Paulo",
+    "Chico Bento",
+    "Circuito das Águas Paulista",
+    "Consolação",
+    "Corinthians",
+    "Coxinha",
+    "CPTM",
+    "Cubatão",
+    "Cultura japonesa",
+    "Cuscuz paulista",
+    "Demônios da Garoa",
+    {
+      "name": "Edifício Copan",
+      "aliases": [
+        "Copan"
+      ]
+    },
+    "Edifício Itália",
+    "Edifício Martinelli",
+    "Embu das Artes",
+    {
+      "name": "Engarrafamento",
+      "aliases": [
+        "Trânsito"
+      ]
+    },
+    "Estação da Luz",
+    {
+      "name": "Estádio do Morumbi",
+      "aliases": [
+        "Morumbis"
+      ]
+    },
+    {
+      "name": "Estádio do Pacaembu",
+      "aliases": [
+        "Pacaembu"
+      ]
+    },
+    {
+      "name": "Farol Santander",
+      "aliases": [
+        "Banespa"
+      ]
+    },
+    "Feira da Liberdade",
+    {
+      "name": "Feira do Benedito Calixto",
+      "aliases": [
+        "Praça Benedito Calixto"
+      ]
+    },
+    "Festa da Achiropita",
+    "Festa da Uva de Jundiaí",
+    "Festa do Peão de Barretos",
+    "FIESP",
+    "Folha de S.Paulo",
+    "Franca",
+    "Galeria do Rock",
+    "Garoa",
+    "Ginásio do Ibirapuera",
+    {
+      "name": "Grande Prêmio de São Paulo",
+      "aliases": [
+        "GP do Brasil"
+      ]
+    },
+    "Grito do Ipiranga",
+    "Guarani",
+    "Guarujá",
+    "Guarulhos",
+    "Hebe Camargo",
+    "Higienópolis",
+    "Holambra",
+    "Ibitinga",
+    "Ilhabela",
+    "Imigração italiana",
+    "Imigração japonesa",
+    {
+      "name": "Instituto Butantan",
+      "aliases": [
+        "Butantã"
+      ]
+    },
+    "Instituto Tomie Ohtake",
+    "Itaim Bibi",
+    "Itanhaém",
+    "Itu",
+    "Jardim Botânico de São Paulo",
+    "Jardins",
+    "Jundiaí",
+    "Largo São Bento",
+    "Liberdade",
+    "Limeira",
+    "Linguiça bragantina",
+    "Litoral Norte",
+    "Locomotiva do Brasil",
+    "Marginal Pinheiros",
+    "Marginal Tietê",
+    "Marília",
+    {
+      "name": "MASP",
+      "aliases": [
+        "Museu de Arte de São Paulo"
+      ]
+    },
+    "Mauricio de Sousa",
+    "Memorial da América Latina",
+    {
+      "name": "Mercado Municipal de São Paulo",
+      "aliases": [
+        "Mercadão"
+      ]
+    },
+    "Metrô de São Paulo",
+    {
+      "name": "Minhocão",
+      "aliases": [
+        "Elevado Presidente João Goulart"
+      ]
+    },
+    "Mogi das Cruzes",
+    "Monteiro Lobato",
+    "Mooca",
+    "Morumbi",
+    "Museu Afro Brasil",
+    {
+      "name": "Museu Catavento",
+      "aliases": [
+        "Catavento"
+      ]
+    },
+    "Museu da Língua Portuguesa",
+    {
+      "name": "Museu de Arte Moderna",
+      "aliases": [
+        "MAM"
+      ]
+    },
+    "Museu do Futebol",
+    {
+      "name": "Museu do Ipiranga",
+      "aliases": [
+        "Museu Paulista"
+      ]
+    },
+    {
+      "name": "Neo Química Arena",
+      "aliases": [
+        "Arena Corinthians"
+      ]
+    },
+    {
+      "name": "O Estado de S. Paulo",
+      "aliases": [
+        "Estadão"
+      ]
+    },
+    "Obelisco do Ibirapuera",
+    "Olímpia",
+    "Osasco",
+    {
+      "name": "Padaria paulistana",
+      "aliases": [
+        "Padoca"
+      ]
+    },
+    "Palmeiras",
+    "Panetone",
+    "Parada LGBT",
+    "Paranapiacaba",
+    "Parque da Aclimação",
+    "Parque da Independência",
+    {
+      "name": "Parque do Ibirapuera",
+      "aliases": [
+        "Ibirapuera"
+      ]
+    },
+    {
+      "name": "Parque Estadual da Cantareira",
+      "aliases": [
+        "Serra da Cantareira"
+      ]
+    },
+    {
+      "name": "Parque Villa-Lobos",
+      "aliases": [
+        "Villa-Lobos"
+      ]
+    },
+    "Pastel de feira",
+    {
+      "name": "Pátio do Colégio",
+      "aliases": [
+        "Pateo do Collegio"
+      ]
+    },
+    {
+      "name": "Paulistão",
+      "aliases": [
+        "Campeonato Paulista"
+      ]
+    },
+    "Pelé",
+    "Peruíbe",
+    {
+      "name": "Pinacoteca de São Paulo",
+      "aliases": [
+        "Pinacoteca"
+      ]
+    },
+    "Pindamonhangaba",
+    "Pinheiros",
+    "Piracicaba",
+    "Pizza paulistana",
+    {
+      "name": "Ponte Estaiada",
+      "aliases": [
+        "Ponte Octávio Frias de Oliveira"
+      ]
+    },
+    "Ponte Preta",
+    "Porto de Santos",
+    "Praça da República",
+    "Praia Grande",
+    "Quermesse",
+    "Racionais MC's",
+    "Rap nacional",
+    {
+      "name": "Red Bull Bragantino",
+      "aliases": [
+        "Bragantino"
+      ]
+    },
+    {
+      "name": "Revolução Constitucionalista de 1932",
+      "aliases": [
+        "Revolução de 1932"
+      ]
+    },
+    "Ribeirão Preto",
+    "Rio Claro",
+    "Rio Pinheiros",
+    "Rio Tietê",
+    "Rita Lee",
+    "Rodízio de pizza",
+    "Rodovia Anchieta",
+    "Rodovia Anhanguera",
+    "Rodovia Castelo Branco",
+    "Rodovia dos Bandeirantes",
+    "Rodovia dos Imigrantes",
+    {
+      "name": "Rodovia Presidente Dutra",
+      "aliases": [
+        "Via Dutra"
+      ]
+    },
+    {
+      "name": "Rua 25 de Março",
+      "aliases": [
+        "25 de Março"
+      ]
+    },
+    "Rua Augusta",
+    {
+      "name": "Rua Oscar Freire",
+      "aliases": [
+        "Oscar Freire"
+      ]
+    },
+    {
+      "name": "Rua Santa Ifigênia",
+      "aliases": [
+        "Santa Ifigênia"
+      ]
+    },
+    "Sala São Paulo",
+    {
+      "name": "Sanduíche de mortadela",
+      "aliases": [
+        "Pão com mortadela"
+      ]
+    },
+    "Santo André",
+    "Santos",
+    "São Bernardo do Campo",
+    "São Caetano do Sul",
+    "São Carlos",
+    "São José do Rio Preto",
+    "São José dos Campos",
+    {
+      "name": "São Paulo Futebol Clube",
+      "aliases": [
+        "Tricolor Paulista"
+      ]
+    },
+    "São Roque",
+    "São Sebastião",
+    "São Vicente",
+    {
+      "name": "Semana de Arte Moderna de 1922",
+      "aliases": [
+        "Semana de 22"
+      ]
+    },
+    "Serra da Mantiqueira",
+    "SESC Pompeia",
+    "Silvio Santos",
+    "Sorocaba",
+    "Taubaté",
+    "Terra da Garoa",
+    {
+      "name": "Theatro Municipal de São Paulo",
+      "aliases": [
+        "Teatro Municipal de São Paulo"
+      ]
+    },
+    "Tonico & Tinoco",
+    "Turma da Mônica",
+    "Ubatuba",
+    {
+      "name": "Unicamp",
+      "aliases": [
+        "Universidade Estadual de Campinas"
+      ]
+    },
+    {
+      "name": "USP",
+      "aliases": [
+        "Universidade de São Paulo"
+      ]
+    },
+    {
+      "name": "Vale do Anhangabaú",
+      "aliases": [
+        "Anhangabaú"
+      ]
+    },
+    "Vale do Paraíba",
+    "Valinhos",
+    "Vila Belmiro",
+    "Vila Madalena",
+    "Virada Cultural",
+    "Virado à paulista",
+    "Zé do Caixão",
+    "Zoológico de São Paulo"
+  ]
+}

@@ -1,0 +1,980 @@
+{
+  "slug": "etnias-europeias",
+  "title": "Etnias europeias",
+  "category": "Sociedade e Cultura",
+  "language": "pt",
+  "clueLabel": "Região / Tipo",
+  "description": "Grupos étnicos contemporâneos e povos históricos clássicos da Europa.",
+  "tags": [
+    "etnias",
+    "europa",
+    "povos",
+    "sociedade",
+    "cultura",
+    "historia"
+  ],
+  "items": [
+    {
+      "name": "Alamanos",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Alanos",
+      "clue": "Antiguidade Tardia / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Albaneses",
+      "clue": "Bálcãs / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Alemães",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Alsacianos",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Andorranos",
+      "clue": "Península Ibérica / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Anglos",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Anglo-Saxões",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Aqueus",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Aquitanos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Aragoneses",
+      "clue": "Península Ibérica / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Aromanos",
+      "clue": "Bálcãs / Contemporâneo",
+      "aliases": [
+        "Valacos"
+      ]
+    },
+    {
+      "name": "Arvernos",
+      "clue": "Povos Celtas / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Asturianos",
+      "clue": "Península Ibérica / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Atenienses",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Austríacos",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Ávaros",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Bascos",
+      "clue": "Península Ibérica / Contemporâneo",
+      "aliases": [
+        "Euskaldunak"
+      ]
+    },
+    {
+      "name": "Bastarnas",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Batavos",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Bávaros",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Belgas Antigos",
+      "clue": "Povos Celtas / Histórico",
+      "aliases": [
+        "Belgae"
+      ]
+    },
+    {
+      "name": "Bielorrussos",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Boios",
+      "clue": "Povos Celtas / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Bósnios",
+      "clue": "Bálcãs / Contemporâneo",
+      "aliases": [
+        "Bosníacos"
+      ]
+    },
+    {
+      "name": "Bretões",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Britanos",
+      "clue": "Povos Celtas / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Búlgaros",
+      "clue": "Bálcãs / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Burgúndios",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Calabreses",
+      "clue": "Sul da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Calaicos",
+      "clue": "Península Ibérica / Histórico",
+      "aliases": [
+        "Galaicos"
+      ]
+    },
+    {
+      "name": "Caledônios",
+      "clue": "Povos Celtas / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Cântabros",
+      "clue": "Península Ibérica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Carélios",
+      "clue": "Norte da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Cárpios",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Cashúbios",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": [
+        "Cassúbios"
+      ]
+    },
+    {
+      "name": "Castelhanos",
+      "clue": "Península Ibérica / Contemporâneo",
+      "aliases": [
+        "Espanhóis"
+      ]
+    },
+    {
+      "name": "Catalães",
+      "clue": "Península Ibérica / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Celtas",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Celtiberos",
+      "clue": "Península Ibérica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Chechenos",
+      "clue": "Cáucaso Norte / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Chuvashes",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Ciganos",
+      "clue": "Europa / Contemporâneo",
+      "aliases": [
+        "Povo Romani",
+        "Romani",
+        "Sinti"
+      ]
+    },
+    {
+      "name": "Cimbros",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Cipriotas Gregos",
+      "clue": "Sul da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Circassianos",
+      "clue": "Cáucaso Norte / Contemporâneo",
+      "aliases": [
+        "Adigues"
+      ]
+    },
+    {
+      "name": "Coríntios",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Córnicos",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": [
+        "Cornish"
+      ]
+    },
+    {
+      "name": "Corsos",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Cossacos",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Croatas",
+      "clue": "Bálcãs / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Dácios",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Dálmatas",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Dinamarqueses",
+      "clue": "Norte da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Dórios",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Éduos",
+      "clue": "Povos Celtas / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Eólios",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Escitas",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": [
+        "Citas"
+      ]
+    },
+    {
+      "name": "Escoceses",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Eslavos Antigos",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Eslovacos",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Eslovenos",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Espartanos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Estonianos",
+      "clue": "Báltico / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Etruscos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Faliscos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Feroeses",
+      "clue": "Norte da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Finlandeses",
+      "clue": "Norte da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Flamengos",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Franceses",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Francos",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Frísios",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Friulanos",
+      "clue": "Sul da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Gaélicos",
+      "clue": "Povos Celtas / Histórico",
+      "aliases": [
+        "Goidélicos"
+      ]
+    },
+    {
+      "name": "Gagauzes",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Galegos",
+      "clue": "Península Ibérica / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Galeses",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Gauleses",
+      "clue": "Povos Celtas / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Gépidas",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Germânicos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Getas",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Gregos",
+      "clue": "Bálcãs / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Helvécios",
+      "clue": "Povos Celtas / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Hérulos",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Holandeses",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": [
+        "Neerlandeses"
+      ]
+    },
+    {
+      "name": "Húngaros",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": [
+        "Magiares"
+      ]
+    },
+    {
+      "name": "Hunos",
+      "clue": "Antiguidade Tardia / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Iberos",
+      "clue": "Península Ibérica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Ilírios",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Ingleses",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Ingúches",
+      "clue": "Cáucaso Norte / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Ínsubres",
+      "clue": "Povos Celtas / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Irlandeses",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Islandeses",
+      "clue": "Norte da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Italianos",
+      "clue": "Sul da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Jazigos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Jônios",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Jutos",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Komi",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Ladinos",
+      "clue": "Sul da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Lapões",
+      "clue": "Norte da Europa / Contemporâneo",
+      "aliases": [
+        "Sami",
+        "Sámi"
+      ]
+    },
+    {
+      "name": "Latinos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Letões",
+      "clue": "Báltico / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Ligures",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Lituanos",
+      "clue": "Báltico / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Livônios",
+      "clue": "Báltico / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Lombardos",
+      "clue": "Idade Média / Histórico",
+      "aliases": [
+        "Longobardos"
+      ]
+    },
+    {
+      "name": "Lusitanos",
+      "clue": "Península Ibérica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Luxemburguenses",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Macedônios",
+      "clue": "Bálcãs / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Malteses",
+      "clue": "Sul da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Maneses",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": [
+        "Manx"
+      ]
+    },
+    {
+      "name": "Marcomanos",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Mari",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Messápios",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Micênicos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Minoicos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Mirandeses",
+      "clue": "Península Ibérica / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Moldavos",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Molossos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Monegascos",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Montenegrinos",
+      "clue": "Bálcãs / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Mordóvios",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": [
+        "Mordvinos"
+      ]
+    },
+    {
+      "name": "Napolitanos",
+      "clue": "Sul da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Normandos",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Noruegueses",
+      "clue": "Norte da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Occitanos",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Oscos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Ossetas",
+      "clue": "Cáucaso / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Ostrogodos",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Pechenegues",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Pictos",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Poloneses",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Pomaks",
+      "clue": "Bálcãs / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Portugueses",
+      "clue": "Península Ibérica / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Provençais",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Prússios Antigos",
+      "clue": "Báltico / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Quados",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Queruscos",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Retos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Romanches",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Romanos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Romenos",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Rúgios",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Russos",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Rutenos",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": [
+        "Rusyn"
+      ]
+    },
+    {
+      "name": "Sabinos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Samnitas",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Sardos",
+      "clue": "Sul da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Sármatas",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Saxões",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Sênones",
+      "clue": "Povos Celtas / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Sérvios",
+      "clue": "Bálcãs / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Sicilianos",
+      "clue": "Sul da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Sículos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Silésios",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Sórbios",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": [
+        "Lusácios"
+      ]
+    },
+    {
+      "name": "Suecos",
+      "clue": "Norte da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Suevos",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Tártaros da Crimeia",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Tártaros do Volga",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Tchecos",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Tebanos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Teutões",
+      "clue": "Povos Germânicos / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Tiroleses",
+      "clue": "Europa Central / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Trácios",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Turdetanos",
+      "clue": "Península Ibérica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Túrdulos",
+      "clue": "Península Ibérica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Ucranianos",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Udmurtos",
+      "clue": "Europa Oriental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Úmbrios",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Valencianos",
+      "clue": "Península Ibérica / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Valões",
+      "clue": "Europa Ocidental / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Vândalos",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Varegues",
+      "clue": "Idade Média / Histórico",
+      "aliases": [
+        "Varangianos"
+      ]
+    },
+    {
+      "name": "Vascões",
+      "clue": "Península Ibérica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Vendos",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Vênetos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Venezianos",
+      "clue": "Sul da Europa / Contemporâneo",
+      "aliases": []
+    },
+    {
+      "name": "Vetões",
+      "clue": "Península Ibérica / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Vikings",
+      "clue": "Idade Média / Histórico",
+      "aliases": [
+        "Nórdicos"
+      ]
+    },
+    {
+      "name": "Visigodos",
+      "clue": "Idade Média / Histórico",
+      "aliases": []
+    },
+    {
+      "name": "Volscos",
+      "clue": "Antiguidade Clássica / Histórico",
+      "aliases": []
+    }
+  ]
+}

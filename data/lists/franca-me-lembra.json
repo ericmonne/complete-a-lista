@@ -1,0 +1,292 @@
+{
+  "slug": "franca-me-lembra",
+  "title": "França me lembra",
+  "category": "Isso me lembra",
+  "subcategory": "Países",
+  "language": "pt",
+  "description": "Cidades, gastronomia, monumentos, arte, cinema, literatura, moda e símbolos da cultura francesa.",
+  "tags": [
+    "franca",
+    "europa",
+    "paises",
+    "cultura",
+    "associacoes"
+  ],
+  "items": [
+    "24 Horas de Le Mans",
+    "Absinto",
+    "Acordeão francês",
+    "Airbus",
+    "Alain Delon",
+    "Alain Prost",
+    "Albert Camus",
+    "Alexandre Dumas",
+    "Alpes Franceses",
+    "Alsácia",
+    "Alta-costura",
+    "Antoine de Saint-Exupéry",
+    "Antoine Griezmann",
+    "Antoine Lavoisier",
+    "Arco do Triunfo",
+    "Asterix",
+    "Auguste Rodin",
+    "Avignon",
+    "Baguete",
+    {
+      "name": "Bandeira da França",
+      "aliases": [
+        "Azul, branco e vermelho"
+      ]
+    },
+    "Bic",
+    "Blaise Pascal",
+    "Boeuf bourguignon",
+    "Boina francesa",
+    "Bonjour",
+    "Bordeaux",
+    "Borgonha",
+    "Bouillabaisse",
+    "Bretanha",
+    "Brigitte Bardot",
+    "Brioche",
+    "Café au lait",
+    "Camisa listrada",
+    {
+      "name": "Cancã",
+      "aliases": [
+        "Can-can"
+      ]
+    },
+    "Cannes",
+    "Carla Bruni",
+    "Carrefour",
+    "Cassoulet",
+    "Catacumbas de Paris",
+    "Catedral de Notre-Dame",
+    "Catherine Deneuve",
+    "Centro Pompidou",
+    "Champanhe",
+    {
+      "name": "Champs-Élysées",
+      "aliases": [
+        "Avenida Champs-Élysées"
+      ]
+    },
+    "Chanel",
+    "Chanel Nº 5",
+    "Charles Aznavour",
+    "Charles de Gaulle",
+    "Citroën",
+    {
+      "name": "Claude Monet",
+      "aliases": [
+        "Monet"
+      ]
+    },
+    "Coco Chanel",
+    "Confit de canard",
+    "Conhaque",
+    "Copa do Mundo de 1998",
+    "Copa do Mundo de 2018",
+    "Coq au vin",
+    "Córsega",
+    {
+      "name": "Côte d'Azur",
+      "aliases": [
+        "Riviera Francesa"
+      ]
+    },
+    "Crème brûlée",
+    "Crepe",
+    "Croissant",
+    "Croque monsieur",
+    "Daft Punk",
+    "Danone",
+    "David Guetta",
+    "Didier Deschamps",
+    "Dior",
+    "Disneyland Paris",
+    "Éclair",
+    "Edgar Degas",
+    "Édith Piaf",
+    "Édouard Manet",
+    "Emmanuel Macron",
+    "Escargot",
+    "Estrasburgo",
+    "Euro",
+    "Eva Green",
+    "Festival de Cannes",
+    "Flor-de-lis",
+    "Foie gras",
+    "Franco francês",
+    "Galo gaulês",
+    "Georges Méliès",
+    "Gérard Depardieu",
+    "Givenchy",
+    "Guilhotina",
+    "Henri Matisse",
+    "Hermès",
+    "Hugo Lloris",
+    "Impressionismo",
+    "Intocáveis",
+    "Irmãos Lumière",
+    "Irmãos Montgolfier",
+    "Jardim de Luxemburgo",
+    "Jean Paul Gaultier",
+    "Jean Reno",
+    "Jean-Jacques Rousseau",
+    "Jean-Paul Sartre",
+    "Joana d'Arc",
+    "Jogos Olímpicos de Paris",
+    "Júlio Verne",
+    "Karim Benzema",
+    {
+      "name": "Kylian Mbappé",
+      "aliases": [
+        "Mbappé"
+      ]
+    },
+    "L'Oréal",
+    "La Vie en Rose",
+    "Lacoste",
+    "Liberdade, Igualdade e Fraternidade",
+    {
+      "name": "Língua francesa",
+      "aliases": [
+        "Francês"
+      ]
+    },
+    "Louis Pasteur",
+    "Louis Vuitton",
+    {
+      "name": "Luís XIV",
+      "aliases": [
+        "Rei Sol"
+      ]
+    },
+    "Lyon",
+    "Macaron",
+    "Madeleine",
+    "Marcel Proust",
+    "Maria Antonieta",
+    "Marie Curie",
+    "Marion Cotillard",
+    {
+      "name": "Marselhesa",
+      "aliases": [
+        "A Marselhesa"
+      ]
+    },
+    "Marselha",
+    "Merci",
+    "Michel Platini",
+    "Michelin",
+    "Mille-feuille",
+    "Mímico",
+    "Molho bechamel",
+    "Mona Lisa",
+    "Mont Blanc",
+    "Monte Saint-Michel",
+    "Montesquieu",
+    "Montmartre",
+    "Mostarda de Dijon",
+    "Moulin Rouge",
+    {
+      "name": "Museu do Louvre",
+      "aliases": [
+        "Louvre"
+      ]
+    },
+    "Museu d'Orsay",
+    "N'Golo Kanté",
+    "Nantes",
+    {
+      "name": "Napoleão Bonaparte",
+      "aliases": [
+        "Napoleão"
+      ]
+    },
+    "Nice",
+    "Normandia",
+    "Nouvelle Vague",
+    "O Conde de Monte Cristo",
+    "O Fabuloso Destino de Amélie Poulain",
+    "O Pensador",
+    "O Pequeno Príncipe",
+    "Obelix",
+    "Olivier Giroud",
+    "Olympique de Marseille",
+    "Ópera Garnier",
+    "Os Miseráveis",
+    "Os Três Mosqueteiros",
+    "Pain au chocolat",
+    "Palácio de Versalhes",
+    "Panteão de Paris",
+    "Parc des Princes",
+    "Paris",
+    {
+      "name": "Paris Saint-Germain",
+      "aliases": [
+        "PSG"
+      ]
+    },
+    "Paul Cézanne",
+    "Perfume francês",
+    "Perrier",
+    "Petit gâteau",
+    "Peugeot",
+    {
+      "name": "Pierre-Auguste Renoir",
+      "aliases": [
+        "Renoir"
+      ]
+    },
+    "Place de la Concorde",
+    "Ponte Alexandre III",
+    "Provença",
+    "Queda da Bastilha",
+    "Queijo brie",
+    "Queijo camembert",
+    "Queijo roquefort",
+    "Quiche Lorraine",
+    "Ratatouille",
+    "Renault",
+    "René Descartes",
+    "Revolução Francesa",
+    "Rio Sena",
+    "Roland Garros",
+    "Sacré-Cœur",
+    {
+      "name": "Seleção Francesa",
+      "aliases": [
+        "Les Bleus"
+      ]
+    },
+    "Sephora",
+    "Serge Gainsbourg",
+    "Simone de Beauvoir",
+    "Sopa de cebola",
+    "Stade de France",
+    "Suflê",
+    "Tarte Tatin",
+    "Teddy Riner",
+    "TGV",
+    "Thierry Henry",
+    "Tony Parker",
+    "Torre Eiffel",
+    "Toulouse",
+    "Tour de France",
+    "Vale do Loire",
+    "Vênus de Milo",
+    "Versalhes",
+    "Victor Hugo",
+    "Voltaire",
+    "Yves Saint Laurent",
+    {
+      "name": "Zinedine Zidane",
+      "aliases": [
+        "Zidane"
+      ]
+    }
+  ]
+}

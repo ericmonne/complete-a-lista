@@ -1,0 +1,372 @@
+{
+  "slug": "pernambuco-me-lembra",
+  "title": "Pernambuco me lembra",
+  "category": "Isso me lembra",
+  "subcategory": "Estados Brasileiros",
+  "language": "pt",
+  "description": "Frevo, maracatu, praias, sertão, agreste, cidades históricas, culinária, literatura, futebol e cultura popular de Pernambuco.",
+  "tags": [
+    "pernambuco",
+    "nordeste",
+    "brasil",
+    "estados",
+    "associacoes"
+  ],
+  "items": [
+    "Abreu e Lima",
+    "Afogados da Ingazeira",
+    "Afoxé",
+    "Agreste",
+    "Alceu Valença",
+    "Alto da Sé",
+    "Alto do Moura",
+    "Araripina",
+    "Arcoverde",
+    "Arena de Pernambuco",
+    "Ariano Suassuna",
+    "Artesanato de barro",
+    "Auto da Compadecida",
+    "Baía do Sancho",
+    "Baía dos Golfinhos",
+    "Baía dos Porcos",
+    "Baião",
+    {
+      "name": "Bairro do Recife",
+      "aliases": [
+        "Recife Antigo"
+      ]
+    },
+    "Bandeira de Pernambuco",
+    "Beijupirá",
+    "Belo Jardim",
+    "Bezerros",
+    "Bodega de Véio",
+    "Bolo de noiva",
+    "Bolo de rolo",
+    "Bolo Souza Leão",
+    {
+      "name": "Bonecos de Olinda",
+      "aliases": [
+        "Bonecos gigantes de Olinda"
+      ]
+    },
+    "Bonito",
+    "Brega funk",
+    "Cabo de Santo Agostinho",
+    "Caboclo de lança",
+    "Cabrobó",
+    {
+      "name": "Cachaça Pitú",
+      "aliases": [
+        "Pitú"
+      ]
+    },
+    "Caldinho de feijão",
+    "Camaragibe",
+    "Cangaço",
+    "Capiba",
+    "Carnaval de Olinda",
+    "Carnaval do Recife",
+    "Carne de sol",
+    "Carpina",
+    {
+      "name": "Cartola",
+      "aliases": [
+        "Sobremesa cartola"
+      ]
+    },
+    "Caruaru",
+    "Casa da Cultura",
+    "Casa-Grande & Senzala",
+    "Catamarã",
+    "Cavalo-marinho",
+    "Chã Grande",
+    "Chico Science",
+    "Ciranda",
+    "Clarice Lispector",
+    "Convento de São Francisco",
+    {
+      "name": "Cuscuz nordestino",
+      "aliases": [
+        "Cuscuz"
+      ]
+    },
+    "Dominguinhos",
+    "Elefante de Olinda",
+    "Embolada",
+    "Engenho de açúcar",
+    "Escada",
+    {
+      "name": "Estádio da Ilha do Retiro",
+      "aliases": [
+        "Ilha do Retiro"
+      ]
+    },
+    {
+      "name": "Estádio do Arruda",
+      "aliases": [
+        "Arruda"
+      ]
+    },
+    {
+      "name": "Estádio dos Aflitos",
+      "aliases": [
+        "Aflitos"
+      ]
+    },
+    "Exu",
+    "Fazenda Nova",
+    "Feira de Caruaru",
+    {
+      "name": "Fernando de Noronha",
+      "aliases": [
+        "Noronha"
+      ]
+    },
+    {
+      "name": "Festival de Inverno de Garanhuns",
+      "aliases": [
+        "FIG"
+      ]
+    },
+    "Forró",
+    "Forte das Cinco Pontas",
+    "Forte Orange",
+    "Francisco Brennand",
+    "Frevo",
+    "Galo da Madrugada",
+    {
+      "name": "Garanhuns",
+      "aliases": [
+        "Suíça Pernambucana"
+      ]
+    },
+    "Gilberto Freyre",
+    "Glória do Goitá",
+    "Goiana",
+    "Gravatá",
+    "Guaiamum",
+    "Guerra dos Mascates",
+    "Homem da Meia-Noite",
+    "Igarassu",
+    {
+      "name": "Ilha de Itamaracá",
+      "aliases": [
+        "Itamaracá"
+      ]
+    },
+    "Instituto Ricardo Brennand",
+    "Insurreição Pernambucana",
+    {
+      "name": "Invasão holandesa",
+      "aliases": [
+        "Brasil Holandês"
+      ]
+    },
+    "Ipojuca",
+    "Itapissuma",
+    "Jaboatão dos Guararapes",
+    "Jangada",
+    "João Cabral de Melo Neto",
+    "Joaquim Nabuco",
+    "Ladeiras de Olinda",
+    "Lampião",
+    "Lenine",
+    "Lia de Itamaracá",
+    "Limoeiro",
+    {
+      "name": "Literatura de cordel",
+      "aliases": [
+        "Cordel"
+      ]
+    },
+    "Luiz Gonzaga",
+    "Macaxeira",
+    "Maestro Forró",
+    "Maestro Spok",
+    "Mamulengo",
+    "Manguebeat",
+    "Manguezal",
+    "Maracatu",
+    "Maracatu Rural",
+    "Marco Zero",
+    "Maurício de Nassau",
+    "Mercado de São José",
+    "Mestre Salustiano",
+    "Mestre Vitalino",
+    "Metrô do Recife",
+    "Morro Dois Irmãos",
+    "Morte e Vida Severina",
+    "Movimento Armorial",
+    "Nação Zumbi",
+    "Nando Cordel",
+    {
+      "name": "Náutico",
+      "aliases": [
+        "Clube Náutico Capibaribe"
+      ]
+    },
+    "Nelson Rodrigues",
+    "Nova Jerusalém",
+    "Oficina Cerâmica Francisco Brennand",
+    "Olinda",
+    "Ouricuri",
+    "Oxente",
+    "Paço do Frevo",
+    {
+      "name": "Paçoca de carne de sol",
+      "aliases": [
+        "Paçoca nordestina"
+      ]
+    },
+    "Paixão de Cristo de Nova Jerusalém",
+    "Palácio do Campo das Princesas",
+    "Palmares",
+    "Papangu",
+    "Parque da Jaqueira",
+    "Parque das Esculturas Francisco Brennand",
+    "Parque Dois Irmãos",
+    "Passista de frevo",
+    "Paulista",
+    "Pesqueira",
+    "Petrolina",
+    "Pontes do Recife",
+    "Porto de Galinhas",
+    {
+      "name": "Porto de Suape",
+      "aliases": [
+        "Suape"
+      ]
+    },
+    {
+      "name": "Praia de Boa Viagem",
+      "aliases": [
+        "Boa Viagem"
+      ]
+    },
+    {
+      "name": "Praia de Calhetas",
+      "aliases": [
+        "Calhetas"
+      ]
+    },
+    {
+      "name": "Praia de Maracaípe",
+      "aliases": [
+        "Maracaípe"
+      ]
+    },
+    {
+      "name": "Praia de Muro Alto",
+      "aliases": [
+        "Muro Alto"
+      ]
+    },
+    "Praia de Serrambi",
+    "Praia do Paiva",
+    {
+      "name": "Praia do Pina",
+      "aliases": [
+        "Pina"
+      ]
+    },
+    {
+      "name": "Praia dos Carneiros",
+      "aliases": [
+        "Carneiros"
+      ]
+    },
+    {
+      "name": "Queijo coalho",
+      "aliases": [
+        "Queijo de coalho"
+      ]
+    },
+    {
+      "name": "Queijo de manteiga",
+      "aliases": [
+        "Queijo manteiga"
+      ]
+    },
+    "Quinteto Violado",
+    "Rabeca",
+    "Recife",
+    "Reginaldo Rossi",
+    "Reisado",
+    {
+      "name": "Repente",
+      "aliases": [
+        "Repentista"
+      ]
+    },
+    "Revolução Pernambucana de 1817",
+    "Rio Beberibe",
+    "Rio Capibaribe",
+    "Rio Ipojuca",
+    "Rio São Francisco",
+    "Rio Una",
+    "Rivaldo",
+    "Rua da Aurora",
+    "Rua do Bom Jesus",
+    "Salgueiro",
+    "Sanfona",
+    {
+      "name": "Santa Cruz",
+      "aliases": [
+        "Santa Cruz Futebol Clube"
+      ]
+    },
+    "Santa Cruz do Capibaribe",
+    "São Bento do Una",
+    "São João de Caruaru",
+    "Serra Talhada",
+    "Sertão do Pajeú",
+    "Sertão pernambucano",
+    "Sítio Histórico de Olinda",
+    "Sombrinha de frevo",
+    "SpokFrevo Orquestra",
+    {
+      "name": "Sport",
+      "aliases": [
+        "Sport Club do Recife"
+      ]
+    },
+    "Surubim",
+    "Tamandaré",
+    {
+      "name": "Tapioca de Olinda",
+      "aliases": [
+        "Tapioca"
+      ]
+    },
+    "Teatro de Santa Isabel",
+    "Timbaúba",
+    "Toritama",
+    "Torre Malakoff",
+    "Triângulo",
+    "Triunfo",
+    "Tubarão",
+    {
+      "name": "UFPE",
+      "aliases": [
+        "Universidade Federal de Pernambuco"
+      ]
+    },
+    "Uva do Vale do São Francisco",
+    {
+      "name": "Vale do Catimbau",
+      "aliases": [
+        "Parque Nacional do Catimbau"
+      ]
+    },
+    "Vale do São Francisco",
+    "Vassourinhas",
+    "Veneza Brasileira",
+    "Vila dos Remédios",
+    "Visse",
+    "Vitória de Santo Antão",
+    "Xaxado",
+    "Xote",
+    "Zabumba"
+  ]
+}

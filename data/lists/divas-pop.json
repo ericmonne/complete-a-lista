@@ -1,0 +1,1101 @@
+{
+  "slug": "divas-pop",
+  "title": "Divas pop",
+  "category": "Música",
+  "subcategory": "Pop",
+  "language": "pt",
+  "clueLabel": "País",
+  "yearsLabel": "Nasc./Falec.",
+  "description": "Grandes cantoras e ícones femininos e drag da música pop internacional e brasileira.",
+  "tags": [
+    "brasil",
+    "cantoras",
+    "divas pop",
+    "musica",
+    "pop"
+  ],
+  "items": [
+    {
+      "name": "Aaliyah",
+      "clue": "EUA",
+      "years": "1979–2001"
+    },
+    {
+      "name": "Adele",
+      "clue": "GBR",
+      "years": "1988"
+    },
+    {
+      "name": "Adriana Calcanhotto",
+      "clue": "BRA",
+      "years": "1965"
+    },
+    {
+      "name": "Alanis Morissette",
+      "clue": "CAN",
+      "years": "1974"
+    },
+    {
+      "name": "Alessia Cara",
+      "clue": "CAN",
+      "years": "1996"
+    },
+    {
+      "name": "Alexandra Burke",
+      "clue": "GBR",
+      "years": "1988"
+    },
+    {
+      "name": "Alicia Keys",
+      "clue": "EUA",
+      "years": "1981"
+    },
+    {
+      "name": "Aline Barros",
+      "clue": "BRA",
+      "years": "1976"
+    },
+    {
+      "name": "Alison Moyet",
+      "clue": "GBR",
+      "years": "1961"
+    },
+    {
+      "name": "Amerie",
+      "clue": "EUA",
+      "years": "1980"
+    },
+    {
+      "name": "Amy Winehouse",
+      "clue": "GBR",
+      "years": "1983–2011"
+    },
+    {
+      "name": "Ana Carolina",
+      "clue": "BRA",
+      "years": "1974"
+    },
+    {
+      "name": "Ana Castela",
+      "clue": "BRA",
+      "years": "2003"
+    },
+    {
+      "name": "Anastacia",
+      "clue": "EUA",
+      "years": "1968"
+    },
+    {
+      "name": "Angèle",
+      "clue": "BEL",
+      "years": "1995"
+    },
+    {
+      "name": "Angélica",
+      "clue": "BRA",
+      "years": "1973"
+    },
+    {
+      "name": "Anitta",
+      "clue": "BRA",
+      "years": "1993",
+      "aliases": [
+        "Larissa de Macedo Machado"
+      ]
+    },
+    {
+      "name": "Anne-Marie",
+      "clue": "GBR",
+      "years": "1991"
+    },
+    {
+      "name": "Annie Lennox",
+      "clue": "GBR",
+      "years": "1954"
+    },
+    {
+      "name": "Aretha Franklin",
+      "clue": "EUA",
+      "years": "1942–2018"
+    },
+    {
+      "name": "Ariana Grande",
+      "clue": "EUA",
+      "years": "1993"
+    },
+    {
+      "name": "Ashanti",
+      "clue": "EUA",
+      "years": "1980"
+    },
+    {
+      "name": "Ashlee Simpson",
+      "clue": "EUA",
+      "years": "1984"
+    },
+    {
+      "name": "Ashley Tisdale",
+      "clue": "EUA",
+      "years": "1985"
+    },
+    {
+      "name": "AURORA",
+      "clue": "NOR",
+      "years": "1996",
+      "aliases": [
+        "Aurora Aksnes"
+      ]
+    },
+    {
+      "name": "Ava Max",
+      "clue": "EUA",
+      "years": "1994"
+    },
+    {
+      "name": "Avril Lavigne",
+      "clue": "CAN",
+      "years": "1984"
+    },
+    {
+      "name": "Aya Nakamura",
+      "clue": "FRA",
+      "years": "1995"
+    },
+    {
+      "name": "Barbra Streisand",
+      "clue": "EUA",
+      "years": "1942"
+    },
+    {
+      "name": "Bebe Rexha",
+      "clue": "EUA",
+      "years": "1989"
+    },
+    {
+      "name": "Becky G",
+      "clue": "EUA",
+      "years": "1997"
+    },
+    {
+      "name": "Belinda",
+      "clue": "MEX",
+      "years": "1989"
+    },
+    {
+      "name": "Belinda Carlisle",
+      "clue": "EUA",
+      "years": "1958"
+    },
+    {
+      "name": "Beyoncé",
+      "clue": "EUA",
+      "years": "1981",
+      "aliases": [
+        "Beyoncé Knowles"
+      ]
+    },
+    {
+      "name": "Billie Eilish",
+      "clue": "EUA",
+      "years": "2001"
+    },
+    {
+      "name": "Björk",
+      "clue": "ISL",
+      "years": "1965"
+    },
+    {
+      "name": "BoA",
+      "clue": "COR",
+      "years": "1986"
+    },
+    {
+      "name": "Bonnie Tyler",
+      "clue": "GBR",
+      "years": "1951"
+    },
+    {
+      "name": "Brandy",
+      "clue": "EUA",
+      "years": "1979",
+      "aliases": [
+        "Brandy Norwood"
+      ]
+    },
+    {
+      "name": "Britney Spears",
+      "clue": "EUA",
+      "years": "1981"
+    },
+    {
+      "name": "Camila Cabello",
+      "clue": "CUB",
+      "years": "1997"
+    },
+    {
+      "name": "Carly Rae Jepsen",
+      "clue": "CAN",
+      "years": "1985"
+    },
+    {
+      "name": "Carole King",
+      "clue": "EUA",
+      "years": "1942"
+    },
+    {
+      "name": "Caroline Polachek",
+      "clue": "EUA",
+      "years": "1985"
+    },
+    {
+      "name": "Carrie Underwood",
+      "clue": "EUA",
+      "years": "1983"
+    },
+    {
+      "name": "Cassie",
+      "clue": "EUA",
+      "years": "1986",
+      "aliases": [
+        "Cassie Ventura"
+      ]
+    },
+    {
+      "name": "Céline Dion",
+      "clue": "CAN",
+      "years": "1968"
+    },
+    {
+      "name": "Celly Campello",
+      "clue": "BRA",
+      "years": "1942–2003"
+    },
+    {
+      "name": "Céu",
+      "clue": "BRA",
+      "years": "1980"
+    },
+    {
+      "name": "Chaka Khan",
+      "clue": "EUA",
+      "years": "1953"
+    },
+    {
+      "name": "Chappell Roan",
+      "clue": "EUA",
+      "years": "1998"
+    },
+    {
+      "name": "Charli XCX",
+      "clue": "GBR",
+      "years": "1992"
+    },
+    {
+      "name": "Cher",
+      "clue": "EUA",
+      "years": "1946"
+    },
+    {
+      "name": "Cheryl",
+      "clue": "GBR",
+      "years": "1983",
+      "aliases": [
+        "Cheryl Cole"
+      ]
+    },
+    {
+      "name": "Christina Aguilera",
+      "clue": "EUA",
+      "years": "1980",
+      "aliases": [
+        "Xtina"
+      ]
+    },
+    {
+      "name": "Christina Perri",
+      "clue": "EUA",
+      "years": "1986"
+    },
+    {
+      "name": "Chungha",
+      "clue": "COR",
+      "years": "1996"
+    },
+    {
+      "name": "Ciara",
+      "clue": "EUA",
+      "years": "1985"
+    },
+    {
+      "name": "CL",
+      "clue": "COR",
+      "years": "1991",
+      "aliases": [
+        "Lee Chae-rin"
+      ]
+    },
+    {
+      "name": "Clairo",
+      "clue": "EUA",
+      "years": "1998"
+    },
+    {
+      "name": "Claudia Leitte",
+      "clue": "BRA",
+      "years": "1980"
+    },
+    {
+      "name": "Colbie Caillat",
+      "clue": "EUA",
+      "years": "1985"
+    },
+    {
+      "name": "Cyndi Lauper",
+      "clue": "EUA",
+      "years": "1953"
+    },
+    {
+      "name": "Dalida",
+      "clue": "FRA",
+      "years": "1933–1987"
+    },
+    {
+      "name": "Daniela Mercury",
+      "clue": "BRA",
+      "years": "1965"
+    },
+    {
+      "name": "Danna Paola",
+      "clue": "MEX",
+      "years": "1995"
+    },
+    {
+      "name": "Debbie Gibson",
+      "clue": "EUA",
+      "years": "1970"
+    },
+    {
+      "name": "Debbie Harry",
+      "clue": "EUA",
+      "years": "1945"
+    },
+    {
+      "name": "Demi Lovato",
+      "clue": "EUA",
+      "years": "1992"
+    },
+    {
+      "name": "Diana Ross",
+      "clue": "EUA",
+      "years": "1944"
+    },
+    {
+      "name": "Dido",
+      "clue": "GBR",
+      "years": "1971"
+    },
+    {
+      "name": "Dionne Warwick",
+      "clue": "EUA",
+      "years": "1940"
+    },
+    {
+      "name": "Doja Cat",
+      "clue": "EUA",
+      "years": "1995"
+    },
+    {
+      "name": "Dolly Parton",
+      "clue": "EUA",
+      "years": "1946"
+    },
+    {
+      "name": "Donna Summer",
+      "clue": "EUA",
+      "years": "1948–2012"
+    },
+    {
+      "name": "Dua Lipa",
+      "clue": "GBR",
+      "years": "1995"
+    },
+    {
+      "name": "Duda Beat",
+      "clue": "BRA",
+      "years": "1987"
+    },
+    {
+      "name": "Duffy",
+      "clue": "GBR",
+      "years": "1984"
+    },
+    {
+      "name": "Elba Ramalho",
+      "clue": "BRA",
+      "years": "1951"
+    },
+    {
+      "name": "Eliana",
+      "clue": "BRA",
+      "years": "1972"
+    },
+    {
+      "name": "Elis Regina",
+      "clue": "BRA",
+      "years": "1945–1982"
+    },
+    {
+      "name": "Ellie Goulding",
+      "clue": "GBR",
+      "years": "1986"
+    },
+    {
+      "name": "Emeli Sandé",
+      "clue": "GBR",
+      "years": "1987"
+    },
+    {
+      "name": "Emilia",
+      "clue": "ARG",
+      "years": "1996",
+      "aliases": [
+        "Emilia Mernes"
+      ]
+    },
+    {
+      "name": "Enya",
+      "clue": "IRL",
+      "years": "1961"
+    },
+    {
+      "name": "Estelle",
+      "clue": "GBR",
+      "years": "1980"
+    },
+    {
+      "name": "Etta James",
+      "clue": "EUA",
+      "years": "1938–2012"
+    },
+    {
+      "name": "Fafá de Belém",
+      "clue": "BRA",
+      "years": "1956"
+    },
+    {
+      "name": "Fergie",
+      "clue": "EUA",
+      "years": "1975",
+      "aliases": [
+        "Stacy Ferguson"
+      ]
+    },
+    {
+      "name": "Fernanda Abreu",
+      "clue": "BRA",
+      "years": "1961"
+    },
+    {
+      "name": "Fiona Apple",
+      "clue": "EUA",
+      "years": "1977"
+    },
+    {
+      "name": "FKA twigs",
+      "clue": "GBR",
+      "years": "1988"
+    },
+    {
+      "name": "Florence Welch",
+      "clue": "GBR",
+      "years": "1986"
+    },
+    {
+      "name": "Gaby Amarantos",
+      "clue": "BRA",
+      "years": "1978"
+    },
+    {
+      "name": "Gal Costa",
+      "clue": "BRA",
+      "years": "1945–2022"
+    },
+    {
+      "name": "Geri Halliwell",
+      "clue": "GBR",
+      "years": "1972",
+      "aliases": [
+        "Ginger Spice"
+      ]
+    },
+    {
+      "name": "Gloria Estefan",
+      "clue": "CUB",
+      "years": "1957"
+    },
+    {
+      "name": "Gloria Gaynor",
+      "clue": "EUA",
+      "years": "1943"
+    },
+    {
+      "name": "Gloria Groove",
+      "clue": "BRA",
+      "years": "1995"
+    },
+    {
+      "name": "Gloria Trevi",
+      "clue": "MEX",
+      "years": "1968"
+    },
+    {
+      "name": "Grace Jones",
+      "clue": "JAM",
+      "years": "1948"
+    },
+    {
+      "name": "Gracie Abrams",
+      "clue": "EUA",
+      "years": "1999"
+    },
+    {
+      "name": "Gretchen",
+      "clue": "BRA",
+      "years": "1959"
+    },
+    {
+      "name": "Grimes",
+      "clue": "CAN",
+      "years": "1988"
+    },
+    {
+      "name": "Gwen Stefani",
+      "clue": "EUA",
+      "years": "1969"
+    },
+    {
+      "name": "Halsey",
+      "clue": "EUA",
+      "years": "1994"
+    },
+    {
+      "name": "Hilary Duff",
+      "clue": "EUA",
+      "years": "1987"
+    },
+    {
+      "name": "Hwasa",
+      "clue": "COR",
+      "years": "1995"
+    },
+    {
+      "name": "HyunA",
+      "clue": "COR",
+      "years": "1992"
+    },
+    {
+      "name": "Imogen Heap",
+      "clue": "GBR",
+      "years": "1977"
+    },
+    {
+      "name": "Irene Cara",
+      "clue": "EUA",
+      "years": "1959–2022"
+    },
+    {
+      "name": "IU",
+      "clue": "COR",
+      "years": "1993",
+      "aliases": [
+        "Lee Ji-eun"
+      ]
+    },
+    {
+      "name": "Ivete Sangalo",
+      "clue": "BRA",
+      "years": "1972"
+    },
+    {
+      "name": "IZA",
+      "clue": "BRA",
+      "years": "1990",
+      "aliases": [
+        "Isabela Lima"
+      ]
+    },
+    {
+      "name": "Janet Jackson",
+      "clue": "EUA",
+      "years": "1966"
+    },
+    {
+      "name": "Janelle Monáe",
+      "clue": "EUA",
+      "years": "1985"
+    },
+    {
+      "name": "Jennie",
+      "clue": "COR",
+      "years": "1996",
+      "aliases": [
+        "Jennie Kim"
+      ]
+    },
+    {
+      "name": "Jennifer Hudson",
+      "clue": "EUA",
+      "years": "1981"
+    },
+    {
+      "name": "Jennifer Lopez",
+      "clue": "EUA",
+      "years": "1969",
+      "aliases": [
+        "J.Lo",
+        "JLo"
+      ]
+    },
+    {
+      "name": "Jess Glynne",
+      "clue": "GBR",
+      "years": "1989"
+    },
+    {
+      "name": "Jessica Simpson",
+      "clue": "EUA",
+      "years": "1980"
+    },
+    {
+      "name": "Jessie J",
+      "clue": "GBR",
+      "years": "1988"
+    },
+    {
+      "name": "Jessie Ware",
+      "clue": "GBR",
+      "years": "1984"
+    },
+    {
+      "name": "Jisoo",
+      "clue": "COR",
+      "years": "1995",
+      "aliases": [
+        "Kim Ji-soo"
+      ]
+    },
+    {
+      "name": "Joelma",
+      "clue": "BRA",
+      "years": "1974"
+    },
+    {
+      "name": "JoJo",
+      "clue": "EUA",
+      "years": "1990",
+      "aliases": [
+        "Joanna Levesque"
+      ]
+    },
+    {
+      "name": "Jorja Smith",
+      "clue": "GBR",
+      "years": "1997"
+    },
+    {
+      "name": "Joss Stone",
+      "clue": "GBR",
+      "years": "1987"
+    },
+    {
+      "name": "Kali Uchis",
+      "clue": "EUA",
+      "years": "1994"
+    },
+    {
+      "name": "Karol Conká",
+      "clue": "BRA",
+      "years": "1986"
+    },
+    {
+      "name": "Karol G",
+      "clue": "COL",
+      "years": "1991"
+    },
+    {
+      "name": "Kate Bush",
+      "clue": "GBR",
+      "years": "1958"
+    },
+    {
+      "name": "Katy Perry",
+      "clue": "EUA",
+      "years": "1984"
+    },
+    {
+      "name": "Kehlani",
+      "clue": "EUA",
+      "years": "1995"
+    },
+    {
+      "name": "Kelis",
+      "clue": "EUA",
+      "years": "1979"
+    },
+    {
+      "name": "Kelly Clarkson",
+      "clue": "EUA",
+      "years": "1982"
+    },
+    {
+      "name": "Kelly Key",
+      "clue": "BRA",
+      "years": "1983"
+    },
+    {
+      "name": "Kelly Rowland",
+      "clue": "EUA",
+      "years": "1981"
+    },
+    {
+      "name": "Kesha",
+      "clue": "EUA",
+      "years": "1987",
+      "aliases": [
+        "Ke$ha"
+      ]
+    },
+    {
+      "name": "Kim Petras",
+      "clue": "ALE",
+      "years": "1992"
+    },
+    {
+      "name": "Kim Wilde",
+      "clue": "GBR",
+      "years": "1960"
+    },
+    {
+      "name": "KT Tunstall",
+      "clue": "GBR",
+      "years": "1975"
+    },
+    {
+      "name": "Kylie Minogue",
+      "clue": "AUS",
+      "years": "1968"
+    },
+    {
+      "name": "Lady Gaga",
+      "clue": "EUA",
+      "years": "1986",
+      "aliases": [
+        "Stefani Germanotta"
+      ]
+    },
+    {
+      "name": "Lali",
+      "clue": "ARG",
+      "years": "1991",
+      "aliases": [
+        "Lali Espósito"
+      ]
+    },
+    {
+      "name": "Lana Del Rey",
+      "clue": "EUA",
+      "years": "1985"
+    },
+    {
+      "name": "Lara Fabian",
+      "clue": "BEL",
+      "years": "1970"
+    },
+    {
+      "name": "Laura Branigan",
+      "clue": "EUA",
+      "years": "1952–2004"
+    },
+    {
+      "name": "Laura Pausini",
+      "clue": "ITA",
+      "years": "1974"
+    },
+    {
+      "name": "Lauryn Hill",
+      "clue": "EUA",
+      "years": "1975"
+    },
+    {
+      "name": "Leona Lewis",
+      "clue": "GBR",
+      "years": "1985"
+    },
+    {
+      "name": "Lexa",
+      "clue": "BRA",
+      "years": "1995"
+    },
+    {
+      "name": "Lily Allen",
+      "clue": "GBR",
+      "years": "1985"
+    },
+    {
+      "name": "Liniker",
+      "clue": "BRA",
+      "years": "1995"
+    },
+    {
+      "name": "Lisa",
+      "clue": "THA",
+      "years": "1997",
+      "aliases": [
+        "Lalisa Manobal"
+      ]
+    },
+    {
+      "name": "Lizzo",
+      "clue": "EUA",
+      "years": "1988"
+    },
+    {
+      "name": "Lorde",
+      "clue": "NZE",
+      "years": "1996"
+    },
+    {
+      "name": "Ludmilla",
+      "clue": "BRA",
+      "years": "1995"
+    },
+    {
+      "name": "Luísa Sonza",
+      "clue": "BRA",
+      "years": "1998"
+    },
+    {
+      "name": "Luka",
+      "clue": "BRA",
+      "years": "1979"
+    },
+    {
+      "name": "Mabel",
+      "clue": "GBR",
+      "years": "1996"
+    },
+    {
+      "name": "Madison Beer",
+      "clue": "EUA",
+      "years": "1999"
+    },
+    {
+      "name": "Madonna",
+      "clue": "EUA",
+      "years": "1958"
+    },
+    {
+      "name": "Mandy Moore",
+      "clue": "EUA",
+      "years": "1984"
+    },
+    {
+      "name": "Manu Gavassi",
+      "clue": "BRA",
+      "years": "1993"
+    },
+    {
+      "name": "Maria Bethânia",
+      "clue": "BRA",
+      "years": "1946"
+    },
+    {
+      "name": "Mariah Carey",
+      "clue": "EUA",
+      "years": "1969"
+    },
+    {
+      "name": "Marina",
+      "clue": "GBR",
+      "years": "1985",
+      "aliases": [
+        "Marina and the Diamonds",
+        "Marina Diamandis"
+      ]
+    },
+    {
+      "name": "Marina Lima",
+      "clue": "BRA",
+      "years": "1955"
+    },
+    {
+      "name": "Marina Sena",
+      "clue": "BRA",
+      "years": "1996"
+    },
+    {
+      "name": "Marisa Monte",
+      "clue": "BRA",
+      "years": "1967"
+    },
+    {
+      "name": "Mary J. Blige",
+      "clue": "EUA",
+      "years": "1971"
+    },
+    {
+      "name": "Meghan Trainor",
+      "clue": "EUA",
+      "years": "1993"
+    },
+    {
+      "name": "Melanie C",
+      "clue": "GBR",
+      "years": "1974",
+      "aliases": [
+        "Mel C",
+        "Sporty Spice"
+      ]
+    },
+    {
+      "name": "Melanie Martinez",
+      "clue": "EUA",
+      "years": "1995"
+    },
+    {
+      "name": "Miley Cyrus",
+      "clue": "EUA",
+      "years": "1992"
+    },
+    {
+      "name": "Mitski",
+      "clue": "EUA",
+      "years": "1990"
+    },
+    {
+      "name": "Monica",
+      "clue": "EUA",
+      "years": "1980",
+      "aliases": [
+        "Monica Arnold"
+      ]
+    },
+    {
+      "name": "Mylène Farmer",
+      "clue": "FRA",
+      "years": "1961"
+    },
+    {
+      "name": "Natalie Imbruglia",
+      "clue": "AUS",
+      "years": "1975"
+    },
+    {
+      "name": "Natasha Bedingfield",
+      "clue": "GBR",
+      "years": "1981"
+    },
+    {
+      "name": "Natti Natasha",
+      "clue": "DOM",
+      "years": "1986"
+    },
+    {
+      "name": "Nayeon",
+      "clue": "COR",
+      "years": "1995",
+      "aliases": [
+        "Im Na-yeon"
+      ]
+    },
+    {
+      "name": "Negra Li",
+      "clue": "BRA",
+      "years": "1979"
+    },
+    {
+      "name": "Nelly Furtado",
+      "clue": "CAN",
+      "years": "1978"
+    },
+    {
+      "name": "Nena",
+      "clue": "ALE",
+      "years": "1960"
+    },
+    {
+      "name": "Nicole Scherzinger",
+      "clue": "EUA",
+      "years": "1978"
+    },
+    {
+      "name": "Norah Jones",
+      "clue": "EUA",
+      "years": "1979"
+    },
+    {
+      "name": "Normani",
+      "clue": "EUA",
+      "years": "1996"
+    },
+    {
+      "name": "Olivia Newton-John",
+      "clue": "AUS",
+      "years": "1948–2022"
+    },
+    {
+      "name": "Olivia Rodrigo",
+      "clue": "EUA",
+      "years": "2003"
+    },
+    {
+      "name": "P!nk",
+      "clue": "EUA",
+      "years": "1979",
+      "aliases": [
+        "Pink",
+        "Alecia Moore"
+      ]
+    },
+    {
+      "name": "Pabllo Vittar",
+      "clue": "BRA",
+      "years": "1993"
+    },
+    {
+      "name": "Paloma Faith",
+      "clue": "GBR",
+      "years": "1981"
+    },
+    {
+      "name": "Pat Benatar",
+      "clue": "EUA",
+      "years": "1953"
+    },
+    {
+      "name": "Paula Abdul",
+      "clue": "EUA",
+      "years": "1962"
+    },
+    {
+      "name": "Paula Fernandes",
+      "clue": "BRA",
+      "years": "1984"
+    },
+    {
+      "name": "Paula Toller",
+      "clue": "BRA",
+      "years": "1962"
+    },
+    {
+      "name": "Paulina Rubio",
+      "clue": "MEX",
+      "years": "1971"
+    },
+    {
+      "name": "Perlla",
+      "clue": "BRA",
+      "years": "1988"
+    }
+  ]
+}
