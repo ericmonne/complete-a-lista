@@ -1,0 +1,1070 @@
+{
+  "slug": "200-personagens-de-dragon-ball",
+  "title": "Personagens de Dragon Ball",
+  "category": "Anime e Mangá",
+  "language": "pt",
+  "clueLabel": "Origem",
+  "description": "Principais guerreiros, vilões, deuses e aliados de Dragon Ball, Dragon Ball Z, Dragon Ball GT, Dragon Ball Super, Dragon Ball Daima e filmes.",
+  "tags": [
+    "dragon ball",
+    "anime",
+    "manga",
+    "personagens"
+  ],
+  "items": [
+    {
+      "name": "Akkuman",
+      "aliases": [
+        "Spike"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Androide 8",
+      "aliases": [
+        "Oitavo"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Androide 13",
+      "aliases": [
+        "Super 13"
+      ],
+      "clue": "Filmes"
+    },
+    {
+      "name": "Androide 14",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Androide 15",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Androide 16",
+      "aliases": [
+        "C-16",
+        "Número 16"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Androide 17",
+      "aliases": [
+        "C-17",
+        "Número 17"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Androide 18",
+      "aliases": [
+        "C-18",
+        "Número 18"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Androide 19",
+      "aliases": [
+        "C-19",
+        "Número 19"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Aniraza",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Appule",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Arinsu",
+      "aliases": [
+        "Dra Arinsu"
+      ],
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Auta Magetta",
+      "aliases": [
+        "Magetta"
+      ],
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Baba Uranai",
+      "aliases": [
+        "Vovó Uranai"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Babidi",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Baby",
+      "aliases": [
+        "Baby Vegeta"
+      ],
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Bardock",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Basil",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Bee",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Bergamo",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Bibidi",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Bills",
+      "aliases": [
+        "Beerus"
+      ],
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Black Goku",
+      "aliases": [
+        "Goku Black"
+      ],
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Bojack",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Bora",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Botamo",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Bra",
+      "aliases": [
+        "Bulla"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Broly",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Bubbles",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Bulma",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Burter",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Cabba",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Capitão Ginyu",
+      "aliases": [
+        "Ginyu"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Carmine",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Caulifla",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Cell",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Cell Jr.",
+      "aliases": [
+        "Cell Junior"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Cell Max",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Champa",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Chaos",
+      "aliases": [
+        "Chiaotzu"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Cheelai",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Chi-Chi",
+      "aliases": [
+        "Chichi"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Comandante Red",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Cooler",
+      "aliases": [
+        "Coola"
+      ],
+      "clue": "Filmes"
+    },
+    {
+      "name": "Coronel Silver",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Coronel Violet",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Cui",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Cus",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Cymbal",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Dabura",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Dai Kaioshin",
+      "aliases": [
+        "Grande Senhor Kaioh"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Daishinkan",
+      "aliases": [
+        "Sumo Sacerdote"
+      ],
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Degesu",
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Dende",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Dodoria",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Dr. Brief",
+      "aliases": [
+        "Doutor Brief"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Dr. Gero",
+      "aliases": [
+        "Androide 20",
+        "Doutor Gero"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Dr. Hedo",
+      "aliases": [
+        "Hedo"
+      ],
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Dr. Wheelo",
+      "aliases": [
+        "Wheelo"
+      ],
+      "clue": "Filmes"
+    },
+    {
+      "name": "Drum",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Duu",
+      "aliases": [
+        "Majin Duu"
+      ],
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Dyspo",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Eis Shenron",
+      "aliases": [
+        "San Xing Long"
+      ],
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Erasa",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Freeza",
+      "aliases": [
+        "Frieza"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Frost",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Gamma 1",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Gamma 2",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Garlic Jr.",
+      "aliases": [
+        "Garlic Junior"
+      ],
+      "clue": "Filmes"
+    },
+    {
+      "name": "Gas",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "General Black",
+      "aliases": [
+        "Assistente Black"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "General Blue",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "General Rilldo",
+      "aliases": [
+        "Rilldo"
+      ],
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "General White",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Gine",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Giran",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Giru",
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Glorio",
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Gogeta",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Gohan",
+      "aliases": [
+        "Son Gohan"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Goku",
+      "aliases": [
+        "Son Goku",
+        "Kakaroto"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Goku Jr.",
+      "aliases": [
+        "Goku Junior"
+      ],
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Gomah",
+      "aliases": [
+        "Rei Gomah"
+      ],
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Goten",
+      "aliases": [
+        "Son Goten"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Gotenks",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Gowasu",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Grande Patriarca",
+      "aliases": [
+        "Guru"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Granolah",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Gregory",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Guldo",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Hatchiyack",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Hirudegarn",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Hit",
+      "aliases": [
+        "Hitto"
+      ],
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Hybis",
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Jaco",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Janemba",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Jeice",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Jiren",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Kadan",
+      "aliases": [
+        "Rei Kadan"
+      ],
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Kale",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Kami-Sama",
+      "aliases": [
+        "Kamisama"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Karin",
+      "aliases": [
+        "Mestre Karin"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Kefla",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Kibito",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Kibitoshin",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "King Cold",
+      "aliases": [
+        "Rei Cold"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "King Vegeta",
+      "aliases": [
+        "Rei Vegeta"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Kuririn",
+      "aliases": [
+        "Krillin"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Kuu",
+      "aliases": [
+        "Majin Kuu"
+      ],
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Launch",
+      "aliases": [
+        "Lunch"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Lavenda",
+      "aliases": [
+        "Lavender"
+      ],
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Ledgic",
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Lemo",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Luud",
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Magenta",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Mai",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Majin Boo",
+      "aliases": [
+        "Majin Buu",
+        "Boo"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Majuub",
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Marcarita",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Marron",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Merus",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Mestre Kame",
+      "aliases": [
+        "Kame",
+        "Tartaruga Genial",
+        "Muten Roshi"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Mestre Mutaito",
+      "aliases": [
+        "Mutaito"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Mestre Shen",
+      "aliases": [
+        "Mestre Tsuru",
+        "Tsuru"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Monaka",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Moro",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Mr. Satan",
+      "aliases": [
+        "Hercule",
+        "Mister Satan"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Myuu",
+      "aliases": [
+        "Dr Myuu"
+      ],
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Nail",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Nam",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Nappa",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Naturon Shenron",
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Neva",
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Ninja Murasaki",
+      "aliases": [
+        "Murasaki"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Nuova Shenron",
+      "aliases": [
+        "Si Xing Long"
+      ],
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Oceanus Shenron",
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Omega Shenron",
+      "aliases": [
+        "Syn Shenron",
+        "Yi Xing Long"
+      ],
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Oob",
+      "aliases": [
+        "Uub"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Oolong",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Paikuhan",
+      "aliases": [
+        "Pikkon"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Pan",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Panzy",
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Paragus",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Piccolo",
+      "aliases": [
+        "Piccolo Jr"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Piccolo Daimaoh",
+      "aliases": [
+        "Rei Piccolo"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Pilaf",
+      "aliases": [
+        "Imperador Pilaf"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Porunga",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Puar",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Pui Pui",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Raditz",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Recoome",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Rei Cutelo",
+      "aliases": [
+        "Ox-King"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Rei Enma",
+      "aliases": [
+        "Enma Daioh"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Rei Furry",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Ribrianne",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Roasie",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Saibaiman",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Salza",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Senhor Kaioh",
+      "aliases": [
+        "Kaioh do Norte",
+        "King Kai"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Sharpner",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Shenlong",
+      "aliases": [
+        "Shenron"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Shin",
+      "aliases": [
+        "Kaioshin",
+        "Supremo Senhor Kaioh"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Shu",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Slug",
+      "aliases": [
+        "Lord Slug"
+      ],
+      "clue": "Filmes"
+    },
+    {
+      "name": "Sorbet",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Spopovich",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Sr. Popo",
+      "aliases": [
+        "Mr Popo"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Super 17",
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Tagoma",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Tamagami Número Dois",
+      "aliases": [
+        "Tamagami 2"
+      ],
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Tamagami Número Três",
+      "aliases": [
+        "Tamagami 3"
+      ],
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Tamagami Número Um",
+      "aliases": [
+        "Tamagami 1"
+      ],
+      "clue": "Dragon Ball Daima"
+    },
+    {
+      "name": "Tambourine",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Tao Pai Pai",
+      "aliases": [
+        "Mercenário Tao"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Tapion",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Tarble",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Tartaruga",
+      "aliases": [
+        "Umigame"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Tenshinhan",
+      "aliases": [
+        "Tien Shinhan"
+      ],
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Toppo",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Trunks",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Trunks do Futuro",
+      "aliases": [
+        "Future Trunks"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Turles",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Upa",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Vados",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Vegeta",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Vegeta Jr.",
+      "aliases": [
+        "Vegeta Junior"
+      ],
+      "clue": "Dragon Ball GT"
+    },
+    {
+      "name": "Vegetto",
+      "aliases": [
+        "Vegito"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Velho Kaiohshin",
+      "aliases": [
+        "Elder Kai"
+      ],
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Videl",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Vovô Gohan",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Whis",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Yajirobe",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Yakon",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Yamcha",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Yamu",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Zamasu",
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Zamasu Fusão",
+      "aliases": [
+        "Fused Zamasu"
+      ],
+      "clue": "Dragon Ball Super"
+    },
+    {
+      "name": "Zangya",
+      "clue": "Filmes"
+    },
+    {
+      "name": "Zarbon",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Zeno",
+      "aliases": [
+        "Zeno Sama"
+      ],
+      "clue": "Dragon Ball Super"
+    }
+  ]
+}

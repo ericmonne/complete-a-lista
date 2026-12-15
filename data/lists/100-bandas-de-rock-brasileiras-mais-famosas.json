@@ -1,6 +1,6 @@
 {
   "slug": "100-bandas-de-rock-brasileiras-mais-famosas",
-  "title": "Bandas de rock brasileiras mais famosas",
+  "title": "Bandas de rock brasileiras",
   "category": "Música",
   "subcategory": "Música Brasileira",
   "description": "As 100 bandas de rock brasileiras mais famosas de todas as gerações, do rock psicodélico dos anos 70 e o boom dos anos 80 ao metal, punk, grunge e cena indie nacional.",
@@ -21,28 +21,59 @@
     "Ave Sangria",
     "Barão Vermelho",
     "Bidê ou Balde",
-    { "name": "Biquini Cavadão", "aliases": ["Biquini"] },
+    {
+      "name": "Biquini Cavadão",
+      "aliases": [
+        "Biquini"
+      ]
+    },
     "Blitz",
     "Boogarins",
     "Cachorro Grande",
     "Camisa de Vênus",
     "Capital Inicial",
     "Casa das Máquinas",
-    { "name": "Cascavelletes", "aliases": ["Os Cascavelletes"] },
-    { "name": "Charlie Brown Jr.", "aliases": ["Charlie Brown Jr", "CBJR"] },
+    {
+      "name": "Cascavelletes",
+      "aliases": [
+        "Os Cascavelletes"
+      ]
+    },
+    {
+      "name": "Charlie Brown Jr.",
+      "aliases": [
+        "Charlie Brown Jr",
+        "CBJR"
+      ]
+    },
     "Cine",
     "Cólera",
     "Comunidade Nin-Jitsu",
     "CPM 22",
     "Dead Fish",
-    { "name": "Detonautas", "aliases": ["Detonautas Roque Clube"] },
-    { "name": "Dr. Sin", "aliases": ["Doutor Sin"] },
+    {
+      "name": "Detonautas",
+      "aliases": [
+        "Detonautas Roque Clube"
+      ]
+    },
+    {
+      "name": "Dr. Sin",
+      "aliases": [
+        "Doutor Sin"
+      ]
+    },
     "Engenheiros do Hawaii",
     "Far From Alaska",
     "Fellini",
     "Forfun",
     "Fresno",
-    { "name": "Gang 90 e as Absurdettes", "aliases": ["Gang 90"] },
+    {
+      "name": "Gang 90 e as Absurdettes",
+      "aliases": [
+        "Gang 90"
+      ]
+    },
     "Garotos Podres",
     "Gloria",
     "Golpe de Estado",
@@ -50,7 +81,12 @@
     "Hanói-Hanói",
     "Heróis da Resistência",
     "Inocentes",
-    { "name": "Ira!", "aliases": ["Ira"] },
+    {
+      "name": "Ira!",
+      "aliases": [
+        "Ira"
+      ]
+    },
     "Joelho de Porco",
     "Jota Quest",
     "Kid Abelha",
@@ -64,19 +100,45 @@
     "Mamonas Assassinas",
     "Massacration",
     "Matanza",
-    { "name": "Mercenárias", "aliases": ["As Mercenárias"] },
+    {
+      "name": "Mercenárias",
+      "aliases": [
+        "As Mercenárias"
+      ]
+    },
     "Metrô",
     "Móveis Coloniais de Acaju",
-    { "name": "Mundo Livre S/A", "aliases": ["Mundo Livre SA"] },
-    { "name": "Nação Zumbi", "aliases": ["Chico Science & Nação Zumbi"] },
+    {
+      "name": "Mundo Livre S/A",
+      "aliases": [
+        "Mundo Livre SA"
+      ]
+    },
+    {
+      "name": "Nação Zumbi",
+      "aliases": [
+        "Chico Science & Nação Zumbi"
+      ]
+    },
     "Nenhum de Nós",
     "Novos Baianos",
     "NX Zero",
     "O Rappa",
     "O Terço",
     "O Terno",
-    { "name": "Os Mutantes", "aliases": ["Mutantes"] },
-    { "name": "Os Paralamas do Sucesso", "aliases": ["Paralamas do Sucesso", "Paralamas"] },
+    {
+      "name": "Os Mutantes",
+      "aliases": [
+        "Mutantes"
+      ]
+    },
+    {
+      "name": "Os Paralamas do Sucesso",
+      "aliases": [
+        "Paralamas do Sucesso",
+        "Paralamas"
+      ]
+    },
     "Papas da Língua",
     "Pato Fu",
     "Planet Hemp",
@@ -85,13 +147,23 @@
     "Rádio Táxi",
     "Raimundos",
     "Ratos de Porão",
-    { "name": "Replicantes", "aliases": ["Os Replicantes"] },
+    {
+      "name": "Replicantes",
+      "aliases": [
+        "Os Replicantes"
+      ]
+    },
     "Restart",
     "Roupa Nova",
     "RPM",
     "Sarcófago",
     "Scalene",
-    { "name": "Secos & Molhados", "aliases": ["Secos e Molhados"] },
+    {
+      "name": "Secos & Molhados",
+      "aliases": [
+        "Secos e Molhados"
+      ]
+    },
     "Selvagens à Procura de Lei",
     "Sepultura",
     "Shaman",

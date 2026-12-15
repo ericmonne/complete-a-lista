@@ -1,0 +1,1196 @@
+{
+  "slug": "200-personagens-de-naruto",
+  "title": "Personagens de Naruto",
+  "category": "Anime e Mangá",
+  "language": "pt",
+  "clueLabel": "Afiliação",
+  "description": "Principais ninjas, vilões, Kages, Bijus e personagens marcantes de Naruto, Naruto Shippuden e Boruto.",
+  "tags": [
+    "naruto",
+    "anime",
+    "manga",
+    "personagens"
+  ],
+  "items": [
+    {
+      "name": "Akamaru",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Akatsuchi",
+      "clue": "Iwagakure"
+    },
+    {
+      "name": "Amado",
+      "clue": "Kara"
+    },
+    {
+      "name": "Ameyuri Ringo",
+      "aliases": [
+        "Ameyuri"
+      ],
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Anko Mitarashi",
+      "aliases": [
+        "Anko"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Ao",
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Aoba Yamashiro",
+      "aliases": [
+        "Aoba"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Araya",
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Ashura Otsutsuki",
+      "aliases": [
+        "Ashura",
+        "Asura Otsutsuki"
+      ],
+      "clue": "Clã Otsutsuki"
+    },
+    {
+      "name": "Asuma Sarutobi",
+      "aliases": [
+        "Asuma"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Ayame",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Baki",
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Boro",
+      "clue": "Kara"
+    },
+    {
+      "name": "Boruto Uzumaki",
+      "aliases": [
+        "Boruto"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Cee",
+      "aliases": [
+        "Shee"
+      ],
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Chiyo",
+      "aliases": [
+        "Vovó Chiyo"
+      ],
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Chocho Akimichi",
+      "aliases": [
+        "Chocho"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Choji Akimichi",
+      "aliases": [
+        "Choji"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Chojuro",
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Chomei",
+      "aliases": [
+        "Nanabi"
+      ],
+      "clue": "Biju"
+    },
+    {
+      "name": "Choza Akimichi",
+      "aliases": [
+        "Choza"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Code",
+      "clue": "Kara"
+    },
+    {
+      "name": "Daemon",
+      "clue": "Kara"
+    },
+    {
+      "name": "Dan Kato",
+      "aliases": [
+        "Dan"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Danzo Shimura",
+      "aliases": [
+        "Danzo"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Darui",
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Deidara",
+      "clue": "Akatsuki"
+    },
+    {
+      "name": "Delta",
+      "clue": "Kara"
+    },
+    {
+      "name": "Denki Kaminarimon",
+      "aliases": [
+        "Denki"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Dez Caudas",
+      "aliases": [
+        "Juubi"
+      ],
+      "clue": "Biju"
+    },
+    {
+      "name": "Dodai",
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Dosu Kinuta",
+      "aliases": [
+        "Dosu"
+      ],
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Ebisu",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Ebizo",
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Eida",
+      "aliases": [
+        "Ada"
+      ],
+      "clue": "Kara"
+    },
+    {
+      "name": "Enma",
+      "clue": "Invocação"
+    },
+    {
+      "name": "Fu",
+      "aliases": [
+        "Fuu"
+      ],
+      "clue": "Takigakure"
+    },
+    {
+      "name": "Fugaku Uchiha",
+      "aliases": [
+        "Fugaku"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Fuguki Suikazan",
+      "aliases": [
+        "Fuguki"
+      ],
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Fukasaku",
+      "clue": "Monte Myoboku"
+    },
+    {
+      "name": "Gaara",
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Gamabunta",
+      "clue": "Monte Myoboku"
+    },
+    {
+      "name": "Gamakichi",
+      "clue": "Monte Myoboku"
+    },
+    {
+      "name": "Gamatatsu",
+      "clue": "Monte Myoboku"
+    },
+    {
+      "name": "Gato",
+      "clue": "País das Ondas"
+    },
+    {
+      "name": "Gengetsu Hozuki",
+      "aliases": [
+        "Gengetsu"
+      ],
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Genma Shiranui",
+      "aliases": [
+        "Genma"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Ginkaku",
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Gyuki",
+      "aliases": [
+        "Hachibi"
+      ],
+      "clue": "Biju"
+    },
+    {
+      "name": "Hagoromo Otsutsuki",
+      "aliases": [
+        "Hagoromo",
+        "Sábio dos Seis Caminhos"
+      ],
+      "clue": "Clã Otsutsuki"
+    },
+    {
+      "name": "Haku",
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Hamura Otsutsuki",
+      "aliases": [
+        "Hamura"
+      ],
+      "clue": "Clã Otsutsuki"
+    },
+    {
+      "name": "Han",
+      "clue": "Iwagakure"
+    },
+    {
+      "name": "Hanabi Hyuga",
+      "aliases": [
+        "Hanabi"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Hanzo",
+      "aliases": [
+        "Hanzo da Salamandra"
+      ],
+      "clue": "Amegakure"
+    },
+    {
+      "name": "Hashirama Senju",
+      "aliases": [
+        "Hashirama",
+        "Primeiro Hokage"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Hayate Gekko",
+      "aliases": [
+        "Hayate"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Hiashi Hyuga",
+      "aliases": [
+        "Hiashi"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Hidan",
+      "clue": "Akatsuki"
+    },
+    {
+      "name": "Himawari Uzumaki",
+      "aliases": [
+        "Himawari"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Hinata Hyuga",
+      "aliases": [
+        "Hinata"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Hiruzen Sarutobi",
+      "aliases": [
+        "Hiruzen",
+        "Terceiro Hokage"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Hizashi Hyuga",
+      "aliases": [
+        "Hizashi"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Homura Mitokado",
+      "aliases": [
+        "Homura"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Ibiki Morino",
+      "aliases": [
+        "Ibiki"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Inari",
+      "clue": "País das Ondas"
+    },
+    {
+      "name": "Indra Otsutsuki",
+      "aliases": [
+        "Indra"
+      ],
+      "clue": "Clã Otsutsuki"
+    },
+    {
+      "name": "Ino Yamanaka",
+      "aliases": [
+        "Ino"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Inoichi Yamanaka",
+      "aliases": [
+        "Inoichi"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Inojin Yamanaka",
+      "aliases": [
+        "Inojin"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Iruka Umino",
+      "aliases": [
+        "Iruka"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Isobu",
+      "aliases": [
+        "Sanbi"
+      ],
+      "clue": "Biju"
+    },
+    {
+      "name": "Isshiki Otsutsuki",
+      "aliases": [
+        "Isshiki"
+      ],
+      "clue": "Kara"
+    },
+    {
+      "name": "Itachi Uchiha",
+      "aliases": [
+        "Itachi"
+      ],
+      "clue": "Akatsuki"
+    },
+    {
+      "name": "Iwabe Yuino",
+      "aliases": [
+        "Iwabe"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Izumo Kamizuki",
+      "aliases": [
+        "Izumo"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Izuna Uchiha",
+      "aliases": [
+        "Izuna"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Jigen",
+      "clue": "Kara"
+    },
+    {
+      "name": "Jinin Akebino",
+      "aliases": [
+        "Jinin"
+      ],
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Jinpachi Munashi",
+      "aliases": [
+        "Jinpachi"
+      ],
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Jiraiya",
+      "aliases": [
+        "Jiraya"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Jirobo",
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Jugo",
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Kabuto Yakushi",
+      "aliases": [
+        "Kabuto"
+      ],
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Kagura Karatachi",
+      "aliases": [
+        "Kagura"
+      ],
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Kaguya Otsutsuki",
+      "aliases": [
+        "Kaguya"
+      ],
+      "clue": "Clã Otsutsuki"
+    },
+    {
+      "name": "Kakashi Hatake",
+      "aliases": [
+        "Kakashi",
+        "Sexto Hokage"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Kakuzu",
+      "clue": "Akatsuki"
+    },
+    {
+      "name": "Kankuro",
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Karin",
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Karui",
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Kashin Koji",
+      "clue": "Kara"
+    },
+    {
+      "name": "Katsuyu",
+      "clue": "Floresta Shikkotsu"
+    },
+    {
+      "name": "Kawaki",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Kiba Inuzuka",
+      "aliases": [
+        "Kiba"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Kidomaru",
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Killer Bee",
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Kimimaro",
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Kin Tsuchi",
+      "aliases": [
+        "Kin"
+      ],
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Kinkaku",
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Kinshiki Otsutsuki",
+      "aliases": [
+        "Kinshiki"
+      ],
+      "clue": "Clã Otsutsuki"
+    },
+    {
+      "name": "Kisame Hoshigaki",
+      "aliases": [
+        "Kisame"
+      ],
+      "clue": "Akatsuki"
+    },
+    {
+      "name": "Kitsuchi",
+      "clue": "Iwagakure"
+    },
+    {
+      "name": "Koharu Utatane",
+      "aliases": [
+        "Koharu"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Kokuo",
+      "aliases": [
+        "Gobi"
+      ],
+      "clue": "Biju"
+    },
+    {
+      "name": "Konan",
+      "clue": "Akatsuki"
+    },
+    {
+      "name": "Konohamaru Sarutobi",
+      "aliases": [
+        "Konohamaru"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Kotetsu Hagane",
+      "aliases": [
+        "Kotetsu"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Kurama",
+      "aliases": [
+        "Kyubi",
+        "Nove Caudas"
+      ],
+      "clue": "Biju"
+    },
+    {
+      "name": "Kurenai Yuhi",
+      "aliases": [
+        "Kurenai"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Kurotsuchi",
+      "clue": "Iwagakure"
+    },
+    {
+      "name": "Kushimaru Kuriarare",
+      "aliases": [
+        "Kushimaru"
+      ],
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Kushina Uzumaki",
+      "aliases": [
+        "Kushina"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Mabui",
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Madara Uchiha",
+      "aliases": [
+        "Madara"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Mangetsu Hozuki",
+      "aliases": [
+        "Mangetsu"
+      ],
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Matatabi",
+      "aliases": [
+        "Nibi"
+      ],
+      "clue": "Biju"
+    },
+    {
+      "name": "Matsuri",
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Mei Terumi",
+      "aliases": [
+        "Mei",
+        "Quinta Mizukage"
+      ],
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Metal Lee",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Mifune",
+      "clue": "País do Ferro"
+    },
+    {
+      "name": "Might Duy",
+      "aliases": [
+        "Maito Dai"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Might Guy",
+      "aliases": [
+        "Maito Gai",
+        "Guy"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Mikoto Uchiha",
+      "aliases": [
+        "Mikoto"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Minato Namikaze",
+      "aliases": [
+        "Minato",
+        "Quarto Hokage"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Mirai Sarutobi",
+      "aliases": [
+        "Mirai"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Mito Uzumaki",
+      "aliases": [
+        "Mito"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Mitsuki",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Moegi Kazamatsuri",
+      "aliases": [
+        "Moegi"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Momoshiki Otsutsuki",
+      "aliases": [
+        "Momoshiki"
+      ],
+      "clue": "Clã Otsutsuki"
+    },
+    {
+      "name": "Motoi",
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Mu",
+      "aliases": [
+        "Segundo Tsuchikage"
+      ],
+      "clue": "Iwagakure"
+    },
+    {
+      "name": "Nagato",
+      "clue": "Akatsuki"
+    },
+    {
+      "name": "Namida Suzumeno",
+      "aliases": [
+        "Namida"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Naruto Uzumaki",
+      "aliases": [
+        "Naruto",
+        "Sétimo Hokage"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Nawaki",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Neji Hyuga",
+      "aliases": [
+        "Neji"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Obito Uchiha",
+      "aliases": [
+        "Obito",
+        "Tobi"
+      ],
+      "clue": "Akatsuki"
+    },
+    {
+      "name": "Omoi",
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Onoki",
+      "aliases": [
+        "Terceiro Tsuchikage"
+      ],
+      "clue": "Iwagakure"
+    },
+    {
+      "name": "Orochimaru",
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Pain",
+      "clue": "Akatsuki"
+    },
+    {
+      "name": "Pakkun",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Pakura",
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Quarto Raikage",
+      "aliases": [
+        "Ay"
+      ],
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Raido Namiashi",
+      "aliases": [
+        "Raido"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Raiga Kurosuki",
+      "aliases": [
+        "Raiga"
+      ],
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Rasa",
+      "aliases": [
+        "Quarto Kazekage"
+      ],
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Rin Nohara",
+      "aliases": [
+        "Rin"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Rock Lee",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Roshi",
+      "clue": "Iwagakure"
+    },
+    {
+      "name": "Sai",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Saiken",
+      "aliases": [
+        "Rokubi"
+      ],
+      "clue": "Biju"
+    },
+    {
+      "name": "Sakon e Ukon",
+      "aliases": [
+        "Sakon",
+        "Ukon"
+      ],
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Sakura Haruno",
+      "aliases": [
+        "Sakura"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Sakumo Hatake",
+      "aliases": [
+        "Sakumo",
+        "Presa Branca"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Samui",
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Sarada Uchiha",
+      "aliases": [
+        "Sarada"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Sasori",
+      "clue": "Akatsuki"
+    },
+    {
+      "name": "Sasuke Uchiha",
+      "aliases": [
+        "Sasuke"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Shibai Otsutsuki",
+      "aliases": [
+        "Shibai"
+      ],
+      "clue": "Clã Otsutsuki"
+    },
+    {
+      "name": "Shibi Aburame",
+      "aliases": [
+        "Shibi"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Shikadai Nara",
+      "aliases": [
+        "Shikadai"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Shikaku Nara",
+      "aliases": [
+        "Shikaku"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Shikamaru Nara",
+      "aliases": [
+        "Shikamaru"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Shima",
+      "clue": "Monte Myoboku"
+    },
+    {
+      "name": "Shinki",
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Shino Aburame",
+      "aliases": [
+        "Shino"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Shisui Uchiha",
+      "aliases": [
+        "Shisui"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Shizune",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Shukaku",
+      "aliases": [
+        "Ichibi"
+      ],
+      "clue": "Biju"
+    },
+    {
+      "name": "Son Goku",
+      "aliases": [
+        "Yonbi"
+      ],
+      "clue": "Biju"
+    },
+    {
+      "name": "Suigetsu Hozuki",
+      "aliases": [
+        "Suigetsu"
+      ],
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Sumire Kakei",
+      "aliases": [
+        "Sumire"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Tayuya",
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Tazuna",
+      "clue": "País das Ondas"
+    },
+    {
+      "name": "Temari",
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Tenten",
+      "clue": "Konoha"
+    },
+    {
+      "name": "Terceiro Raikage",
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Teuchi",
+      "aliases": [
+        "Tio do Ramen"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Tobirama Senju",
+      "aliases": [
+        "Tobirama",
+        "Segundo Hokage"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Toneri Otsutsuki",
+      "aliases": [
+        "Toneri"
+      ],
+      "clue": "Clã Otsutsuki"
+    },
+    {
+      "name": "Torune Aburame",
+      "aliases": [
+        "Torune"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Tsubaki Kurogane",
+      "aliases": [
+        "Tsubaki"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Tsume Inuzuka",
+      "aliases": [
+        "Tsume"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Tsunade",
+      "aliases": [
+        "Quinta Hokage"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Udon Ise",
+      "aliases": [
+        "Udon"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Urashiki Otsutsuki",
+      "aliases": [
+        "Urashiki"
+      ],
+      "clue": "Clã Otsutsuki"
+    },
+    {
+      "name": "Utakata",
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Victor",
+      "clue": "Kara"
+    },
+    {
+      "name": "Wasabi Izuno",
+      "aliases": [
+        "Wasabi"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Yahiko",
+      "clue": "Amegakure"
+    },
+    {
+      "name": "Yamato",
+      "aliases": [
+        "Tenzo"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Yashamaru",
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Yodo",
+      "clue": "Sunagakure"
+    },
+    {
+      "name": "Yugao Uzuki",
+      "aliases": [
+        "Yugao"
+      ],
+      "clue": "Konoha"
+    },
+    {
+      "name": "Yugito Nii",
+      "aliases": [
+        "Yugito"
+      ],
+      "clue": "Kumogakure"
+    },
+    {
+      "name": "Zabuza Momochi",
+      "aliases": [
+        "Zabuza"
+      ],
+      "clue": "Kirigakure"
+    },
+    {
+      "name": "Zaku Abumi",
+      "aliases": [
+        "Zaku"
+      ],
+      "clue": "Otogakure"
+    },
+    {
+      "name": "Zetsu",
+      "clue": "Akatsuki"
+    }
+  ]
+}

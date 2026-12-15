@@ -1,6 +1,6 @@
 {
   "slug": "200-celebridades-estadunidenses-mais-famosas",
-  "title": "Celebridades estadunidenses mais famosas",
+  "title": "Celebridades estadunidenses",
   "category": "Celebridades",
   "yearsLabel": "Nascimento",
   "description": "As 200 celebridades estadunidenses vivas mais famosas da música, cinema, TV, esportes, negócios e cultura pop.",
@@ -13,205 +13,1026 @@
     "esportes"
   ],
   "items": [
-    { "name": "Adam Sandler", "years": "1966", "aliases": [] },
-    { "name": "Al Pacino", "years": "1940", "aliases": [] },
-    { "name": "Alicia Keys", "years": "1981", "aliases": [] },
-    { "name": "Amy Adams", "years": "1974", "aliases": [] },
-    { "name": "Andre Agassi", "years": "1970", "aliases": [] },
-    { "name": "Angelina Jolie", "years": "1975", "aliases": [] },
-    { "name": "Anne Hathaway", "years": "1982", "aliases": [] },
-    { "name": "Ariana Grande", "years": "1993", "aliases": [] },
-    { "name": "Barack Obama", "years": "1961", "aliases": [] },
-    { "name": "Barbra Streisand", "years": "1942", "aliases": [] },
-    { "name": "Ben Affleck", "years": "1972", "aliases": [] },
-    { "name": "Ben Stiller", "years": "1965", "aliases": [] },
-    { "name": "Bernie Sanders", "years": "1941", "aliases": [] },
-    { "name": "Beyoncé", "years": "1981", "aliases": ["Beyoncé Knowles"] },
-    { "name": "Bill Gates", "years": "1955", "aliases": [] },
-    { "name": "Bill Murray", "years": "1950", "aliases": [] },
-    { "name": "Billie Eilish", "years": "2001", "aliases": [] },
-    { "name": "Billie Jean King", "years": "1943", "aliases": [] },
-    { "name": "Billy Joel", "years": "1949", "aliases": [] },
-    { "name": "Bob Dylan", "years": "1941", "aliases": [] },
-    { "name": "Brad Pitt", "years": "1963", "aliases": [] },
-    { "name": "Bradley Cooper", "years": "1975", "aliases": [] },
-    { "name": "Brie Larson", "years": "1989", "aliases": [] },
-    { "name": "Britney Spears", "years": "1981", "aliases": [] },
-    { "name": "Bruce Springsteen", "years": "1949", "aliases": [] },
-    { "name": "Bruce Willis", "years": "1955", "aliases": [] },
-    { "name": "Bruno Mars", "years": "1985", "aliases": [] },
-    { "name": "Cameron Diaz", "years": "1972", "aliases": [] },
-    { "name": "Cardi B", "years": "1992", "aliases": [] },
-    { "name": "Channing Tatum", "years": "1980", "aliases": [] },
-    { "name": "Charles Barkley", "years": "1963", "aliases": [] },
-    { "name": "Cher", "years": "1946", "aliases": [] },
-    { "name": "Chris Brown", "years": "1989", "aliases": [] },
-    { "name": "Chris Evans", "years": "1981", "aliases": [] },
-    { "name": "Chris Pratt", "years": "1979", "aliases": [] },
-    { "name": "Chris Rock", "years": "1965", "aliases": [] },
-    { "name": "Christina Aguilera", "years": "1980", "aliases": [] },
-    { "name": "Clint Eastwood", "years": "1930", "aliases": [] },
-    { "name": "Coco Gauff", "years": "2004", "aliases": [] },
-    { "name": "Conan O'Brien", "years": "1963", "aliases": [] },
-    { "name": "Courteney Cox", "years": "1964", "aliases": [] },
-    { "name": "Danny DeVito", "years": "1944", "aliases": [] },
-    { "name": "Dave Chappelle", "years": "1973", "aliases": [] },
-    { "name": "Demi Lovato", "years": "1992", "aliases": [] },
-    { "name": "Denzel Washington", "years": "1954", "aliases": [] },
-    { "name": "Doja Cat", "years": "1995", "aliases": [] },
-    { "name": "Donald Trump", "years": "1946", "aliases": [] },
-    { "name": "Dr. Dre", "years": "1965", "aliases": [] },
-    { "name": "Drew Barrymore", "years": "1975", "aliases": [] },
-    { "name": "Dustin Hoffman", "years": "1937", "aliases": [] },
-    { "name": "Dwayne Johnson", "years": "1972", "aliases": ["The Rock"] },
-    { "name": "Eddie Murphy", "years": "1961", "aliases": [] },
-    { "name": "Ellen DeGeneres", "years": "1958", "aliases": [] },
-    { "name": "Eminem", "years": "1972", "aliases": ["Marshall Mathers"] },
-    { "name": "Emma Stone", "years": "1988", "aliases": [] },
-    { "name": "Eva Longoria", "years": "1975", "aliases": [] },
-    { "name": "Floyd Mayweather", "years": "1977", "aliases": [] },
-    { "name": "Francis Ford Coppola", "years": "1939", "aliases": [] },
-    { "name": "George Clooney", "years": "1961", "aliases": [] },
-    { "name": "George Lucas", "years": "1944", "aliases": [] },
-    { "name": "Gwen Stefani", "years": "1969", "aliases": [] },
-    { "name": "Gwyneth Paltrow", "years": "1972", "aliases": [] },
-    { "name": "Halle Berry", "years": "1966", "aliases": [] },
-    { "name": "Harrison Ford", "years": "1942", "aliases": [] },
-    { "name": "Hillary Clinton", "years": "1947", "aliases": [] },
-    { "name": "Ice Cube", "years": "1969", "aliases": [] },
-    { "name": "Jack Black", "years": "1969", "aliases": [] },
-    { "name": "Jack Nicholson", "years": "1937", "aliases": [] },
-    { "name": "Jake Gyllenhaal", "years": "1980", "aliases": [] },
-    { "name": "James Harden", "years": "1989", "aliases": [] },
-    { "name": "Jamie Foxx", "years": "1967", "aliases": [] },
-    { "name": "Jane Fonda", "years": "1937", "aliases": [] },
-    { "name": "Janet Jackson", "years": "1966", "aliases": [] },
-    { "name": "Jason Momoa", "years": "1979", "aliases": [] },
-    { "name": "Jay-Z", "years": "1969", "aliases": ["Shawn Carter"] },
-    { "name": "Jeff Bezos", "years": "1964", "aliases": [] },
-    { "name": "Jennifer Aniston", "years": "1969", "aliases": [] },
-    { "name": "Jennifer Lawrence", "years": "1990", "aliases": [] },
-    { "name": "Jennifer Lopez", "years": "1969", "aliases": ["J-Lo","J.Lo"] },
-    { "name": "Jessica Chastain", "years": "1977", "aliases": [] },
-    { "name": "Jimmy Fallon", "years": "1974", "aliases": [] },
-    { "name": "Jimmy Kimmel", "years": "1967", "aliases": [] },
-    { "name": "Joaquin Phoenix", "years": "1974", "aliases": [] },
-    { "name": "Jodie Foster", "years": "1962", "aliases": [] },
-    { "name": "Joe Biden", "years": "1942", "aliases": [] },
-    { "name": "John Cena", "years": "1977", "aliases": [] },
-    { "name": "John Legend", "years": "1978", "aliases": [] },
-    { "name": "John Travolta", "years": "1954", "aliases": [] },
-    { "name": "Johnny Depp", "years": "1963", "aliases": [] },
-    { "name": "Jon Bon Jovi", "years": "1962", "aliases": [] },
-    { "name": "Julia Roberts", "years": "1967", "aliases": [] },
-    { "name": "Julianne Moore", "years": "1960", "aliases": [] },
-    { "name": "Justin Timberlake", "years": "1981", "aliases": [] },
-    { "name": "Kamala Harris", "years": "1964", "aliases": [] },
-    { "name": "Kanye West", "years": "1977", "aliases": ["Ye"] },
-    { "name": "Katy Perry", "years": "1984", "aliases": [] },
-    { "name": "Kendall Jenner", "years": "1995", "aliases": [] },
-    { "name": "Kendrick Lamar", "years": "1987", "aliases": [] },
-    { "name": "Kevin Costner", "years": "1955", "aliases": [] },
-    { "name": "Kevin Durant", "years": "1988", "aliases": [] },
-    { "name": "Kevin Hart", "years": "1979", "aliases": [] },
-    { "name": "Kim Kardashian", "years": "1980", "aliases": [] },
-    { "name": "Kristen Stewart", "years": "1990", "aliases": [] },
-    { "name": "Kurt Russell", "years": "1951", "aliases": [] },
-    { "name": "Kylie Jenner", "years": "1997", "aliases": [] },
-    { "name": "Kyrie Irving", "years": "1992", "aliases": [] },
-    { "name": "Lady Gaga", "years": "1986", "aliases": ["Stefani Germanotta"] },
-    { "name": "Lana Del Rey", "years": "1985", "aliases": [] },
-    { "name": "Larry Bird", "years": "1956", "aliases": [] },
-    { "name": "LeBron James", "years": "1984", "aliases": [] },
-    { "name": "Leonardo DiCaprio", "years": "1974", "aliases": [] },
-    { "name": "Lil Wayne", "years": "1982", "aliases": [] },
-    { "name": "Lionel Richie", "years": "1949", "aliases": [] },
-    { "name": "Lisa Kudrow", "years": "1963", "aliases": [] },
-    { "name": "Madonna", "years": "1958", "aliases": [] },
-    { "name": "Magic Johnson", "years": "1959", "aliases": [] },
-    { "name": "Mariah Carey", "years": "1969", "aliases": [] },
-    { "name": "Mark Ruffalo", "years": "1967", "aliases": [] },
-    { "name": "Mark Wahlberg", "years": "1971", "aliases": [] },
-    { "name": "Mark Zuckerberg", "years": "1984", "aliases": [] },
-    { "name": "Martha Stewart", "years": "1941", "aliases": [] },
-    { "name": "Martin Scorsese", "years": "1942", "aliases": [] },
-    { "name": "Matt Damon", "years": "1970", "aliases": [] },
-    { "name": "Matthew McConaughey", "years": "1969", "aliases": [] },
-    { "name": "Megan Thee Stallion", "years": "1995", "aliases": [] },
-    { "name": "Meryl Streep", "years": "1949", "aliases": [] },
-    { "name": "Michael B. Jordan", "years": "1987", "aliases": [] },
-    { "name": "Michael Douglas", "years": "1944", "aliases": [] },
-    { "name": "Michael Jordan", "years": "1963", "aliases": [] },
-    { "name": "Michael Phelps", "years": "1985", "aliases": [] },
-    { "name": "Michelle Obama", "years": "1964", "aliases": [] },
-    { "name": "Mike Tyson", "years": "1966", "aliases": [] },
-    { "name": "Miley Cyrus", "years": "1992", "aliases": [] },
-    { "name": "Morgan Freeman", "years": "1937", "aliases": [] },
-    { "name": "MrBeast", "years": "1998", "aliases": ["Jimmy Donaldson"] },
-    { "name": "Nicolas Cage", "years": "1964", "aliases": [] },
-    { "name": "Olivia Rodrigo", "years": "2003", "aliases": [] },
-    { "name": "Oprah Winfrey", "years": "1954", "aliases": [] },
-    { "name": "Owen Wilson", "years": "1968", "aliases": [] },
-    { "name": "Paris Hilton", "years": "1981", "aliases": [] },
-    { "name": "Patrick Mahomes", "years": "1995", "aliases": [] },
-    { "name": "Paul Rudd", "years": "1969", "aliases": [] },
-    { "name": "Pharrell Williams", "years": "1973", "aliases": [] },
-    { "name": "Pink", "years": "1979", "aliases": ["P!nk"] },
-    { "name": "Pitbull", "years": "1981", "aliases": [] },
-    { "name": "Post Malone", "years": "1995", "aliases": [] },
-    { "name": "Quentin Tarantino", "years": "1963", "aliases": [] },
-    { "name": "Reese Witherspoon", "years": "1976", "aliases": [] },
-    { "name": "Richard Gere", "years": "1949", "aliases": [] },
-    { "name": "Robert De Niro", "years": "1943", "aliases": [] },
-    { "name": "Robert Downey Jr.", "years": "1965", "aliases": [] },
-    { "name": "Sabrina Carpenter", "years": "1999", "aliases": [] },
-    { "name": "Samuel L. Jackson", "years": "1948", "aliases": [] },
-    { "name": "Sandra Bullock", "years": "1964", "aliases": [] },
-    { "name": "Scarlett Johansson", "years": "1984", "aliases": [] },
-    { "name": "Sean Penn", "years": "1960", "aliases": [] },
-    { "name": "Selena Gomez", "years": "1992", "aliases": [] },
-    { "name": "Serena Williams", "years": "1981", "aliases": [] },
-    { "name": "Shaquille O'Neal", "years": "1972", "aliases": [] },
-    { "name": "Sharon Stone", "years": "1958", "aliases": [] },
-    { "name": "Shaun White", "years": "1986", "aliases": [] },
-    { "name": "Simone Biles", "years": "1997", "aliases": [] },
-    { "name": "Snoop Dogg", "years": "1971", "aliases": [] },
-    { "name": "Spike Lee", "years": "1957", "aliases": [] },
-    { "name": "Stephen Curry", "years": "1988", "aliases": [] },
-    { "name": "Stephen King", "years": "1947", "aliases": [] },
-    { "name": "Steve Carell", "years": "1962", "aliases": [] },
-    { "name": "Steve Martin", "years": "1945", "aliases": [] },
-    { "name": "Steven Spielberg", "years": "1946", "aliases": [] },
-    { "name": "Stevie Wonder", "years": "1950", "aliases": [] },
-    { "name": "Sydney Sweeney", "years": "1997", "aliases": [] },
-    { "name": "Sylvester Stallone", "years": "1946", "aliases": [] },
-    { "name": "SZA", "years": "1989", "aliases": ["Solána Rowe"] },
-    { "name": "Taylor Swift", "years": "1989", "aliases": [] },
-    { "name": "Tiger Woods", "years": "1975", "aliases": [] },
-    { "name": "Tim Cook", "years": "1960", "aliases": [] },
-    { "name": "Timothée Chalamet", "years": "1995", "aliases": [] },
-    { "name": "Tom Brady", "years": "1977", "aliases": [] },
-    { "name": "Tom Cruise", "years": "1962", "aliases": [] },
-    { "name": "Tom Hanks", "years": "1956", "aliases": [] },
-    { "name": "Tommy Lee Jones", "years": "1946", "aliases": [] },
-    { "name": "Tony Hawk", "years": "1968", "aliases": [] },
-    { "name": "Travis Kelce", "years": "1989", "aliases": [] },
-    { "name": "Travis Scott", "years": "1991", "aliases": [] },
-    { "name": "Uma Thurman", "years": "1970", "aliases": [] },
-    { "name": "Usher", "years": "1978", "aliases": [] },
-    { "name": "Venus Williams", "years": "1980", "aliases": [] },
-    { "name": "Vin Diesel", "years": "1967", "aliases": [] },
-    { "name": "Viola Davis", "years": "1965", "aliases": [] },
-    { "name": "Whoopi Goldberg", "years": "1955", "aliases": [] },
-    { "name": "Will Ferrell", "years": "1967", "aliases": [] },
-    { "name": "Will Smith", "years": "1968", "aliases": [] },
-    { "name": "Willem Dafoe", "years": "1955", "aliases": [] },
-    { "name": "Willie Nelson", "years": "1933", "aliases": [] },
-    { "name": "Winona Ryder", "years": "1971", "aliases": [] },
-    { "name": "Woody Allen", "years": "1935", "aliases": [] },
-    { "name": "Woody Harrelson", "years": "1961", "aliases": [] },
-    { "name": "Zac Efron", "years": "1987", "aliases": [] },
-    { "name": "Zendaya", "years": "1996", "aliases": [] },
-    { "name": "Zoë Kravitz", "years": "1988", "aliases": [] }
+    {
+      "name": "Adam Sandler",
+      "years": "1966",
+      "aliases": []
+    },
+    {
+      "name": "Al Pacino",
+      "years": "1940",
+      "aliases": []
+    },
+    {
+      "name": "Alicia Keys",
+      "years": "1981",
+      "aliases": []
+    },
+    {
+      "name": "Amy Adams",
+      "years": "1974",
+      "aliases": []
+    },
+    {
+      "name": "Andre Agassi",
+      "years": "1970",
+      "aliases": []
+    },
+    {
+      "name": "Angelina Jolie",
+      "years": "1975",
+      "aliases": []
+    },
+    {
+      "name": "Anne Hathaway",
+      "years": "1982",
+      "aliases": []
+    },
+    {
+      "name": "Ariana Grande",
+      "years": "1993",
+      "aliases": []
+    },
+    {
+      "name": "Barack Obama",
+      "years": "1961",
+      "aliases": []
+    },
+    {
+      "name": "Barbra Streisand",
+      "years": "1942",
+      "aliases": []
+    },
+    {
+      "name": "Ben Affleck",
+      "years": "1972",
+      "aliases": []
+    },
+    {
+      "name": "Ben Stiller",
+      "years": "1965",
+      "aliases": []
+    },
+    {
+      "name": "Bernie Sanders",
+      "years": "1941",
+      "aliases": []
+    },
+    {
+      "name": "Beyoncé",
+      "years": "1981",
+      "aliases": [
+        "Beyoncé Knowles"
+      ]
+    },
+    {
+      "name": "Bill Gates",
+      "years": "1955",
+      "aliases": []
+    },
+    {
+      "name": "Bill Murray",
+      "years": "1950",
+      "aliases": []
+    },
+    {
+      "name": "Billie Eilish",
+      "years": "2001",
+      "aliases": []
+    },
+    {
+      "name": "Billie Jean King",
+      "years": "1943",
+      "aliases": []
+    },
+    {
+      "name": "Billy Joel",
+      "years": "1949",
+      "aliases": []
+    },
+    {
+      "name": "Bob Dylan",
+      "years": "1941",
+      "aliases": []
+    },
+    {
+      "name": "Brad Pitt",
+      "years": "1963",
+      "aliases": []
+    },
+    {
+      "name": "Bradley Cooper",
+      "years": "1975",
+      "aliases": []
+    },
+    {
+      "name": "Brie Larson",
+      "years": "1989",
+      "aliases": []
+    },
+    {
+      "name": "Britney Spears",
+      "years": "1981",
+      "aliases": []
+    },
+    {
+      "name": "Bruce Springsteen",
+      "years": "1949",
+      "aliases": []
+    },
+    {
+      "name": "Bruce Willis",
+      "years": "1955",
+      "aliases": []
+    },
+    {
+      "name": "Bruno Mars",
+      "years": "1985",
+      "aliases": []
+    },
+    {
+      "name": "Cameron Diaz",
+      "years": "1972",
+      "aliases": []
+    },
+    {
+      "name": "Cardi B",
+      "years": "1992",
+      "aliases": []
+    },
+    {
+      "name": "Channing Tatum",
+      "years": "1980",
+      "aliases": []
+    },
+    {
+      "name": "Charles Barkley",
+      "years": "1963",
+      "aliases": []
+    },
+    {
+      "name": "Cher",
+      "years": "1946",
+      "aliases": []
+    },
+    {
+      "name": "Chris Brown",
+      "years": "1989",
+      "aliases": []
+    },
+    {
+      "name": "Chris Evans",
+      "years": "1981",
+      "aliases": []
+    },
+    {
+      "name": "Chris Pratt",
+      "years": "1979",
+      "aliases": []
+    },
+    {
+      "name": "Chris Rock",
+      "years": "1965",
+      "aliases": []
+    },
+    {
+      "name": "Christina Aguilera",
+      "years": "1980",
+      "aliases": []
+    },
+    {
+      "name": "Clint Eastwood",
+      "years": "1930",
+      "aliases": []
+    },
+    {
+      "name": "Coco Gauff",
+      "years": "2004",
+      "aliases": []
+    },
+    {
+      "name": "Conan O'Brien",
+      "years": "1963",
+      "aliases": []
+    },
+    {
+      "name": "Courteney Cox",
+      "years": "1964",
+      "aliases": []
+    },
+    {
+      "name": "Danny DeVito",
+      "years": "1944",
+      "aliases": []
+    },
+    {
+      "name": "Dave Chappelle",
+      "years": "1973",
+      "aliases": []
+    },
+    {
+      "name": "Demi Lovato",
+      "years": "1992",
+      "aliases": []
+    },
+    {
+      "name": "Denzel Washington",
+      "years": "1954",
+      "aliases": []
+    },
+    {
+      "name": "Doja Cat",
+      "years": "1995",
+      "aliases": []
+    },
+    {
+      "name": "Donald Trump",
+      "years": "1946",
+      "aliases": []
+    },
+    {
+      "name": "Dr. Dre",
+      "years": "1965",
+      "aliases": []
+    },
+    {
+      "name": "Drew Barrymore",
+      "years": "1975",
+      "aliases": []
+    },
+    {
+      "name": "Dustin Hoffman",
+      "years": "1937",
+      "aliases": []
+    },
+    {
+      "name": "Dwayne Johnson",
+      "years": "1972",
+      "aliases": [
+        "The Rock"
+      ]
+    },
+    {
+      "name": "Eddie Murphy",
+      "years": "1961",
+      "aliases": []
+    },
+    {
+      "name": "Ellen DeGeneres",
+      "years": "1958",
+      "aliases": []
+    },
+    {
+      "name": "Eminem",
+      "years": "1972",
+      "aliases": [
+        "Marshall Mathers"
+      ]
+    },
+    {
+      "name": "Emma Stone",
+      "years": "1988",
+      "aliases": []
+    },
+    {
+      "name": "Eva Longoria",
+      "years": "1975",
+      "aliases": []
+    },
+    {
+      "name": "Floyd Mayweather",
+      "years": "1977",
+      "aliases": []
+    },
+    {
+      "name": "Francis Ford Coppola",
+      "years": "1939",
+      "aliases": []
+    },
+    {
+      "name": "George Clooney",
+      "years": "1961",
+      "aliases": []
+    },
+    {
+      "name": "George Lucas",
+      "years": "1944",
+      "aliases": []
+    },
+    {
+      "name": "Gwen Stefani",
+      "years": "1969",
+      "aliases": []
+    },
+    {
+      "name": "Gwyneth Paltrow",
+      "years": "1972",
+      "aliases": []
+    },
+    {
+      "name": "Halle Berry",
+      "years": "1966",
+      "aliases": []
+    },
+    {
+      "name": "Harrison Ford",
+      "years": "1942",
+      "aliases": []
+    },
+    {
+      "name": "Hillary Clinton",
+      "years": "1947",
+      "aliases": []
+    },
+    {
+      "name": "Ice Cube",
+      "years": "1969",
+      "aliases": []
+    },
+    {
+      "name": "Jack Black",
+      "years": "1969",
+      "aliases": []
+    },
+    {
+      "name": "Jack Nicholson",
+      "years": "1937",
+      "aliases": []
+    },
+    {
+      "name": "Jake Gyllenhaal",
+      "years": "1980",
+      "aliases": []
+    },
+    {
+      "name": "James Harden",
+      "years": "1989",
+      "aliases": []
+    },
+    {
+      "name": "Jamie Foxx",
+      "years": "1967",
+      "aliases": []
+    },
+    {
+      "name": "Jane Fonda",
+      "years": "1937",
+      "aliases": []
+    },
+    {
+      "name": "Janet Jackson",
+      "years": "1966",
+      "aliases": []
+    },
+    {
+      "name": "Jason Momoa",
+      "years": "1979",
+      "aliases": []
+    },
+    {
+      "name": "Jay-Z",
+      "years": "1969",
+      "aliases": [
+        "Shawn Carter"
+      ]
+    },
+    {
+      "name": "Jeff Bezos",
+      "years": "1964",
+      "aliases": []
+    },
+    {
+      "name": "Jennifer Aniston",
+      "years": "1969",
+      "aliases": []
+    },
+    {
+      "name": "Jennifer Lawrence",
+      "years": "1990",
+      "aliases": []
+    },
+    {
+      "name": "Jennifer Lopez",
+      "years": "1969",
+      "aliases": [
+        "J-Lo",
+        "J.Lo"
+      ]
+    },
+    {
+      "name": "Jessica Chastain",
+      "years": "1977",
+      "aliases": []
+    },
+    {
+      "name": "Jimmy Fallon",
+      "years": "1974",
+      "aliases": []
+    },
+    {
+      "name": "Jimmy Kimmel",
+      "years": "1967",
+      "aliases": []
+    },
+    {
+      "name": "Joaquin Phoenix",
+      "years": "1974",
+      "aliases": []
+    },
+    {
+      "name": "Jodie Foster",
+      "years": "1962",
+      "aliases": []
+    },
+    {
+      "name": "Joe Biden",
+      "years": "1942",
+      "aliases": []
+    },
+    {
+      "name": "John Cena",
+      "years": "1977",
+      "aliases": []
+    },
+    {
+      "name": "John Legend",
+      "years": "1978",
+      "aliases": []
+    },
+    {
+      "name": "John Travolta",
+      "years": "1954",
+      "aliases": []
+    },
+    {
+      "name": "Johnny Depp",
+      "years": "1963",
+      "aliases": []
+    },
+    {
+      "name": "Jon Bon Jovi",
+      "years": "1962",
+      "aliases": []
+    },
+    {
+      "name": "Julia Roberts",
+      "years": "1967",
+      "aliases": []
+    },
+    {
+      "name": "Julianne Moore",
+      "years": "1960",
+      "aliases": []
+    },
+    {
+      "name": "Justin Timberlake",
+      "years": "1981",
+      "aliases": []
+    },
+    {
+      "name": "Kamala Harris",
+      "years": "1964",
+      "aliases": []
+    },
+    {
+      "name": "Kanye West",
+      "years": "1977",
+      "aliases": [
+        "Ye"
+      ]
+    },
+    {
+      "name": "Katy Perry",
+      "years": "1984",
+      "aliases": []
+    },
+    {
+      "name": "Kendall Jenner",
+      "years": "1995",
+      "aliases": []
+    },
+    {
+      "name": "Kendrick Lamar",
+      "years": "1987",
+      "aliases": []
+    },
+    {
+      "name": "Kevin Costner",
+      "years": "1955",
+      "aliases": []
+    },
+    {
+      "name": "Kevin Durant",
+      "years": "1988",
+      "aliases": []
+    },
+    {
+      "name": "Kevin Hart",
+      "years": "1979",
+      "aliases": []
+    },
+    {
+      "name": "Kim Kardashian",
+      "years": "1980",
+      "aliases": []
+    },
+    {
+      "name": "Kristen Stewart",
+      "years": "1990",
+      "aliases": []
+    },
+    {
+      "name": "Kurt Russell",
+      "years": "1951",
+      "aliases": []
+    },
+    {
+      "name": "Kylie Jenner",
+      "years": "1997",
+      "aliases": []
+    },
+    {
+      "name": "Kyrie Irving",
+      "years": "1992",
+      "aliases": []
+    },
+    {
+      "name": "Lady Gaga",
+      "years": "1986",
+      "aliases": [
+        "Stefani Germanotta"
+      ]
+    },
+    {
+      "name": "Lana Del Rey",
+      "years": "1985",
+      "aliases": []
+    },
+    {
+      "name": "Larry Bird",
+      "years": "1956",
+      "aliases": []
+    },
+    {
+      "name": "LeBron James",
+      "years": "1984",
+      "aliases": []
+    },
+    {
+      "name": "Leonardo DiCaprio",
+      "years": "1974",
+      "aliases": []
+    },
+    {
+      "name": "Lil Wayne",
+      "years": "1982",
+      "aliases": []
+    },
+    {
+      "name": "Lionel Richie",
+      "years": "1949",
+      "aliases": []
+    },
+    {
+      "name": "Lisa Kudrow",
+      "years": "1963",
+      "aliases": []
+    },
+    {
+      "name": "Madonna",
+      "years": "1958",
+      "aliases": []
+    },
+    {
+      "name": "Magic Johnson",
+      "years": "1959",
+      "aliases": []
+    },
+    {
+      "name": "Mariah Carey",
+      "years": "1969",
+      "aliases": []
+    },
+    {
+      "name": "Mark Ruffalo",
+      "years": "1967",
+      "aliases": []
+    },
+    {
+      "name": "Mark Wahlberg",
+      "years": "1971",
+      "aliases": []
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "years": "1984",
+      "aliases": []
+    },
+    {
+      "name": "Martha Stewart",
+      "years": "1941",
+      "aliases": []
+    },
+    {
+      "name": "Martin Scorsese",
+      "years": "1942",
+      "aliases": []
+    },
+    {
+      "name": "Matt Damon",
+      "years": "1970",
+      "aliases": []
+    },
+    {
+      "name": "Matthew McConaughey",
+      "years": "1969",
+      "aliases": []
+    },
+    {
+      "name": "Megan Thee Stallion",
+      "years": "1995",
+      "aliases": []
+    },
+    {
+      "name": "Meryl Streep",
+      "years": "1949",
+      "aliases": []
+    },
+    {
+      "name": "Michael B. Jordan",
+      "years": "1987",
+      "aliases": []
+    },
+    {
+      "name": "Michael Douglas",
+      "years": "1944",
+      "aliases": []
+    },
+    {
+      "name": "Michael Jordan",
+      "years": "1963",
+      "aliases": []
+    },
+    {
+      "name": "Michael Phelps",
+      "years": "1985",
+      "aliases": []
+    },
+    {
+      "name": "Michelle Obama",
+      "years": "1964",
+      "aliases": []
+    },
+    {
+      "name": "Mike Tyson",
+      "years": "1966",
+      "aliases": []
+    },
+    {
+      "name": "Miley Cyrus",
+      "years": "1992",
+      "aliases": []
+    },
+    {
+      "name": "Morgan Freeman",
+      "years": "1937",
+      "aliases": []
+    },
+    {
+      "name": "MrBeast",
+      "years": "1998",
+      "aliases": [
+        "Jimmy Donaldson"
+      ]
+    },
+    {
+      "name": "Nicolas Cage",
+      "years": "1964",
+      "aliases": []
+    },
+    {
+      "name": "Olivia Rodrigo",
+      "years": "2003",
+      "aliases": []
+    },
+    {
+      "name": "Oprah Winfrey",
+      "years": "1954",
+      "aliases": []
+    },
+    {
+      "name": "Owen Wilson",
+      "years": "1968",
+      "aliases": []
+    },
+    {
+      "name": "Paris Hilton",
+      "years": "1981",
+      "aliases": []
+    },
+    {
+      "name": "Patrick Mahomes",
+      "years": "1995",
+      "aliases": []
+    },
+    {
+      "name": "Paul Rudd",
+      "years": "1969",
+      "aliases": []
+    },
+    {
+      "name": "Pharrell Williams",
+      "years": "1973",
+      "aliases": []
+    },
+    {
+      "name": "Pink",
+      "years": "1979",
+      "aliases": [
+        "P!nk"
+      ]
+    },
+    {
+      "name": "Pitbull",
+      "years": "1981",
+      "aliases": []
+    },
+    {
+      "name": "Post Malone",
+      "years": "1995",
+      "aliases": []
+    },
+    {
+      "name": "Quentin Tarantino",
+      "years": "1963",
+      "aliases": []
+    },
+    {
+      "name": "Reese Witherspoon",
+      "years": "1976",
+      "aliases": []
+    },
+    {
+      "name": "Richard Gere",
+      "years": "1949",
+      "aliases": []
+    },
+    {
+      "name": "Robert De Niro",
+      "years": "1943",
+      "aliases": []
+    },
+    {
+      "name": "Robert Downey Jr.",
+      "years": "1965",
+      "aliases": []
+    },
+    {
+      "name": "Sabrina Carpenter",
+      "years": "1999",
+      "aliases": []
+    },
+    {
+      "name": "Samuel L. Jackson",
+      "years": "1948",
+      "aliases": []
+    },
+    {
+      "name": "Sandra Bullock",
+      "years": "1964",
+      "aliases": []
+    },
+    {
+      "name": "Scarlett Johansson",
+      "years": "1984",
+      "aliases": []
+    },
+    {
+      "name": "Sean Penn",
+      "years": "1960",
+      "aliases": []
+    },
+    {
+      "name": "Selena Gomez",
+      "years": "1992",
+      "aliases": []
+    },
+    {
+      "name": "Serena Williams",
+      "years": "1981",
+      "aliases": []
+    },
+    {
+      "name": "Shaquille O'Neal",
+      "years": "1972",
+      "aliases": []
+    },
+    {
+      "name": "Sharon Stone",
+      "years": "1958",
+      "aliases": []
+    },
+    {
+      "name": "Shaun White",
+      "years": "1986",
+      "aliases": []
+    },
+    {
+      "name": "Simone Biles",
+      "years": "1997",
+      "aliases": []
+    },
+    {
+      "name": "Snoop Dogg",
+      "years": "1971",
+      "aliases": []
+    },
+    {
+      "name": "Spike Lee",
+      "years": "1957",
+      "aliases": []
+    },
+    {
+      "name": "Stephen Curry",
+      "years": "1988",
+      "aliases": []
+    },
+    {
+      "name": "Stephen King",
+      "years": "1947",
+      "aliases": []
+    },
+    {
+      "name": "Steve Carell",
+      "years": "1962",
+      "aliases": []
+    },
+    {
+      "name": "Steve Martin",
+      "years": "1945",
+      "aliases": []
+    },
+    {
+      "name": "Steven Spielberg",
+      "years": "1946",
+      "aliases": []
+    },
+    {
+      "name": "Stevie Wonder",
+      "years": "1950",
+      "aliases": []
+    },
+    {
+      "name": "Sydney Sweeney",
+      "years": "1997",
+      "aliases": []
+    },
+    {
+      "name": "Sylvester Stallone",
+      "years": "1946",
+      "aliases": []
+    },
+    {
+      "name": "SZA",
+      "years": "1989",
+      "aliases": [
+        "Solána Rowe"
+      ]
+    },
+    {
+      "name": "Taylor Swift",
+      "years": "1989",
+      "aliases": []
+    },
+    {
+      "name": "Tiger Woods",
+      "years": "1975",
+      "aliases": []
+    },
+    {
+      "name": "Tim Cook",
+      "years": "1960",
+      "aliases": []
+    },
+    {
+      "name": "Timothée Chalamet",
+      "years": "1995",
+      "aliases": []
+    },
+    {
+      "name": "Tom Brady",
+      "years": "1977",
+      "aliases": []
+    },
+    {
+      "name": "Tom Cruise",
+      "years": "1962",
+      "aliases": []
+    },
+    {
+      "name": "Tom Hanks",
+      "years": "1956",
+      "aliases": []
+    },
+    {
+      "name": "Tommy Lee Jones",
+      "years": "1946",
+      "aliases": []
+    },
+    {
+      "name": "Tony Hawk",
+      "years": "1968",
+      "aliases": []
+    },
+    {
+      "name": "Travis Kelce",
+      "years": "1989",
+      "aliases": []
+    },
+    {
+      "name": "Travis Scott",
+      "years": "1991",
+      "aliases": []
+    },
+    {
+      "name": "Uma Thurman",
+      "years": "1970",
+      "aliases": []
+    },
+    {
+      "name": "Usher",
+      "years": "1978",
+      "aliases": []
+    },
+    {
+      "name": "Venus Williams",
+      "years": "1980",
+      "aliases": []
+    },
+    {
+      "name": "Vin Diesel",
+      "years": "1967",
+      "aliases": []
+    },
+    {
+      "name": "Viola Davis",
+      "years": "1965",
+      "aliases": []
+    },
+    {
+      "name": "Whoopi Goldberg",
+      "years": "1955",
+      "aliases": []
+    },
+    {
+      "name": "Will Ferrell",
+      "years": "1967",
+      "aliases": []
+    },
+    {
+      "name": "Will Smith",
+      "years": "1968",
+      "aliases": []
+    },
+    {
+      "name": "Willem Dafoe",
+      "years": "1955",
+      "aliases": []
+    },
+    {
+      "name": "Willie Nelson",
+      "years": "1933",
+      "aliases": []
+    },
+    {
+      "name": "Winona Ryder",
+      "years": "1971",
+      "aliases": []
+    },
+    {
+      "name": "Woody Allen",
+      "years": "1935",
+      "aliases": []
+    },
+    {
+      "name": "Woody Harrelson",
+      "years": "1961",
+      "aliases": []
+    },
+    {
+      "name": "Zac Efron",
+      "years": "1987",
+      "aliases": []
+    },
+    {
+      "name": "Zendaya",
+      "years": "1996",
+      "aliases": []
+    },
+    {
+      "name": "Zoë Kravitz",
+      "years": "1988",
+      "aliases": []
+    }
   ]
 }

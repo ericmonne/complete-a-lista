@@ -1,0 +1,423 @@
+{
+  "slug": "pokemons-segunda-geracao",
+  "title": "Pokémons da segunda geração",
+  "category": "Games",
+  "language": "pt",
+  "clueLabel": "Tipo",
+  "description": "Todos os 100 Pokémons introduzidos na região de Johto (#152 a #251), com seus respectivos tipos.",
+  "tags": [
+    "pokemon",
+    "games",
+    "johto",
+    "segunda geracao",
+    "nintendo"
+  ],
+  "items": [
+    {
+      "name": "Chikorita",
+      "clue": "Planta"
+    },
+    {
+      "name": "Bayleef",
+      "clue": "Planta"
+    },
+    {
+      "name": "Meganium",
+      "clue": "Planta"
+    },
+    {
+      "name": "Cyndaquil",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Quilava",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Typhlosion",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Totodile",
+      "clue": "Água"
+    },
+    {
+      "name": "Croconaw",
+      "clue": "Água"
+    },
+    {
+      "name": "Feraligatr",
+      "clue": "Água"
+    },
+    {
+      "name": "Sentret",
+      "clue": "Normal"
+    },
+    {
+      "name": "Furret",
+      "clue": "Normal"
+    },
+    {
+      "name": "Hoothoot",
+      "clue": "Normal / Voador"
+    },
+    {
+      "name": "Noctowl",
+      "clue": "Normal / Voador"
+    },
+    {
+      "name": "Ledyba",
+      "clue": "Inseto / Voador"
+    },
+    {
+      "name": "Ledian",
+      "clue": "Inseto / Voador"
+    },
+    {
+      "name": "Spinarak",
+      "clue": "Inseto / Venenoso"
+    },
+    {
+      "name": "Ariados",
+      "clue": "Inseto / Venenoso"
+    },
+    {
+      "name": "Crobat",
+      "clue": "Venenoso / Voador"
+    },
+    {
+      "name": "Chinchou",
+      "clue": "Água / Elétrico"
+    },
+    {
+      "name": "Lanturn",
+      "clue": "Água / Elétrico"
+    },
+    {
+      "name": "Pichu",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Cleffa",
+      "clue": "Fada"
+    },
+    {
+      "name": "Igglybuff",
+      "clue": "Normal / Fada"
+    },
+    {
+      "name": "Togepi",
+      "clue": "Fada"
+    },
+    {
+      "name": "Togetic",
+      "clue": "Fada / Voador"
+    },
+    {
+      "name": "Natu",
+      "clue": "Psíquico / Voador"
+    },
+    {
+      "name": "Xatu",
+      "clue": "Psíquico / Voador"
+    },
+    {
+      "name": "Mareep",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Flaaffy",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Ampharos",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Bellossom",
+      "clue": "Planta"
+    },
+    {
+      "name": "Marill",
+      "clue": "Água / Fada"
+    },
+    {
+      "name": "Azumarill",
+      "clue": "Água / Fada"
+    },
+    {
+      "name": "Sudowoodo",
+      "clue": "Pedra"
+    },
+    {
+      "name": "Politoed",
+      "clue": "Água"
+    },
+    {
+      "name": "Hoppip",
+      "clue": "Planta / Voador"
+    },
+    {
+      "name": "Skiploom",
+      "clue": "Planta / Voador"
+    },
+    {
+      "name": "Jumpluff",
+      "clue": "Planta / Voador"
+    },
+    {
+      "name": "Aipom",
+      "clue": "Normal"
+    },
+    {
+      "name": "Sunkern",
+      "clue": "Planta"
+    },
+    {
+      "name": "Sunflora",
+      "clue": "Planta"
+    },
+    {
+      "name": "Yanma",
+      "clue": "Inseto / Voador"
+    },
+    {
+      "name": "Wooper",
+      "clue": "Água / Terrestre"
+    },
+    {
+      "name": "Quagsire",
+      "clue": "Água / Terrestre"
+    },
+    {
+      "name": "Espeon",
+      "clue": "Psíquico"
+    },
+    {
+      "name": "Umbreon",
+      "clue": "Sombrio"
+    },
+    {
+      "name": "Murkrow",
+      "clue": "Sombrio / Voador"
+    },
+    {
+      "name": "Slowking",
+      "clue": "Água / Psíquico"
+    },
+    {
+      "name": "Misdreavus",
+      "clue": "Fantasma"
+    },
+    {
+      "name": "Unown",
+      "clue": "Psíquico"
+    },
+    {
+      "name": "Wobbuffet",
+      "clue": "Psíquico"
+    },
+    {
+      "name": "Girafarig",
+      "clue": "Normal / Psíquico"
+    },
+    {
+      "name": "Pineco",
+      "clue": "Inseto"
+    },
+    {
+      "name": "Forretress",
+      "clue": "Inseto / Aço"
+    },
+    {
+      "name": "Dunsparce",
+      "clue": "Normal"
+    },
+    {
+      "name": "Gligar",
+      "clue": "Terrestre / Voador"
+    },
+    {
+      "name": "Steelix",
+      "clue": "Aço / Terrestre"
+    },
+    {
+      "name": "Snubbull",
+      "clue": "Fada"
+    },
+    {
+      "name": "Granbull",
+      "clue": "Fada"
+    },
+    {
+      "name": "Qwilfish",
+      "clue": "Água / Venenoso"
+    },
+    {
+      "name": "Scizor",
+      "clue": "Inseto / Aço"
+    },
+    {
+      "name": "Shuckle",
+      "clue": "Inseto / Pedra"
+    },
+    {
+      "name": "Heracross",
+      "clue": "Inseto / Lutador"
+    },
+    {
+      "name": "Sneasel",
+      "clue": "Sombrio / Gelo"
+    },
+    {
+      "name": "Teddiursa",
+      "clue": "Normal"
+    },
+    {
+      "name": "Ursaring",
+      "clue": "Normal"
+    },
+    {
+      "name": "Slugma",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Magcargo",
+      "clue": "Fogo / Pedra"
+    },
+    {
+      "name": "Swinub",
+      "clue": "Gelo / Terrestre"
+    },
+    {
+      "name": "Piloswine",
+      "clue": "Gelo / Terrestre"
+    },
+    {
+      "name": "Corsola",
+      "clue": "Água / Pedra"
+    },
+    {
+      "name": "Remoraid",
+      "clue": "Água"
+    },
+    {
+      "name": "Octillery",
+      "clue": "Água"
+    },
+    {
+      "name": "Delibird",
+      "clue": "Gelo / Voador"
+    },
+    {
+      "name": "Mantine",
+      "clue": "Água / Voador"
+    },
+    {
+      "name": "Skarmory",
+      "clue": "Aço / Voador"
+    },
+    {
+      "name": "Houndour",
+      "clue": "Sombrio / Fogo"
+    },
+    {
+      "name": "Houndoom",
+      "clue": "Sombrio / Fogo"
+    },
+    {
+      "name": "Kingdra",
+      "clue": "Água / Dragão"
+    },
+    {
+      "name": "Phanpy",
+      "clue": "Terrestre"
+    },
+    {
+      "name": "Donphan",
+      "clue": "Terrestre"
+    },
+    {
+      "name": "Porygon2",
+      "aliases": [
+        "Porygon 2"
+      ],
+      "clue": "Normal"
+    },
+    {
+      "name": "Stantler",
+      "clue": "Normal"
+    },
+    {
+      "name": "Smeargle",
+      "clue": "Normal"
+    },
+    {
+      "name": "Tyrogue",
+      "clue": "Lutador"
+    },
+    {
+      "name": "Hitmontop",
+      "clue": "Lutador"
+    },
+    {
+      "name": "Smoochum",
+      "clue": "Gelo / Psíquico"
+    },
+    {
+      "name": "Elekid",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Magby",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Miltank",
+      "clue": "Normal"
+    },
+    {
+      "name": "Blissey",
+      "clue": "Normal"
+    },
+    {
+      "name": "Raikou",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Entei",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Suicune",
+      "clue": "Água"
+    },
+    {
+      "name": "Larvitar",
+      "clue": "Pedra / Terrestre"
+    },
+    {
+      "name": "Pupitar",
+      "clue": "Pedra / Terrestre"
+    },
+    {
+      "name": "Tyranitar",
+      "clue": "Pedra / Sombrio"
+    },
+    {
+      "name": "Lugia",
+      "clue": "Psíquico / Voador"
+    },
+    {
+      "name": "Ho-Oh",
+      "aliases": [
+        "Hooh"
+      ],
+      "clue": "Fogo / Voador"
+    },
+    {
+      "name": "Celebi",
+      "clue": "Psíquico / Planta"
+    }
+  ]
+}

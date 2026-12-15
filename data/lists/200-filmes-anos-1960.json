@@ -1,0 +1,1414 @@
+{
+  "slug": "200-filmes-anos-1960",
+  "title": "Filmes dos anos 1960",
+  "category": "Cinema",
+  "subcategory": "Filmes",
+  "language": "pt",
+  "yearsLabel": "Ano",
+  "description": "Filmes clássicos e marcantes do cinema lançados entre 1960 e 1969, com ano de estreia original e títulos em português e no original.",
+  "tags": [
+    "cinema",
+    "filmes",
+    "anos 1960",
+    "decadas"
+  ],
+  "items": [
+    {
+      "name": "007 - A Serviço Secreto de Sua Majestade",
+      "years": "1969",
+      "aliases": [
+        "On Her Majesty's Secret Service"
+      ]
+    },
+    {
+      "name": "007 contra a Chantagem Atômica",
+      "years": "1965",
+      "aliases": [
+        "Thunderball"
+      ]
+    },
+    {
+      "name": "007 contra Goldfinger",
+      "years": "1964",
+      "aliases": [
+        "Goldfinger"
+      ]
+    },
+    {
+      "name": "007 contra o Satânico Dr. No",
+      "years": "1962",
+      "aliases": [
+        "Dr. No"
+      ]
+    },
+    {
+      "name": "101 Dálmatas",
+      "years": "1961",
+      "aliases": [
+        "One Hundred and One Dalmatians",
+        "A Guerra dos Dálmatas"
+      ]
+    },
+    {
+      "name": "2001: Uma Odisseia no Espaço",
+      "years": "1968",
+      "aliases": [
+        "2001: A Space Odyssey"
+      ]
+    },
+    {
+      "name": "8½",
+      "years": "1963",
+      "aliases": [
+        "Otto e mezzo",
+        "Oito e Meio",
+        "8 e Meio"
+      ]
+    },
+    {
+      "name": "A Aventura",
+      "years": "1960",
+      "aliases": [
+        "L'Avventura"
+      ]
+    },
+    {
+      "name": "A Batalha de Argel",
+      "years": "1966",
+      "aliases": [
+        "La battaglia di Algeri",
+        "The Battle of Algiers"
+      ]
+    },
+    {
+      "name": "A Bela da Tarde",
+      "years": "1967",
+      "aliases": [
+        "Belle de Jour"
+      ]
+    },
+    {
+      "name": "A Chinesa",
+      "years": "1967",
+      "aliases": [
+        "La Chinoise"
+      ]
+    },
+    {
+      "name": "A Colina dos Homens Perdidos",
+      "years": "1965",
+      "aliases": [
+        "The Hill"
+      ]
+    },
+    {
+      "name": "A Conquista do Oeste",
+      "years": "1962",
+      "aliases": [
+        "How the West Was Won"
+      ]
+    },
+    {
+      "name": "A Cor da Romã",
+      "years": "1969",
+      "aliases": [
+        "Sayat Nova",
+        "The Color of Pomegranates"
+      ]
+    },
+    {
+      "name": "A Dança dos Vampiros",
+      "years": "1967",
+      "aliases": [
+        "The Fearless Vampire Killers"
+      ]
+    },
+    {
+      "name": "A Doce Vida",
+      "years": "1960",
+      "aliases": [
+        "La Dolce Vita"
+      ]
+    },
+    {
+      "name": "A Espada Era a Lei",
+      "years": "1963",
+      "aliases": [
+        "The Sword in the Stone"
+      ]
+    },
+    {
+      "name": "A Falecida",
+      "years": "1965",
+      "aliases": []
+    },
+    {
+      "name": "A Festa",
+      "years": "1968",
+      "aliases": [
+        "The Party",
+        "Um Convidado Bem Trapalhão"
+      ]
+    },
+    {
+      "name": "A Fonte da Donzela",
+      "years": "1960",
+      "aliases": [
+        "Jungfrukällan",
+        "The Virgin Spring"
+      ]
+    },
+    {
+      "name": "A Grande Testemunha",
+      "years": "1966",
+      "aliases": [
+        "Au hasard Balthazar"
+      ]
+    },
+    {
+      "name": "A Hora do Lobo",
+      "years": "1968",
+      "aliases": [
+        "Vargtimmen",
+        "Hour of the Wolf"
+      ]
+    },
+    {
+      "name": "A Infância de Ivan",
+      "years": "1962",
+      "aliases": [
+        "Ivanovo detstvo",
+        "Ivan's Childhood"
+      ]
+    },
+    {
+      "name": "A Máquina do Tempo",
+      "years": "1960",
+      "aliases": [
+        "The Time Machine"
+      ]
+    },
+    {
+      "name": "A Mulher de Areia",
+      "years": "1964",
+      "aliases": [
+        "Suna no onna",
+        "Woman in the Dunes"
+      ]
+    },
+    {
+      "name": "A Noite",
+      "years": "1961",
+      "aliases": [
+        "La Notte"
+      ]
+    },
+    {
+      "name": "A Noite do Iguana",
+      "years": "1964",
+      "aliases": [
+        "The Night of the Iguana"
+      ]
+    },
+    {
+      "name": "A Noite dos Desesperados",
+      "years": "1969",
+      "aliases": [
+        "They Shoot Horses, Don't They?"
+      ]
+    },
+    {
+      "name": "A Noite dos Mortos-Vivos",
+      "years": "1968",
+      "aliases": [
+        "Night of the Living Dead"
+      ]
+    },
+    {
+      "name": "A Noiva Estava de Preto",
+      "years": "1968",
+      "aliases": [
+        "La Mariée était en noir",
+        "The Bride Wore Black"
+      ]
+    },
+    {
+      "name": "A Noviça Rebelde",
+      "years": "1965",
+      "aliases": [
+        "The Sound of Music"
+      ]
+    },
+    {
+      "name": "A Pantera Cor-de-Rosa",
+      "years": "1963",
+      "aliases": [
+        "The Pink Panther"
+      ]
+    },
+    {
+      "name": "A Pequena Loja dos Horrores",
+      "years": "1960",
+      "aliases": [
+        "The Little Shop of Horrors"
+      ]
+    },
+    {
+      "name": "A Primavera de uma Solteirona",
+      "years": "1969",
+      "aliases": [
+        "The Prime of Miss Jean Brodie"
+      ]
+    },
+    {
+      "name": "A Primeira Noite de um Homem",
+      "years": "1967",
+      "aliases": [
+        "The Graduate"
+      ]
+    },
+    {
+      "name": "A Queda da Casa de Usher",
+      "years": "1960",
+      "aliases": [
+        "House of Usher"
+      ]
+    },
+    {
+      "name": "A Sangue Frio",
+      "years": "1967",
+      "aliases": [
+        "In Cold Blood"
+      ]
+    },
+    {
+      "name": "A Tortura do Medo",
+      "years": "1960",
+      "aliases": [
+        "Peeping Tom"
+      ]
+    },
+    {
+      "name": "À Queima-Roupa",
+      "years": "1967",
+      "aliases": [
+        "Point Blank"
+      ]
+    },
+    {
+      "name": "Acossado",
+      "years": "1960",
+      "aliases": [
+        "À bout de souffle",
+        "Breathless"
+      ]
+    },
+    {
+      "name": "Adivinhe Quem Vem para Jantar",
+      "years": "1967",
+      "aliases": [
+        "Guess Who's Coming to Dinner"
+      ]
+    },
+    {
+      "name": "Alfie - O Sedutor",
+      "years": "1966",
+      "aliases": [
+        "Alfie"
+      ]
+    },
+    {
+      "name": "Alphaville",
+      "years": "1965",
+      "aliases": []
+    },
+    {
+      "name": "Amor, Sublime Amor",
+      "years": "1961",
+      "aliases": [
+        "West Side Story"
+      ]
+    },
+    {
+      "name": "Andrei Rublev",
+      "years": "1966",
+      "aliases": [
+        "Andrey Rublev"
+      ]
+    },
+    {
+      "name": "Ano Passado em Marienbad",
+      "years": "1961",
+      "aliases": [
+        "L'Année dernière à Marienbad",
+        "Last Year at Marienbad"
+      ]
+    },
+    {
+      "name": "As Aventuras de Tom Jones",
+      "years": "1963",
+      "aliases": [
+        "Tom Jones"
+      ]
+    },
+    {
+      "name": "As Mãos Sobre a Cidade",
+      "years": "1963",
+      "aliases": [
+        "Le mani sulla città",
+        "Hands Over the City"
+      ]
+    },
+    {
+      "name": "Assalto ao Trem Pagador",
+      "years": "1962",
+      "aliases": []
+    },
+    {
+      "name": "Atirem no Pianista",
+      "years": "1960",
+      "aliases": [
+        "Tirez sur le pianiste",
+        "Shoot the Piano Player"
+      ]
+    },
+    {
+      "name": "Através de um Espelho",
+      "years": "1961",
+      "aliases": [
+        "Såsom i en spegel",
+        "Through a Glass Darkly"
+      ]
+    },
+    {
+      "name": "Bando à Parte",
+      "years": "1964",
+      "aliases": [
+        "Bande à part",
+        "Band of Outsiders"
+      ]
+    },
+    {
+      "name": "Barbarella",
+      "years": "1968",
+      "aliases": []
+    },
+    {
+      "name": "Beijos Roubados",
+      "years": "1968",
+      "aliases": [
+        "Baisers volés",
+        "Stolen Kisses"
+      ]
+    },
+    {
+      "name": "Blow-Up - Depois Daquele Beijo",
+      "years": "1966",
+      "aliases": [
+        "Blowup",
+        "Blow-Up"
+      ]
+    },
+    {
+      "name": "Bonequinha de Luxo",
+      "years": "1961",
+      "aliases": [
+        "Breakfast at Tiffany's"
+      ]
+    },
+    {
+      "name": "Bonnie e Clyde - Uma Rajada de Balas",
+      "years": "1967",
+      "aliases": [
+        "Bonnie and Clyde"
+      ]
+    },
+    {
+      "name": "Bravura Indômita",
+      "years": "1969",
+      "aliases": [
+        "True Grit"
+      ]
+    },
+    {
+      "name": "Bullitt",
+      "years": "1968",
+      "aliases": []
+    },
+    {
+      "name": "Butch Cassidy",
+      "years": "1969",
+      "aliases": [
+        "Butch Cassidy and the Sundance Kid"
+      ]
+    },
+    {
+      "name": "Cat Ballou - Dívida de Sangue",
+      "years": "1965",
+      "aliases": [
+        "Cat Ballou"
+      ]
+    },
+    {
+      "name": "Céu e Inferno",
+      "years": "1963",
+      "aliases": [
+        "Tengoku to jigoku",
+        "High and Low"
+      ]
+    },
+    {
+      "name": "Charada",
+      "years": "1963",
+      "aliases": [
+        "Charade"
+      ]
+    },
+    {
+      "name": "Chitty Chitty Bang Bang",
+      "years": "1968",
+      "aliases": [
+        "O Calhambeque Mágico"
+      ]
+    },
+    {
+      "name": "Clamor do Sexo",
+      "years": "1961",
+      "aliases": [
+        "Splendor in the Grass"
+      ]
+    },
+    {
+      "name": "Cléo das 5 às 7",
+      "years": "1962",
+      "aliases": [
+        "Cléo de 5 à 7",
+        "Cleo from 5 to 7"
+      ]
+    },
+    {
+      "name": "Cleópatra",
+      "years": "1963",
+      "aliases": []
+    },
+    {
+      "name": "Com 007 Só se Vive Duas Vezes",
+      "years": "1967",
+      "aliases": [
+        "You Only Live Twice"
+      ]
+    },
+    {
+      "name": "Deu a Louca no Mundo",
+      "years": "1963",
+      "aliases": [
+        "It's a Mad, Mad, Mad, Mad World"
+      ]
+    },
+    {
+      "name": "Desafio à Corrupção",
+      "years": "1961",
+      "aliases": [
+        "The Hustler"
+      ]
+    },
+    {
+      "name": "Deserto Vermelho",
+      "years": "1964",
+      "aliases": [
+        "Il deserto rosso",
+        "Red Desert"
+      ]
+    },
+    {
+      "name": "Deus e o Diabo na Terra do Sol",
+      "years": "1964",
+      "aliases": [
+        "Black God, White Devil"
+      ]
+    },
+    {
+      "name": "Django",
+      "years": "1966",
+      "aliases": []
+    },
+    {
+      "name": "Doutor Jivago",
+      "years": "1965",
+      "aliases": [
+        "Doctor Zhivago"
+      ]
+    },
+    {
+      "name": "Dr. Fantástico",
+      "years": "1964",
+      "aliases": [
+        "Dr. Strangelove"
+      ]
+    },
+    {
+      "name": "Duas Garotas Românticas",
+      "years": "1967",
+      "aliases": [
+        "Les Demoiselles de Rochefort",
+        "The Young Girls of Rochefort"
+      ]
+    },
+    {
+      "name": "Duas ou Três Coisas que Eu Sei Dela",
+      "years": "1967",
+      "aliases": [
+        "2 ou 3 choses que je sais d'elle",
+        "Two or Three Things I Know About Her"
+      ]
+    },
+    {
+      "name": "El Cid",
+      "years": "1961",
+      "aliases": []
+    },
+    {
+      "name": "Era Uma Vez no Oeste",
+      "years": "1968",
+      "aliases": [
+        "C'era una volta il West",
+        "Once Upon a Time in the West"
+      ]
+    },
+    {
+      "name": "Faces",
+      "years": "1968",
+      "aliases": []
+    },
+    {
+      "name": "Fahrenheit 451",
+      "years": "1966",
+      "aliases": []
+    },
+    {
+      "name": "Falstaff - O Toque da Meia-Noite",
+      "years": "1965",
+      "aliases": [
+        "Campanadas a medianoche",
+        "Chimes at Midnight"
+      ]
+    },
+    {
+      "name": "Fugindo do Inferno",
+      "years": "1963",
+      "aliases": [
+        "The Great Escape"
+      ]
+    },
+    {
+      "name": "Harakiri",
+      "years": "1962",
+      "aliases": [
+        "Seppuku"
+      ]
+    },
+    {
+      "name": "Hud - O Mais Selvagem Entre Mil",
+      "years": "1963",
+      "aliases": [
+        "Hud"
+      ]
+    },
+    {
+      "name": "Infâmia",
+      "years": "1961",
+      "aliases": [
+        "The Children's Hour"
+      ]
+    },
+    {
+      "name": "Jules e Jim - Uma Mulher para Dois",
+      "years": "1962",
+      "aliases": [
+        "Jules et Jim",
+        "Jules and Jim"
+      ]
+    },
+    {
+      "name": "Julgamento em Nuremberg",
+      "years": "1961",
+      "aliases": [
+        "Judgment at Nuremberg"
+      ]
+    },
+    {
+      "name": "Julieta dos Espíritos",
+      "years": "1965",
+      "aliases": [
+        "Giulietta degli spiriti",
+        "Juliet of the Spirits"
+      ]
+    },
+    {
+      "name": "Lawrence da Arábia",
+      "years": "1962",
+      "aliases": [
+        "Lawrence of Arabia"
+      ]
+    },
+    {
+      "name": "Lolita",
+      "years": "1962",
+      "aliases": []
+    },
+    {
+      "name": "Macunaíma",
+      "years": "1969",
+      "aliases": []
+    },
+    {
+      "name": "Marnie, Confissões de uma Ladra",
+      "years": "1964",
+      "aliases": [
+        "Marnie"
+      ]
+    },
+    {
+      "name": "Mary Poppins",
+      "years": "1964",
+      "aliases": []
+    },
+    {
+      "name": "Masculino, Feminino",
+      "years": "1966",
+      "aliases": [
+        "Masculin Féminin"
+      ]
+    },
+    {
+      "name": "Matou a Família e Foi ao Cinema",
+      "years": "1969",
+      "aliases": []
+    },
+    {
+      "name": "Meu Ódio Será Sua Herança",
+      "years": "1969",
+      "aliases": [
+        "The Wild Bunch"
+      ]
+    },
+    {
+      "name": "Minha Bela Dama",
+      "years": "1964",
+      "aliases": [
+        "My Fair Lady"
+      ]
+    },
+    {
+      "name": "Minha Noite com Ela",
+      "years": "1969",
+      "aliases": [
+        "Ma nuit chez Maud",
+        "My Night at Maud's"
+      ]
+    },
+    {
+      "name": "Mogli: O Menino Lobo",
+      "years": "1967",
+      "aliases": [
+        "The Jungle Book"
+      ]
+    },
+    {
+      "name": "Moscou contra 007",
+      "years": "1963",
+      "aliases": [
+        "From Russia with Love"
+      ]
+    },
+    {
+      "name": "No Calor da Noite",
+      "years": "1967",
+      "aliases": [
+        "In the Heat of the Night"
+      ]
+    },
+    {
+      "name": "O Álamo",
+      "years": "1960",
+      "aliases": [
+        "The Alamo"
+      ]
+    },
+    {
+      "name": "O Anjo Exterminador",
+      "years": "1962",
+      "aliases": [
+        "El ángel exterminador",
+        "The Exterminating Angel"
+      ]
+    },
+    {
+      "name": "O Baile dos Bombeiros",
+      "years": "1967",
+      "aliases": [
+        "Hoří, má panenko",
+        "The Firemen's Ball"
+      ]
+    },
+    {
+      "name": "O Bandido da Luz Vermelha",
+      "years": "1968",
+      "aliases": []
+    },
+    {
+      "name": "O Bebê de Rosemary",
+      "years": "1968",
+      "aliases": [
+        "Rosemary's Baby"
+      ]
+    },
+    {
+      "name": "O Cabo do Medo",
+      "years": "1962",
+      "aliases": [
+        "Cape Fear",
+        "Círculo do Medo"
+      ]
+    },
+    {
+      "name": "O Caso Thomas Crown",
+      "years": "1968",
+      "aliases": [
+        "The Thomas Crown Affair"
+      ]
+    },
+    {
+      "name": "O Colecionador",
+      "years": "1965",
+      "aliases": [
+        "The Collector"
+      ]
+    },
+    {
+      "name": "O Corvo",
+      "years": "1963",
+      "aliases": [
+        "The Raven"
+      ]
+    },
+    {
+      "name": "O Demônio das Onze Horas",
+      "years": "1965",
+      "aliases": [
+        "Pierrot le Fou"
+      ]
+    },
+    {
+      "name": "O Desafio das Águias",
+      "years": "1968",
+      "aliases": [
+        "Where Eagles Dare"
+      ]
+    },
+    {
+      "name": "O Desprezo",
+      "years": "1963",
+      "aliases": [
+        "Le Mépris",
+        "Contempt"
+      ]
+    },
+    {
+      "name": "O Dragão da Maldade contra o Santo Guerreiro",
+      "years": "1969",
+      "aliases": [
+        "Antonio das Mortes"
+      ]
+    },
+    {
+      "name": "O Eclipse",
+      "years": "1962",
+      "aliases": [
+        "L'Eclisse"
+      ]
+    },
+    {
+      "name": "O Espião que Saiu do Frio",
+      "years": "1965",
+      "aliases": [
+        "The Spy Who Came in from the Cold"
+      ]
+    },
+    {
+      "name": "O Estrangulador de Boston",
+      "years": "1968",
+      "aliases": [
+        "The Boston Strangler"
+      ]
+    },
+    {
+      "name": "O Evangelho Segundo São Mateus",
+      "years": "1964",
+      "aliases": [
+        "Il vangelo secondo Matteo",
+        "The Gospel According to St. Matthew"
+      ]
+    },
+    {
+      "name": "O Exército das Sombras",
+      "years": "1969",
+      "aliases": [
+        "L'Armée des ombres",
+        "Army of Shadows"
+      ]
+    },
+    {
+      "name": "O Homem de Alcatraz",
+      "years": "1962",
+      "aliases": [
+        "Birdman of Alcatraz"
+      ]
+    },
+    {
+      "name": "O Homem que Matou o Facínora",
+      "years": "1962",
+      "aliases": [
+        "The Man Who Shot Liberty Valance"
+      ]
+    },
+    {
+      "name": "O Homem que Não Vendeu Sua Alma",
+      "years": "1966",
+      "aliases": [
+        "A Man for All Seasons"
+      ]
+    },
+    {
+      "name": "O Incrível Exército de Brancaleone",
+      "years": "1966",
+      "aliases": [
+        "L'armata Brancaleone",
+        "For Love and Gold"
+      ]
+    },
+    {
+      "name": "O Leão no Inverno",
+      "years": "1968",
+      "aliases": [
+        "The Lion in Winter"
+      ]
+    },
+    {
+      "name": "O Leopardo",
+      "years": "1963",
+      "aliases": [
+        "Il Gattopardo",
+        "The Leopard"
+      ]
+    },
+    {
+      "name": "O Mais Longo dos Dias",
+      "years": "1962",
+      "aliases": [
+        "The Longest Day"
+      ]
+    },
+    {
+      "name": "O Milagre de Anne Sullivan",
+      "years": "1962",
+      "aliases": [
+        "The Miracle Worker"
+      ]
+    },
+    {
+      "name": "O Pagador de Promessas",
+      "years": "1962",
+      "aliases": []
+    },
+    {
+      "name": "O Planeta dos Macacos",
+      "years": "1968",
+      "aliases": [
+        "Planet of the Apes"
+      ]
+    },
+    {
+      "name": "O Processo",
+      "years": "1962",
+      "aliases": [
+        "Le Procès",
+        "The Trial"
+      ]
+    },
+    {
+      "name": "O Professor Aloprado",
+      "years": "1963",
+      "aliases": [
+        "The Nutty Professor"
+      ]
+    },
+    {
+      "name": "O Que Terá Acontecido a Baby Jane?",
+      "years": "1962",
+      "aliases": [
+        "What Ever Happened to Baby Jane?"
+      ]
+    },
+    {
+      "name": "O Samurai",
+      "years": "1967",
+      "aliases": [
+        "Le Samouraï"
+      ]
+    },
+    {
+      "name": "O Segredo das Margaridas",
+      "years": "1966",
+      "aliases": [
+        "Sedmikrásky",
+        "Daisies"
+      ]
+    },
+    {
+      "name": "O Silêncio",
+      "years": "1963",
+      "aliases": [
+        "Tystnaden",
+        "The Silence"
+      ]
+    },
+    {
+      "name": "O Sol é para Todos",
+      "years": "1962",
+      "aliases": [
+        "To Kill a Mockingbird"
+      ]
+    },
+    {
+      "name": "O Sol por Testemunha",
+      "years": "1960",
+      "aliases": [
+        "Plein Soleil",
+        "Purple Noon"
+      ]
+    },
+    {
+      "name": "Oliver!",
+      "years": "1968",
+      "aliases": []
+    },
+    {
+      "name": "Operação Cupido",
+      "years": "1961",
+      "aliases": [
+        "The Parent Trap"
+      ]
+    },
+    {
+      "name": "Os Canhões de Navarone",
+      "years": "1961",
+      "aliases": [
+        "The Guns of Navarone"
+      ]
+    },
+    {
+      "name": "Os Desajustados",
+      "years": "1961",
+      "aliases": [
+        "The Misfits"
+      ]
+    },
+    {
+      "name": "Os Deuses Malditos",
+      "years": "1969",
+      "aliases": [
+        "La caduta degli dei",
+        "The Damned"
+      ]
+    },
+    {
+      "name": "Os Doze Condenados",
+      "years": "1967",
+      "aliases": [
+        "The Dirty Dozen"
+      ]
+    },
+    {
+      "name": "Os Fuzis",
+      "years": "1964",
+      "aliases": []
+    },
+    {
+      "name": "Os Guardas-Chuvas do Amor",
+      "years": "1964",
+      "aliases": [
+        "Les Parapluies de Cherbourg",
+        "The Umbrellas of Cherbourg"
+      ]
+    },
+    {
+      "name": "Os Inocentes",
+      "years": "1961",
+      "aliases": [
+        "The Innocents"
+      ]
+    },
+    {
+      "name": "Os Olhos Sem Rosto",
+      "years": "1960",
+      "aliases": [
+        "Les Yeux sans visage",
+        "Eyes Without a Face"
+      ]
+    },
+    {
+      "name": "Os Pássaros",
+      "years": "1963",
+      "aliases": [
+        "The Birds"
+      ]
+    },
+    {
+      "name": "Os Produtores",
+      "years": "1967",
+      "aliases": [
+        "The Producers"
+      ]
+    },
+    {
+      "name": "Os Profissionais",
+      "years": "1966",
+      "aliases": [
+        "The Professionals"
+      ]
+    },
+    {
+      "name": "Os Reis do Iê-Iê-Iê",
+      "years": "1964",
+      "aliases": [
+        "A Hard Day's Night"
+      ]
+    },
+    {
+      "name": "Os Sete Homens e um Destino",
+      "years": "1960",
+      "aliases": [
+        "The Magnificent Seven"
+      ]
+    },
+    {
+      "name": "Perdidos na Noite",
+      "years": "1969",
+      "aliases": [
+        "Midnight Cowboy"
+      ]
+    },
+    {
+      "name": "Persona",
+      "years": "1966",
+      "aliases": [
+        "Quando Duas Mulheres Pecam"
+      ]
+    },
+    {
+      "name": "Playtime - Tempo de Diversão",
+      "years": "1967",
+      "aliases": [
+        "PlayTime"
+      ]
+    },
+    {
+      "name": "Por um Punhado de Dólares",
+      "years": "1964",
+      "aliases": [
+        "Per un pugno di dollari",
+        "A Fistful of Dollars"
+      ]
+    },
+    {
+      "name": "Por uns Dólares a Mais",
+      "years": "1965",
+      "aliases": [
+        "Per qualche dollaro in più",
+        "For a Few Dollars More"
+      ]
+    },
+    {
+      "name": "Psicose",
+      "years": "1960",
+      "aliases": [
+        "Psycho"
+      ]
+    },
+    {
+      "name": "Queimada!",
+      "years": "1969",
+      "aliases": [
+        "Burn!"
+      ]
+    },
+    {
+      "name": "Quem Tem Medo de Virginia Woolf?",
+      "years": "1966",
+      "aliases": [
+        "Who's Afraid of Virginia Woolf?"
+      ]
+    },
+    {
+      "name": "Querida",
+      "years": "1965",
+      "aliases": [
+        "Darling"
+      ]
+    },
+    {
+      "name": "Rebeldia Indomável",
+      "years": "1967",
+      "aliases": [
+        "Cool Hand Luke"
+      ]
+    },
+    {
+      "name": "Repulsa ao Sexo",
+      "years": "1965",
+      "aliases": [
+        "Repulsion"
+      ]
+    },
+    {
+      "name": "Rocco e Seus Irmãos",
+      "years": "1960",
+      "aliases": [
+        "Rocco e i suoi fratelli",
+        "Rocco and His Brothers"
+      ]
+    },
+    {
+      "name": "Romeu e Julieta",
+      "years": "1968",
+      "aliases": [
+        "Romeo and Juliet"
+      ]
+    },
+    {
+      "name": "Sanjuro",
+      "years": "1962",
+      "aliases": [
+        "Tsubaki Sanjūrō"
+      ]
+    },
+    {
+      "name": "São Paulo, Sociedade Anônima",
+      "years": "1965",
+      "aliases": []
+    },
+    {
+      "name": "Satyricon",
+      "years": "1969",
+      "aliases": [
+        "Fellini Satyricon"
+      ]
+    },
+    {
+      "name": "Se Meu Apartamento Falasse",
+      "years": "1960",
+      "aliases": [
+        "The Apartment"
+      ]
+    },
+    {
+      "name": "Se Meu Fusca Falasse",
+      "years": "1968",
+      "aliases": [
+        "The Love Bug"
+      ]
+    },
+    {
+      "name": "Se...",
+      "years": "1968",
+      "aliases": [
+        "If...."
+      ]
+    },
+    {
+      "name": "Sem Destino",
+      "years": "1969",
+      "aliases": [
+        "Easy Rider"
+      ]
+    },
+    {
+      "name": "Sob o Domínio do Mal",
+      "years": "1962",
+      "aliases": [
+        "The Manchurian Candidate"
+      ]
+    },
+    {
+      "name": "Socorro!",
+      "years": "1965",
+      "aliases": [
+        "Help!"
+      ]
+    },
+    {
+      "name": "Spartacus",
+      "years": "1960",
+      "aliases": []
+    },
+    {
+      "name": "Submarino Amarelo",
+      "years": "1968",
+      "aliases": [
+        "Yellow Submarine"
+      ]
+    },
+    {
+      "name": "Teorema",
+      "years": "1968",
+      "aliases": []
+    },
+    {
+      "name": "Terra em Transe",
+      "years": "1967",
+      "aliases": []
+    },
+    {
+      "name": "Todas as Mulheres do Mundo",
+      "years": "1966",
+      "aliases": []
+    },
+    {
+      "name": "Topázio",
+      "years": "1969",
+      "aliases": [
+        "Topaz"
+      ]
+    },
+    {
+      "name": "Trens Estreitamente Vigiados",
+      "years": "1966",
+      "aliases": [
+        "Ostře sledované vlaky",
+        "Closely Watched Trains"
+      ]
+    },
+    {
+      "name": "Três Homens em Conflito",
+      "years": "1966",
+      "aliases": [
+        "Il buono, il brutto, il cattivo",
+        "The Good, the Bad and the Ugly",
+        "O Bom, o Mau e o Feio"
+      ]
+    },
+    {
+      "name": "Um Clarão nas Trevas",
+      "years": "1967",
+      "aliases": [
+        "Wait Until Dark"
+      ]
+    },
+    {
+      "name": "Um Estranho Casal",
+      "years": "1968",
+      "aliases": [
+        "The Odd Couple"
+      ]
+    },
+    {
+      "name": "Um Golpe à Italiana",
+      "years": "1969",
+      "aliases": [
+        "The Italian Job"
+      ]
+    },
+    {
+      "name": "Um Homem, Uma Mulher",
+      "years": "1966",
+      "aliases": [
+        "Un homme et une femme",
+        "A Man and a Woman"
+      ]
+    },
+    {
+      "name": "Um Tiro no Escuro",
+      "years": "1964",
+      "aliases": [
+        "A Shot in the Dark"
+      ]
+    },
+    {
+      "name": "Vendaval na Jamaica",
+      "years": "1965",
+      "aliases": [
+        "A High Wind in Jamaica"
+      ]
+    },
+    {
+      "name": "Vergonha",
+      "years": "1968",
+      "aliases": [
+        "Skammen",
+        "Shame"
+      ]
+    },
+    {
+      "name": "Viagem Fantástica",
+      "years": "1966",
+      "aliases": [
+        "Fantastic Voyage"
+      ]
+    },
+    {
+      "name": "Vidas Secas",
+      "years": "1963",
+      "aliases": []
+    },
+    {
+      "name": "Viridiana",
+      "years": "1961",
+      "aliases": []
+    },
+    {
+      "name": "Viva Maria!",
+      "years": "1965",
+      "aliases": []
+    },
+    {
+      "name": "Viver a Vida",
+      "years": "1962",
+      "aliases": [
+        "Vivre sa vie",
+        "My Life to Live"
+      ]
+    },
+    {
+      "name": "Weekend à Francesa",
+      "years": "1967",
+      "aliases": [
+        "Week-End"
+      ]
+    },
+    {
+      "name": "Yojimbo, o Guarda-Costas",
+      "years": "1961",
+      "aliases": [
+        "Yojimbo"
+      ]
+    },
+    {
+      "name": "Z",
+      "years": "1969",
+      "aliases": []
+    },
+    {
+      "name": "Zorba, o Grego",
+      "years": "1964",
+      "aliases": [
+        "Zorba the Greek"
+      ]
+    },
+    {
+      "name": "Zulu",
+      "years": "1964",
+      "aliases": []
+    }
+  ]
+}

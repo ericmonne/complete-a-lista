@@ -1,0 +1,1417 @@
+{
+  "slug": "200-filmes-ate-1959",
+  "title": "Filmes até 1959",
+  "category": "Cinema",
+  "subcategory": "Filmes",
+  "language": "pt",
+  "yearsLabel": "Ano",
+  "description": "Filmes clássicos e marcantes do cinema lançados até 1959, com ano de estreia original e títulos em português e no original.",
+  "tags": [
+    "cinema",
+    "filmes",
+    "classicos",
+    "anos 1950"
+  ],
+  "items": [
+    {
+      "name": "12 Homens e uma Sentença",
+      "years": "1957",
+      "aliases": [
+        "12 Angry Men",
+        "Doze Homens e uma Sentença"
+      ]
+    },
+    {
+      "name": "20.000 Léguas Submarinas",
+      "years": "1954",
+      "aliases": [
+        "20,000 Leagues Under the Sea",
+        "Vinte Mil Léguas Submarinas"
+      ]
+    },
+    {
+      "name": "A Bela Adormecida",
+      "years": "1959",
+      "aliases": [
+        "Sleeping Beauty"
+      ]
+    },
+    {
+      "name": "A Bela e a Fera",
+      "years": "1946",
+      "aliases": [
+        "La Belle et la Bête",
+        "Beauty and the Beast"
+      ]
+    },
+    {
+      "name": "A Caixa de Pandora",
+      "years": "1929",
+      "aliases": [
+        "Die Büchse der Pandora",
+        "Pandora's Box"
+      ]
+    },
+    {
+      "name": "A Canção da Estrada",
+      "years": "1955",
+      "aliases": [
+        "Pather Panchali"
+      ]
+    },
+    {
+      "name": "A Casa de Cera",
+      "years": "1953",
+      "aliases": [
+        "House of Wax"
+      ]
+    },
+    {
+      "name": "A Dama de Shanghai",
+      "years": "1947",
+      "aliases": [
+        "The Lady from Shanghai"
+      ]
+    },
+    {
+      "name": "A Dama e o Vagabundo",
+      "years": "1955",
+      "aliases": [
+        "Lady and the Tramp"
+      ]
+    },
+    {
+      "name": "A Dama Oculta",
+      "years": "1938",
+      "aliases": [
+        "The Lady Vanishes"
+      ]
+    },
+    {
+      "name": "A Estrada da Vida",
+      "years": "1954",
+      "aliases": [
+        "La Strada"
+      ]
+    },
+    {
+      "name": "A Felicidade Não se Compra",
+      "years": "1946",
+      "aliases": [
+        "It's a Wonderful Life"
+      ]
+    },
+    {
+      "name": "A Fortaleza Escondida",
+      "years": "1958",
+      "aliases": [
+        "Kakushi toride no san akunin",
+        "The Hidden Fortress"
+      ]
+    },
+    {
+      "name": "A General",
+      "years": "1926",
+      "aliases": [
+        "The General"
+      ]
+    },
+    {
+      "name": "A Grande Ilusão",
+      "years": "1937",
+      "aliases": [
+        "La Grande Illusion",
+        "The Grand Illusion"
+      ]
+    },
+    {
+      "name": "A Guerra dos Mundos",
+      "years": "1953",
+      "aliases": [
+        "The War of the Worlds",
+        "Guerra dos Mundos"
+      ]
+    },
+    {
+      "name": "A Malvada",
+      "years": "1950",
+      "aliases": [
+        "All About Eve"
+      ]
+    },
+    {
+      "name": "A Marca da Maldade",
+      "years": "1958",
+      "aliases": [
+        "Touch of Evil"
+      ]
+    },
+    {
+      "name": "A Mulher Faz o Homem",
+      "years": "1939",
+      "aliases": [
+        "Mr. Smith Goes to Washington"
+      ]
+    },
+    {
+      "name": "A Múmia",
+      "years": "1932",
+      "aliases": [
+        "The Mummy"
+      ]
+    },
+    {
+      "name": "A Noiva de Frankenstein",
+      "years": "1935",
+      "aliases": [
+        "Bride of Frankenstein"
+      ]
+    },
+    {
+      "name": "A Paixão de Joana d'Arc",
+      "years": "1928",
+      "aliases": [
+        "La Passion de Jeanne d'Arc",
+        "The Passion of Joan of Arc"
+      ]
+    },
+    {
+      "name": "A Ponte do Rio Kwai",
+      "years": "1957",
+      "aliases": [
+        "The Bridge on the River Kwai"
+      ]
+    },
+    {
+      "name": "A Princesa e o Plebeu",
+      "years": "1953",
+      "aliases": [
+        "Roman Holiday"
+      ]
+    },
+    {
+      "name": "A Regra do Jogo",
+      "years": "1939",
+      "aliases": [
+        "La Règle du jeu",
+        "The Rules of the Game"
+      ]
+    },
+    {
+      "name": "A Sombra de uma Dúvida",
+      "years": "1943",
+      "aliases": [
+        "Shadow of a Doubt"
+      ]
+    },
+    {
+      "name": "A Última Gargalhada",
+      "years": "1924",
+      "aliases": [
+        "Der letzte Mann",
+        "The Last Laugh"
+      ]
+    },
+    {
+      "name": "A Um Passo da Eternidade",
+      "years": "1953",
+      "aliases": [
+        "From Here to Eternity"
+      ]
+    },
+    {
+      "name": "A Volta ao Mundo em 80 Dias",
+      "years": "1956",
+      "aliases": [
+        "Around the World in 80 Days"
+      ]
+    },
+    {
+      "name": "À Beira do Abismo",
+      "years": "1946",
+      "aliases": [
+        "The Big Sleep"
+      ]
+    },
+    {
+      "name": "À Meia-Luz",
+      "years": "1944",
+      "aliases": [
+        "Gaslight"
+      ]
+    },
+    {
+      "name": "Aconteceu Naquela Noite",
+      "years": "1934",
+      "aliases": [
+        "It Happened One Night"
+      ]
+    },
+    {
+      "name": "Alexander Nevsky",
+      "years": "1938",
+      "aliases": [
+        "Aleksandr Nevskiy"
+      ]
+    },
+    {
+      "name": "Alice no País das Maravilhas",
+      "years": "1951",
+      "aliases": [
+        "Alice in Wonderland"
+      ]
+    },
+    {
+      "name": "Alma em Suplício",
+      "years": "1945",
+      "aliases": [
+        "Mildred Pierce"
+      ]
+    },
+    {
+      "name": "Anatomia de um Crime",
+      "years": "1959",
+      "aliases": [
+        "Anatomy of a Murder"
+      ]
+    },
+    {
+      "name": "As Aventuras de Robin Hood",
+      "years": "1938",
+      "aliases": [
+        "The Adventures of Robin Hood"
+      ]
+    },
+    {
+      "name": "As Diabólicas",
+      "years": "1955",
+      "aliases": [
+        "Les Diaboliques",
+        "Diabolique"
+      ]
+    },
+    {
+      "name": "As Férias do Sr. Hulot",
+      "years": "1953",
+      "aliases": [
+        "Les Vacances de Monsieur Hulot",
+        "Monsieur Hulot's Holiday"
+      ]
+    },
+    {
+      "name": "As Vinhas da Ira",
+      "years": "1940",
+      "aliases": [
+        "The Grapes of Wrath"
+      ]
+    },
+    {
+      "name": "Asas",
+      "years": "1927",
+      "aliases": [
+        "Wings"
+      ]
+    },
+    {
+      "name": "Assim Caminha a Humanidade",
+      "years": "1956",
+      "aliases": [
+        "Giant"
+      ]
+    },
+    {
+      "name": "Aurora",
+      "years": "1927",
+      "aliases": [
+        "Sunrise: A Song of Two Humans",
+        "Sunrise"
+      ]
+    },
+    {
+      "name": "Bambi",
+      "years": "1942",
+      "aliases": []
+    },
+    {
+      "name": "Ben-Hur",
+      "years": "1959",
+      "aliases": []
+    },
+    {
+      "name": "Branca de Neve e os Sete Anões",
+      "years": "1937",
+      "aliases": [
+        "Snow White and the Seven Dwarfs"
+      ]
+    },
+    {
+      "name": "Cantando na Chuva",
+      "years": "1952",
+      "aliases": [
+        "Singin' in the Rain"
+      ]
+    },
+    {
+      "name": "Casablanca",
+      "years": "1942",
+      "aliases": []
+    },
+    {
+      "name": "Cidadão Kane",
+      "years": "1941",
+      "aliases": [
+        "Citizen Kane"
+      ]
+    },
+    {
+      "name": "Cinderela",
+      "years": "1950",
+      "aliases": [
+        "Cinderella"
+      ]
+    },
+    {
+      "name": "Cinzas e Diamantes",
+      "years": "1958",
+      "aliases": [
+        "Popiół i diament",
+        "Ashes and Diamonds"
+      ]
+    },
+    {
+      "name": "Como Era Verde o Meu Vale",
+      "years": "1941",
+      "aliases": [
+        "How Green Was My Valley"
+      ]
+    },
+    {
+      "name": "Contos da Lua Vaga",
+      "years": "1953",
+      "aliases": [
+        "Ugetsu Monogatari",
+        "Ugetsu"
+      ]
+    },
+    {
+      "name": "Crepúsculo dos Deuses",
+      "years": "1950",
+      "aliases": [
+        "Sunset Boulevard",
+        "Sunset Blvd."
+      ]
+    },
+    {
+      "name": "De Ilusão Também se Vive",
+      "years": "1947",
+      "aliases": [
+        "Miracle on 34th Street"
+      ]
+    },
+    {
+      "name": "Depois do Vendaval",
+      "years": "1952",
+      "aliases": [
+        "The Quiet Man"
+      ]
+    },
+    {
+      "name": "Diabo a Quatro",
+      "years": "1933",
+      "aliases": [
+        "Duck Soup"
+      ]
+    },
+    {
+      "name": "Disque M para Matar",
+      "years": "1954",
+      "aliases": [
+        "Dial M for Murder"
+      ]
+    },
+    {
+      "name": "Do Mundo Nada se Leva",
+      "years": "1938",
+      "aliases": [
+        "You Can't Take It with You"
+      ]
+    },
+    {
+      "name": "Drácula",
+      "years": "1931",
+      "aliases": []
+    },
+    {
+      "name": "Dumbo",
+      "years": "1941",
+      "aliases": []
+    },
+    {
+      "name": "E o Vento Levou",
+      "years": "1939",
+      "aliases": [
+        "Gone with the Wind"
+      ]
+    },
+    {
+      "name": "Em Busca do Ouro",
+      "years": "1925",
+      "aliases": [
+        "The Gold Rush"
+      ]
+    },
+    {
+      "name": "Era Uma Vez em Tóquio",
+      "years": "1953",
+      "aliases": [
+        "Tokyo Monogatari",
+        "Tokyo Story"
+      ]
+    },
+    {
+      "name": "Fantasia",
+      "years": "1940",
+      "aliases": []
+    },
+    {
+      "name": "Farrapo Humano",
+      "years": "1945",
+      "aliases": [
+        "The Lost Weekend"
+      ]
+    },
+    {
+      "name": "Festim Diabólico",
+      "years": "1948",
+      "aliases": [
+        "Rope"
+      ]
+    },
+    {
+      "name": "Frankenstein",
+      "years": "1931",
+      "aliases": []
+    },
+    {
+      "name": "Freaks",
+      "years": "1932",
+      "aliases": [
+        "Monstros"
+      ]
+    },
+    {
+      "name": "Fúria Sanguinária",
+      "years": "1949",
+      "aliases": [
+        "White Heat"
+      ]
+    },
+    {
+      "name": "Gata em Teto de Zinco Quente",
+      "years": "1958",
+      "aliases": [
+        "Cat on a Hot Tin Roof"
+      ]
+    },
+    {
+      "name": "Gigi",
+      "years": "1958",
+      "aliases": []
+    },
+    {
+      "name": "Glória Feita de Sangue",
+      "years": "1957",
+      "aliases": [
+        "Paths of Glory"
+      ]
+    },
+    {
+      "name": "Godzilla",
+      "years": "1954",
+      "aliases": [
+        "Gojira"
+      ]
+    },
+    {
+      "name": "Grande Hotel",
+      "years": "1932",
+      "aliases": [
+        "Grand Hotel"
+      ]
+    },
+    {
+      "name": "Grandes Esperanças",
+      "years": "1946",
+      "aliases": [
+        "Great Expectations"
+      ]
+    },
+    {
+      "name": "Hamlet",
+      "years": "1948",
+      "aliases": []
+    },
+    {
+      "name": "Hiroshima, Meu Amor",
+      "years": "1959",
+      "aliases": [
+        "Hiroshima mon amour"
+      ]
+    },
+    {
+      "name": "Interlúdio",
+      "years": "1946",
+      "aliases": [
+        "Notorious"
+      ]
+    },
+    {
+      "name": "Intolerância",
+      "years": "1916",
+      "aliases": [
+        "Intolerance"
+      ]
+    },
+    {
+      "name": "Intriga Internacional",
+      "years": "1959",
+      "aliases": [
+        "North by Northwest"
+      ]
+    },
+    {
+      "name": "Janela Indiscreta",
+      "years": "1954",
+      "aliases": [
+        "Rear Window"
+      ]
+    },
+    {
+      "name": "Jejum de Amor",
+      "years": "1940",
+      "aliases": [
+        "His Girl Friday"
+      ]
+    },
+    {
+      "name": "Juventude Transviada",
+      "years": "1955",
+      "aliases": [
+        "Rebel Without a Cause"
+      ]
+    },
+    {
+      "name": "King Kong",
+      "years": "1933",
+      "aliases": []
+    },
+    {
+      "name": "Ladrão de Casaca",
+      "years": "1955",
+      "aliases": [
+        "To Catch a Thief"
+      ]
+    },
+    {
+      "name": "Ladrões de Bicicleta",
+      "years": "1948",
+      "aliases": [
+        "Ladri di biciclette",
+        "Bicycle Thieves"
+      ]
+    },
+    {
+      "name": "Laura",
+      "years": "1944",
+      "aliases": []
+    },
+    {
+      "name": "Levada da Breca",
+      "years": "1938",
+      "aliases": [
+        "Bringing Up Baby"
+      ]
+    },
+    {
+      "name": "Limite",
+      "years": "1931",
+      "aliases": []
+    },
+    {
+      "name": "Luzes da Cidade",
+      "years": "1931",
+      "aliases": [
+        "City Lights"
+      ]
+    },
+    {
+      "name": "Luzes da Ribalta",
+      "years": "1952",
+      "aliases": [
+        "Limelight"
+      ]
+    },
+    {
+      "name": "M, o Vampiro de Dusseldorf",
+      "years": "1931",
+      "aliases": [
+        "M",
+        "M - Eine Stadt sucht einen Mörder"
+      ]
+    },
+    {
+      "name": "Marty",
+      "years": "1955",
+      "aliases": []
+    },
+    {
+      "name": "Matar ou Morrer",
+      "years": "1952",
+      "aliases": [
+        "High Noon"
+      ]
+    },
+    {
+      "name": "Metrópolis",
+      "years": "1927",
+      "aliases": []
+    },
+    {
+      "name": "Meu Tio",
+      "years": "1958",
+      "aliases": [
+        "Mon Oncle"
+      ]
+    },
+    {
+      "name": "Morangos Silvestres",
+      "years": "1957",
+      "aliases": [
+        "Smultronstället",
+        "Wild Strawberries"
+      ]
+    },
+    {
+      "name": "Nanook, o Esquimó",
+      "years": "1922",
+      "aliases": [
+        "Nanook of the North"
+      ]
+    },
+    {
+      "name": "Nasce uma Estrela",
+      "years": "1954",
+      "aliases": [
+        "A Star Is Born"
+      ]
+    },
+    {
+      "name": "Ninotchka",
+      "years": "1939",
+      "aliases": []
+    },
+    {
+      "name": "No Tempo das Diligências",
+      "years": "1939",
+      "aliases": [
+        "Stagecoach"
+      ]
+    },
+    {
+      "name": "Noites de Cabíria",
+      "years": "1957",
+      "aliases": [
+        "Le notti di Cabiria",
+        "Nights of Cabiria"
+      ]
+    },
+    {
+      "name": "Nosferatu",
+      "years": "1922",
+      "aliases": [
+        "Nosferatu, eine Symphonie des Grauens"
+      ]
+    },
+    {
+      "name": "Núpcias de Escândalo",
+      "years": "1940",
+      "aliases": [
+        "The Philadelphia Story"
+      ]
+    },
+    {
+      "name": "O Anjo Azul",
+      "years": "1930",
+      "aliases": [
+        "Der blaue Engel",
+        "The Blue Angel"
+      ]
+    },
+    {
+      "name": "O Atalante",
+      "years": "1934",
+      "aliases": [
+        "L'Atalante"
+      ]
+    },
+    {
+      "name": "O Boulevard do Crime",
+      "years": "1945",
+      "aliases": [
+        "Les Enfants du paradis",
+        "Children of Paradise"
+      ]
+    },
+    {
+      "name": "O Cangaceiro",
+      "years": "1953",
+      "aliases": []
+    },
+    {
+      "name": "O Cantor de Jazz",
+      "years": "1927",
+      "aliases": [
+        "The Jazz Singer"
+      ]
+    },
+    {
+      "name": "O Circo",
+      "years": "1928",
+      "aliases": [
+        "The Circus"
+      ]
+    },
+    {
+      "name": "O Dia em que a Terra Parou",
+      "years": "1951",
+      "aliases": [
+        "The Day the Earth Stood Still"
+      ]
+    },
+    {
+      "name": "O Encouraçado Potemkin",
+      "years": "1925",
+      "aliases": [
+        "Bronenosets Potemkin",
+        "Battleship Potemkin"
+      ]
+    },
+    {
+      "name": "O Fantasma da Ópera",
+      "years": "1925",
+      "aliases": [
+        "The Phantom of the Opera"
+      ]
+    },
+    {
+      "name": "O Gabinete do Dr. Caligari",
+      "years": "1920",
+      "aliases": [
+        "Das Cabinet des Dr. Caligari",
+        "The Cabinet of Dr. Caligari"
+      ]
+    },
+    {
+      "name": "O Garoto",
+      "years": "1921",
+      "aliases": [
+        "The Kid"
+      ]
+    },
+    {
+      "name": "O Grande Ditador",
+      "years": "1940",
+      "aliases": [
+        "The Great Dictator"
+      ]
+    },
+    {
+      "name": "O Grande Motim",
+      "years": "1935",
+      "aliases": [
+        "Mutiny on the Bounty"
+      ]
+    },
+    {
+      "name": "O Grande Roubo do Trem",
+      "years": "1903",
+      "aliases": [
+        "The Great Train Robbery"
+      ]
+    },
+    {
+      "name": "O Homem Invisível",
+      "years": "1933",
+      "aliases": [
+        "The Invisible Man"
+      ]
+    },
+    {
+      "name": "O Homem que Sabia Demais",
+      "years": "1956",
+      "aliases": [
+        "The Man Who Knew Too Much"
+      ]
+    },
+    {
+      "name": "O Ladrão de Bagdá",
+      "years": "1924",
+      "aliases": [
+        "The Thief of Bagdad"
+      ]
+    },
+    {
+      "name": "O Mágico de Oz",
+      "years": "1939",
+      "aliases": [
+        "The Wizard of Oz"
+      ]
+    },
+    {
+      "name": "O Maior Espetáculo da Terra",
+      "years": "1952",
+      "aliases": [
+        "The Greatest Show on Earth"
+      ]
+    },
+    {
+      "name": "O Médico e o Monstro",
+      "years": "1931",
+      "aliases": [
+        "Dr. Jekyll and Mr. Hyde"
+      ]
+    },
+    {
+      "name": "O Mensageiro do Diabo",
+      "years": "1955",
+      "aliases": [
+        "The Night of the Hunter"
+      ]
+    },
+    {
+      "name": "O Monstro da Lagoa Negra",
+      "years": "1954",
+      "aliases": [
+        "Creature from the Black Lagoon"
+      ]
+    },
+    {
+      "name": "O Morro dos Ventos Uivantes",
+      "years": "1939",
+      "aliases": [
+        "Wuthering Heights"
+      ]
+    },
+    {
+      "name": "O Mundo de Apu",
+      "years": "1959",
+      "aliases": [
+        "Apur Sansar",
+        "The World of Apu"
+      ]
+    },
+    {
+      "name": "O Nascimento de uma Nação",
+      "years": "1915",
+      "aliases": [
+        "The Birth of a Nation"
+      ]
+    },
+    {
+      "name": "O Pecado Mora ao Lado",
+      "years": "1955",
+      "aliases": [
+        "The Seven Year Itch"
+      ]
+    },
+    {
+      "name": "O Picolino",
+      "years": "1935",
+      "aliases": [
+        "Top Hat"
+      ]
+    },
+    {
+      "name": "O Rei e Eu",
+      "years": "1956",
+      "aliases": [
+        "The King and I"
+      ]
+    },
+    {
+      "name": "O Salário do Medo",
+      "years": "1953",
+      "aliases": [
+        "Le Salaire de la peur",
+        "The Wages of Fear"
+      ]
+    },
+    {
+      "name": "O Segredo das Joias",
+      "years": "1950",
+      "aliases": [
+        "The Asphalt Jungle"
+      ]
+    },
+    {
+      "name": "O Sétimo Selo",
+      "years": "1957",
+      "aliases": [
+        "Det sjunde inseglet",
+        "The Seventh Seal"
+      ]
+    },
+    {
+      "name": "O Terceiro Homem",
+      "years": "1949",
+      "aliases": [
+        "The Third Man"
+      ]
+    },
+    {
+      "name": "O Tesouro de Sierra Madre",
+      "years": "1948",
+      "aliases": [
+        "The Treasure of the Sierra Madre"
+      ]
+    },
+    {
+      "name": "Onde Começa o Inferno",
+      "years": "1959",
+      "aliases": [
+        "Rio Bravo"
+      ]
+    },
+    {
+      "name": "Orfeu Negro",
+      "years": "1959",
+      "aliases": [
+        "Orfeu do Carnaval",
+        "Black Orpheus"
+      ]
+    },
+    {
+      "name": "Os 39 Degraus",
+      "years": "1935",
+      "aliases": [
+        "The 39 Steps"
+      ]
+    },
+    {
+      "name": "Os Brutos Também Amam",
+      "years": "1953",
+      "aliases": [
+        "Shane"
+      ]
+    },
+    {
+      "name": "Os Dez Mandamentos",
+      "years": "1956",
+      "aliases": [
+        "The Ten Commandments"
+      ]
+    },
+    {
+      "name": "Os Esquecidos",
+      "years": "1950",
+      "aliases": [
+        "Los olvidados"
+      ]
+    },
+    {
+      "name": "Os Homens Preferem as Louras",
+      "years": "1953",
+      "aliases": [
+        "Gentlemen Prefer Blondes"
+      ]
+    },
+    {
+      "name": "Os Incompreendidos",
+      "years": "1959",
+      "aliases": [
+        "Les Quatre Cents Coups",
+        "The 400 Blows"
+      ]
+    },
+    {
+      "name": "Os Melhores Anos de Nossas Vidas",
+      "years": "1946",
+      "aliases": [
+        "The Best Years of Our Lives"
+      ]
+    },
+    {
+      "name": "Os Sapatinhos Vermelhos",
+      "years": "1948",
+      "aliases": [
+        "The Red Shoes"
+      ]
+    },
+    {
+      "name": "Os Sete Samurais",
+      "years": "1954",
+      "aliases": [
+        "Shichinin no Samurai",
+        "Seven Samurai"
+      ]
+    },
+    {
+      "name": "Pacto de Sangue",
+      "years": "1944",
+      "aliases": [
+        "Double Indemnity"
+      ]
+    },
+    {
+      "name": "Pacto Sinistro",
+      "years": "1951",
+      "aliases": [
+        "Strangers on a Train"
+      ]
+    },
+    {
+      "name": "Pai e Filha",
+      "years": "1949",
+      "aliases": [
+        "Banshun",
+        "Late Spring"
+      ]
+    },
+    {
+      "name": "Paixão dos Fortes",
+      "years": "1946",
+      "aliases": [
+        "My Darling Clementine"
+      ]
+    },
+    {
+      "name": "Paixões em Fúria",
+      "years": "1948",
+      "aliases": [
+        "Key Largo"
+      ]
+    },
+    {
+      "name": "Peter Pan",
+      "years": "1953",
+      "aliases": []
+    },
+    {
+      "name": "Pinóquio",
+      "years": "1940",
+      "aliases": [
+        "Pinocchio"
+      ]
+    },
+    {
+      "name": "Planeta Proibido",
+      "years": "1956",
+      "aliases": [
+        "Forbidden Planet"
+      ]
+    },
+    {
+      "name": "Quando Fala o Coração",
+      "years": "1945",
+      "aliases": [
+        "Spellbound"
+      ]
+    },
+    {
+      "name": "Quando Voam as Cegonhas",
+      "years": "1957",
+      "aliases": [
+        "Letyat zhuravli",
+        "The Cranes Are Flying"
+      ]
+    },
+    {
+      "name": "Quanto Mais Quente Melhor",
+      "years": "1959",
+      "aliases": [
+        "Some Like It Hot"
+      ]
+    },
+    {
+      "name": "Quinteto da Morte",
+      "years": "1955",
+      "aliases": [
+        "The Ladykillers"
+      ]
+    },
+    {
+      "name": "Rashomon",
+      "years": "1950",
+      "aliases": []
+    },
+    {
+      "name": "Rastros de Ódio",
+      "years": "1956",
+      "aliases": [
+        "The Searchers"
+      ]
+    },
+    {
+      "name": "Rebecca, a Mulher Inesquecível",
+      "years": "1940",
+      "aliases": [
+        "Rebecca"
+      ]
+    },
+    {
+      "name": "Relíquia Macabra",
+      "years": "1941",
+      "aliases": [
+        "The Maltese Falcon",
+        "O Falcão Maltês"
+      ]
+    },
+    {
+      "name": "Rio Vermelho",
+      "years": "1948",
+      "aliases": [
+        "Red River"
+      ]
+    },
+    {
+      "name": "Rio, 40 Graus",
+      "years": "1955",
+      "aliases": []
+    },
+    {
+      "name": "Roma, Cidade Aberta",
+      "years": "1945",
+      "aliases": [
+        "Roma città aperta",
+        "Rome, Open City"
+      ]
+    },
+    {
+      "name": "Rosa de Esperança",
+      "years": "1942",
+      "aliases": [
+        "Mrs. Miniver"
+      ]
+    },
+    {
+      "name": "Rua 42",
+      "years": "1933",
+      "aliases": [
+        "42nd Street"
+      ]
+    },
+    {
+      "name": "Sangue de Pantera",
+      "years": "1942",
+      "aliases": [
+        "Cat People"
+      ]
+    },
+    {
+      "name": "Sargento York",
+      "years": "1941",
+      "aliases": [
+        "Sergeant York"
+      ]
+    },
+    {
+      "name": "Scarface, a Vergonha de uma Nação",
+      "years": "1932",
+      "aliases": [
+        "Scarface"
+      ]
+    },
+    {
+      "name": "Sem Novidade no Front",
+      "years": "1930",
+      "aliases": [
+        "All Quiet on the Western Front"
+      ]
+    },
+    {
+      "name": "Ser ou Não Ser",
+      "years": "1942",
+      "aliases": [
+        "To Be or Not to Be"
+      ]
+    },
+    {
+      "name": "Sete Noivas para Sete Irmãos",
+      "years": "1954",
+      "aliases": [
+        "Seven Brides for Seven Brothers"
+      ]
+    },
+    {
+      "name": "Sindicato de Ladrões",
+      "years": "1954",
+      "aliases": [
+        "On the Waterfront"
+      ]
+    },
+    {
+      "name": "Sinfonia de Paris",
+      "years": "1951",
+      "aliases": [
+        "An American in Paris"
+      ]
+    },
+    {
+      "name": "Suspeita",
+      "years": "1941",
+      "aliases": [
+        "Suspicion"
+      ]
+    },
+    {
+      "name": "Tarde Demais",
+      "years": "1949",
+      "aliases": [
+        "The Heiress"
+      ]
+    },
+    {
+      "name": "Tarde Demais para Esquecer",
+      "years": "1957",
+      "aliases": [
+        "An Affair to Remember"
+      ]
+    },
+    {
+      "name": "Tempos Modernos",
+      "years": "1936",
+      "aliases": [
+        "Modern Times"
+      ]
+    },
+    {
+      "name": "Testemunha de Acusação",
+      "years": "1957",
+      "aliases": [
+        "Witness for the Prosecution"
+      ]
+    },
+    {
+      "name": "Trono Manchado de Sangue",
+      "years": "1957",
+      "aliases": [
+        "Kumonosu-jō",
+        "Throne of Blood"
+      ]
+    },
+    {
+      "name": "Tudo o Que o Céu Permite",
+      "years": "1955",
+      "aliases": [
+        "All That Heaven Allows"
+      ]
+    },
+    {
+      "name": "Um Cão Andaluz",
+      "years": "1929",
+      "aliases": [
+        "Un Chien Andalou",
+        "An Andalusian Dog"
+      ]
+    },
+    {
+      "name": "Um Condenado à Morte Escapou",
+      "years": "1956",
+      "aliases": [
+        "Un condamné à mort s'est échappé",
+        "A Man Escaped"
+      ]
+    },
+    {
+      "name": "Um Corpo que Cai",
+      "years": "1958",
+      "aliases": [
+        "Vertigo"
+      ]
+    },
+    {
+      "name": "Um Dia em Nova York",
+      "years": "1949",
+      "aliases": [
+        "On the Town"
+      ]
+    },
+    {
+      "name": "Um Homem com uma Câmera",
+      "years": "1929",
+      "aliases": [
+        "Chelovek s kino-apparatom",
+        "Man with a Movie Camera"
+      ]
+    },
+    {
+      "name": "Um Lugar ao Sol",
+      "years": "1951",
+      "aliases": [
+        "A Place in the Sun"
+      ]
+    },
+    {
+      "name": "Uma Aventura na África",
+      "years": "1951",
+      "aliases": [
+        "The African Queen"
+      ]
+    },
+    {
+      "name": "Uma Noite na Ópera",
+      "years": "1935",
+      "aliases": [
+        "A Night at the Opera"
+      ]
+    },
+    {
+      "name": "Uma Rua Chamada Pecado",
+      "years": "1951",
+      "aliases": [
+        "A Streetcar Named Desire"
+      ]
+    },
+    {
+      "name": "Umberto D.",
+      "years": "1952",
+      "aliases": []
+    },
+    {
+      "name": "Vampiros de Almas",
+      "years": "1956",
+      "aliases": [
+        "Invasion of the Body Snatchers"
+      ]
+    },
+    {
+      "name": "Viagem à Lua",
+      "years": "1902",
+      "aliases": [
+        "Le Voyage dans la Lune",
+        "A Trip to the Moon"
+      ]
+    },
+    {
+      "name": "Vidas Amargas",
+      "years": "1955",
+      "aliases": [
+        "East of Eden"
+      ]
+    },
+    {
+      "name": "Vitória Amarga",
+      "years": "1939",
+      "aliases": [
+        "Dark Victory"
+      ]
+    },
+    {
+      "name": "Viver",
+      "years": "1952",
+      "aliases": [
+        "Ikiru"
+      ]
+    }
+  ]
+}

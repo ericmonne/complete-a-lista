@@ -1,0 +1,1491 @@
+{
+  "slug": "200-personalidades-historicas-mundiais",
+  "title": "Personalidades históricas mundiais",
+  "category": "História e Mitologia",
+  "language": "pt",
+  "clueLabel": "País",
+  "yearsLabel": "Nasc./Falec.",
+  "description": "As 200 grandes personalidades da história mundial, entre líderes, cientistas, filósofos, exploradores, artistas e pensadores, da Antiguidade ao século XX.",
+  "tags": [
+    "historia",
+    "personalidades",
+    "biografias",
+    "mundo"
+  ],
+  "items": [
+    {
+      "name": "Abraham Lincoln",
+      "clue": "EUA",
+      "years": "1809–1865",
+      "aliases": [
+        "Lincoln"
+      ]
+    },
+    {
+      "name": "Ada Lovelace",
+      "clue": "GBR",
+      "years": "1815–1852",
+      "aliases": []
+    },
+    {
+      "name": "Adam Smith",
+      "clue": "GBR",
+      "years": "1723–1790",
+      "aliases": []
+    },
+    {
+      "name": "Adolf Hitler",
+      "clue": "ALE",
+      "years": "1889–1945",
+      "aliases": [
+        "Hitler"
+      ]
+    },
+    {
+      "name": "Agatha Christie",
+      "clue": "GBR",
+      "years": "1890–1976",
+      "aliases": [
+        "Christie"
+      ]
+    },
+    {
+      "name": "Alan Turing",
+      "clue": "GBR",
+      "years": "1912–1954",
+      "aliases": [
+        "Turing"
+      ]
+    },
+    {
+      "name": "Albert Camus",
+      "clue": "FRA",
+      "years": "1913–1960",
+      "aliases": [
+        "Camus"
+      ]
+    },
+    {
+      "name": "Albert Einstein",
+      "clue": "ALE",
+      "years": "1879–1955",
+      "aliases": [
+        "Einstein"
+      ]
+    },
+    {
+      "name": "Alexander Fleming",
+      "clue": "GBR",
+      "years": "1881–1955",
+      "aliases": [
+        "Fleming"
+      ]
+    },
+    {
+      "name": "Alexander Graham Bell",
+      "clue": "GBR",
+      "years": "1847–1922",
+      "aliases": [
+        "Graham Bell"
+      ]
+    },
+    {
+      "name": "Alexander von Humboldt",
+      "clue": "ALE",
+      "years": "1769–1859",
+      "aliases": [
+        "Humboldt"
+      ]
+    },
+    {
+      "name": "Alexandre, o Grande",
+      "clue": "GRE",
+      "years": "356 a.C.–323 a.C.",
+      "aliases": [
+        "Alexandre Magno"
+      ]
+    },
+    {
+      "name": "Alfred Nobel",
+      "clue": "SUE",
+      "years": "1833–1896",
+      "aliases": [
+        "Nobel"
+      ]
+    },
+    {
+      "name": "Américo Vespúcio",
+      "clue": "ITA",
+      "years": "1454–1512",
+      "aliases": []
+    },
+    {
+      "name": "Aníbal Barca",
+      "clue": "TUN",
+      "years": "247 a.C.–183 a.C.",
+      "aliases": [
+        "Aníbal"
+      ]
+    },
+    {
+      "name": "Anne Frank",
+      "clue": "ALE",
+      "years": "1929–1945",
+      "aliases": []
+    },
+    {
+      "name": "Antoine Lavoisier",
+      "clue": "FRA",
+      "years": "1743–1794",
+      "aliases": [
+        "Lavoisier"
+      ]
+    },
+    {
+      "name": "Antonio Vivaldi",
+      "clue": "ITA",
+      "years": "1678–1741",
+      "aliases": [
+        "Vivaldi"
+      ]
+    },
+    {
+      "name": "Aristóteles",
+      "clue": "GRE",
+      "years": "384 a.C.–322 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Arquimedes",
+      "clue": "GRE",
+      "years": "287 a.C.–212 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Átila, o Huno",
+      "clue": "HUN",
+      "years": "406–453",
+      "aliases": [
+        "Átila"
+      ]
+    },
+    {
+      "name": "Augusto",
+      "clue": "ITA",
+      "years": "63 a.C.–14",
+      "aliases": [
+        "César Augusto",
+        "Otávio Augusto"
+      ]
+    },
+    {
+      "name": "Baruch Spinoza",
+      "clue": "HOL",
+      "years": "1632–1677",
+      "aliases": [
+        "Spinoza"
+      ]
+    },
+    {
+      "name": "Benito Mussolini",
+      "clue": "ITA",
+      "years": "1883–1945",
+      "aliases": [
+        "Mussolini"
+      ]
+    },
+    {
+      "name": "Benjamin Franklin",
+      "clue": "EUA",
+      "years": "1706–1790",
+      "aliases": []
+    },
+    {
+      "name": "Blaise Pascal",
+      "clue": "FRA",
+      "years": "1623–1662",
+      "aliases": [
+        "Pascal"
+      ]
+    },
+    {
+      "name": "Carlos Magno",
+      "clue": "FRA",
+      "years": "742–814",
+      "aliases": [
+        "Charlemagne"
+      ]
+    },
+    {
+      "name": "Carlos V",
+      "clue": "ESP",
+      "years": "1500–1558",
+      "aliases": []
+    },
+    {
+      "name": "Catarina, a Grande",
+      "clue": "RUS",
+      "years": "1729–1796",
+      "aliases": [
+        "Catarina II"
+      ]
+    },
+    {
+      "name": "Charles Chaplin",
+      "clue": "GBR",
+      "years": "1889–1977",
+      "aliases": [
+        "Carlitos",
+        "Charlie Chaplin"
+      ]
+    },
+    {
+      "name": "Charles Darwin",
+      "clue": "GBR",
+      "years": "1809–1882",
+      "aliases": [
+        "Darwin"
+      ]
+    },
+    {
+      "name": "Charles Dickens",
+      "clue": "GBR",
+      "years": "1812–1870",
+      "aliases": [
+        "Dickens"
+      ]
+    },
+    {
+      "name": "Che Guevara",
+      "clue": "ARG",
+      "years": "1928–1967",
+      "aliases": [
+        "Ernesto Che Guevara"
+      ]
+    },
+    {
+      "name": "Cícero",
+      "clue": "ITA",
+      "years": "106 a.C.–43 a.C.",
+      "aliases": [
+        "Marco Túlio Cícero"
+      ]
+    },
+    {
+      "name": "Ciro, o Grande",
+      "clue": "IRA",
+      "years": "600 a.C.–530 a.C.",
+      "aliases": [
+        "Ciro II"
+      ]
+    },
+    {
+      "name": "Claude Monet",
+      "clue": "FRA",
+      "years": "1840–1926",
+      "aliases": [
+        "Monet"
+      ]
+    },
+    {
+      "name": "Cleópatra",
+      "clue": "EGI",
+      "years": "69 a.C.–30 a.C.",
+      "aliases": [
+        "Cleópatra VII"
+      ]
+    },
+    {
+      "name": "Confúcio",
+      "clue": "CHN",
+      "years": "551 a.C.–479 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Constantino",
+      "clue": "ITA",
+      "years": "272–337",
+      "aliases": [
+        "Constantino I",
+        "Constantino, o Grande"
+      ]
+    },
+    {
+      "name": "Cristóvão Colombo",
+      "clue": "ITA",
+      "years": "1451–1506",
+      "aliases": [
+        "Colombo"
+      ]
+    },
+    {
+      "name": "Dante Alighieri",
+      "clue": "ITA",
+      "years": "1265–1321",
+      "aliases": [
+        "Dante"
+      ]
+    },
+    {
+      "name": "Deng Xiaoping",
+      "clue": "CHN",
+      "years": "1904–1997",
+      "aliases": []
+    },
+    {
+      "name": "Diego Rivera",
+      "clue": "MEX",
+      "years": "1886–1957",
+      "aliases": []
+    },
+    {
+      "name": "Dmitri Mendeleiev",
+      "clue": "RUS",
+      "years": "1834–1907",
+      "aliases": [
+        "Mendeleiev"
+      ]
+    },
+    {
+      "name": "Edgar Allan Poe",
+      "clue": "EUA",
+      "years": "1809–1849",
+      "aliases": [
+        "Poe"
+      ]
+    },
+    {
+      "name": "Edvard Munch",
+      "clue": "NOR",
+      "years": "1863–1944",
+      "aliases": [
+        "Munch"
+      ]
+    },
+    {
+      "name": "Elizabeth I",
+      "clue": "GBR",
+      "years": "1533–1603",
+      "aliases": [
+        "Rainha Elizabeth I"
+      ]
+    },
+    {
+      "name": "Elizabeth II",
+      "clue": "GBR",
+      "years": "1926–2022",
+      "aliases": [
+        "Rainha Elizabeth II"
+      ]
+    },
+    {
+      "name": "Elvis Presley",
+      "clue": "EUA",
+      "years": "1935–1977",
+      "aliases": []
+    },
+    {
+      "name": "Emiliano Zapata",
+      "clue": "MEX",
+      "years": "1879–1919",
+      "aliases": [
+        "Zapata"
+      ]
+    },
+    {
+      "name": "Enrico Fermi",
+      "clue": "ITA",
+      "years": "1901–1954",
+      "aliases": [
+        "Fermi"
+      ]
+    },
+    {
+      "name": "Erasmo de Roterdã",
+      "clue": "HOL",
+      "years": "1466–1536",
+      "aliases": []
+    },
+    {
+      "name": "Ernest Hemingway",
+      "clue": "EUA",
+      "years": "1899–1961",
+      "aliases": [
+        "Hemingway"
+      ]
+    },
+    {
+      "name": "Euclides",
+      "clue": "GRE",
+      "years": "325 a.C.–265 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Eva Perón",
+      "clue": "ARG",
+      "years": "1919–1952",
+      "aliases": [
+        "Evita",
+        "Evita Perón"
+      ]
+    },
+    {
+      "name": "Fernão de Magalhães",
+      "clue": "POR",
+      "years": "1480–1521",
+      "aliases": []
+    },
+    {
+      "name": "Fidel Castro",
+      "clue": "CUB",
+      "years": "1926–2016",
+      "aliases": []
+    },
+    {
+      "name": "Fiódor Dostoiévski",
+      "clue": "RUS",
+      "years": "1821–1881",
+      "aliases": [
+        "Dostoiévski"
+      ]
+    },
+    {
+      "name": "Florence Nightingale",
+      "clue": "GBR",
+      "years": "1820–1910",
+      "aliases": []
+    },
+    {
+      "name": "Francis Bacon",
+      "clue": "GBR",
+      "years": "1561–1626",
+      "aliases": []
+    },
+    {
+      "name": "Francisco Franco",
+      "clue": "ESP",
+      "years": "1892–1975",
+      "aliases": [
+        "Franco"
+      ]
+    },
+    {
+      "name": "Francisco Goya",
+      "clue": "ESP",
+      "years": "1746–1828",
+      "aliases": [
+        "Goya"
+      ]
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "clue": "EUA",
+      "years": "1882–1945",
+      "aliases": [
+        "Franklin Roosevelt"
+      ]
+    },
+    {
+      "name": "Franz Kafka",
+      "clue": "TCH",
+      "years": "1883–1924",
+      "aliases": [
+        "Kafka"
+      ]
+    },
+    {
+      "name": "Frédéric Chopin",
+      "clue": "POL",
+      "years": "1810–1849",
+      "aliases": [
+        "Chopin"
+      ]
+    },
+    {
+      "name": "Frida Kahlo",
+      "clue": "MEX",
+      "years": "1907–1954",
+      "aliases": []
+    },
+    {
+      "name": "Friedrich Engels",
+      "clue": "ALE",
+      "years": "1820–1895",
+      "aliases": [
+        "Engels"
+      ]
+    },
+    {
+      "name": "Friedrich Nietzsche",
+      "clue": "ALE",
+      "years": "1844–1900",
+      "aliases": [
+        "Nietzsche"
+      ]
+    },
+    {
+      "name": "Galileu Galilei",
+      "clue": "ITA",
+      "years": "1564–1642",
+      "aliases": [
+        "Galileu"
+      ]
+    },
+    {
+      "name": "Gengis Khan",
+      "clue": "MON",
+      "years": "1162–1227",
+      "aliases": [
+        "Genghis Khan"
+      ]
+    },
+    {
+      "name": "Georg Wilhelm Friedrich Hegel",
+      "clue": "ALE",
+      "years": "1770–1831",
+      "aliases": [
+        "Hegel"
+      ]
+    },
+    {
+      "name": "George Orwell",
+      "clue": "GBR",
+      "years": "1903–1950",
+      "aliases": [
+        "Orwell"
+      ]
+    },
+    {
+      "name": "George Washington",
+      "clue": "EUA",
+      "years": "1732–1799",
+      "aliases": [
+        "Washington"
+      ]
+    },
+    {
+      "name": "Giuseppe Garibaldi",
+      "clue": "ITA",
+      "years": "1807–1882",
+      "aliases": [
+        "Garibaldi"
+      ]
+    },
+    {
+      "name": "Gregor Mendel",
+      "clue": "AUT",
+      "years": "1822–1884",
+      "aliases": [
+        "Mendel"
+      ]
+    },
+    {
+      "name": "Guglielmo Marconi",
+      "clue": "ITA",
+      "years": "1874–1937",
+      "aliases": [
+        "Marconi"
+      ]
+    },
+    {
+      "name": "Hannah Arendt",
+      "clue": "ALE",
+      "years": "1906–1975",
+      "aliases": []
+    },
+    {
+      "name": "Harriet Tubman",
+      "clue": "EUA",
+      "years": "1822–1913",
+      "aliases": []
+    },
+    {
+      "name": "Henrique VIII",
+      "clue": "GBR",
+      "years": "1491–1547",
+      "aliases": [
+        "Rei Henrique VIII"
+      ]
+    },
+    {
+      "name": "Henry Ford",
+      "clue": "EUA",
+      "years": "1863–1947",
+      "aliases": []
+    },
+    {
+      "name": "Hernán Cortés",
+      "clue": "ESP",
+      "years": "1485–1547",
+      "aliases": []
+    },
+    {
+      "name": "Heródoto",
+      "clue": "GRE",
+      "years": "484 a.C.–425 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Hipátia de Alexandria",
+      "clue": "EGI",
+      "years": "355–415",
+      "aliases": [
+        "Hipátia"
+      ]
+    },
+    {
+      "name": "Hipócrates",
+      "clue": "GRE",
+      "years": "460 a.C.–370 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Ho Chi Minh",
+      "clue": "VIE",
+      "years": "1890–1969",
+      "aliases": []
+    },
+    {
+      "name": "Ibn Battuta",
+      "clue": "MAR",
+      "years": "1304–1369",
+      "aliases": []
+    },
+    {
+      "name": "Immanuel Kant",
+      "clue": "ALE",
+      "years": "1724–1804",
+      "aliases": [
+        "Kant"
+      ]
+    },
+    {
+      "name": "Indira Gandhi",
+      "clue": "IND",
+      "years": "1917–1984",
+      "aliases": []
+    },
+    {
+      "name": "Isaac Newton",
+      "clue": "GBR",
+      "years": "1643–1727",
+      "aliases": [
+        "Newton"
+      ]
+    },
+    {
+      "name": "Isabel I de Castela",
+      "clue": "ESP",
+      "years": "1451–1504",
+      "aliases": [
+        "Isabel, a Católica"
+      ]
+    },
+    {
+      "name": "J. Robert Oppenheimer",
+      "clue": "EUA",
+      "years": "1904–1967",
+      "aliases": [
+        "Oppenheimer"
+      ]
+    },
+    {
+      "name": "James Cook",
+      "clue": "GBR",
+      "years": "1728–1779",
+      "aliases": [
+        "Capitão Cook"
+      ]
+    },
+    {
+      "name": "James Watt",
+      "clue": "GBR",
+      "years": "1736–1819",
+      "aliases": []
+    },
+    {
+      "name": "Jane Austen",
+      "clue": "GBR",
+      "years": "1775–1817",
+      "aliases": []
+    },
+    {
+      "name": "Jean-Jacques Rousseau",
+      "clue": "SUI",
+      "years": "1712–1778",
+      "aliases": [
+        "Rousseau"
+      ]
+    },
+    {
+      "name": "Jean-Paul Sartre",
+      "clue": "FRA",
+      "years": "1905–1980",
+      "aliases": [
+        "Sartre"
+      ]
+    },
+    {
+      "name": "Joana d'Arc",
+      "clue": "FRA",
+      "years": "1412–1431",
+      "aliases": [
+        "Joan of Arc"
+      ]
+    },
+    {
+      "name": "João Calvino",
+      "clue": "FRA",
+      "years": "1509–1564",
+      "aliases": [
+        "Calvino"
+      ]
+    },
+    {
+      "name": "Johann Sebastian Bach",
+      "clue": "ALE",
+      "years": "1685–1750",
+      "aliases": [
+        "Bach"
+      ]
+    },
+    {
+      "name": "Johann Wolfgang von Goethe",
+      "clue": "ALE",
+      "years": "1749–1832",
+      "aliases": [
+        "Goethe"
+      ]
+    },
+    {
+      "name": "Johannes Gutenberg",
+      "clue": "ALE",
+      "years": "1400–1468",
+      "aliases": [
+        "Gutenberg"
+      ]
+    },
+    {
+      "name": "Johannes Kepler",
+      "clue": "ALE",
+      "years": "1571–1630",
+      "aliases": [
+        "Kepler"
+      ]
+    },
+    {
+      "name": "John F. Kennedy",
+      "clue": "EUA",
+      "years": "1917–1963",
+      "aliases": [
+        "JFK",
+        "John Kennedy"
+      ]
+    },
+    {
+      "name": "John Lennon",
+      "clue": "GBR",
+      "years": "1940–1980",
+      "aliases": []
+    },
+    {
+      "name": "John Locke",
+      "clue": "GBR",
+      "years": "1632–1704",
+      "aliases": [
+        "Locke"
+      ]
+    },
+    {
+      "name": "José de San Martín",
+      "clue": "ARG",
+      "years": "1778–1850",
+      "aliases": [
+        "San Martín"
+      ]
+    },
+    {
+      "name": "Josef Stalin",
+      "clue": "RUS",
+      "years": "1878–1953",
+      "aliases": [
+        "Stalin"
+      ]
+    },
+    {
+      "name": "Júlio César",
+      "clue": "ITA",
+      "years": "100 a.C.–44 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Karl Marx",
+      "clue": "ALE",
+      "years": "1818–1883",
+      "aliases": [
+        "Marx"
+      ]
+    },
+    {
+      "name": "Leonardo da Vinci",
+      "clue": "ITA",
+      "years": "1452–1519",
+      "aliases": [
+        "Da Vinci"
+      ]
+    },
+    {
+      "name": "Leônidas I",
+      "clue": "GRE",
+      "years": "540 a.C.–480 a.C.",
+      "aliases": [
+        "Leônidas"
+      ]
+    },
+    {
+      "name": "Liev Tolstói",
+      "clue": "RUS",
+      "years": "1828–1910",
+      "aliases": [
+        "Leo Tolstoy",
+        "Tolstói"
+      ]
+    },
+    {
+      "name": "Louis Braille",
+      "clue": "FRA",
+      "years": "1809–1852",
+      "aliases": [
+        "Braille"
+      ]
+    },
+    {
+      "name": "Louis Pasteur",
+      "clue": "FRA",
+      "years": "1822–1895",
+      "aliases": [
+        "Pasteur"
+      ]
+    },
+    {
+      "name": "Ludwig van Beethoven",
+      "clue": "ALE",
+      "years": "1770–1827",
+      "aliases": [
+        "Beethoven"
+      ]
+    },
+    {
+      "name": "Luís XIV",
+      "clue": "FRA",
+      "years": "1638–1715",
+      "aliases": [
+        "Luís XIV de França",
+        "Rei Sol"
+      ]
+    },
+    {
+      "name": "Madre Teresa de Calcutá",
+      "clue": "ALB",
+      "years": "1910–1997",
+      "aliases": [
+        "Madre Teresa"
+      ]
+    },
+    {
+      "name": "Mahatma Gandhi",
+      "clue": "IND",
+      "years": "1869–1948",
+      "aliases": [
+        "Gandhi"
+      ]
+    },
+    {
+      "name": "Malcolm X",
+      "clue": "EUA",
+      "years": "1925–1965",
+      "aliases": []
+    },
+    {
+      "name": "Mansa Musa",
+      "clue": "MLI",
+      "years": "1280–1337",
+      "aliases": []
+    },
+    {
+      "name": "Mao Tsé-Tung",
+      "clue": "CHN",
+      "years": "1893–1976",
+      "aliases": [
+        "Mao Zedong"
+      ]
+    },
+    {
+      "name": "Maomé",
+      "clue": "ARA",
+      "years": "570–632",
+      "aliases": [
+        "Muhammad"
+      ]
+    },
+    {
+      "name": "Marco Aurélio",
+      "clue": "ITA",
+      "years": "121–180",
+      "aliases": []
+    },
+    {
+      "name": "Marco Polo",
+      "clue": "ITA",
+      "years": "1254–1324",
+      "aliases": []
+    },
+    {
+      "name": "Maria Antonieta",
+      "clue": "AUT",
+      "years": "1755–1793",
+      "aliases": []
+    },
+    {
+      "name": "Maria Montessori",
+      "clue": "ITA",
+      "years": "1870–1952",
+      "aliases": [
+        "Montessori"
+      ]
+    },
+    {
+      "name": "Marie Curie",
+      "clue": "POL",
+      "years": "1867–1934",
+      "aliases": []
+    },
+    {
+      "name": "Marilyn Monroe",
+      "clue": "EUA",
+      "years": "1926–1962",
+      "aliases": []
+    },
+    {
+      "name": "Martin Luther King Jr.",
+      "clue": "EUA",
+      "years": "1929–1968",
+      "aliases": [
+        "Martin Luther King"
+      ]
+    },
+    {
+      "name": "Martinho Lutero",
+      "clue": "ALE",
+      "years": "1483–1546",
+      "aliases": [
+        "Lutero"
+      ]
+    },
+    {
+      "name": "Mary Shelley",
+      "clue": "GBR",
+      "years": "1797–1851",
+      "aliases": []
+    },
+    {
+      "name": "Max Planck",
+      "clue": "ALE",
+      "years": "1858–1947",
+      "aliases": [
+        "Planck"
+      ]
+    },
+    {
+      "name": "Michael Faraday",
+      "clue": "GBR",
+      "years": "1791–1867",
+      "aliases": [
+        "Faraday"
+      ]
+    },
+    {
+      "name": "Michelangelo",
+      "clue": "ITA",
+      "years": "1475–1564",
+      "aliases": [
+        "Michelangelo Buonarroti"
+      ]
+    },
+    {
+      "name": "Miguel de Cervantes",
+      "clue": "ESP",
+      "years": "1547–1616",
+      "aliases": [
+        "Cervantes"
+      ]
+    },
+    {
+      "name": "Mikhail Gorbachev",
+      "clue": "RUS",
+      "years": "1931–2022",
+      "aliases": [
+        "Gorbachev"
+      ]
+    },
+    {
+      "name": "Montesquieu",
+      "clue": "FRA",
+      "years": "1689–1755",
+      "aliases": []
+    },
+    {
+      "name": "Muhammad Ali",
+      "clue": "EUA",
+      "years": "1942–2016",
+      "aliases": []
+    },
+    {
+      "name": "Mustafa Kemal Atatürk",
+      "clue": "TUR",
+      "years": "1881–1938",
+      "aliases": [
+        "Atatürk"
+      ]
+    },
+    {
+      "name": "Napoleão Bonaparte",
+      "clue": "FRA",
+      "years": "1769–1821",
+      "aliases": [
+        "Napoleão"
+      ]
+    },
+    {
+      "name": "Neil Armstrong",
+      "clue": "EUA",
+      "years": "1930–2012",
+      "aliases": []
+    },
+    {
+      "name": "Nelson Mandela",
+      "clue": "AFS",
+      "years": "1918–2013",
+      "aliases": [
+        "Mandela"
+      ]
+    },
+    {
+      "name": "Nero",
+      "clue": "ITA",
+      "years": "37–68",
+      "aliases": []
+    },
+    {
+      "name": "Nicolau Copérnico",
+      "clue": "POL",
+      "years": "1473–1543",
+      "aliases": [
+        "Copérnico"
+      ]
+    },
+    {
+      "name": "Nicolau II",
+      "clue": "RUS",
+      "years": "1868–1918",
+      "aliases": [
+        "Czar Nicolau II"
+      ]
+    },
+    {
+      "name": "Nicolau Maquiavel",
+      "clue": "ITA",
+      "years": "1469–1527",
+      "aliases": [
+        "Maquiavel"
+      ]
+    },
+    {
+      "name": "Niels Bohr",
+      "clue": "DIN",
+      "years": "1885–1962",
+      "aliases": [
+        "Bohr"
+      ]
+    },
+    {
+      "name": "Nikola Tesla",
+      "clue": "SER",
+      "years": "1856–1943",
+      "aliases": [
+        "Tesla"
+      ]
+    },
+    {
+      "name": "Oscar Wilde",
+      "clue": "IRL",
+      "years": "1854–1900",
+      "aliases": [
+        "Wilde"
+      ]
+    },
+    {
+      "name": "Otto von Bismarck",
+      "clue": "ALE",
+      "years": "1815–1898",
+      "aliases": [
+        "Bismarck"
+      ]
+    },
+    {
+      "name": "Pablo Picasso",
+      "clue": "ESP",
+      "years": "1881–1973",
+      "aliases": [
+        "Picasso"
+      ]
+    },
+    {
+      "name": "Pedro Álvares Cabral",
+      "clue": "POR",
+      "years": "1467–1520",
+      "aliases": [
+        "Cabral"
+      ]
+    },
+    {
+      "name": "Pedro, o Grande",
+      "clue": "RUS",
+      "years": "1672–1725",
+      "aliases": [
+        "Pedro I da Rússia"
+      ]
+    },
+    {
+      "name": "Péricles",
+      "clue": "GRE",
+      "years": "495 a.C.–429 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Piotr Ilitch Tchaikovski",
+      "clue": "RUS",
+      "years": "1840–1893",
+      "aliases": [
+        "Tchaikovski"
+      ]
+    },
+    {
+      "name": "Pitágoras",
+      "clue": "GRE",
+      "years": "570 a.C.–495 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Platão",
+      "clue": "GRE",
+      "years": "428 a.C.–348 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Princesa Diana",
+      "clue": "GBR",
+      "years": "1961–1997",
+      "aliases": [
+        "Diana Spencer",
+        "Lady Di"
+      ]
+    },
+    {
+      "name": "Qin Shi Huang",
+      "clue": "CHN",
+      "years": "259 a.C.–210 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Rafael Sanzio",
+      "clue": "ITA",
+      "years": "1483–1520",
+      "aliases": [
+        "Rafael"
+      ]
+    },
+    {
+      "name": "Rainha Vitória",
+      "clue": "GBR",
+      "years": "1819–1901",
+      "aliases": [
+        "Vitória do Reino Unido"
+      ]
+    },
+    {
+      "name": "Ramsés II",
+      "clue": "EGI",
+      "years": "1303 a.C.–1213 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Rembrandt",
+      "clue": "HOL",
+      "years": "1606–1669",
+      "aliases": []
+    },
+    {
+      "name": "René Descartes",
+      "clue": "FRA",
+      "years": "1596–1650",
+      "aliases": [
+        "Descartes"
+      ]
+    },
+    {
+      "name": "Ricardo Coração de Leão",
+      "clue": "GBR",
+      "years": "1157–1199",
+      "aliases": [
+        "Ricardo I"
+      ]
+    },
+    {
+      "name": "Roald Amundsen",
+      "clue": "NOR",
+      "years": "1872–1928",
+      "aliases": [
+        "Amundsen"
+      ]
+    },
+    {
+      "name": "Robespierre",
+      "clue": "FRA",
+      "years": "1758–1794",
+      "aliases": [
+        "Maximilien de Robespierre"
+      ]
+    },
+    {
+      "name": "Rosa Luxemburg",
+      "clue": "POL",
+      "years": "1871–1919",
+      "aliases": [
+        "Rosa Luxemburgo"
+      ]
+    },
+    {
+      "name": "Rosa Parks",
+      "clue": "EUA",
+      "years": "1913–2005",
+      "aliases": []
+    },
+    {
+      "name": "Rosalind Franklin",
+      "clue": "GBR",
+      "years": "1920–1958",
+      "aliases": []
+    },
+    {
+      "name": "Saladino",
+      "clue": "IRQ",
+      "years": "1137–1193",
+      "aliases": []
+    },
+    {
+      "name": "Salvador Dalí",
+      "clue": "ESP",
+      "years": "1904–1989",
+      "aliases": [
+        "Dalí"
+      ]
+    },
+    {
+      "name": "Sandro Botticelli",
+      "clue": "ITA",
+      "years": "1445–1510",
+      "aliases": [
+        "Botticelli"
+      ]
+    },
+    {
+      "name": "São Francisco de Assis",
+      "clue": "ITA",
+      "years": "1181–1226",
+      "aliases": []
+    },
+    {
+      "name": "São Tomás de Aquino",
+      "clue": "ITA",
+      "years": "1225–1274",
+      "aliases": [
+        "Tomás de Aquino"
+      ]
+    },
+    {
+      "name": "Sidarta Gautama",
+      "clue": "IND",
+      "years": "563 a.C.–483 a.C.",
+      "aliases": [
+        "Buda"
+      ]
+    },
+    {
+      "name": "Sigmund Freud",
+      "clue": "AUT",
+      "years": "1856–1939",
+      "aliases": [
+        "Freud"
+      ]
+    },
+    {
+      "name": "Simón Bolívar",
+      "clue": "VEN",
+      "years": "1783–1830",
+      "aliases": [
+        "Bolívar"
+      ]
+    },
+    {
+      "name": "Simone de Beauvoir",
+      "clue": "FRA",
+      "years": "1908–1986",
+      "aliases": []
+    },
+    {
+      "name": "Sócrates",
+      "clue": "GRE",
+      "years": "470 a.C.–399 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Stephen Hawking",
+      "clue": "GBR",
+      "years": "1942–2018",
+      "aliases": []
+    },
+    {
+      "name": "Sun Yat-sen",
+      "clue": "CHN",
+      "years": "1866–1925",
+      "aliases": []
+    },
+    {
+      "name": "Theodore Roosevelt",
+      "clue": "EUA",
+      "years": "1858–1919",
+      "aliases": []
+    },
+    {
+      "name": "Thomas Edison",
+      "clue": "EUA",
+      "years": "1847–1931",
+      "aliases": [
+        "Edison"
+      ]
+    },
+    {
+      "name": "Thomas Hobbes",
+      "clue": "GBR",
+      "years": "1588–1679",
+      "aliases": [
+        "Hobbes"
+      ]
+    },
+    {
+      "name": "Thomas Jefferson",
+      "clue": "EUA",
+      "years": "1743–1826",
+      "aliases": [
+        "Jefferson"
+      ]
+    },
+    {
+      "name": "Thomas More",
+      "clue": "GBR",
+      "years": "1478–1535",
+      "aliases": []
+    },
+    {
+      "name": "Tutancâmon",
+      "clue": "EGI",
+      "years": "1341 a.C.–1323 a.C.",
+      "aliases": []
+    },
+    {
+      "name": "Vasco da Gama",
+      "clue": "POR",
+      "years": "1469–1524",
+      "aliases": []
+    },
+    {
+      "name": "Victor Hugo",
+      "clue": "FRA",
+      "years": "1802–1885",
+      "aliases": []
+    },
+    {
+      "name": "Vincent van Gogh",
+      "clue": "HOL",
+      "years": "1853–1890",
+      "aliases": [
+        "Van Gogh"
+      ]
+    },
+    {
+      "name": "Virginia Woolf",
+      "clue": "GBR",
+      "years": "1882–1941",
+      "aliases": []
+    },
+    {
+      "name": "Vladimir Lenin",
+      "clue": "RUS",
+      "years": "1870–1924",
+      "aliases": [
+        "Lenin"
+      ]
+    },
+    {
+      "name": "Voltaire",
+      "clue": "FRA",
+      "years": "1694–1778",
+      "aliases": []
+    },
+    {
+      "name": "Walt Disney",
+      "clue": "EUA",
+      "years": "1901–1966",
+      "aliases": []
+    },
+    {
+      "name": "William Shakespeare",
+      "clue": "GBR",
+      "years": "1564–1616",
+      "aliases": [
+        "Shakespeare"
+      ]
+    },
+    {
+      "name": "Winston Churchill",
+      "clue": "GBR",
+      "years": "1874–1965",
+      "aliases": [
+        "Churchill"
+      ]
+    },
+    {
+      "name": "Wolfgang Amadeus Mozart",
+      "clue": "AUT",
+      "years": "1756–1791",
+      "aliases": [
+        "Mozart"
+      ]
+    },
+    {
+      "name": "Yuri Gagarin",
+      "clue": "RUS",
+      "years": "1934–1968",
+      "aliases": [
+        "Gagarin"
+      ]
+    },
+    {
+      "name": "Zheng He",
+      "clue": "CHN",
+      "years": "1371–1433",
+      "aliases": []
+    }
+  ]
+}

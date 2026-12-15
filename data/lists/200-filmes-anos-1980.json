@@ -1,0 +1,1394 @@
+{
+  "slug": "200-filmes-anos-1980",
+  "title": "Filmes dos anos 1980",
+  "category": "Cinema",
+  "subcategory": "Filmes",
+  "language": "pt",
+  "yearsLabel": "Ano",
+  "description": "Filmes clássicos e marcantes do cinema lançados entre 1980 e 1989, com ano de estreia original e títulos em português e no original.",
+  "tags": [
+    "cinema",
+    "filmes",
+    "anos 1980",
+    "decadas"
+  ],
+  "items": [
+    {
+      "name": "007 - Marcado para a Morte",
+      "years": "1987",
+      "aliases": [
+        "The Living Daylights"
+      ]
+    },
+    {
+      "name": "007 - Na Mira dos Assassinos",
+      "years": "1985",
+      "aliases": [
+        "A View to a Kill"
+      ]
+    },
+    {
+      "name": "007 - Permissão para Matar",
+      "years": "1989",
+      "aliases": [
+        "Licence to Kill"
+      ]
+    },
+    {
+      "name": "007 - Somente para Seus Olhos",
+      "years": "1981",
+      "aliases": [
+        "For Your Eyes Only"
+      ]
+    },
+    {
+      "name": "9½ Semanas de Amor",
+      "years": "1986",
+      "aliases": [
+        "9½ Weeks",
+        "Nove Semanas e Meia de Amor"
+      ]
+    },
+    {
+      "name": "A Bolha Assassina",
+      "years": "1988",
+      "aliases": [
+        "The Blob"
+      ]
+    },
+    {
+      "name": "A Cor do Dinheiro",
+      "years": "1986",
+      "aliases": [
+        "The Color of Money"
+      ]
+    },
+    {
+      "name": "A Cor Púrpura",
+      "years": "1985",
+      "aliases": [
+        "The Color Purple"
+      ]
+    },
+    {
+      "name": "A Dama de Vermelho",
+      "years": "1984",
+      "aliases": [
+        "The Woman in Red"
+      ]
+    },
+    {
+      "name": "A Era do Rádio",
+      "years": "1987",
+      "aliases": [
+        "Radio Days"
+      ]
+    },
+    {
+      "name": "A Escolha de Sofia",
+      "years": "1982",
+      "aliases": [
+        "Sophie's Choice"
+      ]
+    },
+    {
+      "name": "A Festa de Babette",
+      "years": "1987",
+      "aliases": [
+        "Babettes gæstebud",
+        "Babette's Feast"
+      ]
+    },
+    {
+      "name": "A Garota de Rosa Shocking",
+      "years": "1986",
+      "aliases": [
+        "Pretty in Pink"
+      ]
+    },
+    {
+      "name": "A Guerra do Fogo",
+      "years": "1981",
+      "aliases": [
+        "La Guerre du feu",
+        "Quest for Fire"
+      ]
+    },
+    {
+      "name": "A Guerra dos Roses",
+      "years": "1989",
+      "aliases": [
+        "The War of the Roses"
+      ]
+    },
+    {
+      "name": "A História Sem Fim",
+      "years": "1984",
+      "aliases": [
+        "The NeverEnding Story",
+        "Die unendliche Geschichte"
+      ]
+    },
+    {
+      "name": "A Hora da Estrela",
+      "years": "1985",
+      "aliases": []
+    },
+    {
+      "name": "A Hora do Espanto",
+      "years": "1985",
+      "aliases": [
+        "Fright Night"
+      ]
+    },
+    {
+      "name": "A Hora do Pesadelo",
+      "years": "1984",
+      "aliases": [
+        "A Nightmare on Elm Street"
+      ]
+    },
+    {
+      "name": "A Insustentável Leveza do Ser",
+      "years": "1988",
+      "aliases": [
+        "The Unbearable Lightness of Being"
+      ]
+    },
+    {
+      "name": "A Lagoa Azul",
+      "years": "1980",
+      "aliases": [
+        "The Blue Lagoon"
+      ]
+    },
+    {
+      "name": "A Lenda",
+      "years": "1985",
+      "aliases": [
+        "Legend"
+      ]
+    },
+    {
+      "name": "A Missão",
+      "years": "1986",
+      "aliases": [
+        "The Mission"
+      ]
+    },
+    {
+      "name": "A Mosca",
+      "years": "1986",
+      "aliases": [
+        "The Fly"
+      ]
+    },
+    {
+      "name": "A Mulher do Tenente Francês",
+      "years": "1981",
+      "aliases": [
+        "The French Lieutenant's Woman"
+      ]
+    },
+    {
+      "name": "A Pequena Sereia",
+      "years": "1989",
+      "aliases": [
+        "The Little Mermaid"
+      ]
+    },
+    {
+      "name": "A Princesa Prometida",
+      "years": "1987",
+      "aliases": [
+        "The Princess Bride"
+      ]
+    },
+    {
+      "name": "A Rosa Púrpura do Cairo",
+      "years": "1985",
+      "aliases": [
+        "The Purple Rose of Cairo"
+      ]
+    },
+    {
+      "name": "A Testemunha",
+      "years": "1985",
+      "aliases": [
+        "Witness"
+      ]
+    },
+    {
+      "name": "A Última Tentação de Cristo",
+      "years": "1988",
+      "aliases": [
+        "The Last Temptation of Christ"
+      ]
+    },
+    {
+      "name": "Bom Dia, Vietnã",
+      "years": "1987",
+      "aliases": [
+        "Good Morning, Vietnam"
+      ]
+    },
+    {
+      "name": "Akira",
+      "years": "1988",
+      "aliases": []
+    },
+    {
+      "name": "Aliens, o Resgate",
+      "years": "1986",
+      "aliases": [
+        "Aliens"
+      ]
+    },
+    {
+      "name": "Amadeus",
+      "years": "1984",
+      "aliases": []
+    },
+    {
+      "name": "Antes Só do Que Mal Acompanhado",
+      "years": "1987",
+      "aliases": [
+        "Planes, Trains and Automobiles"
+      ]
+    },
+    {
+      "name": "Apertem os Cintos... O Piloto Sumiu!",
+      "years": "1980",
+      "aliases": [
+        "Airplane!"
+      ]
+    },
+    {
+      "name": "As Asas do Desejo",
+      "years": "1987",
+      "aliases": [
+        "Der Himmel über Berlin",
+        "Wings of Desire"
+      ]
+    },
+    {
+      "name": "As Aventuras do Barão Munchausen",
+      "years": "1988",
+      "aliases": [
+        "The Adventures of Baron Munchausen"
+      ]
+    },
+    {
+      "name": "As Bruxas de Eastwick",
+      "years": "1987",
+      "aliases": [
+        "The Witches of Eastwick"
+      ]
+    },
+    {
+      "name": "Atlantic City",
+      "years": "1980",
+      "aliases": []
+    },
+    {
+      "name": "Atração Fatal",
+      "years": "1987",
+      "aliases": [
+        "Fatal Attraction"
+      ]
+    },
+    {
+      "name": "Atração Mortal",
+      "years": "1988",
+      "aliases": [
+        "Heathers"
+      ]
+    },
+    {
+      "name": "Aventureiros do Bairro Proibido",
+      "years": "1986",
+      "aliases": [
+        "Big Trouble in Little China"
+      ]
+    },
+    {
+      "name": "Batman",
+      "years": "1989",
+      "aliases": []
+    },
+    {
+      "name": "Blade Runner: O Caçador de Androides",
+      "years": "1982",
+      "aliases": [
+        "Blade Runner"
+      ]
+    },
+    {
+      "name": "Brazil: O Filme",
+      "years": "1985",
+      "aliases": [
+        "Brazil"
+      ]
+    },
+    {
+      "name": "Brinquedo Assassino",
+      "years": "1988",
+      "aliases": [
+        "Child's Play"
+      ]
+    },
+    {
+      "name": "Cabra Marcado para Morrer",
+      "years": "1984",
+      "aliases": []
+    },
+    {
+      "name": "Campo dos Sonhos",
+      "years": "1989",
+      "aliases": [
+        "Field of Dreams"
+      ]
+    },
+    {
+      "name": "Carruagens de Fogo",
+      "years": "1981",
+      "aliases": [
+        "Chariots of Fire"
+      ]
+    },
+    {
+      "name": "Cemitério Maldito",
+      "years": "1989",
+      "aliases": [
+        "Pet Sematary"
+      ]
+    },
+    {
+      "name": "Cinema Paradiso",
+      "years": "1988",
+      "aliases": [
+        "Nuovo Cinema Paradiso"
+      ]
+    },
+    {
+      "name": "Clube dos Pilantras",
+      "years": "1980",
+      "aliases": [
+        "Caddyshack"
+      ]
+    },
+    {
+      "name": "Cocktail",
+      "years": "1988",
+      "aliases": []
+    },
+    {
+      "name": "Comando para Matar",
+      "years": "1985",
+      "aliases": [
+        "Commando"
+      ]
+    },
+    {
+      "name": "Como Eliminar Seu Chefe",
+      "years": "1980",
+      "aliases": [
+        "9 to 5"
+      ]
+    },
+    {
+      "name": "Conan, o Bárbaro",
+      "years": "1982",
+      "aliases": [
+        "Conan the Barbarian"
+      ]
+    },
+    {
+      "name": "Conduzindo Miss Daisy",
+      "years": "1989",
+      "aliases": [
+        "Driving Miss Daisy"
+      ]
+    },
+    {
+      "name": "Conta Comigo",
+      "years": "1986",
+      "aliases": [
+        "Stand by Me"
+      ]
+    },
+    {
+      "name": "Coração Satânico",
+      "years": "1987",
+      "aliases": [
+        "Angel Heart"
+      ]
+    },
+    {
+      "name": "Corpo Ardente",
+      "years": "1981",
+      "aliases": [
+        "Body Heat"
+      ]
+    },
+    {
+      "name": "Corra que a Polícia Vem Aí!",
+      "years": "1988",
+      "aliases": [
+        "The Naked Gun",
+        "The Naked Gun: From the Files of Police Squad!"
+      ]
+    },
+    {
+      "name": "Crimes e Pecados",
+      "years": "1989",
+      "aliases": [
+        "Crimes and Misdemeanors"
+      ]
+    },
+    {
+      "name": "Crocodilo Dundee",
+      "years": "1986",
+      "aliases": [
+        "Crocodile Dundee"
+      ]
+    },
+    {
+      "name": "Curtindo a Vida Adoidado",
+      "years": "1986",
+      "aliases": [
+        "Ferris Bueller's Day Off"
+      ]
+    },
+    {
+      "name": "Das Boot",
+      "years": "1981",
+      "aliases": [
+        "O Barco: Inferno no Mar"
+      ]
+    },
+    {
+      "name": "De Volta para o Futuro",
+      "years": "1985",
+      "aliases": [
+        "Back to the Future"
+      ]
+    },
+    {
+      "name": "De Volta para o Futuro II",
+      "years": "1989",
+      "aliases": [
+        "Back to the Future Part II",
+        "De Volta para o Futuro Parte II"
+      ]
+    },
+    {
+      "name": "Depois de Horas",
+      "years": "1985",
+      "aliases": [
+        "After Hours"
+      ]
+    },
+    {
+      "name": "Dirty Dancing: Ritmo Quente",
+      "years": "1987",
+      "aliases": [
+        "Dirty Dancing"
+      ]
+    },
+    {
+      "name": "Duna",
+      "years": "1984",
+      "aliases": [
+        "Dune"
+      ]
+    },
+    {
+      "name": "Duro de Matar",
+      "years": "1988",
+      "aliases": [
+        "Die Hard"
+      ]
+    },
+    {
+      "name": "E.T.: O Extraterrestre",
+      "years": "1982",
+      "aliases": [
+        "E.T. the Extra-Terrestrial"
+      ]
+    },
+    {
+      "name": "Eles Não Usam Black-Tie",
+      "years": "1981",
+      "aliases": []
+    },
+    {
+      "name": "Eles Vivem",
+      "years": "1988",
+      "aliases": [
+        "They Live"
+      ]
+    },
+    {
+      "name": "Entre Dois Amores",
+      "years": "1985",
+      "aliases": [
+        "Out of Africa"
+      ]
+    },
+    {
+      "name": "Estranhos no Paraíso",
+      "years": "1984",
+      "aliases": [
+        "Stranger Than Paradise"
+      ]
+    },
+    {
+      "name": "Faça a Coisa Certa",
+      "years": "1989",
+      "aliases": [
+        "Do the Right Thing"
+      ]
+    },
+    {
+      "name": "Fama",
+      "years": "1980",
+      "aliases": [
+        "Fame"
+      ]
+    },
+    {
+      "name": "Fanny & Alexander",
+      "years": "1982",
+      "aliases": [
+        "Fanny och Alexander",
+        "Fanny and Alexander"
+      ]
+    },
+    {
+      "name": "Feitiço da Lua",
+      "years": "1987",
+      "aliases": [
+        "Moonstruck"
+      ]
+    },
+    {
+      "name": "Feitiço de Áquila",
+      "years": "1985",
+      "aliases": [
+        "Ladyhawke"
+      ]
+    },
+    {
+      "name": "Férias Frustradas",
+      "years": "1983",
+      "aliases": [
+        "National Lampoon's Vacation"
+      ]
+    },
+    {
+      "name": "Fitzcarraldo",
+      "years": "1982",
+      "aliases": []
+    },
+    {
+      "name": "Flashdance",
+      "years": "1983",
+      "aliases": []
+    },
+    {
+      "name": "Fome de Viver",
+      "years": "1983",
+      "aliases": [
+        "The Hunger"
+      ]
+    },
+    {
+      "name": "Footloose: Ritmo Louco",
+      "years": "1984",
+      "aliases": [
+        "Footloose"
+      ]
+    },
+    {
+      "name": "Gandhi",
+      "years": "1982",
+      "aliases": []
+    },
+    {
+      "name": "Garotos Perdidos",
+      "years": "1987",
+      "aliases": [
+        "The Lost Boys",
+        "Os Garotos Perdidos"
+      ]
+    },
+    {
+      "name": "Gatinhas e Gatões",
+      "years": "1984",
+      "aliases": [
+        "Sixteen Candles"
+      ]
+    },
+    {
+      "name": "Gente Como a Gente",
+      "years": "1980",
+      "aliases": [
+        "Ordinary People"
+      ]
+    },
+    {
+      "name": "Gosto de Sangue",
+      "years": "1984",
+      "aliases": [
+        "Blood Simple"
+      ]
+    },
+    {
+      "name": "Gremlins",
+      "years": "1984",
+      "aliases": []
+    },
+    {
+      "name": "Hannah e Suas Irmãs",
+      "years": "1986",
+      "aliases": [
+        "Hannah and Her Sisters"
+      ]
+    },
+    {
+      "name": "Harry e Sally - Feitos Um para o Outro",
+      "years": "1989",
+      "aliases": [
+        "When Harry Met Sally..."
+      ]
+    },
+    {
+      "name": "Highlander: O Guerreiro Imortal",
+      "years": "1986",
+      "aliases": [
+        "Highlander"
+      ]
+    },
+    {
+      "name": "Império do Sol",
+      "years": "1987",
+      "aliases": [
+        "Empire of the Sun"
+      ]
+    },
+    {
+      "name": "Indiana Jones e a Última Cruzada",
+      "years": "1989",
+      "aliases": [
+        "Indiana Jones and the Last Crusade"
+      ]
+    },
+    {
+      "name": "Indiana Jones e o Templo da Perdição",
+      "years": "1984",
+      "aliases": [
+        "Indiana Jones and the Temple of Doom"
+      ]
+    },
+    {
+      "name": "Jogos de Guerra",
+      "years": "1983",
+      "aliases": [
+        "WarGames"
+      ]
+    },
+    {
+      "name": "Kagemusha",
+      "years": "1980",
+      "aliases": [
+        "Kagemusha: A Sombra do Samurai"
+      ]
+    },
+    {
+      "name": "Karatê Kid II: A Hora da Verdade Continua",
+      "years": "1986",
+      "aliases": [
+        "The Karate Kid Part II"
+      ]
+    },
+    {
+      "name": "Karatê Kid: A Hora da Verdade",
+      "years": "1984",
+      "aliases": [
+        "The Karate Kid"
+      ]
+    },
+    {
+      "name": "Labirinto: A Magia do Tempo",
+      "years": "1986",
+      "aliases": [
+        "Labyrinth"
+      ]
+    },
+    {
+      "name": "Laços de Ternura",
+      "years": "1983",
+      "aliases": [
+        "Terms of Endearment"
+      ]
+    },
+    {
+      "name": "Ligações Perigosas",
+      "years": "1988",
+      "aliases": [
+        "Dangerous Liaisons"
+      ]
+    },
+    {
+      "name": "Loucademia de Polícia",
+      "years": "1984",
+      "aliases": [
+        "Police Academy"
+      ]
+    },
+    {
+      "name": "Mad Max 2: A Caçada Continua",
+      "years": "1981",
+      "aliases": [
+        "Mad Max 2",
+        "The Road Warrior"
+      ]
+    },
+    {
+      "name": "Mad Max Além da Cúpula do Trovão",
+      "years": "1985",
+      "aliases": [
+        "Mad Max Beyond Thunderdome"
+      ]
+    },
+    {
+      "name": "Máquina Mortífera",
+      "years": "1987",
+      "aliases": [
+        "Lethal Weapon"
+      ]
+    },
+    {
+      "name": "Máquina Mortífera 2",
+      "years": "1989",
+      "aliases": [
+        "Lethal Weapon 2"
+      ]
+    },
+    {
+      "name": "Meu Amigo Totoro",
+      "years": "1988",
+      "aliases": [
+        "Tonari no Totoro",
+        "My Neighbor Totoro"
+      ]
+    },
+    {
+      "name": "Meu Jantar com André",
+      "years": "1981",
+      "aliases": [
+        "My Dinner with Andre"
+      ]
+    },
+    {
+      "name": "Meu Pé Esquerdo",
+      "years": "1989",
+      "aliases": [
+        "My Left Foot"
+      ]
+    },
+    {
+      "name": "Mississippi em Chamas",
+      "years": "1988",
+      "aliases": [
+        "Mississippi Burning"
+      ]
+    },
+    {
+      "name": "Mulheres à Beira de um Ataque de Nervos",
+      "years": "1988",
+      "aliases": [
+        "Mujeres al borde de un ataque de nervios",
+        "Women on the Verge of a Nervous Breakdown"
+      ]
+    },
+    {
+      "name": "Nascido em 4 de Julho",
+      "years": "1989",
+      "aliases": [
+        "Born on the Fourth of July"
+      ]
+    },
+    {
+      "name": "Nascido para Matar",
+      "years": "1987",
+      "aliases": [
+        "Full Metal Jacket"
+      ]
+    },
+    {
+      "name": "Nausicaä do Vale do Vento",
+      "years": "1984",
+      "aliases": [
+        "Kaze no Tani no Naushika",
+        "Nausicaä of the Valley of the Wind"
+      ]
+    },
+    {
+      "name": "Num Lago Dourado",
+      "years": "1981",
+      "aliases": [
+        "On Golden Pond"
+      ]
+    },
+    {
+      "name": "O Ano em que Vivemos em Perigo",
+      "years": "1982",
+      "aliases": [
+        "The Year of Living Dangerously"
+      ]
+    },
+    {
+      "name": "O Beijo da Mulher Aranha",
+      "years": "1985",
+      "aliases": [
+        "Kiss of the Spider Woman"
+      ]
+    },
+    {
+      "name": "O Castelo no Céu",
+      "years": "1986",
+      "aliases": [
+        "Tenkū no Shiro Rapyuta",
+        "Castle in the Sky"
+      ]
+    },
+    {
+      "name": "O Clube dos Cinco",
+      "years": "1985",
+      "aliases": [
+        "The Breakfast Club"
+      ]
+    },
+    {
+      "name": "O Cozinheiro, o Ladrão, Sua Mulher e o Amante",
+      "years": "1989",
+      "aliases": [
+        "The Cook, the Thief, His Wife & Her Lover"
+      ]
+    },
+    {
+      "name": "O Cristal Encantado",
+      "years": "1982",
+      "aliases": [
+        "The Dark Crystal"
+      ]
+    },
+    {
+      "name": "O Enigma da Pirâmide",
+      "years": "1985",
+      "aliases": [
+        "Young Sherlock Holmes"
+      ]
+    },
+    {
+      "name": "O Enigma de Outro Mundo",
+      "years": "1982",
+      "aliases": [
+        "The Thing",
+        "A Coisa"
+      ]
+    },
+    {
+      "name": "O Exterminador do Futuro",
+      "years": "1984",
+      "aliases": [
+        "The Terminator"
+      ]
+    },
+    {
+      "name": "O Grande Dragão Branco",
+      "years": "1988",
+      "aliases": [
+        "Bloodsport"
+      ]
+    },
+    {
+      "name": "O Homem Elefante",
+      "years": "1980",
+      "aliases": [
+        "The Elephant Man"
+      ]
+    },
+    {
+      "name": "O Iluminado",
+      "years": "1980",
+      "aliases": [
+        "The Shining"
+      ]
+    },
+    {
+      "name": "O Nome da Rosa",
+      "years": "1986",
+      "aliases": [
+        "The Name of the Rose",
+        "Der Name der Rose"
+      ]
+    },
+    {
+      "name": "O Predador",
+      "years": "1987",
+      "aliases": [
+        "Predator"
+      ]
+    },
+    {
+      "name": "O Reencontro",
+      "years": "1983",
+      "aliases": [
+        "The Big Chill"
+      ]
+    },
+    {
+      "name": "O Rei da Comédia",
+      "years": "1982",
+      "aliases": [
+        "The King of Comedy"
+      ]
+    },
+    {
+      "name": "O Segredo do Abismo",
+      "years": "1989",
+      "aliases": [
+        "The Abyss"
+      ]
+    },
+    {
+      "name": "O Serviço de Entregas da Kiki",
+      "years": "1989",
+      "aliases": [
+        "Majo no Takkyūbin",
+        "Kiki's Delivery Service"
+      ]
+    },
+    {
+      "name": "O Último Imperador",
+      "years": "1987",
+      "aliases": [
+        "The Last Emperor"
+      ]
+    },
+    {
+      "name": "O Veredito",
+      "years": "1982",
+      "aliases": [
+        "The Verdict"
+      ]
+    },
+    {
+      "name": "Os Caça-Fantasmas",
+      "years": "1984",
+      "aliases": [
+        "Ghostbusters"
+      ]
+    },
+    {
+      "name": "Os Caça-Fantasmas II",
+      "years": "1989",
+      "aliases": [
+        "Ghostbusters II"
+      ]
+    },
+    {
+      "name": "Os Caçadores da Arca Perdida",
+      "years": "1981",
+      "aliases": [
+        "Raiders of the Lost Ark",
+        "Indiana Jones e os Caçadores da Arca Perdida"
+      ]
+    },
+    {
+      "name": "Os Deuses Devem Estar Loucos",
+      "years": "1980",
+      "aliases": [
+        "The Gods Must Be Crazy"
+      ]
+    },
+    {
+      "name": "Os Eleitos",
+      "years": "1983",
+      "aliases": [
+        "The Right Stuff"
+      ]
+    },
+    {
+      "name": "Os Fantasmas se Divertem",
+      "years": "1988",
+      "aliases": [
+        "Beetlejuice"
+      ]
+    },
+    {
+      "name": "Os Goonies",
+      "years": "1985",
+      "aliases": [
+        "The Goonies"
+      ]
+    },
+    {
+      "name": "Os Intocáveis",
+      "years": "1987",
+      "aliases": [
+        "The Untouchables"
+      ]
+    },
+    {
+      "name": "Os Irmãos Cara-de-Pau",
+      "years": "1980",
+      "aliases": [
+        "The Blues Brothers"
+      ]
+    },
+    {
+      "name": "Paris, Texas",
+      "years": "1984",
+      "aliases": []
+    },
+    {
+      "name": "Pixote, a Lei do Mais Fraco",
+      "years": "1980",
+      "aliases": []
+    },
+    {
+      "name": "Platoon",
+      "years": "1986",
+      "aliases": []
+    },
+    {
+      "name": "Poltergeist: O Fenômeno",
+      "years": "1982",
+      "aliases": [
+        "Poltergeist"
+      ]
+    },
+    {
+      "name": "Momentos Decisivos",
+      "years": "1986",
+      "aliases": [
+        "Hoosiers"
+      ]
+    },
+    {
+      "name": "Querida, Encolhi as Crianças",
+      "years": "1989",
+      "aliases": [
+        "Honey, I Shrunk the Kids"
+      ]
+    },
+    {
+      "name": "Quero Ser Grande",
+      "years": "1988",
+      "aliases": [
+        "Big"
+      ]
+    },
+    {
+      "name": "Rain Man",
+      "years": "1988",
+      "aliases": []
+    },
+    {
+      "name": "Rambo II: A Missão",
+      "years": "1985",
+      "aliases": [
+        "Rambo: First Blood Part II"
+      ]
+    },
+    {
+      "name": "Rambo: Programado para Matar",
+      "years": "1982",
+      "aliases": [
+        "First Blood"
+      ]
+    },
+    {
+      "name": "Ran",
+      "years": "1985",
+      "aliases": []
+    },
+    {
+      "name": "Re-Animator: A Hora dos Mortos-Vivos",
+      "years": "1985",
+      "aliases": [
+        "Re-Animator"
+      ]
+    },
+    {
+      "name": "Reds",
+      "years": "1981",
+      "aliases": []
+    },
+    {
+      "name": "RoboCop: O Policial do Futuro",
+      "years": "1987",
+      "aliases": [
+        "RoboCop"
+      ]
+    },
+    {
+      "name": "Rocky III - O Desafio Supremo",
+      "years": "1982",
+      "aliases": [
+        "Rocky III"
+      ]
+    },
+    {
+      "name": "Rocky IV",
+      "years": "1985",
+      "aliases": []
+    },
+    {
+      "name": "Scarface",
+      "years": "1983",
+      "aliases": []
+    },
+    {
+      "name": "Sem Saída",
+      "years": "1987",
+      "aliases": [
+        "No Way Out"
+      ]
+    },
+    {
+      "name": "Sexo, Mentiras e Videotape",
+      "years": "1989",
+      "aliases": [
+        "Sex, Lies, and Videotape"
+      ]
+    },
+    {
+      "name": "Sexta-Feira 13",
+      "years": "1980",
+      "aliases": [
+        "Friday the 13th"
+      ]
+    },
+    {
+      "name": "Shoah",
+      "years": "1985",
+      "aliases": []
+    },
+    {
+      "name": "Sociedade dos Poetas Mortos",
+      "years": "1989",
+      "aliases": [
+        "Dead Poets Society"
+      ]
+    },
+    {
+      "name": "Splash: Uma Sereia em Minha Vida",
+      "years": "1984",
+      "aliases": [
+        "Splash"
+      ]
+    },
+    {
+      "name": "Star Trek II: A Ira de Khan",
+      "years": "1982",
+      "aliases": [
+        "Star Trek II: The Wrath of Khan",
+        "Jornada nas Estrelas II: A Ira de Khan"
+      ]
+    },
+    {
+      "name": "Star Wars: Episódio V - O Império Contra-Ataca",
+      "years": "1980",
+      "aliases": [
+        "The Empire Strikes Back",
+        "O Império Contra-Ataca"
+      ]
+    },
+    {
+      "name": "Star Wars: Episódio VI - O Retorno de Jedi",
+      "years": "1983",
+      "aliases": [
+        "Return of the Jedi",
+        "O Retorno de Jedi"
+      ]
+    },
+    {
+      "name": "Superman II: A Aventura Continua",
+      "years": "1980",
+      "aliases": [
+        "Superman II"
+      ]
+    },
+    {
+      "name": "Tempo de Glória",
+      "years": "1989",
+      "aliases": [
+        "Glory"
+      ]
+    },
+    {
+      "name": "Tootsie",
+      "years": "1982",
+      "aliases": []
+    },
+    {
+      "name": "Top Gun: Ases Indomáveis",
+      "years": "1986",
+      "aliases": [
+        "Top Gun"
+      ]
+    },
+    {
+      "name": "Touro Indomável",
+      "years": "1980",
+      "aliases": [
+        "Raging Bull"
+      ]
+    },
+    {
+      "name": "Tron: Uma Odisseia Eletrônica",
+      "years": "1982",
+      "aliases": [
+        "Tron"
+      ]
+    },
+    {
+      "name": "Trocando as Bolas",
+      "years": "1983",
+      "aliases": [
+        "Trading Places"
+      ]
+    },
+    {
+      "name": "Túmulo dos Vagalumes",
+      "years": "1988",
+      "aliases": [
+        "Hotaru no Haka",
+        "Grave of the Fireflies"
+      ]
+    },
+    {
+      "name": "Um Lobisomem Americano em Londres",
+      "years": "1981",
+      "aliases": [
+        "An American Werewolf in London"
+      ]
+    },
+    {
+      "name": "Um Morto Muito Louco",
+      "years": "1989",
+      "aliases": [
+        "Weekend at Bernie's"
+      ]
+    },
+    {
+      "name": "Um Peixe Chamado Wanda",
+      "years": "1988",
+      "aliases": [
+        "A Fish Called Wanda"
+      ]
+    },
+    {
+      "name": "Um Príncipe em Nova York",
+      "years": "1988",
+      "aliases": [
+        "Coming to America"
+      ]
+    },
+    {
+      "name": "Um Tira da Pesada",
+      "years": "1984",
+      "aliases": [
+        "Beverly Hills Cop"
+      ]
+    },
+    {
+      "name": "Um Tira da Pesada II",
+      "years": "1987",
+      "aliases": [
+        "Beverly Hills Cop II"
+      ]
+    },
+    {
+      "name": "Uma Cilada para Roger Rabbit",
+      "years": "1988",
+      "aliases": [
+        "Who Framed Roger Rabbit"
+      ]
+    },
+    {
+      "name": "Uma Noite Alucinante",
+      "years": "1981",
+      "aliases": [
+        "The Evil Dead"
+      ]
+    },
+    {
+      "name": "Uma Noite Alucinante 2",
+      "years": "1987",
+      "aliases": [
+        "Evil Dead II"
+      ]
+    },
+    {
+      "name": "Uma Secretária de Futuro",
+      "years": "1988",
+      "aliases": [
+        "Working Girl"
+      ]
+    },
+    {
+      "name": "Vá e Veja",
+      "years": "1985",
+      "aliases": [
+        "Idi i smotri",
+        "Come and See"
+      ]
+    },
+    {
+      "name": "Veludo Azul",
+      "years": "1986",
+      "aliases": [
+        "Blue Velvet"
+      ]
+    },
+    {
+      "name": "Vestida para Matar",
+      "years": "1980",
+      "aliases": [
+        "Dressed to Kill"
+      ]
+    },
+    {
+      "name": "Videodrome: A Síndrome do Vídeo",
+      "years": "1983",
+      "aliases": [
+        "Videodrome"
+      ]
+    },
+    {
+      "name": "Wall Street: Poder e Cobiça",
+      "years": "1987",
+      "aliases": [
+        "Wall Street"
+      ]
+    },
+    {
+      "name": "Willow: Na Terra da Magia",
+      "years": "1988",
+      "aliases": [
+        "Willow"
+      ]
+    },
+    {
+      "name": "Zelig",
+      "years": "1983",
+      "aliases": []
+    }
+  ]
+}

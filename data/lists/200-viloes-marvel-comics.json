@@ -1,0 +1,1375 @@
+{
+  "slug": "200-viloes-marvel-comics",
+  "title": "Vilões da Marvel Comics",
+  "category": "Quadrinhos",
+  "subcategory": "Marvel Comics",
+  "language": "pt",
+  "clueLabel": "Inimigo / Grupo",
+  "description": "Vilões, antagonistas clássicos e ameaças cósmicas da Marvel Comics contra Homem-Aranha, X-Men, Vingadores e Quarteto Fantástico.",
+  "tags": [
+    "quadrinhos",
+    "marvel comics",
+    "vilões",
+    "inimigos",
+    "cósmicos"
+  ],
+  "items": [
+    {
+      "name": "Abominável",
+      "clue": "Hulk · Mestres do Terror",
+      "aliases": [
+        "Abomination",
+        "Emil Blonsky"
+      ]
+    },
+    {
+      "name": "Abutre",
+      "clue": "Homem-Aranha · Sexteto Sinistro",
+      "aliases": [
+        "Vulture",
+        "Adrian Toomes"
+      ]
+    },
+    {
+      "name": "Ahab",
+      "clue": "X-Men",
+      "aliases": [
+        "Rory Campbell"
+      ]
+    },
+    {
+      "name": "Alistair Smythe",
+      "clue": "Homem-Aranha · Esmaga-Aranhas"
+    },
+    {
+      "name": "Alto Evolucionário",
+      "clue": "Cósmico · X-Men",
+      "aliases": [
+        "High Evolutionary",
+        "Herbert Wyndham"
+      ]
+    },
+    {
+      "name": "Amatsu-Mikaboshi",
+      "clue": "Cósmico · Místico",
+      "aliases": [
+        "Rei do Caos"
+      ]
+    },
+    {
+      "name": "Aniquilador",
+      "clue": "Quarteto Fantástico · Zona Negativa",
+      "aliases": [
+        "Annihilus"
+      ]
+    },
+    {
+      "name": "Apocalipse",
+      "clue": "X-Men",
+      "aliases": [
+        "Apocalypse",
+        "En Sabah Nur"
+      ]
+    },
+    {
+      "name": "Aríete",
+      "clue": "Vingadores · Gangue da Demolição",
+      "aliases": [
+        "Wrecker",
+        "Dirk Garthwaite"
+      ]
+    },
+    {
+      "name": "Arnim Zola",
+      "clue": "Capitão América · Hydra"
+    },
+    {
+      "name": "Arpão",
+      "clue": "X-Men · Carrascos",
+      "aliases": [
+        "Harpoon",
+        "Kodiak Noatak"
+      ]
+    },
+    {
+      "name": "Attuma",
+      "clue": "Namor · Vingadores"
+    },
+    {
+      "name": "Avalanche",
+      "clue": "X-Men · Irmandade de Mutantes",
+      "aliases": [
+        "Dominic Petros"
+      ]
+    },
+    {
+      "name": "Azazel",
+      "clue": "X-Men"
+    },
+    {
+      "name": "Barão Mordo",
+      "clue": "Doutor Estranho",
+      "aliases": [
+        "Baron Mordo",
+        "Karl Mordo"
+      ]
+    },
+    {
+      "name": "Barão Strucker",
+      "clue": "Vingadores · Hydra",
+      "aliases": [
+        "Baron Strucker",
+        "Wolfgang von Strucker"
+      ]
+    },
+    {
+      "name": "Barão Zemo",
+      "clue": "Vingadores · Mestres do Terror",
+      "aliases": [
+        "Baron Zemo",
+        "Helmut Zemo"
+      ]
+    },
+    {
+      "name": "Barracuda",
+      "clue": "Justiceiro"
+    },
+    {
+      "name": "Bastion",
+      "clue": "X-Men · Sentinelas"
+    },
+    {
+      "name": "Batroc, o Saltador",
+      "clue": "Capitão América",
+      "aliases": [
+        "Batroc the Leaper",
+        "Georges Batroc"
+      ]
+    },
+    {
+      "name": "Bazuca",
+      "clue": "Demolidor",
+      "aliases": [
+        "Nuke",
+        "Frank Simpson"
+      ]
+    },
+    {
+      "name": "Belasco",
+      "clue": "X-Men · Limbo"
+    },
+    {
+      "name": "Besouro",
+      "clue": "Homem-Aranha · Mestres do Terror",
+      "aliases": [
+        "Beetle",
+        "Abner Jenkins"
+      ]
+    },
+    {
+      "name": "Beyonder",
+      "clue": "Cósmico · Guerras Secretas"
+    },
+    {
+      "name": "Bi-Fera",
+      "clue": "Hulk",
+      "aliases": [
+        "Bi-Beast"
+      ]
+    },
+    {
+      "name": "Blackheart",
+      "clue": "Motoqueiro Fantasma · Místico",
+      "aliases": [
+        "Coração Negro"
+      ]
+    },
+    {
+      "name": "Blastaar",
+      "clue": "Quarteto Fantástico · Zona Negativa"
+    },
+    {
+      "name": "Blizzard",
+      "clue": "Homem de Ferro",
+      "aliases": [
+        "Donnie Gill"
+      ]
+    },
+    {
+      "name": "Blob",
+      "clue": "X-Men · Irmandade de Mutantes",
+      "aliases": [
+        "Fred Dukes"
+      ]
+    },
+    {
+      "name": "Bolivar Trask",
+      "clue": "X-Men · Sentinelas"
+    },
+    {
+      "name": "Bumerangue",
+      "clue": "Homem-Aranha · Sexteto Sinistro",
+      "aliases": [
+        "Boomerang",
+        "Fred Myers"
+      ]
+    },
+    {
+      "name": "Bushman",
+      "clue": "Cavaleiro da Lua",
+      "aliases": [
+        "Raoul Bushman"
+      ]
+    },
+    {
+      "name": "Bushmaster",
+      "clue": "Luke Cage",
+      "aliases": [
+        "John McIver"
+      ]
+    },
+    {
+      "name": "Byrrah",
+      "clue": "Namor · Atlântida"
+    },
+    {
+      "name": "Cabeça de Martelo",
+      "clue": "Homem-Aranha · Maggia",
+      "aliases": [
+        "Hammerhead"
+      ]
+    },
+    {
+      "name": "Calypso",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Calypso Ezili"
+      ]
+    },
+    {
+      "name": "Camaleão",
+      "clue": "Homem-Aranha · Sexteto Sinistro",
+      "aliases": [
+        "Chameleon",
+        "Dmitri Smerdyakov"
+      ]
+    },
+    {
+      "name": "Cameron Hodge",
+      "clue": "X-Men"
+    },
+    {
+      "name": "Capuz",
+      "clue": "Vingadores · Urbanos",
+      "aliases": [
+        "The Hood",
+        "Parker Robbins"
+      ]
+    },
+    {
+      "name": "Carnificina",
+      "clue": "Homem-Aranha · Simbiontes",
+      "aliases": [
+        "Carnage",
+        "Cletus Kasady"
+      ]
+    },
+    {
+      "name": "Carrion",
+      "clue": "Homem-Aranha"
+    },
+    {
+      "name": "Cassandra Nova",
+      "clue": "X-Men"
+    },
+    {
+      "name": "Caveira Vermelha",
+      "clue": "Capitão América · Hydra",
+      "aliases": [
+        "Red Skull",
+        "Johann Schmidt"
+      ]
+    },
+    {
+      "name": "Ceifador",
+      "clue": "Vingadores",
+      "aliases": [
+        "Grim Reaper",
+        "Eric Williams"
+      ]
+    },
+    {
+      "name": "Chacal",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Jackal",
+        "Miles Warren"
+      ]
+    },
+    {
+      "name": "Chicote Negro",
+      "clue": "Homem de Ferro",
+      "aliases": [
+        "Whiplash",
+        "Mark Scarlotti"
+      ]
+    },
+    {
+      "name": "Chthon",
+      "clue": "Místico · Vingadores"
+    },
+    {
+      "name": "Colecionador",
+      "clue": "Cósmico · Anciãos do Universo",
+      "aliases": [
+        "The Collector",
+        "Taneleer Tivan"
+      ]
+    },
+    {
+      "name": "Conde Nefária",
+      "clue": "Vingadores · Maggia",
+      "aliases": [
+        "Count Nefaria",
+        "Luchino Nefaria"
+      ]
+    },
+    {
+      "name": "Controlador",
+      "clue": "Homem de Ferro",
+      "aliases": [
+        "Controller",
+        "Basil Sandhurst"
+      ]
+    },
+    {
+      "name": "Coruja",
+      "clue": "Demolidor",
+      "aliases": [
+        "The Owl",
+        "Leland Owlsley"
+      ]
+    },
+    {
+      "name": "Corvus Glaive",
+      "clue": "Cósmico · Ordem Negra"
+    },
+    {
+      "name": "Cyber",
+      "clue": "X-Men · Wolverine",
+      "aliases": [
+        "Silas Burr"
+      ]
+    },
+    {
+      "name": "D'Ken",
+      "clue": "X-Men · Império Shi'ar"
+    },
+    {
+      "name": "Dentes-de-Sabre",
+      "clue": "X-Men · Irmandade de Mutantes",
+      "aliases": [
+        "Sabretooth",
+        "Victor Creed"
+      ]
+    },
+    {
+      "name": "Diablo",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Esteban Corazón de Ablo"
+      ]
+    },
+    {
+      "name": "Dínamo Escarlate",
+      "clue": "Homem de Ferro",
+      "aliases": [
+        "Crimson Dynamo",
+        "Dmitri Bukharin"
+      ]
+    },
+    {
+      "name": "Donald Pierce",
+      "clue": "X-Men · Clube do Inferno"
+    },
+    {
+      "name": "Dormammu",
+      "clue": "Doutor Estranho · Dimensão Negra"
+    },
+    {
+      "name": "Doutor Destino",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Doctor Doom",
+        "Victor Von Doom"
+      ]
+    },
+    {
+      "name": "Doutor Faustus",
+      "clue": "Capitão América",
+      "aliases": [
+        "Doctor Faustus",
+        "Johann Fennhoff"
+      ]
+    },
+    {
+      "name": "Doutor Octopus",
+      "clue": "Homem-Aranha · Sexteto Sinistro",
+      "aliases": [
+        "Doctor Octopus",
+        "Otto Octavius"
+      ]
+    },
+    {
+      "name": "Drácula",
+      "clue": "Blade · Sobrenatural",
+      "aliases": [
+        "Vlad Dracul"
+      ]
+    },
+    {
+      "name": "Duende Macabro",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Hobgoblin",
+        "Roderick Kingsley"
+      ]
+    },
+    {
+      "name": "Duende Verde",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Green Goblin",
+        "Norman Osborn"
+      ]
+    },
+    {
+      "name": "Ego, o Planeta Vivo",
+      "clue": "Cósmico",
+      "aliases": [
+        "Ego the Living Planet"
+      ]
+    },
+    {
+      "name": "Electro",
+      "clue": "Homem-Aranha · Sexteto Sinistro",
+      "aliases": [
+        "Max Dillon"
+      ]
+    },
+    {
+      "name": "Encantor",
+      "clue": "Thor · Asgard",
+      "aliases": [
+        "Enchantress",
+        "Amora"
+      ]
+    },
+    {
+      "name": "Enxame",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Swarm",
+        "Fritz von Meyer"
+      ]
+    },
+    {
+      "name": "Escorpião",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Scorpion",
+        "Mac Gargan"
+      ]
+    },
+    {
+      "name": "Espião Mestre",
+      "clue": "Homem de Ferro",
+      "aliases": [
+        "Spymaster"
+      ]
+    },
+    {
+      "name": "Espiral",
+      "clue": "X-Men · Mojoverso",
+      "aliases": [
+        "Spiral",
+        "Rita Wayword"
+      ]
+    },
+    {
+      "name": "Estrela Negra",
+      "clue": "Cósmico · Ordem Negra",
+      "aliases": [
+        "Black Dwarf",
+        "Cull Obsidian"
+      ]
+    },
+    {
+      "name": "Executor",
+      "clue": "Thor · Asgard",
+      "aliases": [
+        "Executioner",
+        "Skurge"
+      ]
+    },
+    {
+      "name": "Exodus",
+      "clue": "X-Men · Acólitos",
+      "aliases": [
+        "Bennet du Paris"
+      ]
+    },
+    {
+      "name": "Fanático",
+      "clue": "X-Men",
+      "aliases": [
+        "Juggernaut",
+        "Cain Marko"
+      ]
+    },
+    {
+      "name": "Fantasma",
+      "clue": "Homem de Ferro · Thunderbolts",
+      "aliases": [
+        "Ghost"
+      ]
+    },
+    {
+      "name": "Fantasma Vermelho",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Red Ghost",
+        "Ivan Kragoff"
+      ]
+    },
+    {
+      "name": "Fauce de Ébano",
+      "clue": "Cósmico · Ordem Negra",
+      "aliases": [
+        "Ebony Maw"
+      ]
+    },
+    {
+      "name": "Galactus",
+      "clue": "Quarteto Fantástico · Cósmico",
+      "aliases": [
+        "Galan"
+      ]
+    },
+    {
+      "name": "Gárgula Cinzento",
+      "clue": "Thor · Vingadores",
+      "aliases": [
+        "Grey Gargoyle",
+        "Paul Pierre Duval"
+      ]
+    },
+    {
+      "name": "Gladiador",
+      "clue": "Demolidor",
+      "aliases": [
+        "Gladiator",
+        "Melvin Potter"
+      ]
+    },
+    {
+      "name": "Goblin Queen",
+      "clue": "X-Men · Inferno",
+      "aliases": [
+        "Rainha dos Duendes",
+        "Madelyne Pryor"
+      ]
+    },
+    {
+      "name": "Gorr",
+      "clue": "Thor",
+      "aliases": [
+        "Gorr, o Carniceiro dos Deuses"
+      ]
+    },
+    {
+      "name": "Grão-Mestre",
+      "clue": "Cósmico · Anciãos do Universo",
+      "aliases": [
+        "Grandmaster",
+        "En Dwi Gast"
+      ]
+    },
+    {
+      "name": "Graviton",
+      "clue": "Vingadores",
+      "aliases": [
+        "Franklin Hall"
+      ]
+    },
+    {
+      "name": "Grito",
+      "clue": "Homem-Aranha · Simbiontes",
+      "aliases": [
+        "Scream",
+        "Donna Diego"
+      ]
+    },
+    {
+      "name": "Groxo",
+      "clue": "X-Men · Irmandade de Mutantes",
+      "aliases": [
+        "Toad",
+        "Mortimer Toynbee"
+      ]
+    },
+    {
+      "name": "Hela",
+      "clue": "Thor · Asgard"
+    },
+    {
+      "name": "Homem de Titânio",
+      "clue": "Homem de Ferro",
+      "aliases": [
+        "Titanium Man",
+        "Boris Bullski"
+      ]
+    },
+    {
+      "name": "Homem-Absorvente",
+      "clue": "Hulk · Mestres do Terror",
+      "aliases": [
+        "Absorbing Man",
+        "Carl Creel"
+      ]
+    },
+    {
+      "name": "Homem-Areia",
+      "clue": "Homem-Aranha · Sexteto Sinistro",
+      "aliases": [
+        "Sandman",
+        "Flint Marko"
+      ]
+    },
+    {
+      "name": "Homem-Dragão",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Dragon Man"
+      ]
+    },
+    {
+      "name": "Homem-Gorila",
+      "clue": "Pantera Negra",
+      "aliases": [
+        "Man-Ape",
+        "M'Baku"
+      ]
+    },
+    {
+      "name": "Homem-Hídrico",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Hydro-Man",
+        "Morris Bench"
+      ]
+    },
+    {
+      "name": "Homem-Impossível",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Impossible Man"
+      ]
+    },
+    {
+      "name": "Homem-Púrpura",
+      "clue": "Jessica Jones · Demolidor",
+      "aliases": [
+        "Purple Man",
+        "Zebediah Killgrave"
+      ]
+    },
+    {
+      "name": "Homem-Radioativo",
+      "clue": "Vingadores · Mestres do Terror",
+      "aliases": [
+        "Radioactive Man",
+        "Chen Lu"
+      ]
+    },
+    {
+      "name": "Homem-Toupeira",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Mole Man",
+        "Harvey Elder"
+      ]
+    },
+    {
+      "name": "Imortus",
+      "clue": "Vingadores",
+      "aliases": [
+        "Immortus"
+      ]
+    },
+    {
+      "name": "Justin Hammer",
+      "clue": "Homem de Ferro"
+    },
+    {
+      "name": "Kang, o Conquistador",
+      "clue": "Vingadores",
+      "aliases": [
+        "Kang the Conqueror",
+        "Nathaniel Richards"
+      ]
+    },
+    {
+      "name": "Killmonger",
+      "clue": "Pantera Negra",
+      "aliases": [
+        "Erik Killmonger",
+        "N'Jadaka"
+      ]
+    },
+    {
+      "name": "Klaw",
+      "clue": "Pantera Negra · Mestres do Terror",
+      "aliases": [
+        "Garra Sônica",
+        "Ulysses Klaue"
+      ]
+    },
+    {
+      "name": "Knull",
+      "clue": "Homem-Aranha · Simbiontes",
+      "aliases": [
+        "Rei das Trevas"
+      ]
+    },
+    {
+      "name": "Korath, o Perseguidor",
+      "clue": "Cósmico · Império Kree",
+      "aliases": [
+        "Korath the Pursuer"
+      ]
+    },
+    {
+      "name": "Korvac",
+      "clue": "Vingadores",
+      "aliases": [
+        "Michael Korvac"
+      ]
+    },
+    {
+      "name": "Krang",
+      "clue": "Namor · Atlântida",
+      "aliases": [
+        "Senhor da Guerra Krang"
+      ]
+    },
+    {
+      "name": "Kraven, o Caçador",
+      "clue": "Homem-Aranha · Sexteto Sinistro",
+      "aliases": [
+        "Kraven the Hunter",
+        "Sergei Kravinoff"
+      ]
+    },
+    {
+      "name": "Kurse",
+      "clue": "Thor · Asgard",
+      "aliases": [
+        "Algrim, o Forte"
+      ]
+    },
+    {
+      "name": "Lady Letal",
+      "clue": "X-Men · Wolverine",
+      "aliases": [
+        "Lady Deathstrike",
+        "Yuriko Oyama"
+      ]
+    },
+    {
+      "name": "Lagarto",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Lizard",
+        "Curt Connors"
+      ]
+    },
+    {
+      "name": "Lápide",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Tombstone",
+        "Lonnie Lincoln"
+      ]
+    },
+    {
+      "name": "Laufey",
+      "clue": "Thor · Jotunheim"
+    },
+    {
+      "name": "Líder",
+      "clue": "Hulk · Intelligencia",
+      "aliases": [
+        "The Leader",
+        "Samuel Sterns"
+      ]
+    },
+    {
+      "name": "Lilith",
+      "clue": "Filhos da Meia-Noite",
+      "aliases": [
+        "Mãe dos Demônios"
+      ]
+    },
+    {
+      "name": "Loki",
+      "clue": "Thor · Vingadores",
+      "aliases": [
+        "Loki Laufeyson"
+      ]
+    },
+    {
+      "name": "M.O.D.O.K.",
+      "clue": "Vingadores · I.M.A.",
+      "aliases": [
+        "George Tarleton"
+      ]
+    },
+    {
+      "name": "Madame Hidra",
+      "clue": "Capitão América · Hydra",
+      "aliases": [
+        "Viper",
+        "Ophelia Sarkissian"
+      ]
+    },
+    {
+      "name": "Madame Máscara",
+      "clue": "Homem de Ferro",
+      "aliases": [
+        "Madame Masque",
+        "Whitney Frost"
+      ]
+    },
+    {
+      "name": "Maestro",
+      "clue": "Hulk"
+    },
+    {
+      "name": "Magneto",
+      "clue": "X-Men · Irmandade de Mutantes",
+      "aliases": [
+        "Erik Lehnsherr"
+      ]
+    },
+    {
+      "name": "Mago",
+      "clue": "Quarteto Fantástico · Quarteto Terrível",
+      "aliases": [
+        "The Wizard",
+        "Bentley Wittman"
+      ]
+    },
+    {
+      "name": "Magus",
+      "clue": "Cósmico · Igreja Universal da Verdade"
+    },
+    {
+      "name": "Malekith",
+      "clue": "Thor · Svartalfheim",
+      "aliases": [
+        "Malekith, o Maldito"
+      ]
+    },
+    {
+      "name": "Mancha",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "The Spot",
+        "Johnathon Ohnn"
+      ]
+    },
+    {
+      "name": "Mandarim",
+      "clue": "Homem de Ferro",
+      "aliases": [
+        "Mandarin"
+      ]
+    },
+    {
+      "name": "Mangog",
+      "clue": "Thor · Asgard"
+    },
+    {
+      "name": "Maria Tifoide",
+      "clue": "Demolidor",
+      "aliases": [
+        "Typhoid Mary",
+        "Mary Walker"
+      ]
+    },
+    {
+      "name": "Massacre",
+      "clue": "X-Men · Vingadores",
+      "aliases": [
+        "Onslaught"
+      ]
+    },
+    {
+      "name": "Matador",
+      "clue": "Demolidor",
+      "aliases": [
+        "Manuel Eloganto"
+      ]
+    },
+    {
+      "name": "Maximus, o Louco",
+      "clue": "Quarteto Fantástico · Inumanos",
+      "aliases": [
+        "Maximus Boltagon"
+      ]
+    },
+    {
+      "name": "Mefisto",
+      "clue": "Místico · Motoqueiro Fantasma",
+      "aliases": [
+        "Mephisto"
+      ]
+    },
+    {
+      "name": "Mercenário",
+      "clue": "Demolidor",
+      "aliases": [
+        "Bullseye",
+        "Lester"
+      ]
+    },
+    {
+      "name": "Mestre dos Bonecos",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Puppet Master",
+        "Phillip Masters"
+      ]
+    },
+    {
+      "name": "Mestre Mental",
+      "clue": "X-Men · Clube do Inferno",
+      "aliases": [
+        "Mastermind",
+        "Jason Wyngarde"
+      ]
+    },
+    {
+      "name": "Mistério",
+      "clue": "Homem-Aranha · Sexteto Sinistro",
+      "aliases": [
+        "Mysterio",
+        "Quentin Beck"
+      ]
+    },
+    {
+      "name": "Mística",
+      "clue": "X-Men · Irmandade de Mutantes",
+      "aliases": [
+        "Mystique",
+        "Raven Darkhölme"
+      ]
+    },
+    {
+      "name": "Mojo",
+      "clue": "X-Men · Mojoverso"
+    },
+    {
+      "name": "Monge de Ferro",
+      "clue": "Homem de Ferro",
+      "aliases": [
+        "Iron Monger",
+        "Obadiah Stane"
+      ]
+    },
+    {
+      "name": "Morbius",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Michael Morbius"
+      ]
+    },
+    {
+      "name": "Morgana le Fay",
+      "clue": "Vingadores",
+      "aliases": [
+        "Morgan le Fay"
+      ]
+    },
+    {
+      "name": "Morlun",
+      "clue": "Homem-Aranha · Herdeiros"
+    },
+    {
+      "name": "Nanny",
+      "clue": "X-Men"
+    },
+    {
+      "name": "Nebulosa",
+      "clue": "Cósmico · Guardiões da Galáxia",
+      "aliases": [
+        "Nebula"
+      ]
+    },
+    {
+      "name": "Nimrod",
+      "clue": "X-Men · Sentinelas"
+    },
+    {
+      "name": "O Russo",
+      "clue": "Justiceiro",
+      "aliases": [
+        "The Russian"
+      ]
+    },
+    {
+      "name": "Ômega Vermelho",
+      "clue": "X-Men · Wolverine",
+      "aliases": [
+        "Omega Red",
+        "Arkady Rossovich"
+      ]
+    },
+    {
+      "name": "Orka",
+      "clue": "Namor · Vingadores"
+    },
+    {
+      "name": "Ossos Cruzados",
+      "clue": "Capitão América · Hydra",
+      "aliases": [
+        "Crossbones",
+        "Brock Rumlow"
+      ]
+    },
+    {
+      "name": "Pecado",
+      "clue": "Capitão América · Hydra",
+      "aliases": [
+        "Sin",
+        "Sinthea Schmidt"
+      ]
+    },
+    {
+      "name": "Pensador Louco",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Mad Thinker",
+        "Julius"
+      ]
+    },
+    {
+      "name": "Pesadelo",
+      "clue": "Doutor Estranho",
+      "aliases": [
+        "Nightmare"
+      ]
+    },
+    {
+      "name": "Prowler",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Gatuno",
+        "Aaron Davis"
+      ]
+    },
+    {
+      "name": "Próxima Meia-Noite",
+      "clue": "Cósmico · Ordem Negra",
+      "aliases": [
+        "Proxima Midnight"
+      ]
+    },
+    {
+      "name": "Psicoman",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Psycho-Man"
+      ]
+    },
+    {
+      "name": "Pyro",
+      "clue": "X-Men · Irmandade de Mutantes",
+      "aliases": [
+        "St. John Allerdyce"
+      ]
+    },
+    {
+      "name": "Rapina",
+      "clue": "X-Men · Império Shi'ar",
+      "aliases": [
+        "Deathbird",
+        "Cal'syee Neramani"
+      ]
+    },
+    {
+      "name": "Rei das Sombras",
+      "clue": "X-Men",
+      "aliases": [
+        "Shadow King",
+        "Amahl Farouk"
+      ]
+    },
+    {
+      "name": "Rei do Crime",
+      "clue": "Demolidor · Homem-Aranha",
+      "aliases": [
+        "Kingpin",
+        "Wilson Fisk"
+      ]
+    },
+    {
+      "name": "Retalho",
+      "clue": "Justiceiro",
+      "aliases": [
+        "Jigsaw",
+        "Billy Russo"
+      ]
+    },
+    {
+      "name": "Rhino",
+      "clue": "Homem-Aranha · Sexteto Sinistro",
+      "aliases": [
+        "Aleksei Sytsevich"
+      ]
+    },
+    {
+      "name": "Romulus",
+      "clue": "X-Men · Wolverine"
+    },
+    {
+      "name": "Ronan, o Acusador",
+      "clue": "Cósmico · Império Kree",
+      "aliases": [
+        "Ronan the Accuser"
+      ]
+    },
+    {
+      "name": "Rosa",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "The Rose",
+        "Richard Fisk"
+      ]
+    },
+    {
+      "name": "Samurai de Prata",
+      "clue": "X-Men · Wolverine",
+      "aliases": [
+        "Silver Samurai",
+        "Kenuichio Harada"
+      ]
+    },
+    {
+      "name": "Sauron",
+      "clue": "X-Men · Terra Selvagem",
+      "aliases": [
+        "Karl Lykos"
+      ]
+    },
+    {
+      "name": "Sebastian Shaw",
+      "clue": "X-Men · Clube do Inferno",
+      "aliases": [
+        "Rei Negro"
+      ]
+    },
+    {
+      "name": "Selene",
+      "clue": "X-Men · Clube do Inferno",
+      "aliases": [
+        "Rainha Negra"
+      ]
+    },
+    {
+      "name": "Senhor Medo",
+      "clue": "Demolidor",
+      "aliases": [
+        "Mister Fear",
+        "Larry Cranston"
+      ]
+    },
+    {
+      "name": "Senhor Negativo",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Mister Negative",
+        "Martin Li"
+      ]
+    },
+    {
+      "name": "Serpente de Aço",
+      "clue": "Punho de Ferro",
+      "aliases": [
+        "Steel Serpent",
+        "Davos"
+      ]
+    },
+    {
+      "name": "Set",
+      "clue": "Místico · Serpente"
+    },
+    {
+      "name": "Shocker",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Herman Schultz"
+      ]
+    },
+    {
+      "name": "Shriek",
+      "clue": "Homem-Aranha · Simbiontes",
+      "aliases": [
+        "Frances Barrison"
+      ]
+    },
+    {
+      "name": "Shuma-Gorath",
+      "clue": "Doutor Estranho"
+    },
+    {
+      "name": "Sina",
+      "clue": "X-Men · Irmandade de Mutantes",
+      "aliases": [
+        "Destiny",
+        "Irene Adler"
+      ]
+    },
+    {
+      "name": "Spencer Smythe",
+      "clue": "Homem-Aranha · Esmaga-Aranhas"
+    },
+    {
+      "name": "Sr. Sinistro",
+      "clue": "X-Men · Carrascos",
+      "aliases": [
+        "Mister Sinister",
+        "Nathaniel Essex"
+      ]
+    },
+    {
+      "name": "Stilt-Man",
+      "clue": "Demolidor",
+      "aliases": [
+        "Homem-Perna-de-Pau",
+        "Wilbur Day"
+      ]
+    },
+    {
+      "name": "Stryfe",
+      "clue": "X-Men · X-Force"
+    },
+    {
+      "name": "Super-Skrull",
+      "clue": "Quarteto Fantástico · Skrulls",
+      "aliases": [
+        "Kl'rt"
+      ]
+    },
+    {
+      "name": "Surtur",
+      "clue": "Thor · Muspelheim"
+    },
+    {
+      "name": "Tarântula",
+      "clue": "Homem-Aranha",
+      "aliases": [
+        "Anton Miguel Rodriguez"
+      ]
+    },
+    {
+      "name": "Taserface",
+      "clue": "Cósmico · Guardiões da Galáxia"
+    },
+    {
+      "name": "Terrax",
+      "clue": "Quarteto Fantástico · Arauto de Galactus",
+      "aliases": [
+        "Tyros"
+      ]
+    },
+    {
+      "name": "Thanos",
+      "clue": "Cósmico · Vingadores"
+    },
+    {
+      "name": "Titânia",
+      "clue": "Hulk · Mestres do Terror",
+      "aliases": [
+        "Mary MacPherran"
+      ]
+    },
+    {
+      "name": "Treinador",
+      "clue": "Vingadores",
+      "aliases": [
+        "Taskmaster",
+        "Tony Masters"
+      ]
+    },
+    {
+      "name": "Tubarão-Tigre",
+      "clue": "Vingadores · Namor",
+      "aliases": [
+        "Tiger Shark",
+        "Todd Arliss"
+      ]
+    },
+    {
+      "name": "Ulik",
+      "clue": "Thor · Asgard"
+    },
+    {
+      "name": "Ultron",
+      "clue": "Vingadores"
+    },
+    {
+      "name": "Umar",
+      "clue": "Doutor Estranho · Dimensão Negra"
+    },
+    {
+      "name": "Venom",
+      "clue": "Homem-Aranha · Simbiontes",
+      "aliases": [
+        "Eddie Brock"
+      ]
+    },
+    {
+      "name": "Vertigo",
+      "clue": "X-Men · Carrascos"
+    },
+    {
+      "name": "Vulcano",
+      "clue": "X-Men · Império Shi'ar",
+      "aliases": [
+        "Vulcan",
+        "Gabriel Summers"
+      ]
+    },
+    {
+      "name": "Wendigo",
+      "clue": "Hulk · Wolverine",
+      "aliases": [
+        "Paul Cartier"
+      ]
+    },
+    {
+      "name": "William Stryker",
+      "clue": "X-Men · Purificadores"
+    },
+    {
+      "name": "Ymir",
+      "clue": "Thor · Jotunheim"
+    },
+    {
+      "name": "Zzzax",
+      "clue": "Hulk"
+    }
+  ]
+}

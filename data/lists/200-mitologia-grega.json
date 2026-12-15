@@ -1,0 +1,1156 @@
+{
+  "slug": "200-mitologia-grega",
+  "title": "Mitologia grega",
+  "category": "História e Mitologia",
+  "language": "pt",
+  "clueLabel": "Grupo",
+  "description": "Os 200 deuses olímpicos, titãs, divindades, heróis, criaturas, mortais e lugares míticos da mitologia grega, de A a Z.",
+  "tags": [
+    "mitologia",
+    "grecia",
+    "deuses",
+    "herois",
+    "lendas"
+  ],
+  "items": [
+    {
+      "name": "Adônis",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Afrodite",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Vênus"
+      ]
+    },
+    {
+      "name": "Agamêmnon",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Ájax",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Alcmena",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Amazonas",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Ambrosia",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Andrômeda",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Anfitrite",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Antígona",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Apolo",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Febo"
+      ]
+    },
+    {
+      "name": "Aquiles",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Aracne",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Arcádia",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Ares",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Marte"
+      ]
+    },
+    {
+      "name": "Argonautas",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Árgus Panoptes",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Ariadne",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Ártemis",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Diana"
+      ]
+    },
+    {
+      "name": "Asclépio",
+      "clue": "Divindade",
+      "aliases": [
+        "Esculápio"
+      ]
+    },
+    {
+      "name": "Atalanta",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Atena",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Minerva",
+        "Palas Atena"
+      ]
+    },
+    {
+      "name": "Atlântida",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Atlas",
+      "clue": "Titã",
+      "aliases": []
+    },
+    {
+      "name": "Átropos",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Belerofonte",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Bóreas",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Cadmo",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Caixa de Pandora",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Calcanhar de Aquiles",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Calíope",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Calipso",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Campos Elíseos",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Elísio"
+      ]
+    },
+    {
+      "name": "Caos",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Caríbdis",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Cárites",
+      "clue": "Divindade",
+      "aliases": [
+        "Graças"
+      ]
+    },
+    {
+      "name": "Caronte",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Cassandra",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Castor",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Cavalo de Troia",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Centauros",
+      "clue": "Criatura",
+      "aliases": [
+        "Centauro"
+      ]
+    },
+    {
+      "name": "Céos",
+      "clue": "Titã",
+      "aliases": []
+    },
+    {
+      "name": "Cérbero",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Ciclopes",
+      "clue": "Criatura",
+      "aliases": [
+        "Ciclope"
+      ]
+    },
+    {
+      "name": "Cila",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Circe",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Clio",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Clitemnestra",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Cloto",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Cólquida",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Cornucópia",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Creta",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Ilha de Creta"
+      ]
+    },
+    {
+      "name": "Cronos",
+      "clue": "Titã",
+      "aliases": [
+        "Saturno"
+      ]
+    },
+    {
+      "name": "Dafne",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Dédalo",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Dejanira",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Deméter",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Ceres"
+      ]
+    },
+    {
+      "name": "Diomedes",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Dioniso",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Baco",
+        "Dionísio"
+      ]
+    },
+    {
+      "name": "Doze Trabalhos de Héracles",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Doze Trabalhos de Hércules"
+      ]
+    },
+    {
+      "name": "Eco",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Édipo",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Égide",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Electra",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Eneas",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Éolo",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Eos",
+      "clue": "Titã",
+      "aliases": [
+        "Aurora"
+      ]
+    },
+    {
+      "name": "Epimeteu",
+      "clue": "Titã",
+      "aliases": []
+    },
+    {
+      "name": "Equidna",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Érebos",
+      "clue": "Divindade",
+      "aliases": [
+        "Érebo"
+      ]
+    },
+    {
+      "name": "Erínias",
+      "clue": "Divindade",
+      "aliases": [
+        "Fúrias"
+      ]
+    },
+    {
+      "name": "Éris",
+      "clue": "Divindade",
+      "aliases": [
+        "Discórdia"
+      ]
+    },
+    {
+      "name": "Eros",
+      "clue": "Divindade",
+      "aliases": [
+        "Cupido"
+      ]
+    },
+    {
+      "name": "Esfinge",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Estige",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Rio Estige"
+      ]
+    },
+    {
+      "name": "Eurídice",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Europa",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Febe",
+      "clue": "Titã",
+      "aliases": []
+    },
+    {
+      "name": "Fedra",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Fênix",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Fio de Ariadne",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Gaia",
+      "clue": "Divindade",
+      "aliases": [
+        "Geia",
+        "Terra"
+      ]
+    },
+    {
+      "name": "Ganimedes",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Górgonas",
+      "clue": "Criatura",
+      "aliases": [
+        "Górgona"
+      ]
+    },
+    {
+      "name": "Grifos",
+      "clue": "Criatura",
+      "aliases": [
+        "Grifo"
+      ]
+    },
+    {
+      "name": "Guerra de Troia",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Hades",
+      "clue": "Divindade",
+      "aliases": [
+        "Plutão"
+      ]
+    },
+    {
+      "name": "Harpias",
+      "clue": "Criatura",
+      "aliases": [
+        "Harpia"
+      ]
+    },
+    {
+      "name": "Hebe",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Hécate",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Hefesto",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Vulcano"
+      ]
+    },
+    {
+      "name": "Heitor",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Helena de Troia",
+      "clue": "Mortal",
+      "aliases": [
+        "Helena"
+      ]
+    },
+    {
+      "name": "Hélio",
+      "clue": "Titã",
+      "aliases": [
+        "Hélios"
+      ]
+    },
+    {
+      "name": "Hera",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Juno"
+      ]
+    },
+    {
+      "name": "Héracles",
+      "clue": "Herói",
+      "aliases": [
+        "Hércules"
+      ]
+    },
+    {
+      "name": "Hermes",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Mercúrio"
+      ]
+    },
+    {
+      "name": "Hespérides",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Héstia",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Vesta"
+      ]
+    },
+    {
+      "name": "Hidra de Lerna",
+      "clue": "Criatura",
+      "aliases": [
+        "Hidra"
+      ]
+    },
+    {
+      "name": "Hipérion",
+      "clue": "Titã",
+      "aliases": []
+    },
+    {
+      "name": "Hipnos",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Ícaro",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Ifigênia",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Io",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Íris",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Ítaca",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Jápeto",
+      "clue": "Titã",
+      "aliases": []
+    },
+    {
+      "name": "Jardim das Hespérides",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Jasão",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Javali de Erimanto",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Jocasta",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Labirinto de Creta",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Labirinto"
+      ]
+    },
+    {
+      "name": "Ladão",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Laocoonte",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Láquesis",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Leão de Nemeia",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Leda",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Lete",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Rio Lete"
+      ]
+    },
+    {
+      "name": "Leto",
+      "clue": "Titã",
+      "aliases": [
+        "Latona"
+      ]
+    },
+    {
+      "name": "Maçã da Discórdia",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Pomo da Discórdia"
+      ]
+    },
+    {
+      "name": "Mantícora",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Medeia",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Medusa",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Meleagro",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Menelau",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Métis",
+      "clue": "Titã",
+      "aliases": []
+    },
+    {
+      "name": "Midas",
+      "clue": "Mortal",
+      "aliases": [
+        "Rei Midas"
+      ]
+    },
+    {
+      "name": "Minos",
+      "clue": "Mortal",
+      "aliases": [
+        "Rei Minos"
+      ]
+    },
+    {
+      "name": "Minotauro",
+      "clue": "Criatura",
+      "aliases": [
+        "Astérion"
+      ]
+    },
+    {
+      "name": "Mnemósine",
+      "clue": "Titã",
+      "aliases": [
+        "Mnemosine"
+      ]
+    },
+    {
+      "name": "Moiras",
+      "clue": "Divindade",
+      "aliases": [
+        "Parcas"
+      ]
+    },
+    {
+      "name": "Monte Olimpo",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Olimpo"
+      ]
+    },
+    {
+      "name": "Monte Parnaso",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Parnaso"
+      ]
+    },
+    {
+      "name": "Morfeu",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Musas",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Narciso",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Navio Argo",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Argo"
+      ]
+    },
+    {
+      "name": "Néctar",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Nêmesis",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Nereidas",
+      "clue": "Divindade",
+      "aliases": [
+        "Nereida"
+      ]
+    },
+    {
+      "name": "Nereu",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Nesso",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Nestor",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Nice",
+      "clue": "Divindade",
+      "aliases": [
+        "Niké"
+      ]
+    },
+    {
+      "name": "Ninfas",
+      "clue": "Divindade",
+      "aliases": [
+        "Ninfa"
+      ]
+    },
+    {
+      "name": "Níobe",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Nix",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Oceano",
+      "clue": "Titã",
+      "aliases": []
+    },
+    {
+      "name": "Odisseu",
+      "clue": "Herói",
+      "aliases": [
+        "Ulisses"
+      ]
+    },
+    {
+      "name": "Oráculo de Delfos",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Delfos"
+      ]
+    },
+    {
+      "name": "Orfeu",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Ortros",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Pã",
+      "clue": "Divindade",
+      "aliases": [
+        "Fauno"
+      ]
+    },
+    {
+      "name": "Pandora",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Páris",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Pátroclo",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Pégaso",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Peleu",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Penélope",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Perséfone",
+      "clue": "Divindade",
+      "aliases": [
+        "Core",
+        "Prosérpina"
+      ]
+    },
+    {
+      "name": "Perseu",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Pigmalião",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Píton",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Polifemo",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Pólux",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Ponto",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Poseidon",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Netuno",
+        "Posídon"
+      ]
+    },
+    {
+      "name": "Príamo",
+      "clue": "Mortal",
+      "aliases": [
+        "Rei Príamo"
+      ]
+    },
+    {
+      "name": "Prometeu",
+      "clue": "Titã",
+      "aliases": []
+    },
+    {
+      "name": "Proteu",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Psiquê",
+      "clue": "Divindade",
+      "aliases": [
+        "Psique"
+      ]
+    },
+    {
+      "name": "Quimera",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Quíron",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Reia",
+      "clue": "Titã",
+      "aliases": [
+        "Cibele"
+      ]
+    },
+    {
+      "name": "Sátiros",
+      "clue": "Criatura",
+      "aliases": [
+        "Sátiro"
+      ]
+    },
+    {
+      "name": "Selene",
+      "clue": "Titã",
+      "aliases": [
+        "Luna"
+      ]
+    },
+    {
+      "name": "Sêmele",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Sereias",
+      "clue": "Criatura",
+      "aliases": [
+        "Sereia"
+      ]
+    },
+    {
+      "name": "Sísifo",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Submundo",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Mundo Inferior"
+      ]
+    },
+    {
+      "name": "Talos",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Tânato",
+      "clue": "Divindade",
+      "aliases": [
+        "Tânatos"
+      ]
+    },
+    {
+      "name": "Tântalo",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Tártaro",
+      "clue": "Lugar / Mito",
+      "aliases": []
+    },
+    {
+      "name": "Telêmaco",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Têmis",
+      "clue": "Titã",
+      "aliases": []
+    },
+    {
+      "name": "Terpsícore",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Teseu",
+      "clue": "Herói",
+      "aliases": []
+    },
+    {
+      "name": "Tétis",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Tifão",
+      "clue": "Criatura",
+      "aliases": [
+        "Tifeu"
+      ]
+    },
+    {
+      "name": "Tique",
+      "clue": "Divindade",
+      "aliases": [
+        "Fortuna"
+      ]
+    },
+    {
+      "name": "Tirésias",
+      "clue": "Mortal",
+      "aliases": []
+    },
+    {
+      "name": "Touro de Creta",
+      "clue": "Criatura",
+      "aliases": []
+    },
+    {
+      "name": "Tritão",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Troia",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Ílion"
+      ]
+    },
+    {
+      "name": "Urano",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Velocino de Ouro",
+      "clue": "Lugar / Mito",
+      "aliases": [
+        "Tosão de Ouro"
+      ]
+    },
+    {
+      "name": "Zéfiro",
+      "clue": "Divindade",
+      "aliases": []
+    },
+    {
+      "name": "Zeus",
+      "clue": "Deus Olímpico",
+      "aliases": [
+        "Júpiter"
+      ]
+    }
+  ]
+}

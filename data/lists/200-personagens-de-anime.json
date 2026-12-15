@@ -1,0 +1,1294 @@
+{
+  "slug": "200-personagens-de-anime",
+  "title": "Personagens de anime",
+  "category": "Anime e Mangá",
+  "language": "pt",
+  "clueLabel": "Anime",
+  "description": "200 personagens marcantes da história dos animes, reunindo clássicos de diferentes décadas, gêneros e estúdios até sucessos contemporâneos.",
+  "tags": [
+    "anime",
+    "manga",
+    "personagens",
+    "cultura pop"
+  ],
+  "items": [
+    {
+      "name": "Son Goku",
+      "clue": "Dragon Ball",
+      "aliases": [
+        "Goku",
+        "Kakarotto"
+      ]
+    },
+    {
+      "name": "Vegeta",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Son Gohan",
+      "clue": "Dragon Ball Z",
+      "aliases": [
+        "Gohan"
+      ]
+    },
+    {
+      "name": "Piccolo",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Bulma",
+      "clue": "Dragon Ball"
+    },
+    {
+      "name": "Kuririn",
+      "clue": "Dragon Ball",
+      "aliases": [
+        "Krillin"
+      ]
+    },
+    {
+      "name": "Freeza",
+      "clue": "Dragon Ball Z",
+      "aliases": [
+        "Frieza"
+      ]
+    },
+    {
+      "name": "Cell",
+      "clue": "Dragon Ball Z"
+    },
+    {
+      "name": "Majin Boo",
+      "clue": "Dragon Ball Z",
+      "aliases": [
+        "Majin Buu"
+      ]
+    },
+    {
+      "name": "Trunks",
+      "clue": "Dragon Ball Z",
+      "aliases": [
+        "Trunks do Futuro"
+      ]
+    },
+    {
+      "name": "Doraemon",
+      "clue": "Doraemon"
+    },
+    {
+      "name": "Androide 18",
+      "clue": "Dragon Ball Z",
+      "aliases": [
+        "Android 18",
+        "Lazuli"
+      ]
+    },
+    {
+      "name": "Naruto Uzumaki",
+      "clue": "Naruto",
+      "aliases": [
+        "Naruto"
+      ]
+    },
+    {
+      "name": "Sasuke Uchiha",
+      "clue": "Naruto",
+      "aliases": [
+        "Sasuke"
+      ]
+    },
+    {
+      "name": "Sakura Haruno",
+      "clue": "Naruto"
+    },
+    {
+      "name": "Kakashi Hatake",
+      "clue": "Naruto",
+      "aliases": [
+        "Kakashi"
+      ]
+    },
+    {
+      "name": "Itachi Uchiha",
+      "clue": "Naruto",
+      "aliases": [
+        "Itachi"
+      ]
+    },
+    {
+      "name": "Jiraiya",
+      "clue": "Naruto"
+    },
+    {
+      "name": "Tsunade",
+      "clue": "Naruto",
+      "aliases": [
+        "Tsunade Senju"
+      ]
+    },
+    {
+      "name": "Orochimaru",
+      "clue": "Naruto"
+    },
+    {
+      "name": "Gaara",
+      "clue": "Naruto"
+    },
+    {
+      "name": "Rock Lee",
+      "clue": "Naruto"
+    },
+    {
+      "name": "Hinata Hyuga",
+      "clue": "Naruto"
+    },
+    {
+      "name": "Shikamaru Nara",
+      "clue": "Naruto",
+      "aliases": [
+        "Shikamaru"
+      ]
+    },
+    {
+      "name": "Madara Uchiha",
+      "clue": "Naruto Shippuden",
+      "aliases": [
+        "Madara"
+      ]
+    },
+    {
+      "name": "Nana Osaki",
+      "clue": "Nana"
+    },
+    {
+      "name": "Pain",
+      "clue": "Naruto Shippuden",
+      "aliases": [
+        "Nagato"
+      ]
+    },
+    {
+      "name": "Monkey D. Luffy",
+      "clue": "One Piece",
+      "aliases": [
+        "Luffy"
+      ]
+    },
+    {
+      "name": "Roronoa Zoro",
+      "clue": "One Piece",
+      "aliases": [
+        "Zoro"
+      ]
+    },
+    {
+      "name": "Nami",
+      "clue": "One Piece"
+    },
+    {
+      "name": "Usopp",
+      "clue": "One Piece"
+    },
+    {
+      "name": "Vinsmoke Sanji",
+      "clue": "One Piece",
+      "aliases": [
+        "Sanji"
+      ]
+    },
+    {
+      "name": "Tony Tony Chopper",
+      "clue": "One Piece",
+      "aliases": [
+        "Chopper"
+      ]
+    },
+    {
+      "name": "Nico Robin",
+      "clue": "One Piece",
+      "aliases": [
+        "Robin"
+      ]
+    },
+    {
+      "name": "Franky",
+      "clue": "One Piece"
+    },
+    {
+      "name": "Brook",
+      "clue": "One Piece"
+    },
+    {
+      "name": "Jinbe",
+      "clue": "One Piece"
+    },
+    {
+      "name": "Portgas D. Ace",
+      "clue": "One Piece",
+      "aliases": [
+        "Ace"
+      ]
+    },
+    {
+      "name": "Shanks",
+      "clue": "One Piece"
+    },
+    {
+      "name": "Trafalgar Law",
+      "clue": "One Piece",
+      "aliases": [
+        "Law",
+        "Trafalgar D. Water Law"
+      ]
+    },
+    {
+      "name": "Boa Hancock",
+      "clue": "One Piece",
+      "aliases": [
+        "Hancock"
+      ]
+    },
+    {
+      "name": "Rem",
+      "clue": "Re:Zero"
+    },
+    {
+      "name": "Ichigo Kurosaki",
+      "clue": "Bleach",
+      "aliases": [
+        "Ichigo"
+      ]
+    },
+    {
+      "name": "Rukia Kuchiki",
+      "clue": "Bleach",
+      "aliases": [
+        "Rukia"
+      ]
+    },
+    {
+      "name": "Orihime Inoue",
+      "clue": "Bleach",
+      "aliases": [
+        "Orihime"
+      ]
+    },
+    {
+      "name": "Uryu Ishida",
+      "clue": "Bleach",
+      "aliases": [
+        "Uryu"
+      ]
+    },
+    {
+      "name": "Renji Abarai",
+      "clue": "Bleach",
+      "aliases": [
+        "Renji"
+      ]
+    },
+    {
+      "name": "Sosuke Aizen",
+      "clue": "Bleach",
+      "aliases": [
+        "Aizen"
+      ]
+    },
+    {
+      "name": "Kenpachi Zaraki",
+      "clue": "Bleach",
+      "aliases": [
+        "Kenpachi"
+      ]
+    },
+    {
+      "name": "Simon",
+      "clue": "Tengen Toppa Gurren Lagann"
+    },
+    {
+      "name": "Gon Freecss",
+      "clue": "Hunter x Hunter",
+      "aliases": [
+        "Gon"
+      ]
+    },
+    {
+      "name": "Killua Zoldyck",
+      "clue": "Hunter x Hunter",
+      "aliases": [
+        "Killua"
+      ]
+    },
+    {
+      "name": "Kurapika",
+      "clue": "Hunter x Hunter"
+    },
+    {
+      "name": "Leorio Paradinight",
+      "clue": "Hunter x Hunter",
+      "aliases": [
+        "Leorio"
+      ]
+    },
+    {
+      "name": "Hisoka Morow",
+      "clue": "Hunter x Hunter",
+      "aliases": [
+        "Hisoka"
+      ]
+    },
+    {
+      "name": "Meruem",
+      "clue": "Hunter x Hunter"
+    },
+    {
+      "name": "Asta",
+      "clue": "Black Clover"
+    },
+    {
+      "name": "Yusuke Urameshi",
+      "clue": "Yu Yu Hakusho",
+      "aliases": [
+        "Yusuke"
+      ]
+    },
+    {
+      "name": "Kazuma Kuwabara",
+      "clue": "Yu Yu Hakusho",
+      "aliases": [
+        "Kuwabara"
+      ]
+    },
+    {
+      "name": "Hiei",
+      "clue": "Yu Yu Hakusho"
+    },
+    {
+      "name": "Kurama",
+      "clue": "Yu Yu Hakusho",
+      "aliases": [
+        "Shuichi Minamino",
+        "Youko Kurama"
+      ]
+    },
+    {
+      "name": "Toguro",
+      "clue": "Yu Yu Hakusho",
+      "aliases": [
+        "Toguro Júnior"
+      ]
+    },
+    {
+      "name": "Seiya de Pégaso",
+      "clue": "Cavaleiros do Zodíaco",
+      "aliases": [
+        "Seiya"
+      ]
+    },
+    {
+      "name": "Shiryu de Dragão",
+      "clue": "Cavaleiros do Zodíaco",
+      "aliases": [
+        "Shiryu"
+      ]
+    },
+    {
+      "name": "Hyoga de Cisne",
+      "clue": "Cavaleiros do Zodíaco",
+      "aliases": [
+        "Hyoga"
+      ]
+    },
+    {
+      "name": "Shun de Andrômeda",
+      "clue": "Cavaleiros do Zodíaco",
+      "aliases": [
+        "Shun"
+      ]
+    },
+    {
+      "name": "Ikki de Fênix",
+      "clue": "Cavaleiros do Zodíaco",
+      "aliases": [
+        "Ikki"
+      ]
+    },
+    {
+      "name": "Saga de Gêmeos",
+      "clue": "Cavaleiros do Zodíaco",
+      "aliases": [
+        "Saga"
+      ]
+    },
+    {
+      "name": "Shaka de Virgem",
+      "clue": "Cavaleiros do Zodíaco",
+      "aliases": [
+        "Shaka"
+      ]
+    },
+    {
+      "name": "Saori Kido",
+      "clue": "Cavaleiros do Zodíaco",
+      "aliases": [
+        "Saori",
+        "Atena"
+      ]
+    },
+    {
+      "name": "Light Yagami",
+      "clue": "Death Note",
+      "aliases": [
+        "Light",
+        "Kira"
+      ]
+    },
+    {
+      "name": "L",
+      "clue": "Death Note",
+      "aliases": [
+        "L Lawliet"
+      ]
+    },
+    {
+      "name": "Ryuk",
+      "clue": "Death Note"
+    },
+    {
+      "name": "Misa Amane",
+      "clue": "Death Note",
+      "aliases": [
+        "Misa"
+      ]
+    },
+    {
+      "name": "Meliodas",
+      "clue": "The Seven Deadly Sins"
+    },
+    {
+      "name": "Eren Yeager",
+      "clue": "Attack on Titan",
+      "aliases": [
+        "Eren",
+        "Eren Jaeger"
+      ]
+    },
+    {
+      "name": "Mikasa Ackerman",
+      "clue": "Attack on Titan",
+      "aliases": [
+        "Mikasa"
+      ]
+    },
+    {
+      "name": "Armin Arlert",
+      "clue": "Attack on Titan",
+      "aliases": [
+        "Armin"
+      ]
+    },
+    {
+      "name": "Levi Ackerman",
+      "clue": "Attack on Titan",
+      "aliases": [
+        "Levi",
+        "Capitão Levi"
+      ]
+    },
+    {
+      "name": "Erwin Smith",
+      "clue": "Attack on Titan",
+      "aliases": [
+        "Erwin"
+      ]
+    },
+    {
+      "name": "Hange Zoë",
+      "clue": "Attack on Titan",
+      "aliases": [
+        "Hange",
+        "Hanji"
+      ]
+    },
+    {
+      "name": "Reiner Braun",
+      "clue": "Attack on Titan",
+      "aliases": [
+        "Reiner"
+      ]
+    },
+    {
+      "name": "Edward Elric",
+      "clue": "Fullmetal Alchemist: Brotherhood",
+      "aliases": [
+        "Ed Elric"
+      ]
+    },
+    {
+      "name": "Alphonse Elric",
+      "clue": "Fullmetal Alchemist: Brotherhood",
+      "aliases": [
+        "Alphonse"
+      ]
+    },
+    {
+      "name": "Roy Mustang",
+      "clue": "Fullmetal Alchemist: Brotherhood",
+      "aliases": [
+        "Mustang"
+      ]
+    },
+    {
+      "name": "Riza Hawkeye",
+      "clue": "Fullmetal Alchemist: Brotherhood",
+      "aliases": [
+        "Hawkeye"
+      ]
+    },
+    {
+      "name": "Winry Rockbell",
+      "clue": "Fullmetal Alchemist: Brotherhood",
+      "aliases": [
+        "Winry"
+      ]
+    },
+    {
+      "name": "Scar",
+      "clue": "Fullmetal Alchemist: Brotherhood"
+    },
+    {
+      "name": "Tanjiro Kamado",
+      "clue": "Demon Slayer",
+      "aliases": [
+        "Tanjiro"
+      ]
+    },
+    {
+      "name": "Nezuko Kamado",
+      "clue": "Demon Slayer",
+      "aliases": [
+        "Nezuko"
+      ]
+    },
+    {
+      "name": "Zenitsu Agatsuma",
+      "clue": "Demon Slayer",
+      "aliases": [
+        "Zenitsu"
+      ]
+    },
+    {
+      "name": "Inosuke Hashibira",
+      "clue": "Demon Slayer",
+      "aliases": [
+        "Inosuke"
+      ]
+    },
+    {
+      "name": "Kyojuro Rengoku",
+      "clue": "Demon Slayer",
+      "aliases": [
+        "Rengoku"
+      ]
+    },
+    {
+      "name": "Giyu Tomioka",
+      "clue": "Demon Slayer",
+      "aliases": [
+        "Giyu",
+        "Tomioka"
+      ]
+    },
+    {
+      "name": "Muzan Kibutsuji",
+      "clue": "Demon Slayer",
+      "aliases": [
+        "Muzan"
+      ]
+    },
+    {
+      "name": "Yuji Itadori",
+      "clue": "Jujutsu Kaisen",
+      "aliases": [
+        "Yuji",
+        "Itadori"
+      ]
+    },
+    {
+      "name": "Megumi Fushiguro",
+      "clue": "Jujutsu Kaisen",
+      "aliases": [
+        "Megumi"
+      ]
+    },
+    {
+      "name": "Nobara Kugisaki",
+      "clue": "Jujutsu Kaisen",
+      "aliases": [
+        "Nobara"
+      ]
+    },
+    {
+      "name": "Satoru Gojo",
+      "clue": "Jujutsu Kaisen",
+      "aliases": [
+        "Gojo"
+      ]
+    },
+    {
+      "name": "Ryomen Sukuna",
+      "clue": "Jujutsu Kaisen",
+      "aliases": [
+        "Sukuna"
+      ]
+    },
+    {
+      "name": "Yuta Okkotsu",
+      "clue": "Jujutsu Kaisen",
+      "aliases": [
+        "Yuta"
+      ]
+    },
+    {
+      "name": "Natsu Dragneel",
+      "clue": "Fairy Tail",
+      "aliases": [
+        "Natsu"
+      ]
+    },
+    {
+      "name": "Izuku Midoriya",
+      "clue": "My Hero Academia",
+      "aliases": [
+        "Deku",
+        "Midoriya"
+      ]
+    },
+    {
+      "name": "Katsuki Bakugo",
+      "clue": "My Hero Academia",
+      "aliases": [
+        "Bakugo"
+      ]
+    },
+    {
+      "name": "Shoto Todoroki",
+      "clue": "My Hero Academia",
+      "aliases": [
+        "Todoroki",
+        "Shoto"
+      ]
+    },
+    {
+      "name": "Ochaco Uraraka",
+      "clue": "My Hero Academia",
+      "aliases": [
+        "Uraraka",
+        "Ochaco"
+      ]
+    },
+    {
+      "name": "All Might",
+      "clue": "My Hero Academia",
+      "aliases": [
+        "Toshinori Yagi"
+      ]
+    },
+    {
+      "name": "Tomura Shigaraki",
+      "clue": "My Hero Academia",
+      "aliases": [
+        "Shigaraki"
+      ]
+    },
+    {
+      "name": "Denji",
+      "clue": "Chainsaw Man"
+    },
+    {
+      "name": "Power",
+      "clue": "Chainsaw Man"
+    },
+    {
+      "name": "Makima",
+      "clue": "Chainsaw Man"
+    },
+    {
+      "name": "Aki Hayakawa",
+      "clue": "Chainsaw Man",
+      "aliases": [
+        "Aki"
+      ]
+    },
+    {
+      "name": "Shinji Ikari",
+      "clue": "Neon Genesis Evangelion",
+      "aliases": [
+        "Shinji"
+      ]
+    },
+    {
+      "name": "Rei Ayanami",
+      "clue": "Neon Genesis Evangelion"
+    },
+    {
+      "name": "Asuka Langley Soryu",
+      "clue": "Neon Genesis Evangelion",
+      "aliases": [
+        "Asuka",
+        "Asuka Langley"
+      ]
+    },
+    {
+      "name": "Misato Katsuragi",
+      "clue": "Neon Genesis Evangelion",
+      "aliases": [
+        "Misato"
+      ]
+    },
+    {
+      "name": "Kaworu Nagisa",
+      "clue": "Neon Genesis Evangelion",
+      "aliases": [
+        "Kaworu"
+      ]
+    },
+    {
+      "name": "Spike Spiegel",
+      "clue": "Cowboy Bebop",
+      "aliases": [
+        "Spike"
+      ]
+    },
+    {
+      "name": "Jet Black",
+      "clue": "Cowboy Bebop"
+    },
+    {
+      "name": "Faye Valentine",
+      "clue": "Cowboy Bebop",
+      "aliases": [
+        "Faye"
+      ]
+    },
+    {
+      "name": "Edward Wong",
+      "clue": "Cowboy Bebop",
+      "aliases": [
+        "Radical Edward"
+      ]
+    },
+    {
+      "name": "Usagi Tsukino",
+      "clue": "Sailor Moon",
+      "aliases": [
+        "Sailor Moon",
+        "Serena"
+      ]
+    },
+    {
+      "name": "Ami Mizuno",
+      "clue": "Sailor Moon",
+      "aliases": [
+        "Sailor Mercúrio",
+        "Sailor Mercury"
+      ]
+    },
+    {
+      "name": "Rei Hino",
+      "clue": "Sailor Moon",
+      "aliases": [
+        "Sailor Marte",
+        "Sailor Mars"
+      ]
+    },
+    {
+      "name": "Makoto Kino",
+      "clue": "Sailor Moon",
+      "aliases": [
+        "Sailor Júpiter",
+        "Sailor Jupiter"
+      ]
+    },
+    {
+      "name": "Minako Aino",
+      "clue": "Sailor Moon",
+      "aliases": [
+        "Sailor Vênus",
+        "Sailor Venus"
+      ]
+    },
+    {
+      "name": "Mamoru Chiba",
+      "clue": "Sailor Moon",
+      "aliases": [
+        "Tuxedo Mask",
+        "Darien"
+      ]
+    },
+    {
+      "name": "Sakura Kinomoto",
+      "clue": "Sakura Card Captors",
+      "aliases": [
+        "Sakura Card Captor"
+      ]
+    },
+    {
+      "name": "Syaoran Li",
+      "clue": "Sakura Card Captors",
+      "aliases": [
+        "Syaoran",
+        "Shaoran Li"
+      ]
+    },
+    {
+      "name": "Tomoyo Daidouji",
+      "clue": "Sakura Card Captors",
+      "aliases": [
+        "Tomoyo"
+      ]
+    },
+    {
+      "name": "Kero",
+      "clue": "Sakura Card Captors",
+      "aliases": [
+        "Cerberus",
+        "Keroberos"
+      ]
+    },
+    {
+      "name": "Chihiro Ogino",
+      "clue": "A Viagem de Chihiro",
+      "aliases": [
+        "Chihiro",
+        "Sen"
+      ]
+    },
+    {
+      "name": "Totoro",
+      "clue": "Meu Amigo Totoro"
+    },
+    {
+      "name": "Howl",
+      "clue": "O Castelo Animado",
+      "aliases": [
+        "Howl Jenkins Pendragon"
+      ]
+    },
+    {
+      "name": "Sophie Hatter",
+      "clue": "O Castelo Animado",
+      "aliases": [
+        "Sophie"
+      ]
+    },
+    {
+      "name": "San",
+      "clue": "Princesa Mononoke",
+      "aliases": [
+        "Princesa Mononoke"
+      ]
+    },
+    {
+      "name": "Ashitaka",
+      "clue": "Princesa Mononoke"
+    },
+    {
+      "name": "Nausicaä",
+      "clue": "Nausicaä do Vale do Vento"
+    },
+    {
+      "name": "Kiki",
+      "clue": "O Serviço de Entregas da Kiki"
+    },
+    {
+      "name": "Ash Ketchum",
+      "clue": "Pokémon",
+      "aliases": [
+        "Ash",
+        "Satoshi"
+      ]
+    },
+    {
+      "name": "Pikachu",
+      "clue": "Pokémon"
+    },
+    {
+      "name": "Misty",
+      "clue": "Pokémon",
+      "aliases": [
+        "Kasumi"
+      ]
+    },
+    {
+      "name": "Brock",
+      "clue": "Pokémon",
+      "aliases": [
+        "Takeshi"
+      ]
+    },
+    {
+      "name": "Jessie",
+      "clue": "Pokémon",
+      "aliases": [
+        "Musashi"
+      ]
+    },
+    {
+      "name": "Madoka Kaname",
+      "clue": "Puella Magi Madoka Magica",
+      "aliases": [
+        "Madoka"
+      ]
+    },
+    {
+      "name": "Tai Kamiya",
+      "clue": "Digimon Adventure",
+      "aliases": [
+        "Tai",
+        "Taichi Yagami"
+      ]
+    },
+    {
+      "name": "Agumon",
+      "clue": "Digimon Adventure"
+    },
+    {
+      "name": "Guts",
+      "clue": "Berserk"
+    },
+    {
+      "name": "Griffith",
+      "clue": "Berserk"
+    },
+    {
+      "name": "Casca",
+      "clue": "Berserk"
+    },
+    {
+      "name": "Thorfinn",
+      "clue": "Vinland Saga"
+    },
+    {
+      "name": "Askeladd",
+      "clue": "Vinland Saga"
+    },
+    {
+      "name": "Lelouch Lamperouge",
+      "clue": "Code Geass",
+      "aliases": [
+        "Lelouch",
+        "Lelouch vi Britannia",
+        "Zero"
+      ]
+    },
+    {
+      "name": "C.C.",
+      "clue": "Code Geass",
+      "aliases": [
+        "CC"
+      ]
+    },
+    {
+      "name": "Suzaku Kururugi",
+      "clue": "Code Geass",
+      "aliases": [
+        "Suzaku"
+      ]
+    },
+    {
+      "name": "Shotaro Kaneda",
+      "clue": "Akira",
+      "aliases": [
+        "Kaneda"
+      ]
+    },
+    {
+      "name": "Tetsuo Shima",
+      "clue": "Akira",
+      "aliases": [
+        "Tetsuo"
+      ]
+    },
+    {
+      "name": "Motoko Kusanagi",
+      "clue": "Ghost in the Shell",
+      "aliases": [
+        "Major Motoko",
+        "Major"
+      ]
+    },
+    {
+      "name": "Jonathan Joestar",
+      "clue": "JoJo's Bizarre Adventure",
+      "aliases": [
+        "Jonathan"
+      ]
+    },
+    {
+      "name": "Joseph Joestar",
+      "clue": "JoJo's Bizarre Adventure",
+      "aliases": [
+        "Joseph"
+      ]
+    },
+    {
+      "name": "Jotaro Kujo",
+      "clue": "JoJo's Bizarre Adventure",
+      "aliases": [
+        "Jotaro"
+      ]
+    },
+    {
+      "name": "Giorno Giovanna",
+      "clue": "JoJo's Bizarre Adventure",
+      "aliases": [
+        "Giorno"
+      ]
+    },
+    {
+      "name": "Dio Brando",
+      "clue": "JoJo's Bizarre Adventure",
+      "aliases": [
+        "Dio"
+      ]
+    },
+    {
+      "name": "Saitama",
+      "clue": "One Punch Man"
+    },
+    {
+      "name": "Genos",
+      "clue": "One Punch Man"
+    },
+    {
+      "name": "Shigeo Kageyama",
+      "clue": "Mob Psycho 100",
+      "aliases": [
+        "Mob"
+      ]
+    },
+    {
+      "name": "Arataka Reigen",
+      "clue": "Mob Psycho 100",
+      "aliases": [
+        "Reigen"
+      ]
+    },
+    {
+      "name": "Loid Forger",
+      "clue": "Spy x Family",
+      "aliases": [
+        "Loid",
+        "Twilight"
+      ]
+    },
+    {
+      "name": "Yor Forger",
+      "clue": "Spy x Family",
+      "aliases": [
+        "Yor",
+        "Thorn Princess"
+      ]
+    },
+    {
+      "name": "Anya Forger",
+      "clue": "Spy x Family",
+      "aliases": [
+        "Anya"
+      ]
+    },
+    {
+      "name": "Frieren",
+      "clue": "Frieren e a Jornada para o Além"
+    },
+    {
+      "name": "Fern",
+      "clue": "Frieren e a Jornada para o Além"
+    },
+    {
+      "name": "Momo Ayase",
+      "clue": "Dandadan",
+      "aliases": [
+        "Momo"
+      ]
+    },
+    {
+      "name": "Okarun",
+      "clue": "Dandadan",
+      "aliases": [
+        "Ken Takakura"
+      ]
+    },
+    {
+      "name": "Sung Jin-Woo",
+      "clue": "Solo Leveling",
+      "aliases": [
+        "Jin-Woo",
+        "Sung Jinwoo"
+      ]
+    },
+    {
+      "name": "InuYasha",
+      "clue": "InuYasha"
+    },
+    {
+      "name": "Kagome Higurashi",
+      "clue": "InuYasha",
+      "aliases": [
+        "Kagome"
+      ]
+    },
+    {
+      "name": "Sesshomaru",
+      "clue": "InuYasha"
+    },
+    {
+      "name": "Kenshin Himura",
+      "clue": "Samurai X",
+      "aliases": [
+        "Kenshin",
+        "Battousai"
+      ]
+    },
+    {
+      "name": "Yugi Muto",
+      "clue": "Yu-Gi-Oh!",
+      "aliases": [
+        "Yugi",
+        "Yami Yugi"
+      ]
+    },
+    {
+      "name": "Seto Kaiba",
+      "clue": "Yu-Gi-Oh!",
+      "aliases": [
+        "Kaiba"
+      ]
+    },
+    {
+      "name": "Oliver Tsubasa",
+      "clue": "Super Campeões",
+      "aliases": [
+        "Tsubasa Ozora",
+        "Tsubasa"
+      ]
+    },
+    {
+      "name": "Shoyo Hinata",
+      "clue": "Haikyuu!!",
+      "aliases": [
+        "Hinata Shoyo"
+      ]
+    },
+    {
+      "name": "Tobio Kageyama",
+      "clue": "Haikyuu!!",
+      "aliases": [
+        "Kageyama"
+      ]
+    },
+    {
+      "name": "Hanamichi Sakuragi",
+      "clue": "Slam Dunk",
+      "aliases": [
+        "Sakuragi"
+      ]
+    },
+    {
+      "name": "Kenshiro",
+      "clue": "Hokuto no Ken"
+    },
+    {
+      "name": "Astro Boy",
+      "clue": "Astro Boy",
+      "aliases": [
+        "Atom"
+      ]
+    },
+    {
+      "name": "Lupin III",
+      "clue": "Lupin III",
+      "aliases": [
+        "Arsène Lupin III"
+      ]
+    },
+    {
+      "name": "Vash the Stampede",
+      "clue": "Trigun",
+      "aliases": [
+        "Vash"
+      ]
+    },
+    {
+      "name": "Alucard",
+      "clue": "Hellsing"
+    },
+    {
+      "name": "Ken Kaneki",
+      "clue": "Tokyo Ghoul",
+      "aliases": [
+        "Kaneki"
+      ]
+    },
+    {
+      "name": "Johan Liebert",
+      "clue": "Monster",
+      "aliases": [
+        "Johan"
+      ]
+    },
+    {
+      "name": "Rintaro Okabe",
+      "clue": "Steins;Gate",
+      "aliases": [
+        "Okabe",
+        "Hououin Kyouma"
+      ]
+    },
+    {
+      "name": "Kurisu Makise",
+      "clue": "Steins;Gate",
+      "aliases": [
+        "Kurisu"
+      ]
+    },
+    {
+      "name": "Violet Evergarden",
+      "clue": "Violet Evergarden",
+      "aliases": [
+        "Violet"
+      ]
+    },
+    {
+      "name": "Tohru Honda",
+      "clue": "Fruits Basket",
+      "aliases": [
+        "Tohru"
+      ]
+    },
+    {
+      "name": "Maomao",
+      "clue": "Diários de uma Apotecária"
+    },
+    {
+      "name": "Gintoki Sakata",
+      "clue": "Gintama",
+      "aliases": [
+        "Gintoki"
+      ]
+    },
+    {
+      "name": "Conan Edogawa",
+      "clue": "Detetive Conan",
+      "aliases": [
+        "Conan",
+        "Shinichi Kudo"
+      ]
+    },
+    {
+      "name": "Zero Two",
+      "clue": "Darling in the FranXX"
+    }
+  ]
+}

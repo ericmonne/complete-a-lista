@@ -1,0 +1,636 @@
+{
+  "slug": "pokemons-primeira-geracao",
+  "title": "Pokémons da primeira geração",
+  "category": "Games",
+  "language": "pt",
+  "clueLabel": "Tipo",
+  "description": "Todos os 151 Pokémons originais da região de Kanto (#001 a #151), com seus respectivos tipos.",
+  "tags": [
+    "pokemon",
+    "games",
+    "kanto",
+    "primeira geracao",
+    "nintendo"
+  ],
+  "items": [
+    {
+      "name": "Bulbasaur",
+      "clue": "Planta / Venenoso"
+    },
+    {
+      "name": "Ivysaur",
+      "clue": "Planta / Venenoso"
+    },
+    {
+      "name": "Venusaur",
+      "clue": "Planta / Venenoso"
+    },
+    {
+      "name": "Charmander",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Charmeleon",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Charizard",
+      "clue": "Fogo / Voador"
+    },
+    {
+      "name": "Squirtle",
+      "clue": "Água"
+    },
+    {
+      "name": "Wartortle",
+      "clue": "Água"
+    },
+    {
+      "name": "Blastoise",
+      "clue": "Água"
+    },
+    {
+      "name": "Caterpie",
+      "clue": "Inseto"
+    },
+    {
+      "name": "Metapod",
+      "clue": "Inseto"
+    },
+    {
+      "name": "Butterfree",
+      "clue": "Inseto / Voador"
+    },
+    {
+      "name": "Weedle",
+      "clue": "Inseto / Venenoso"
+    },
+    {
+      "name": "Kakuna",
+      "clue": "Inseto / Venenoso"
+    },
+    {
+      "name": "Beedrill",
+      "clue": "Inseto / Venenoso"
+    },
+    {
+      "name": "Pidgey",
+      "clue": "Normal / Voador"
+    },
+    {
+      "name": "Pidgeotto",
+      "clue": "Normal / Voador"
+    },
+    {
+      "name": "Pidgeot",
+      "clue": "Normal / Voador"
+    },
+    {
+      "name": "Rattata",
+      "clue": "Normal"
+    },
+    {
+      "name": "Raticate",
+      "clue": "Normal"
+    },
+    {
+      "name": "Spearow",
+      "clue": "Normal / Voador"
+    },
+    {
+      "name": "Fearow",
+      "clue": "Normal / Voador"
+    },
+    {
+      "name": "Ekans",
+      "clue": "Venenoso"
+    },
+    {
+      "name": "Arbok",
+      "clue": "Venenoso"
+    },
+    {
+      "name": "Pikachu",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Raichu",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Sandshrew",
+      "clue": "Terrestre"
+    },
+    {
+      "name": "Sandslash",
+      "clue": "Terrestre"
+    },
+    {
+      "name": "Nidoran Fêmea",
+      "aliases": [
+        "Nidoran F",
+        "Nidoran Female"
+      ],
+      "clue": "Venenoso"
+    },
+    {
+      "name": "Nidorina",
+      "clue": "Venenoso"
+    },
+    {
+      "name": "Nidoqueen",
+      "clue": "Venenoso / Terrestre"
+    },
+    {
+      "name": "Nidoran Macho",
+      "aliases": [
+        "Nidoran M",
+        "Nidoran Male"
+      ],
+      "clue": "Venenoso"
+    },
+    {
+      "name": "Nidorino",
+      "clue": "Venenoso"
+    },
+    {
+      "name": "Nidoking",
+      "clue": "Venenoso / Terrestre"
+    },
+    {
+      "name": "Clefairy",
+      "clue": "Fada"
+    },
+    {
+      "name": "Clefable",
+      "clue": "Fada"
+    },
+    {
+      "name": "Vulpix",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Ninetales",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Jigglypuff",
+      "clue": "Normal / Fada"
+    },
+    {
+      "name": "Wigglytuff",
+      "clue": "Normal / Fada"
+    },
+    {
+      "name": "Zubat",
+      "clue": "Venenoso / Voador"
+    },
+    {
+      "name": "Golbat",
+      "clue": "Venenoso / Voador"
+    },
+    {
+      "name": "Oddish",
+      "clue": "Planta / Venenoso"
+    },
+    {
+      "name": "Gloom",
+      "clue": "Planta / Venenoso"
+    },
+    {
+      "name": "Vileplume",
+      "clue": "Planta / Venenoso"
+    },
+    {
+      "name": "Paras",
+      "clue": "Inseto / Planta"
+    },
+    {
+      "name": "Parasect",
+      "clue": "Inseto / Planta"
+    },
+    {
+      "name": "Venonat",
+      "clue": "Inseto / Venenoso"
+    },
+    {
+      "name": "Venomoth",
+      "clue": "Inseto / Venenoso"
+    },
+    {
+      "name": "Diglett",
+      "clue": "Terrestre"
+    },
+    {
+      "name": "Dugtrio",
+      "clue": "Terrestre"
+    },
+    {
+      "name": "Meowth",
+      "clue": "Normal"
+    },
+    {
+      "name": "Persian",
+      "clue": "Normal"
+    },
+    {
+      "name": "Psyduck",
+      "clue": "Água"
+    },
+    {
+      "name": "Golduck",
+      "clue": "Água"
+    },
+    {
+      "name": "Mankey",
+      "clue": "Lutador"
+    },
+    {
+      "name": "Primeape",
+      "clue": "Lutador"
+    },
+    {
+      "name": "Growlithe",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Arcanine",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Poliwag",
+      "clue": "Água"
+    },
+    {
+      "name": "Poliwhirl",
+      "clue": "Água"
+    },
+    {
+      "name": "Poliwrath",
+      "clue": "Água / Lutador"
+    },
+    {
+      "name": "Abra",
+      "clue": "Psíquico"
+    },
+    {
+      "name": "Kadabra",
+      "clue": "Psíquico"
+    },
+    {
+      "name": "Alakazam",
+      "clue": "Psíquico"
+    },
+    {
+      "name": "Machop",
+      "clue": "Lutador"
+    },
+    {
+      "name": "Machoke",
+      "clue": "Lutador"
+    },
+    {
+      "name": "Machamp",
+      "clue": "Lutador"
+    },
+    {
+      "name": "Bellsprout",
+      "clue": "Planta / Venenoso"
+    },
+    {
+      "name": "Weepinbell",
+      "clue": "Planta / Venenoso"
+    },
+    {
+      "name": "Victreebel",
+      "clue": "Planta / Venenoso"
+    },
+    {
+      "name": "Tentacool",
+      "clue": "Água / Venenoso"
+    },
+    {
+      "name": "Tentacruel",
+      "clue": "Água / Venenoso"
+    },
+    {
+      "name": "Geodude",
+      "clue": "Pedra / Terrestre"
+    },
+    {
+      "name": "Graveler",
+      "clue": "Pedra / Terrestre"
+    },
+    {
+      "name": "Golem",
+      "clue": "Pedra / Terrestre"
+    },
+    {
+      "name": "Ponyta",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Rapidash",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Slowpoke",
+      "clue": "Água / Psíquico"
+    },
+    {
+      "name": "Slowbro",
+      "clue": "Água / Psíquico"
+    },
+    {
+      "name": "Magnemite",
+      "clue": "Elétrico / Aço"
+    },
+    {
+      "name": "Magneton",
+      "clue": "Elétrico / Aço"
+    },
+    {
+      "name": "Farfetch'd",
+      "aliases": [
+        "Farfetchd"
+      ],
+      "clue": "Normal / Voador"
+    },
+    {
+      "name": "Doduo",
+      "clue": "Normal / Voador"
+    },
+    {
+      "name": "Dodrio",
+      "clue": "Normal / Voador"
+    },
+    {
+      "name": "Seel",
+      "clue": "Água"
+    },
+    {
+      "name": "Dewgong",
+      "clue": "Água / Gelo"
+    },
+    {
+      "name": "Grimer",
+      "clue": "Venenoso"
+    },
+    {
+      "name": "Muk",
+      "clue": "Venenoso"
+    },
+    {
+      "name": "Shellder",
+      "clue": "Água"
+    },
+    {
+      "name": "Cloyster",
+      "clue": "Água / Gelo"
+    },
+    {
+      "name": "Gastly",
+      "clue": "Fantasma / Venenoso"
+    },
+    {
+      "name": "Haunter",
+      "clue": "Fantasma / Venenoso"
+    },
+    {
+      "name": "Gengar",
+      "clue": "Fantasma / Venenoso"
+    },
+    {
+      "name": "Onix",
+      "clue": "Pedra / Terrestre"
+    },
+    {
+      "name": "Drowzee",
+      "clue": "Psíquico"
+    },
+    {
+      "name": "Hypno",
+      "clue": "Psíquico"
+    },
+    {
+      "name": "Krabby",
+      "clue": "Água"
+    },
+    {
+      "name": "Kingler",
+      "clue": "Água"
+    },
+    {
+      "name": "Voltorb",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Electrode",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Exeggcute",
+      "clue": "Planta / Psíquico"
+    },
+    {
+      "name": "Exeggutor",
+      "clue": "Planta / Psíquico"
+    },
+    {
+      "name": "Cubone",
+      "clue": "Terrestre"
+    },
+    {
+      "name": "Marowak",
+      "clue": "Terrestre"
+    },
+    {
+      "name": "Hitmonlee",
+      "clue": "Lutador"
+    },
+    {
+      "name": "Hitmonchan",
+      "clue": "Lutador"
+    },
+    {
+      "name": "Lickitung",
+      "clue": "Normal"
+    },
+    {
+      "name": "Koffing",
+      "clue": "Venenoso"
+    },
+    {
+      "name": "Weezing",
+      "clue": "Venenoso"
+    },
+    {
+      "name": "Rhyhorn",
+      "clue": "Terrestre / Pedra"
+    },
+    {
+      "name": "Rhydon",
+      "clue": "Terrestre / Pedra"
+    },
+    {
+      "name": "Chansey",
+      "clue": "Normal"
+    },
+    {
+      "name": "Tangela",
+      "clue": "Planta"
+    },
+    {
+      "name": "Kangaskhan",
+      "clue": "Normal"
+    },
+    {
+      "name": "Horsea",
+      "clue": "Água"
+    },
+    {
+      "name": "Seadra",
+      "clue": "Água"
+    },
+    {
+      "name": "Goldeen",
+      "clue": "Água"
+    },
+    {
+      "name": "Seaking",
+      "clue": "Água"
+    },
+    {
+      "name": "Staryu",
+      "clue": "Água"
+    },
+    {
+      "name": "Starmie",
+      "clue": "Água / Psíquico"
+    },
+    {
+      "name": "Mr. Mime",
+      "aliases": [
+        "Mr Mime",
+        "Mister Mime"
+      ],
+      "clue": "Psíquico / Fada"
+    },
+    {
+      "name": "Scyther",
+      "clue": "Inseto / Voador"
+    },
+    {
+      "name": "Jynx",
+      "clue": "Gelo / Psíquico"
+    },
+    {
+      "name": "Electabuzz",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Magmar",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Pinsir",
+      "clue": "Inseto"
+    },
+    {
+      "name": "Tauros",
+      "clue": "Normal"
+    },
+    {
+      "name": "Magikarp",
+      "clue": "Água"
+    },
+    {
+      "name": "Gyarados",
+      "clue": "Água / Voador"
+    },
+    {
+      "name": "Lapras",
+      "clue": "Água / Gelo"
+    },
+    {
+      "name": "Ditto",
+      "clue": "Normal"
+    },
+    {
+      "name": "Eevee",
+      "clue": "Normal"
+    },
+    {
+      "name": "Vaporeon",
+      "clue": "Água"
+    },
+    {
+      "name": "Jolteon",
+      "clue": "Elétrico"
+    },
+    {
+      "name": "Flareon",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Porygon",
+      "clue": "Normal"
+    },
+    {
+      "name": "Omanyte",
+      "clue": "Pedra / Água"
+    },
+    {
+      "name": "Omastar",
+      "clue": "Pedra / Água"
+    },
+    {
+      "name": "Kabuto",
+      "clue": "Pedra / Água"
+    },
+    {
+      "name": "Kabutops",
+      "clue": "Pedra / Água"
+    },
+    {
+      "name": "Aerodactyl",
+      "clue": "Pedra / Voador"
+    },
+    {
+      "name": "Snorlax",
+      "clue": "Normal"
+    },
+    {
+      "name": "Articuno",
+      "clue": "Gelo / Voador"
+    },
+    {
+      "name": "Zapdos",
+      "clue": "Elétrico / Voador"
+    },
+    {
+      "name": "Moltres",
+      "clue": "Fogo / Voador"
+    },
+    {
+      "name": "Dratini",
+      "clue": "Dragão"
+    },
+    {
+      "name": "Dragonair",
+      "clue": "Dragão"
+    },
+    {
+      "name": "Dragonite",
+      "clue": "Dragão / Voador"
+    },
+    {
+      "name": "Mewtwo",
+      "clue": "Psíquico"
+    },
+    {
+      "name": "Mew",
+      "clue": "Psíquico"
+    }
+  ]
+}

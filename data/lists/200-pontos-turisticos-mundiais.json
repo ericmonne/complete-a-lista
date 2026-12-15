@@ -1,0 +1,1449 @@
+{
+  "slug": "200-pontos-turisticos-mundiais",
+  "title": "Pontos turísticos mundiais",
+  "category": "Geografia",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Os 200 pontos turísticos, monumentos, museus e maravilhas naturais mais emblemáticos do mundo, de A a Z.",
+  "tags": [
+    "geografia",
+    "turismo",
+    "monumentos",
+    "mundo",
+    "viagem"
+  ],
+  "items": [
+    {
+      "name": "Abadia de Westminster",
+      "clue": "GBR",
+      "aliases": [
+        "Westminster Abbey"
+      ]
+    },
+    {
+      "name": "Abu Simbel",
+      "clue": "EGI",
+      "aliases": [
+        "Templos de Abu Simbel"
+      ]
+    },
+    {
+      "name": "Acrópole de Atenas",
+      "clue": "GRE",
+      "aliases": [
+        "Acropolis of Athens"
+      ]
+    },
+    {
+      "name": "Alhambra",
+      "clue": "ESP",
+      "aliases": [
+        "Palácio de Alhambra"
+      ]
+    },
+    {
+      "name": "Angkor Wat",
+      "clue": "CAM",
+      "aliases": [
+        "Templo de Angkor Wat"
+      ]
+    },
+    {
+      "name": "Aqueduto de Segóvia",
+      "clue": "ESP",
+      "aliases": [
+        "Acueducto de Segovia"
+      ]
+    },
+    {
+      "name": "Arco do Triunfo",
+      "clue": "FRA",
+      "aliases": [
+        "Arc de Triomphe"
+      ]
+    },
+    {
+      "name": "Atomium",
+      "clue": "BEL",
+      "aliases": [
+        "Atômium"
+      ]
+    },
+    {
+      "name": "Auschwitz-Birkenau",
+      "clue": "POL",
+      "aliases": [
+        "Campo de Concentração de Auschwitz"
+      ]
+    },
+    {
+      "name": "Baía de Ha Long",
+      "clue": "VIE",
+      "aliases": [
+        "Ha Long Bay"
+      ]
+    },
+    {
+      "name": "Baía de Kotor",
+      "clue": "MNE",
+      "aliases": [
+        "Bay of Kotor"
+      ]
+    },
+    {
+      "name": "Basílica de Santa Sofia",
+      "clue": "TUR",
+      "aliases": [
+        "Hagia Sophia",
+        "Santa Sofia"
+      ]
+    },
+    {
+      "name": "Basílica de São Marcos",
+      "clue": "ITA",
+      "aliases": [
+        "Basilica di San Marco",
+        "St. Mark's Basilica"
+      ]
+    },
+    {
+      "name": "Basílica de São Pedro",
+      "clue": "VAT",
+      "aliases": [
+        "Basilica di San Pietro",
+        "St. Peter's Basilica"
+      ]
+    },
+    {
+      "name": "Big Ben",
+      "clue": "GBR",
+      "aliases": [
+        "Elizabeth Tower",
+        "Torre Elizabeth"
+      ]
+    },
+    {
+      "name": "Blue Lagoon",
+      "clue": "ISL",
+      "aliases": [
+        "Lagoa Azul"
+      ]
+    },
+    {
+      "name": "Bora Bora",
+      "clue": "FRA",
+      "aliases": [
+        "Ilha de Bora Bora"
+      ]
+    },
+    {
+      "name": "Buda de Kamakura",
+      "clue": "JAP",
+      "aliases": [
+        "Grande Buda de Kamakura",
+        "Kotoku-in"
+      ]
+    },
+    {
+      "name": "Buda Gigante de Leshan",
+      "clue": "CHN",
+      "aliases": [
+        "Leshan Giant Buddha"
+      ]
+    },
+    {
+      "name": "Burj Al Arab",
+      "clue": "EAU",
+      "aliases": []
+    },
+    {
+      "name": "Burj Khalifa",
+      "clue": "EAU",
+      "aliases": []
+    },
+    {
+      "name": "Calçada da Fama de Hollywood",
+      "clue": "EUA",
+      "aliases": [
+        "Hollywood Walk of Fame"
+      ]
+    },
+    {
+      "name": "Calçada dos Gigantes",
+      "clue": "GBR",
+      "aliases": [
+        "Giant's Causeway"
+      ]
+    },
+    {
+      "name": "Caminho de Santiago",
+      "clue": "ESP",
+      "aliases": [
+        "Camino de Santiago"
+      ]
+    },
+    {
+      "name": "Canal de Suez",
+      "clue": "EGI",
+      "aliases": [
+        "Suez Canal"
+      ]
+    },
+    {
+      "name": "Canal do Panamá",
+      "clue": "PAN",
+      "aliases": [
+        "Panama Canal"
+      ]
+    },
+    {
+      "name": "Capadócia",
+      "clue": "TUR",
+      "aliases": [
+        "Cappadocia"
+      ]
+    },
+    {
+      "name": "Capela Sistina",
+      "clue": "VAT",
+      "aliases": [
+        "Cappella Sistina",
+        "Sistine Chapel"
+      ]
+    },
+    {
+      "name": "Casa Branca",
+      "clue": "EUA",
+      "aliases": [
+        "White House"
+      ]
+    },
+    {
+      "name": "Casa Milà",
+      "clue": "ESP",
+      "aliases": [
+        "La Pedrera"
+      ]
+    },
+    {
+      "name": "Castelo de Bran",
+      "clue": "ROM",
+      "aliases": [
+        "Bran Castle",
+        "Castelo do Drácula"
+      ]
+    },
+    {
+      "name": "Castelo de Chambord",
+      "clue": "FRA",
+      "aliases": [
+        "Château de Chambord"
+      ]
+    },
+    {
+      "name": "Castelo de Edimburgo",
+      "clue": "GBR",
+      "aliases": [
+        "Edinburgh Castle"
+      ]
+    },
+    {
+      "name": "Castelo de Himeji",
+      "clue": "JAP",
+      "aliases": [
+        "Himeji Castle"
+      ]
+    },
+    {
+      "name": "Castelo de Neuschwanstein",
+      "clue": "ALE",
+      "aliases": [
+        "Neuschwanstein",
+        "Neuschwanstein Castle"
+      ]
+    },
+    {
+      "name": "Castelo de Praga",
+      "clue": "TCH",
+      "aliases": [
+        "Prague Castle",
+        "Pražský hrad"
+      ]
+    },
+    {
+      "name": "Castelo de São Jorge",
+      "clue": "POR",
+      "aliases": [
+        "Castelo de S. Jorge"
+      ]
+    },
+    {
+      "name": "Castelo de Windsor",
+      "clue": "GBR",
+      "aliases": [
+        "Windsor Castle"
+      ]
+    },
+    {
+      "name": "Cataratas do Iguaçu",
+      "clue": "BRA",
+      "aliases": [
+        "Iguazu Falls"
+      ]
+    },
+    {
+      "name": "Cataratas do Niágara",
+      "clue": "CAN",
+      "aliases": [
+        "Niagara Falls"
+      ]
+    },
+    {
+      "name": "Cataratas Vitória",
+      "clue": "ZAM",
+      "aliases": [
+        "Victoria Falls"
+      ]
+    },
+    {
+      "name": "Catedral de Colônia",
+      "clue": "ALE",
+      "aliases": [
+        "Cologne Cathedral",
+        "Kölner Dom"
+      ]
+    },
+    {
+      "name": "Catedral de Milão",
+      "clue": "ITA",
+      "aliases": [
+        "Duomo de Milão",
+        "Duomo di Milano"
+      ]
+    },
+    {
+      "name": "Catedral de Notre-Dame",
+      "clue": "FRA",
+      "aliases": [
+        "Notre-Dame de Paris"
+      ]
+    },
+    {
+      "name": "Catedral de São Basílio",
+      "clue": "RUS",
+      "aliases": [
+        "St. Basil's Cathedral"
+      ]
+    },
+    {
+      "name": "Central Park",
+      "clue": "EUA",
+      "aliases": []
+    },
+    {
+      "name": "Champs-Élysées",
+      "clue": "FRA",
+      "aliases": [
+        "Avenida Champs-Élysées"
+      ]
+    },
+    {
+      "name": "Chichén Itzá",
+      "clue": "MEX",
+      "aliases": [
+        "Chichen Itza"
+      ]
+    },
+    {
+      "name": "Cidade Proibida",
+      "clue": "CHN",
+      "aliases": [
+        "Forbidden City"
+      ]
+    },
+    {
+      "name": "Cinque Terre",
+      "clue": "ITA",
+      "aliases": []
+    },
+    {
+      "name": "CN Tower",
+      "clue": "CAN",
+      "aliases": [
+        "Torre CN"
+      ]
+    },
+    {
+      "name": "Coliseu",
+      "clue": "ITA",
+      "aliases": [
+        "Coliseu de Roma",
+        "Colosseum"
+      ]
+    },
+    {
+      "name": "Costa Amalfitana",
+      "clue": "ITA",
+      "aliases": [
+        "Amalfi Coast"
+      ]
+    },
+    {
+      "name": "Cristo Redentor",
+      "clue": "BRA",
+      "aliases": [
+        "Christ the Redeemer"
+      ]
+    },
+    {
+      "name": "Cúpula da Rocha",
+      "clue": "ISR",
+      "aliases": [
+        "Dome of the Rock",
+        "Domo da Rocha"
+      ]
+    },
+    {
+      "name": "Delfos",
+      "clue": "GRE",
+      "aliases": [
+        "Delphi",
+        "Oráculo de Delfos"
+      ]
+    },
+    {
+      "name": "Deserto do Atacama",
+      "clue": "CHI",
+      "aliases": [
+        "Atacama Desert"
+      ]
+    },
+    {
+      "name": "Disneylândia",
+      "clue": "EUA",
+      "aliases": [
+        "Disneyland"
+      ]
+    },
+    {
+      "name": "Empire State Building",
+      "clue": "EUA",
+      "aliases": [
+        "Edifício Empire State"
+      ]
+    },
+    {
+      "name": "Escadaria da Praça da Espanha",
+      "clue": "ITA",
+      "aliases": [
+        "Scalinata di Trinità dei Monti",
+        "Spanish Steps"
+      ]
+    },
+    {
+      "name": "Esfinge de Gizé",
+      "clue": "EGI",
+      "aliases": [
+        "Grande Esfinge de Gizé",
+        "Great Sphinx of Giza"
+      ]
+    },
+    {
+      "name": "Estátua da Liberdade",
+      "clue": "EUA",
+      "aliases": [
+        "Statue of Liberty"
+      ]
+    },
+    {
+      "name": "Exército de Terracota",
+      "clue": "CHN",
+      "aliases": [
+        "Guerreiros de Terracota",
+        "Terracotta Army"
+      ]
+    },
+    {
+      "name": "Fiorde de Geiranger",
+      "clue": "NOR",
+      "aliases": [
+        "Geirangerfjord"
+      ]
+    },
+    {
+      "name": "Floresta Negra",
+      "clue": "ALE",
+      "aliases": [
+        "Black Forest",
+        "Schwarzwald"
+      ]
+    },
+    {
+      "name": "Fontana di Trevi",
+      "clue": "ITA",
+      "aliases": [
+        "Fonte de Trevi",
+        "Trevi Fountain"
+      ]
+    },
+    {
+      "name": "Fórum Romano",
+      "clue": "ITA",
+      "aliases": [
+        "Foro Romano",
+        "Roman Forum"
+      ]
+    },
+    {
+      "name": "Fushimi Inari Taisha",
+      "clue": "JAP",
+      "aliases": [
+        "Santuário Fushimi Inari"
+      ]
+    },
+    {
+      "name": "Galeria Uffizi",
+      "clue": "ITA",
+      "aliases": [
+        "Galleria degli Uffizi",
+        "Uffizi Gallery"
+      ]
+    },
+    {
+      "name": "Gardens by the Bay",
+      "clue": "SIN",
+      "aliases": [
+        "Jardins da Baía"
+      ]
+    },
+    {
+      "name": "Géiser Strokkur",
+      "clue": "ISL",
+      "aliases": [
+        "Geysir",
+        "Strokkur"
+      ]
+    },
+    {
+      "name": "Grand Canyon",
+      "clue": "EUA",
+      "aliases": [
+        "Parque Nacional do Grand Canyon"
+      ]
+    },
+    {
+      "name": "Grande Barreira de Coral",
+      "clue": "AUS",
+      "aliases": [
+        "Great Barrier Reef"
+      ]
+    },
+    {
+      "name": "Grande Canal de Veneza",
+      "clue": "ITA",
+      "aliases": [
+        "Canal Grande",
+        "Grand Canal"
+      ]
+    },
+    {
+      "name": "Grande Muralha da China",
+      "clue": "CHN",
+      "aliases": [
+        "Great Wall of China",
+        "Muralha da China"
+      ]
+    },
+    {
+      "name": "Grande Pirâmide de Gizé",
+      "clue": "EGI",
+      "aliases": [
+        "Pirâmide de Quéops",
+        "Pirâmides de Gizé"
+      ]
+    },
+    {
+      "name": "Grande Teatro de Epidauro",
+      "clue": "GRE",
+      "aliases": [
+        "Epidaurus",
+        "Teatro de Epidauro"
+      ]
+    },
+    {
+      "name": "Gruta Azul",
+      "clue": "ITA",
+      "aliases": [
+        "Blue Grotto",
+        "Grotta Azzurra"
+      ]
+    },
+    {
+      "name": "Hobbiton",
+      "clue": "NZL",
+      "aliases": []
+    },
+    {
+      "name": "Hollywood Sign",
+      "clue": "EUA",
+      "aliases": [
+        "Letreiro de Hollywood"
+      ]
+    },
+    {
+      "name": "Igreja de Hallgrímur",
+      "clue": "ISL",
+      "aliases": [
+        "Hallgrímskirkja"
+      ]
+    },
+    {
+      "name": "Ilha de Capri",
+      "clue": "ITA",
+      "aliases": [
+        "Capri"
+      ]
+    },
+    {
+      "name": "Ilha de Páscoa",
+      "clue": "CHI",
+      "aliases": [
+        "Easter Island",
+        "Rapa Nui"
+      ]
+    },
+    {
+      "name": "Ilha Robben",
+      "clue": "AFS",
+      "aliases": [
+        "Robben Island"
+      ]
+    },
+    {
+      "name": "Ilhas Galápagos",
+      "clue": "EQU",
+      "aliases": [
+        "Galápagos"
+      ]
+    },
+    {
+      "name": "Jardins de Giverny",
+      "clue": "FRA",
+      "aliases": [
+        "Casa de Monet",
+        "Giverny"
+      ]
+    },
+    {
+      "name": "Jardins de Keukenhof",
+      "clue": "HOL",
+      "aliases": [
+        "Keukenhof"
+      ]
+    },
+    {
+      "name": "Karnak",
+      "clue": "EGI",
+      "aliases": [
+        "Templo de Karnak"
+      ]
+    },
+    {
+      "name": "Kinkaku-ji",
+      "clue": "JAP",
+      "aliases": [
+        "Golden Pavilion",
+        "Pavilhão Dourado"
+      ]
+    },
+    {
+      "name": "Kremlin de Moscou",
+      "clue": "RUS",
+      "aliases": [
+        "Kremlin",
+        "Moscow Kremlin"
+      ]
+    },
+    {
+      "name": "Lago Como",
+      "clue": "ITA",
+      "aliases": [
+        "Lago di Como",
+        "Lake Como"
+      ]
+    },
+    {
+      "name": "Lago Loch Ness",
+      "clue": "GBR",
+      "aliases": [
+        "Loch Ness"
+      ]
+    },
+    {
+      "name": "Lago Titicaca",
+      "clue": "PER",
+      "aliases": [
+        "Lake Titicaca"
+      ]
+    },
+    {
+      "name": "Lagos Plitvice",
+      "clue": "CRO",
+      "aliases": [
+        "Parque Nacional dos Lagos de Plitvice",
+        "Plitvice Lakes"
+      ]
+    },
+    {
+      "name": "Linhas de Nazca",
+      "clue": "PER",
+      "aliases": [
+        "Nazca Lines"
+      ]
+    },
+    {
+      "name": "London Eye",
+      "clue": "GBR",
+      "aliases": [
+        "Olho de Londres"
+      ]
+    },
+    {
+      "name": "Machu Picchu",
+      "clue": "PER",
+      "aliases": [
+        "Cidade Perdida dos Incas"
+      ]
+    },
+    {
+      "name": "Marina Bay Sands",
+      "clue": "SIN",
+      "aliases": []
+    },
+    {
+      "name": "Memorial da Paz de Hiroshima",
+      "clue": "JAP",
+      "aliases": [
+        "Cúpula da Bomba Atômica",
+        "Hiroshima Peace Memorial"
+      ]
+    },
+    {
+      "name": "Mesquita Azul",
+      "clue": "TUR",
+      "aliases": [
+        "Blue Mosque",
+        "Mesquita do Sultão Ahmed"
+      ]
+    },
+    {
+      "name": "Mesquita de Córdoba",
+      "clue": "ESP",
+      "aliases": [
+        "Mesquita-Catedral de Córdoba"
+      ]
+    },
+    {
+      "name": "Mesquita Sheikh Zayed",
+      "clue": "EAU",
+      "aliases": [
+        "Grande Mesquita Sheikh Zayed"
+      ]
+    },
+    {
+      "name": "Meteora",
+      "clue": "GRE",
+      "aliases": [
+        "Mosteiros de Meteora"
+      ]
+    },
+    {
+      "name": "Metropolitan Museum of Art",
+      "clue": "EUA",
+      "aliases": [
+        "Museu Metropolitano de Arte",
+        "The Met"
+      ]
+    },
+    {
+      "name": "Milford Sound",
+      "clue": "NZL",
+      "aliases": [
+        "Piopiotahi"
+      ]
+    },
+    {
+      "name": "Moinhos de Kinderdijk",
+      "clue": "HOL",
+      "aliases": [
+        "Kinderdijk"
+      ]
+    },
+    {
+      "name": "Mont Blanc",
+      "clue": "FRA",
+      "aliases": [
+        "Monte Branco"
+      ]
+    },
+    {
+      "name": "Monte Everest",
+      "clue": "NEP",
+      "aliases": [
+        "Everest"
+      ]
+    },
+    {
+      "name": "Monte Fuji",
+      "clue": "JAP",
+      "aliases": [
+        "Fuji-san",
+        "Mount Fuji"
+      ]
+    },
+    {
+      "name": "Monte Kilimanjaro",
+      "clue": "TAN",
+      "aliases": [
+        "Kilimanjaro"
+      ]
+    },
+    {
+      "name": "Monte Matterhorn",
+      "clue": "SUI",
+      "aliases": [
+        "Cervino",
+        "Matterhorn"
+      ]
+    },
+    {
+      "name": "Monte Olimpo",
+      "clue": "GRE",
+      "aliases": [
+        "Mount Olympus"
+      ]
+    },
+    {
+      "name": "Monte Rushmore",
+      "clue": "EUA",
+      "aliases": [
+        "Mount Rushmore"
+      ]
+    },
+    {
+      "name": "Monte Saint-Michel",
+      "clue": "FRA",
+      "aliases": [
+        "Abadia do Monte Saint-Michel",
+        "Mont-Saint-Michel"
+      ]
+    },
+    {
+      "name": "Monte Vesúvio",
+      "clue": "ITA",
+      "aliases": [
+        "Mount Vesuvius",
+        "Vesúvio"
+      ]
+    },
+    {
+      "name": "Monument Valley",
+      "clue": "EUA",
+      "aliases": [
+        "Vale dos Monumentos"
+      ]
+    },
+    {
+      "name": "Mosteiro dos Jerónimos",
+      "clue": "POR",
+      "aliases": [
+        "Jerónimos Monastery"
+      ]
+    },
+    {
+      "name": "Moulin Rouge",
+      "clue": "FRA",
+      "aliases": []
+    },
+    {
+      "name": "Muralha de Adriano",
+      "clue": "GBR",
+      "aliases": [
+        "Hadrian's Wall"
+      ]
+    },
+    {
+      "name": "Muro das Lamentações",
+      "clue": "ISR",
+      "aliases": [
+        "Muro Ocidental",
+        "Western Wall"
+      ]
+    },
+    {
+      "name": "Muro de Berlim",
+      "clue": "ALE",
+      "aliases": [
+        "Berlin Wall",
+        "East Side Gallery"
+      ]
+    },
+    {
+      "name": "Museu Britânico",
+      "clue": "GBR",
+      "aliases": [
+        "British Museum"
+      ]
+    },
+    {
+      "name": "Museu d'Orsay",
+      "clue": "FRA",
+      "aliases": [
+        "Musée d'Orsay"
+      ]
+    },
+    {
+      "name": "Museu do Louvre",
+      "clue": "FRA",
+      "aliases": [
+        "Louvre"
+      ]
+    },
+    {
+      "name": "Museu do Prado",
+      "clue": "ESP",
+      "aliases": [
+        "Museo del Prado"
+      ]
+    },
+    {
+      "name": "Museu Egípcio do Cairo",
+      "clue": "EGI",
+      "aliases": [
+        "Egyptian Museum",
+        "Museu do Cairo"
+      ]
+    },
+    {
+      "name": "Museu Guggenheim Bilbao",
+      "clue": "ESP",
+      "aliases": [
+        "Guggenheim Bilbao"
+      ]
+    },
+    {
+      "name": "Museu Hermitage",
+      "clue": "RUS",
+      "aliases": [
+        "Hermitage",
+        "Museu do Hermitage"
+      ]
+    },
+    {
+      "name": "Museu Nacional de Antropologia",
+      "clue": "MEX",
+      "aliases": [
+        "Museo Nacional de Antropología"
+      ]
+    },
+    {
+      "name": "Museu Pergamon",
+      "clue": "ALE",
+      "aliases": [
+        "Museu de Pérgamo",
+        "Pergamonmuseum"
+      ]
+    },
+    {
+      "name": "Museu Van Gogh",
+      "clue": "HOL",
+      "aliases": [
+        "Van Gogh Museum"
+      ]
+    },
+    {
+      "name": "Museus do Vaticano",
+      "clue": "VAT",
+      "aliases": [
+        "Vatican Museums"
+      ]
+    },
+    {
+      "name": "Obelisco de Buenos Aires",
+      "clue": "ARG",
+      "aliases": [
+        "Obelisco"
+      ]
+    },
+    {
+      "name": "Ópera de Sydney",
+      "clue": "AUS",
+      "aliases": [
+        "Sydney Opera House"
+      ]
+    },
+    {
+      "name": "Ópera de Viena",
+      "clue": "AUT",
+      "aliases": [
+        "Vienna State Opera",
+        "Wiener Staatsoper"
+      ]
+    },
+    {
+      "name": "Palácio da Pena",
+      "clue": "POR",
+      "aliases": [
+        "Palácio Nacional da Pena"
+      ]
+    },
+    {
+      "name": "Palácio de Buckingham",
+      "clue": "GBR",
+      "aliases": [
+        "Buckingham Palace"
+      ]
+    },
+    {
+      "name": "Palácio de Schönbrunn",
+      "clue": "AUT",
+      "aliases": [
+        "Schönbrunn Palace"
+      ]
+    },
+    {
+      "name": "Palácio de Topkapi",
+      "clue": "TUR",
+      "aliases": [
+        "Topkapi Palace"
+      ]
+    },
+    {
+      "name": "Palácio de Versalhes",
+      "clue": "FRA",
+      "aliases": [
+        "Château de Versailles",
+        "Palace of Versailles"
+      ]
+    },
+    {
+      "name": "Palácio de Westminster",
+      "clue": "GBR",
+      "aliases": [
+        "Houses of Parliament",
+        "Parlamento Britânico"
+      ]
+    },
+    {
+      "name": "Palácio do Potala",
+      "clue": "CHN",
+      "aliases": [
+        "Potala Palace"
+      ]
+    },
+    {
+      "name": "Palácio Imperial de Tóquio",
+      "clue": "JAP",
+      "aliases": [
+        "Tokyo Imperial Palace"
+      ]
+    },
+    {
+      "name": "Palácio Real de Madrid",
+      "clue": "ESP",
+      "aliases": [
+        "Palacio Real de Madrid"
+      ]
+    },
+    {
+      "name": "Pamukkale",
+      "clue": "TUR",
+      "aliases": [
+        "Castelo de Algodão"
+      ]
+    },
+    {
+      "name": "Panteão de Roma",
+      "clue": "ITA",
+      "aliases": [
+        "Pantheon"
+      ]
+    },
+    {
+      "name": "Pão de Açúcar",
+      "clue": "BRA",
+      "aliases": [
+        "Sugarloaf Mountain"
+      ]
+    },
+    {
+      "name": "Parque Güell",
+      "clue": "ESP",
+      "aliases": [
+        "Park Güell"
+      ]
+    },
+    {
+      "name": "Parque Nacional Banff",
+      "clue": "CAN",
+      "aliases": [
+        "Banff National Park"
+      ]
+    },
+    {
+      "name": "Parque Nacional de Yellowstone",
+      "clue": "EUA",
+      "aliases": [
+        "Yellowstone",
+        "Yellowstone National Park"
+      ]
+    },
+    {
+      "name": "Parque Nacional de Yosemite",
+      "clue": "EUA",
+      "aliases": [
+        "Yosemite",
+        "Yosemite National Park"
+      ]
+    },
+    {
+      "name": "Parque Nacional do Serengeti",
+      "clue": "TAN",
+      "aliases": [
+        "Serengeti"
+      ]
+    },
+    {
+      "name": "Parque Nacional Kruger",
+      "clue": "AFS",
+      "aliases": [
+        "Kruger National Park"
+      ]
+    },
+    {
+      "name": "Parque Nacional Torres del Paine",
+      "clue": "CHI",
+      "aliases": [
+        "Torres del Paine"
+      ]
+    },
+    {
+      "name": "Partenon",
+      "clue": "GRE",
+      "aliases": [
+        "Parthenon"
+      ]
+    },
+    {
+      "name": "Petra",
+      "clue": "JOR",
+      "aliases": [
+        "Al-Khazneh"
+      ]
+    },
+    {
+      "name": "Pompeia",
+      "clue": "ITA",
+      "aliases": [
+        "Pompeii",
+        "Ruínas de Pompeia"
+      ]
+    },
+    {
+      "name": "Ponte Carlos",
+      "clue": "TCH",
+      "aliases": [
+        "Charles Bridge",
+        "Karlův most"
+      ]
+    },
+    {
+      "name": "Ponte da Torre",
+      "clue": "GBR",
+      "aliases": [
+        "Tower Bridge"
+      ]
+    },
+    {
+      "name": "Ponte Dom Luís I",
+      "clue": "POR",
+      "aliases": [
+        "Ponte Luís I"
+      ]
+    },
+    {
+      "name": "Ponte Golden Gate",
+      "clue": "EUA",
+      "aliases": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "name": "Ponte Rialto",
+      "clue": "ITA",
+      "aliases": [
+        "Ponte di Rialto",
+        "Rialto Bridge"
+      ]
+    },
+    {
+      "name": "Portão de Brandemburgo",
+      "clue": "ALE",
+      "aliases": [
+        "Brandenburg Gate",
+        "Brandenburger Tor"
+      ]
+    },
+    {
+      "name": "Praça da Concórdia",
+      "clue": "FRA",
+      "aliases": [
+        "Place de la Concorde"
+      ]
+    },
+    {
+      "name": "Praça de São Marcos",
+      "clue": "ITA",
+      "aliases": [
+        "Piazza San Marco",
+        "St. Mark's Square"
+      ]
+    },
+    {
+      "name": "Praça de Trafalgar",
+      "clue": "GBR",
+      "aliases": [
+        "Trafalgar Square"
+      ]
+    },
+    {
+      "name": "Praça do Comércio",
+      "clue": "POR",
+      "aliases": [
+        "Terreiro do Paço"
+      ]
+    },
+    {
+      "name": "Praça Vermelha",
+      "clue": "RUS",
+      "aliases": [
+        "Red Square"
+      ]
+    },
+    {
+      "name": "Quinta da Regaleira",
+      "clue": "POR",
+      "aliases": []
+    },
+    {
+      "name": "Reichstag",
+      "clue": "ALE",
+      "aliases": [
+        "Parlamento Alemão"
+      ]
+    },
+    {
+      "name": "Rijksmuseum",
+      "clue": "HOL",
+      "aliases": []
+    },
+    {
+      "name": "Ruínas de Éfeso",
+      "clue": "TUR",
+      "aliases": [
+        "Éfeso",
+        "Ephesus"
+      ]
+    },
+    {
+      "name": "Sagrada Família",
+      "clue": "ESP",
+      "aliases": [
+        "Basílica da Sagrada Família"
+      ]
+    },
+    {
+      "name": "Salar de Uyuni",
+      "clue": "BOL",
+      "aliases": []
+    },
+    {
+      "name": "Santorini",
+      "clue": "GRE",
+      "aliases": [
+        "Ilha de Santorini"
+      ]
+    },
+    {
+      "name": "Santuário de Fátima",
+      "clue": "POR",
+      "aliases": [
+        "Fátima"
+      ]
+    },
+    {
+      "name": "Stonehenge",
+      "clue": "GBR",
+      "aliases": []
+    },
+    {
+      "name": "Sydney Harbour Bridge",
+      "clue": "AUS",
+      "aliases": [
+        "Ponte da Baía de Sydney"
+      ]
+    },
+    {
+      "name": "Taj Mahal",
+      "clue": "IND",
+      "aliases": []
+    },
+    {
+      "name": "Teatro alla Scala",
+      "clue": "ITA",
+      "aliases": [
+        "La Scala"
+      ]
+    },
+    {
+      "name": "Teatro Colón",
+      "clue": "ARG",
+      "aliases": [
+        "Teatro Colon"
+      ]
+    },
+    {
+      "name": "Templo Branco",
+      "clue": "TAI",
+      "aliases": [
+        "Wat Rong Khun"
+      ]
+    },
+    {
+      "name": "Templo de Luxor",
+      "clue": "EGI",
+      "aliases": [
+        "Luxor Temple"
+      ]
+    },
+    {
+      "name": "Templo do Céu",
+      "clue": "CHN",
+      "aliases": [
+        "Temple of Heaven"
+      ]
+    },
+    {
+      "name": "Templo Dourado",
+      "clue": "IND",
+      "aliases": [
+        "Golden Temple",
+        "Harmandir Sahib"
+      ]
+    },
+    {
+      "name": "Teotihuacán",
+      "clue": "MEX",
+      "aliases": [
+        "Pirâmides de Teotihuacan"
+      ]
+    },
+    {
+      "name": "Times Square",
+      "clue": "EUA",
+      "aliases": []
+    },
+    {
+      "name": "Torre de Belém",
+      "clue": "POR",
+      "aliases": [
+        "Belém Tower"
+      ]
+    },
+    {
+      "name": "Torre de Londres",
+      "clue": "GBR",
+      "aliases": [
+        "Tower of London"
+      ]
+    },
+    {
+      "name": "Torre de Pisa",
+      "clue": "ITA",
+      "aliases": [
+        "Leaning Tower of Pisa",
+        "Torre Inclinada de Pisa"
+      ]
+    },
+    {
+      "name": "Torre Eiffel",
+      "clue": "FRA",
+      "aliases": [
+        "Eiffel Tower",
+        "Tour Eiffel"
+      ]
+    },
+    {
+      "name": "Torres Petronas",
+      "clue": "MAL",
+      "aliases": [
+        "Petronas Twin Towers"
+      ]
+    },
+    {
+      "name": "Uluru",
+      "clue": "AUS",
+      "aliases": [
+        "Ayers Rock"
+      ]
+    },
+    {
+      "name": "Vale da Morte",
+      "clue": "EUA",
+      "aliases": [
+        "Death Valley"
+      ]
+    },
+    {
+      "name": "Vale do Loire",
+      "clue": "FRA",
+      "aliases": [
+        "Loire Valley"
+      ]
+    },
+    {
+      "name": "Vale dos Reis",
+      "clue": "EGI",
+      "aliases": [
+        "Valley of the Kings"
+      ]
+    },
+    {
+      "name": "Via Ápia",
+      "clue": "ITA",
+      "aliases": [
+        "Appian Way",
+        "Via Appia"
+      ]
+    },
+    {
+      "name": "Wadi Rum",
+      "clue": "JOR",
+      "aliases": [
+        "Vale da Lua"
+      ]
+    },
+    {
+      "name": "Zaanse Schans",
+      "clue": "HOL",
+      "aliases": []
+    },
+    {
+      "name": "Zócalo",
+      "clue": "MEX",
+      "aliases": [
+        "Plaza de la Constitución"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1467 @@
+{
+  "slug": "200-herois-marvel-comics",
+  "title": "Heróis da Marvel Comics",
+  "category": "Quadrinhos",
+  "subcategory": "Marvel Comics",
+  "language": "pt",
+  "clueLabel": "Equipe / Núcleo",
+  "description": "Heróis e anti-heróis aliados da Marvel Comics entre Vingadores, X-Men, Quarteto Fantástico e núcleos cósmicos.",
+  "tags": [
+    "quadrinhos",
+    "marvel comics",
+    "heróis",
+    "vingadores",
+    "x-men"
+  ],
+  "items": [
+    {
+      "name": "Adaga",
+      "clue": "Defensores · Urbanos",
+      "aliases": [
+        "Dagger",
+        "Tandy Bowen"
+      ]
+    },
+    {
+      "name": "Adam Warlock",
+      "clue": "Cósmico · Guardiões da Galáxia"
+    },
+    {
+      "name": "Agente Americano",
+      "clue": "Vingadores",
+      "aliases": [
+        "U.S. Agent",
+        "John Walker"
+      ]
+    },
+    {
+      "name": "Agente Venom",
+      "clue": "Aranhaverso",
+      "aliases": [
+        "Agent Venom",
+        "Flash Thompson"
+      ]
+    },
+    {
+      "name": "Águia Americana",
+      "clue": "Guardiões da Galáxia",
+      "aliases": [
+        "Vance Astro"
+      ]
+    },
+    {
+      "name": "Amadeus Cho",
+      "clue": "Campeões",
+      "aliases": [
+        "Brawn"
+      ]
+    },
+    {
+      "name": "America Chavez",
+      "clue": "Jovens Vingadores",
+      "aliases": [
+        "Miss America"
+      ]
+    },
+    {
+      "name": "Anjo",
+      "clue": "X-Men",
+      "aliases": [
+        "Angel",
+        "Arcanjo",
+        "Warren Worthington III"
+      ]
+    },
+    {
+      "name": "Apache",
+      "clue": "X-Force",
+      "aliases": [
+        "Warpath",
+        "James Proudstar"
+      ]
+    },
+    {
+      "name": "Aranha Escarlate",
+      "clue": "Aranhaverso",
+      "aliases": [
+        "Scarlet Spider",
+        "Ben Reilly"
+      ]
+    },
+    {
+      "name": "Ares",
+      "clue": "Vingadores"
+    },
+    {
+      "name": "Armadura",
+      "clue": "X-Men",
+      "aliases": [
+        "Armor",
+        "Hisako Ichiki"
+      ]
+    },
+    {
+      "name": "Atlas",
+      "clue": "Thunderbolts",
+      "aliases": [
+        "Erik Josten"
+      ]
+    },
+    {
+      "name": "Balder",
+      "clue": "Asgard",
+      "aliases": [
+        "Balder, o Bravo"
+      ]
+    },
+    {
+      "name": "Banshee",
+      "clue": "X-Men",
+      "aliases": [
+        "Sean Cassidy"
+      ]
+    },
+    {
+      "name": "Beta Ray Bill",
+      "clue": "Cósmico · Asgard",
+      "aliases": [
+        "Bill Raio Beta"
+      ]
+    },
+    {
+      "name": "Bishop",
+      "clue": "X-Men",
+      "aliases": [
+        "Lucas Bishop"
+      ]
+    },
+    {
+      "name": "Blade",
+      "clue": "Filhos da Meia-Noite",
+      "aliases": [
+        "Eric Brooks"
+      ]
+    },
+    {
+      "name": "Blink",
+      "clue": "Exilados · X-Men",
+      "aliases": [
+        "Clarice Ferguson"
+      ]
+    },
+    {
+      "name": "Bomba-Relógio",
+      "clue": "Vingadores",
+      "aliases": [
+        "A-Bomb",
+        "Rick Jones"
+      ]
+    },
+    {
+      "name": "Cable",
+      "clue": "X-Force",
+      "aliases": [
+        "Nathan Summers"
+      ]
+    },
+    {
+      "name": "Câmara",
+      "clue": "X-Men",
+      "aliases": [
+        "Chamber",
+        "Jonothon Starsmore"
+      ]
+    },
+    {
+      "name": "Capitã Marvel",
+      "clue": "Vingadores",
+      "aliases": [
+        "Captain Marvel",
+        "Carol Danvers"
+      ]
+    },
+    {
+      "name": "Capitão América",
+      "clue": "Vingadores",
+      "aliases": [
+        "Captain America",
+        "Steve Rogers"
+      ]
+    },
+    {
+      "name": "Capitão Britânia",
+      "clue": "Excalibur",
+      "aliases": [
+        "Captain Britain",
+        "Brian Braddock"
+      ]
+    },
+    {
+      "name": "Capitão Mar-Vell",
+      "clue": "Cósmico",
+      "aliases": [
+        "Mar-Vell",
+        "Capitão Marvel Original"
+      ]
+    },
+    {
+      "name": "Cavaleiro da Lua",
+      "clue": "Filhos da Meia-Noite",
+      "aliases": [
+        "Moon Knight",
+        "Marc Spector"
+      ]
+    },
+    {
+      "name": "Cavaleiro Negro",
+      "clue": "Vingadores",
+      "aliases": [
+        "Black Knight",
+        "Dane Whitman"
+      ]
+    },
+    {
+      "name": "Célere",
+      "clue": "Jovens Vingadores",
+      "aliases": [
+        "Speed",
+        "Tommy Shepherd"
+      ]
+    },
+    {
+      "name": "Ciclope",
+      "clue": "X-Men",
+      "aliases": [
+        "Cyclops",
+        "Scott Summers"
+      ]
+    },
+    {
+      "name": "Cifra",
+      "clue": "Novos Mutantes",
+      "aliases": [
+        "Cypher",
+        "Doug Ramsey"
+      ]
+    },
+    {
+      "name": "Clea",
+      "clue": "Filhos da Meia-Noite",
+      "aliases": [
+        "Clea Strange"
+      ]
+    },
+    {
+      "name": "Coisa",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "The Thing",
+        "Ben Grimm"
+      ]
+    },
+    {
+      "name": "Colleen Wing",
+      "clue": "Defensores"
+    },
+    {
+      "name": "Colossus",
+      "clue": "X-Men",
+      "aliases": [
+        "Piotr Rasputin"
+      ]
+    },
+    {
+      "name": "Coração de Ferro",
+      "clue": "Campeões",
+      "aliases": [
+        "Ironheart",
+        "Riri Williams"
+      ]
+    },
+    {
+      "name": "Cosmo, o Cão Espacial",
+      "clue": "Guardiões da Galáxia",
+      "aliases": [
+        "Cosmo the Spacedog"
+      ]
+    },
+    {
+      "name": "Cristal",
+      "clue": "X-Men",
+      "aliases": [
+        "Dazzler",
+        "Alison Blaire"
+      ]
+    },
+    {
+      "name": "Cristalys",
+      "clue": "Inumanos",
+      "aliases": [
+        "Crystal",
+        "Crystalia Amaquelin"
+      ]
+    },
+    {
+      "name": "Daimon Hellstrom",
+      "clue": "Filhos da Meia-Noite",
+      "aliases": [
+        "Filho de Satã"
+      ]
+    },
+    {
+      "name": "Daken",
+      "clue": "X-Men",
+      "aliases": [
+        "Akihiro"
+      ]
+    },
+    {
+      "name": "Danny Ketch",
+      "clue": "Filhos da Meia-Noite",
+      "aliases": [
+        "Motoqueiro Fantasma II"
+      ]
+    },
+    {
+      "name": "Deadpool",
+      "clue": "X-Force",
+      "aliases": [
+        "Wade Wilson"
+      ]
+    },
+    {
+      "name": "Demolidor",
+      "clue": "Defensores",
+      "aliases": [
+        "Daredevil",
+        "Matt Murdock"
+      ]
+    },
+    {
+      "name": "Dentinho",
+      "clue": "Inumanos",
+      "aliases": [
+        "Lockjaw"
+      ]
+    },
+    {
+      "name": "Destrutor",
+      "clue": "X-Men",
+      "aliases": [
+        "Havok",
+        "Alex Summers"
+      ]
+    },
+    {
+      "name": "Dominó",
+      "clue": "X-Force",
+      "aliases": [
+        "Neena Thurman"
+      ]
+    },
+    {
+      "name": "Doutor Estranho",
+      "clue": "Filhos da Meia-Noite · Vingadores",
+      "aliases": [
+        "Doctor Strange",
+        "Stephen Strange"
+      ]
+    },
+    {
+      "name": "Drax",
+      "clue": "Guardiões da Galáxia",
+      "aliases": [
+        "Drax, o Destruidor"
+      ]
+    },
+    {
+      "name": "Eco",
+      "clue": "Vingadores",
+      "aliases": [
+        "Echo",
+        "Maya Lopez"
+      ]
+    },
+    {
+      "name": "Elektra",
+      "clue": "Defensores",
+      "aliases": [
+        "Elektra Natchios"
+      ]
+    },
+    {
+      "name": "Elsa Bloodstone",
+      "clue": "Filhos da Meia-Noite"
+    },
+    {
+      "name": "Emma Frost",
+      "clue": "X-Men",
+      "aliases": [
+        "Rainha Branca",
+        "White Queen"
+      ]
+    },
+    {
+      "name": "Esperança Summers",
+      "clue": "X-Men",
+      "aliases": [
+        "Hope Summers"
+      ]
+    },
+    {
+      "name": "Estatura",
+      "clue": "Jovens Vingadores",
+      "aliases": [
+        "Stature",
+        "Cassie Lang"
+      ]
+    },
+    {
+      "name": "Estrela de Fogo",
+      "clue": "Vingadores",
+      "aliases": [
+        "Firestar",
+        "Angelica Jones"
+      ]
+    },
+    {
+      "name": "Estrela Polar",
+      "clue": "Tropa Alfa · X-Men",
+      "aliases": [
+        "Northstar",
+        "Jean-Paul Beaubier"
+      ]
+    },
+    {
+      "name": "Falcão",
+      "clue": "Vingadores",
+      "aliases": [
+        "Falcon",
+        "Sam Wilson"
+      ]
+    },
+    {
+      "name": "Falcão Noturno",
+      "clue": "Defensores",
+      "aliases": [
+        "Nighthawk",
+        "Kyle Richmond"
+      ]
+    },
+    {
+      "name": "Fantomex",
+      "clue": "X-Force",
+      "aliases": [
+        "Charlie Cluster-7"
+      ]
+    },
+    {
+      "name": "Feiticeira Escarlate",
+      "clue": "Vingadores",
+      "aliases": [
+        "Scarlet Witch",
+        "Wanda Maximoff"
+      ]
+    },
+    {
+      "name": "Fênix",
+      "clue": "X-Men",
+      "aliases": [
+        "Phoenix",
+        "Jean Grey"
+      ]
+    },
+    {
+      "name": "Fera",
+      "clue": "X-Men",
+      "aliases": [
+        "Beast",
+        "Hank McCoy"
+      ]
+    },
+    {
+      "name": "Fogo Solar",
+      "clue": "X-Men",
+      "aliases": [
+        "Sunfire",
+        "Shiro Yoshida"
+      ]
+    },
+    {
+      "name": "Forge",
+      "clue": "X-Men"
+    },
+    {
+      "name": "Franklin Richards",
+      "clue": "Quarteto Fantástico"
+    },
+    {
+      "name": "Gambit",
+      "clue": "X-Men",
+      "aliases": [
+        "Remy LeBeau"
+      ]
+    },
+    {
+      "name": "Gamora",
+      "clue": "Guardiões da Galáxia"
+    },
+    {
+      "name": "Garota da Lua",
+      "clue": "Campeões",
+      "aliases": [
+        "Moon Girl",
+        "Lunella Lafayette"
+      ]
+    },
+    {
+      "name": "Garota Esquilo",
+      "clue": "Vingadores",
+      "aliases": [
+        "Squirrel Girl",
+        "Doreen Green"
+      ]
+    },
+    {
+      "name": "Garota-Aranha",
+      "clue": "Aranhaverso",
+      "aliases": [
+        "Spider-Girl",
+        "Mayday Parker"
+      ]
+    },
+    {
+      "name": "Gata Negra",
+      "clue": "Aranhaverso",
+      "aliases": [
+        "Black Cat",
+        "Felicia Hardy"
+      ]
+    },
+    {
+      "name": "Gavião Arqueiro",
+      "clue": "Vingadores",
+      "aliases": [
+        "Hawkeye",
+        "Clint Barton"
+      ]
+    },
+    {
+      "name": "Gigante",
+      "clue": "Vingadores",
+      "aliases": [
+        "Giant-Man",
+        "Hank Pym",
+        "Jaqueta Amarela"
+      ]
+    },
+    {
+      "name": "Gilgamesh",
+      "clue": "Eternos"
+    },
+    {
+      "name": "Gladiador",
+      "clue": "Cósmico · Guarda Imperial",
+      "aliases": [
+        "Gladiator",
+        "Kallark"
+      ]
+    },
+    {
+      "name": "Gorgon",
+      "clue": "Inumanos",
+      "aliases": [
+        "Gorgon Petragon"
+      ]
+    },
+    {
+      "name": "Groot",
+      "clue": "Guardiões da Galáxia"
+    },
+    {
+      "name": "Guardião",
+      "clue": "Tropa Alfa",
+      "aliases": [
+        "Guardian",
+        "James Hudson"
+      ]
+    },
+    {
+      "name": "Guardião Vermelho",
+      "clue": "Guarda Invernal",
+      "aliases": [
+        "Red Guardian",
+        "Alexei Shostakov"
+      ]
+    },
+    {
+      "name": "Harpia",
+      "clue": "Vingadores",
+      "aliases": [
+        "Mockingbird",
+        "Bobbi Morse"
+      ]
+    },
+    {
+      "name": "Heimdall",
+      "clue": "Asgard"
+    },
+    {
+      "name": "Hellcat",
+      "clue": "Defensores",
+      "aliases": [
+        "Felina",
+        "Patsy Walker"
+      ]
+    },
+    {
+      "name": "Hércules",
+      "clue": "Vingadores"
+    },
+    {
+      "name": "Hiperião",
+      "clue": "Esquadrão Supremo",
+      "aliases": [
+        "Hyperion",
+        "Marcus Milton"
+      ]
+    },
+    {
+      "name": "Homem de Ferro",
+      "clue": "Vingadores",
+      "aliases": [
+        "Iron Man",
+        "Tony Stark"
+      ]
+    },
+    {
+      "name": "Homem de Gelo",
+      "clue": "X-Men",
+      "aliases": [
+        "Iceman",
+        "Bobby Drake"
+      ]
+    },
+    {
+      "name": "Homem-Aranha",
+      "clue": "Aranhaverso · Vingadores",
+      "aliases": [
+        "Spider-Man",
+        "Peter Parker"
+      ]
+    },
+    {
+      "name": "Homem-Aranha 2099",
+      "clue": "Aranhaverso",
+      "aliases": [
+        "Spider-Man 2099",
+        "Miguel O'Hara"
+      ]
+    },
+    {
+      "name": "Homem-Coisa",
+      "clue": "Filhos da Meia-Noite",
+      "aliases": [
+        "Man-Thing",
+        "Ted Sallis"
+      ]
+    },
+    {
+      "name": "Homem-Formiga",
+      "clue": "Vingadores",
+      "aliases": [
+        "Ant-Man",
+        "Scott Lang"
+      ]
+    },
+    {
+      "name": "Homem-Múltiplo",
+      "clue": "X-Factor",
+      "aliases": [
+        "Multiple Man",
+        "Jamie Madrox"
+      ]
+    },
+    {
+      "name": "Howard, o Pato",
+      "clue": "Cósmico",
+      "aliases": [
+        "Howard the Duck"
+      ]
+    },
+    {
+      "name": "Hulk",
+      "clue": "Vingadores",
+      "aliases": [
+        "Bruce Banner"
+      ]
+    },
+    {
+      "name": "Hulk Vermelho",
+      "clue": "Thunderbolts",
+      "aliases": [
+        "Red Hulk",
+        "Thaddeus Ross"
+      ]
+    },
+    {
+      "name": "Hulkling",
+      "clue": "Jovens Vingadores",
+      "aliases": [
+        "Teddy Altman"
+      ]
+    },
+    {
+      "name": "Ikaris",
+      "clue": "Eternos"
+    },
+    {
+      "name": "Irmão Vodu",
+      "clue": "Filhos da Meia-Noite",
+      "aliases": [
+        "Brother Voodoo",
+        "Jericho Drumm"
+      ]
+    },
+    {
+      "name": "Jane Foster",
+      "clue": "Vingadores",
+      "aliases": [
+        "Poderosa Thor",
+        "Mighty Thor"
+      ]
+    },
+    {
+      "name": "Jessica Jones",
+      "clue": "Defensores",
+      "aliases": [
+        "Safira",
+        "Jewel"
+      ]
+    },
+    {
+      "name": "Jubileu",
+      "clue": "X-Men",
+      "aliases": [
+        "Jubilee",
+        "Jubilation Lee"
+      ]
+    },
+    {
+      "name": "Justiceiro",
+      "clue": "Urbanos",
+      "aliases": [
+        "Punisher",
+        "Frank Castle"
+      ]
+    },
+    {
+      "name": "Karma",
+      "clue": "Novos Mutantes",
+      "aliases": [
+        "Xi'an Coy Manh"
+      ]
+    },
+    {
+      "name": "Karnak",
+      "clue": "Inumanos",
+      "aliases": [
+        "Karnak Mander-Azur"
+      ]
+    },
+    {
+      "name": "Kate Bishop",
+      "clue": "Jovens Vingadores",
+      "aliases": [
+        "Gaviã Arqueira"
+      ]
+    },
+    {
+      "name": "Kid Ômega",
+      "clue": "X-Men",
+      "aliases": [
+        "Quentin Quire"
+      ]
+    },
+    {
+      "name": "Kwannon",
+      "clue": "X-Men"
+    },
+    {
+      "name": "Lince Negra",
+      "clue": "X-Men",
+      "aliases": [
+        "Shadowcat",
+        "Kitty Pryde"
+      ]
+    },
+    {
+      "name": "Lobisomem na Noite",
+      "clue": "Filhos da Meia-Noite",
+      "aliases": [
+        "Werewolf by Night",
+        "Jack Russell"
+      ]
+    },
+    {
+      "name": "Longshot",
+      "clue": "X-Men"
+    },
+    {
+      "name": "Luke Cage",
+      "clue": "Defensores",
+      "aliases": [
+        "Power Man",
+        "Carl Lucas"
+      ]
+    },
+    {
+      "name": "Lupina",
+      "clue": "Novos Mutantes",
+      "aliases": [
+        "Wolfsbane",
+        "Rahne Sinclair"
+      ]
+    },
+    {
+      "name": "Madame Teia",
+      "clue": "Aranhaverso",
+      "aliases": [
+        "Madame Web",
+        "Cassandra Webb"
+      ]
+    },
+    {
+      "name": "Magia",
+      "clue": "Novos Mutantes · X-Men",
+      "aliases": [
+        "Magik",
+        "Illyana Rasputin"
+      ]
+    },
+    {
+      "name": "Magnum",
+      "clue": "Vingadores",
+      "aliases": [
+        "Wonder Man",
+        "Simon Williams"
+      ]
+    },
+    {
+      "name": "Makkari",
+      "clue": "Eternos"
+    },
+    {
+      "name": "Mancha Solar",
+      "clue": "Novos Mutantes",
+      "aliases": [
+        "Sunspot",
+        "Roberto da Costa"
+      ]
+    },
+    {
+      "name": "Mantis",
+      "clue": "Guardiões da Galáxia"
+    },
+    {
+      "name": "Manto",
+      "clue": "Defensores · Urbanos",
+      "aliases": [
+        "Cloak",
+        "Tyrone Johnson"
+      ]
+    },
+    {
+      "name": "Máquina de Combate",
+      "clue": "Vingadores",
+      "aliases": [
+        "War Machine",
+        "James Rhodes"
+      ]
+    },
+    {
+      "name": "Medula",
+      "clue": "X-Men",
+      "aliases": [
+        "Marrow",
+        "Sarah"
+      ]
+    },
+    {
+      "name": "Medusa",
+      "clue": "Inumanos",
+      "aliases": [
+        "Medusalith Amaquelin"
+      ]
+    },
+    {
+      "name": "Mercúrio",
+      "clue": "Vingadores",
+      "aliases": [
+        "Quicksilver",
+        "Pietro Maximoff"
+      ]
+    },
+    {
+      "name": "Miles Morales",
+      "clue": "Aranhaverso",
+      "aliases": [
+        "Aranha Miles Morales"
+      ]
+    },
+    {
+      "name": "Miragem",
+      "clue": "Novos Mutantes",
+      "aliases": [
+        "Mirage",
+        "Dani Moonstar"
+      ]
+    },
+    {
+      "name": "Míssil",
+      "clue": "Novos Mutantes",
+      "aliases": [
+        "Cannonball",
+        "Sam Guthrie"
+      ]
+    },
+    {
+      "name": "Misty Knight",
+      "clue": "Defensores",
+      "aliases": [
+        "Mercedes Knight"
+      ]
+    },
+    {
+      "name": "Monica Rambeau",
+      "clue": "Vingadores",
+      "aliases": [
+        "Fóton",
+        "Photon"
+      ]
+    },
+    {
+      "name": "Motoqueiro Fantasma",
+      "clue": "Filhos da Meia-Noite",
+      "aliases": [
+        "Ghost Rider",
+        "Johnny Blaze"
+      ]
+    },
+    {
+      "name": "Ms. Marvel",
+      "clue": "Campeões",
+      "aliases": [
+        "Kamala Khan"
+      ]
+    },
+    {
+      "name": "Mulher Invisível",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Invisible Woman",
+        "Sue Storm"
+      ]
+    },
+    {
+      "name": "Mulher-Aranha",
+      "clue": "Aranhaverso · Vingadores",
+      "aliases": [
+        "Spider-Woman",
+        "Jessica Drew"
+      ]
+    },
+    {
+      "name": "Mulher-Hulk",
+      "clue": "Vingadores",
+      "aliases": [
+        "She-Hulk",
+        "Jennifer Walters"
+      ]
+    },
+    {
+      "name": "Mulher-Vermelha",
+      "clue": "Defensores",
+      "aliases": [
+        "Red She-Hulk",
+        "Betty Ross"
+      ]
+    },
+    {
+      "name": "Namor",
+      "clue": "Vingadores",
+      "aliases": [
+        "Sub-Mariner",
+        "Namor McKenzie"
+      ]
+    },
+    {
+      "name": "Nick Fury",
+      "clue": "S.H.I.E.L.D.",
+      "aliases": [
+        "Nicholas Fury"
+      ]
+    },
+    {
+      "name": "Noturno",
+      "clue": "X-Men",
+      "aliases": [
+        "Nightcrawler",
+        "Kurt Wagner"
+      ]
+    },
+    {
+      "name": "Nova",
+      "clue": "Cósmico",
+      "aliases": [
+        "Richard Rider"
+      ]
+    },
+    {
+      "name": "Okoye",
+      "clue": "Wakanda"
+    },
+    {
+      "name": "Pantera Negra",
+      "clue": "Vingadores",
+      "aliases": [
+        "Black Panther",
+        "T'Challa"
+      ]
+    },
+    {
+      "name": "Pássaro da Neve",
+      "clue": "Tropa Alfa",
+      "aliases": [
+        "Snowbird",
+        "Narya"
+      ]
+    },
+    {
+      "name": "Pássaro Trovejante",
+      "clue": "X-Men",
+      "aliases": [
+        "Thunderbird",
+        "John Proudstar"
+      ]
+    },
+    {
+      "name": "Patriota",
+      "clue": "Jovens Vingadores",
+      "aliases": [
+        "Patriot",
+        "Eli Bradley"
+      ]
+    },
+    {
+      "name": "Phyla-Vell",
+      "clue": "Guardiões da Galáxia",
+      "aliases": [
+        "Quasar II"
+      ]
+    },
+    {
+      "name": "Pigmeu",
+      "clue": "Tropa Alfa",
+      "aliases": [
+        "Puck",
+        "Eugene Judd"
+      ]
+    },
+    {
+      "name": "Pixie",
+      "clue": "X-Men",
+      "aliases": [
+        "Megan Gwynn"
+      ]
+    },
+    {
+      "name": "Pó",
+      "clue": "X-Men",
+      "aliases": [
+        "Dust",
+        "Sooraya Qadir"
+      ]
+    },
+    {
+      "name": "Polaris",
+      "clue": "X-Factor · X-Men",
+      "aliases": [
+        "Lorna Dane"
+      ]
+    },
+    {
+      "name": "Porco-Aranha",
+      "clue": "Aranhaverso",
+      "aliases": [
+        "Spider-Ham",
+        "Peter Porker"
+      ]
+    },
+    {
+      "name": "Professor X",
+      "clue": "X-Men",
+      "aliases": [
+        "Charles Xavier",
+        "Professor Xavier"
+      ]
+    },
+    {
+      "name": "Psylocke",
+      "clue": "X-Men",
+      "aliases": [
+        "Betsy Braddock"
+      ]
+    },
+    {
+      "name": "Punho de Ferro",
+      "clue": "Defensores",
+      "aliases": [
+        "Iron Fist",
+        "Danny Rand"
+      ]
+    },
+    {
+      "name": "Quasar",
+      "clue": "Cósmico",
+      "aliases": [
+        "Wendell Vaughn"
+      ]
+    },
+    {
+      "name": "Rachel Summers",
+      "clue": "X-Men",
+      "aliases": [
+        "Marvel Girl"
+      ]
+    },
+    {
+      "name": "Raio Negro",
+      "clue": "Inumanos",
+      "aliases": [
+        "Black Bolt",
+        "Blackagar Boltagon"
+      ]
+    },
+    {
+      "name": "Rictor",
+      "clue": "X-Factor",
+      "aliases": [
+        "Julio Richter"
+      ]
+    },
+    {
+      "name": "Robbie Reyes",
+      "clue": "Filhos da Meia-Noite",
+      "aliases": [
+        "Motoqueiro Fantasma III"
+      ]
+    },
+    {
+      "name": "Rocket Raccoon",
+      "clue": "Guardiões da Galáxia",
+      "aliases": [
+        "Rocket"
+      ]
+    },
+    {
+      "name": "Sabre de Prata",
+      "clue": "Aranhaverso",
+      "aliases": [
+        "Silver Sable",
+        "Silvija Sablinova"
+      ]
+    },
+    {
+      "name": "Sasquatch",
+      "clue": "Tropa Alfa",
+      "aliases": [
+        "Walter Langkowski"
+      ]
+    },
+    {
+      "name": "Senhor das Estrelas",
+      "clue": "Guardiões da Galáxia",
+      "aliases": [
+        "Star-Lord",
+        "Peter Quill"
+      ]
+    },
+    {
+      "name": "Senhor Fantástico",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Mister Fantastic",
+        "Reed Richards"
+      ]
+    },
+    {
+      "name": "Sentinela",
+      "clue": "Vingadores",
+      "aliases": [
+        "Sentry",
+        "Robert Reynolds"
+      ]
+    },
+    {
+      "name": "Serpente da Lua",
+      "clue": "Vingadores",
+      "aliases": [
+        "Moondragon",
+        "Heather Douglas"
+      ]
+    },
+    {
+      "name": "Sersi",
+      "clue": "Vingadores · Eternos"
+    },
+    {
+      "name": "Shaman",
+      "clue": "Tropa Alfa",
+      "aliases": [
+        "Michael Twoyoungmen"
+      ]
+    },
+    {
+      "name": "Shang-Chi",
+      "clue": "Vingadores",
+      "aliases": [
+        "Mestre do Kung Fu"
+      ]
+    },
+    {
+      "name": "Shatterstar",
+      "clue": "X-Force",
+      "aliases": [
+        "Gaveedra-Seven"
+      ]
+    },
+    {
+      "name": "Shuri",
+      "clue": "Wakanda"
+    },
+    {
+      "name": "Sif",
+      "clue": "Asgard",
+      "aliases": [
+        "Lady Sif"
+      ]
+    },
+    {
+      "name": "Silk",
+      "clue": "Aranhaverso",
+      "aliases": [
+        "Teia de Seda",
+        "Cindy Moon"
+      ]
+    },
+    {
+      "name": "Sincro",
+      "clue": "X-Men",
+      "aliases": [
+        "Synch",
+        "Everett Thomas"
+      ]
+    },
+    {
+      "name": "Soldado Invernal",
+      "clue": "Vingadores",
+      "aliases": [
+        "Winter Soldier",
+        "Bucky Barnes"
+      ]
+    },
+    {
+      "name": "Soprano",
+      "clue": "Thunderbolts",
+      "aliases": [
+        "Songbird",
+        "Melissa Gold"
+      ]
+    },
+    {
+      "name": "Spider-Gwen",
+      "clue": "Aranhaverso",
+      "aliases": [
+        "Aranha-Fantasma",
+        "Ghost-Spider",
+        "Gwen Stacy"
+      ]
+    },
+    {
+      "name": "Surfista Prateado",
+      "clue": "Cósmico",
+      "aliases": [
+        "Silver Surfer",
+        "Norrin Radd"
+      ]
+    },
+    {
+      "name": "Talismã",
+      "clue": "Tropa Alfa",
+      "aliases": [
+        "Talisman",
+        "Elizabeth Twoyoungmen"
+      ]
+    },
+    {
+      "name": "Tempestade",
+      "clue": "X-Men",
+      "aliases": [
+        "Storm",
+        "Ororo Munroe"
+      ]
+    },
+    {
+      "name": "Thena",
+      "clue": "Eternos"
+    },
+    {
+      "name": "Thor",
+      "clue": "Vingadores",
+      "aliases": [
+        "Thor Odinson"
+      ]
+    },
+    {
+      "name": "Tigra",
+      "clue": "Vingadores",
+      "aliases": [
+        "Greer Nelson"
+      ]
+    },
+    {
+      "name": "Tigre Branco",
+      "clue": "Defensores · Urbanos",
+      "aliases": [
+        "White Tiger",
+        "Ava Ayala"
+      ]
+    },
+    {
+      "name": "Tocha Humana",
+      "clue": "Quarteto Fantástico",
+      "aliases": [
+        "Human Torch",
+        "Johnny Storm"
+      ]
+    },
+    {
+      "name": "Triton",
+      "clue": "Inumanos"
+    },
+    {
+      "name": "Valéria Richards",
+      "clue": "Quarteto Fantástico"
+    },
+    {
+      "name": "Valquíria",
+      "clue": "Vingadores",
+      "aliases": [
+        "Valkyrie",
+        "Brunnhilde"
+      ]
+    },
+    {
+      "name": "Vampira",
+      "clue": "X-Men",
+      "aliases": [
+        "Rogue",
+        "Anna Marie"
+      ]
+    },
+    {
+      "name": "Vespa",
+      "clue": "Vingadores",
+      "aliases": [
+        "Wasp",
+        "Janet van Dyne"
+      ]
+    },
+    {
+      "name": "Vigia",
+      "clue": "Cósmico",
+      "aliases": [
+        "The Watcher",
+        "Uatu"
+      ]
+    },
+    {
+      "name": "Visão",
+      "clue": "Vingadores",
+      "aliases": [
+        "Vision"
+      ]
+    },
+    {
+      "name": "Viúva Negra",
+      "clue": "Vingadores",
+      "aliases": [
+        "Black Widow",
+        "Natasha Romanoff"
+      ]
+    },
+    {
+      "name": "Viv Visão",
+      "clue": "Campeões",
+      "aliases": [
+        "Viv Vision"
+      ]
+    },
+    {
+      "name": "Warlock",
+      "clue": "Novos Mutantes",
+      "aliases": [
+        "Technarch"
+      ]
+    },
+    {
+      "name": "Wiccano",
+      "clue": "Jovens Vingadores",
+      "aliases": [
+        "Wiccan",
+        "Billy Kaplan"
+      ]
+    },
+    {
+      "name": "Wolverine",
+      "clue": "X-Men",
+      "aliases": [
+        "Logan",
+        "James Howlett"
+      ]
+    },
+    {
+      "name": "Wong",
+      "clue": "Filhos da Meia-Noite"
+    },
+    {
+      "name": "X-23",
+      "clue": "X-Men",
+      "aliases": [
+        "Laura Kinney"
+      ]
+    },
+    {
+      "name": "Xorn",
+      "clue": "X-Men",
+      "aliases": [
+        "Kuan-Yin Xorn"
+      ]
+    },
+    {
+      "name": "Yelena Belova",
+      "clue": "Thunderbolts",
+      "aliases": [
+        "Viúva Negra II"
+      ]
+    },
+    {
+      "name": "Yondu",
+      "clue": "Guardiões da Galáxia",
+      "aliases": [
+        "Yondu Udonta"
+      ]
+    }
+  ]
+}

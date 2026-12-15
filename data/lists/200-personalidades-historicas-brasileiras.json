@@ -1,0 +1,1174 @@
+{
+  "slug": "200-personalidades-historicas-brasileiras",
+  "title": "Personalidades históricas brasileiras",
+  "category": "História e Mitologia",
+  "language": "pt",
+  "yearsLabel": "Nasc./Falec.",
+  "description": "As 200 personalidades históricas do Brasil, do período colonial à contemporaneidade, entre líderes políticos, militares, abolicionistas, cientistas e artistas.",
+  "tags": [
+    "historia",
+    "brasil",
+    "personalidades",
+    "biografias"
+  ],
+  "items": [
+    {
+      "name": "Adolfo Lutz",
+      "years": "1855–1934",
+      "aliases": []
+    },
+    {
+      "name": "Afonso Arinos",
+      "years": "1868–1916",
+      "aliases": []
+    },
+    {
+      "name": "Afonso Pena",
+      "years": "1847–1909",
+      "aliases": []
+    },
+    {
+      "name": "Alberto Nepomuceno",
+      "years": "1864–1920",
+      "aliases": []
+    },
+    {
+      "name": "Alberto Santos Dumont",
+      "years": "1873–1932",
+      "aliases": [
+        "Santos Dumont"
+      ]
+    },
+    {
+      "name": "Aleijadinho",
+      "years": "1738–1814",
+      "aliases": [
+        "Antônio Francisco Lisboa"
+      ]
+    },
+    {
+      "name": "Almirante Tamandaré",
+      "years": "1807–1897",
+      "aliases": [
+        "Marquês de Tamandaré"
+      ]
+    },
+    {
+      "name": "Aluísio Azevedo",
+      "years": "1857–1913",
+      "aliases": []
+    },
+    {
+      "name": "Alvarenga Peixoto",
+      "years": "1744–1792",
+      "aliases": []
+    },
+    {
+      "name": "Álvares de Azevedo",
+      "years": "1831–1852",
+      "aliases": []
+    },
+    {
+      "name": "Amador Bueno",
+      "years": "1584–1649",
+      "aliases": []
+    },
+    {
+      "name": "André Rebouças",
+      "years": "1838–1898",
+      "aliases": []
+    },
+    {
+      "name": "Anísio Teixeira",
+      "years": "1900–1971",
+      "aliases": []
+    },
+    {
+      "name": "Anita Garibaldi",
+      "years": "1821–1849",
+      "aliases": []
+    },
+    {
+      "name": "Antonieta de Barros",
+      "years": "1901–1952",
+      "aliases": []
+    },
+    {
+      "name": "Antônio Carlos Gomes",
+      "years": "1836–1896",
+      "aliases": [
+        "Carlos Gomes"
+      ]
+    },
+    {
+      "name": "Antônio Conselheiro",
+      "years": "1830–1897",
+      "aliases": []
+    },
+    {
+      "name": "Antônio Prado",
+      "years": "1840–1929",
+      "aliases": [
+        "Conselheiro Antônio Prado"
+      ]
+    },
+    {
+      "name": "Artur Bernardes",
+      "years": "1875–1955",
+      "aliases": []
+    },
+    {
+      "name": "Assis Chateaubriand",
+      "years": "1892–1968",
+      "aliases": []
+    },
+    {
+      "name": "Augusto dos Anjos",
+      "years": "1884–1914",
+      "aliases": []
+    },
+    {
+      "name": "Barão de Cotegipe",
+      "years": "1815–1889",
+      "aliases": [
+        "João Maurício Wanderley"
+      ]
+    },
+    {
+      "name": "Barão de Mauá",
+      "years": "1813–1889",
+      "aliases": [
+        "Irineu Evangelista de Sousa",
+        "Visconde de Mauá"
+      ]
+    },
+    {
+      "name": "Barão do Rio Branco",
+      "years": "1845–1912",
+      "aliases": [
+        "José Maria da Silva Paranhos Júnior"
+      ]
+    },
+    {
+      "name": "Bárbara de Alencar",
+      "years": "1760–1832",
+      "aliases": []
+    },
+    {
+      "name": "Bartolomeu de Gusmão",
+      "years": "1685–1724",
+      "aliases": []
+    },
+    {
+      "name": "Benjamin Constant",
+      "years": "1836–1891",
+      "aliases": []
+    },
+    {
+      "name": "Bento Gonçalves",
+      "years": "1788–1847",
+      "aliases": []
+    },
+    {
+      "name": "Bernardo Guimarães",
+      "years": "1825–1884",
+      "aliases": []
+    },
+    {
+      "name": "Bernardo Pereira de Vasconcelos",
+      "years": "1795–1850",
+      "aliases": []
+    },
+    {
+      "name": "Bertha Lutz",
+      "years": "1894–1976",
+      "aliases": []
+    },
+    {
+      "name": "Brigadeiro Eduardo Gomes",
+      "years": "1896–1981",
+      "aliases": [
+        "Eduardo Gomes"
+      ]
+    },
+    {
+      "name": "Brigadeiro Tobias",
+      "years": "1795–1857",
+      "aliases": [
+        "Rafael Tobias de Aguiar"
+      ]
+    },
+    {
+      "name": "Café Filho",
+      "years": "1899–1970",
+      "aliases": [
+        "João Café Filho"
+      ]
+    },
+    {
+      "name": "Campos Sales",
+      "years": "1841–1913",
+      "aliases": []
+    },
+    {
+      "name": "Cândido Portinari",
+      "years": "1903–1962",
+      "aliases": [
+        "Portinari"
+      ]
+    },
+    {
+      "name": "Cândido Rondon",
+      "years": "1865–1958",
+      "aliases": [
+        "Marechal Rondon",
+        "Rondon"
+      ]
+    },
+    {
+      "name": "Capistrano de Abreu",
+      "years": "1853–1927",
+      "aliases": []
+    },
+    {
+      "name": "Carlos Chagas",
+      "years": "1879–1934",
+      "aliases": []
+    },
+    {
+      "name": "Carlos Drummond de Andrade",
+      "years": "1902–1987",
+      "aliases": [
+        "Drummond"
+      ]
+    },
+    {
+      "name": "Carlos Lacerda",
+      "years": "1914–1977",
+      "aliases": []
+    },
+    {
+      "name": "Carlos Lamarca",
+      "years": "1937–1971",
+      "aliases": []
+    },
+    {
+      "name": "Carlos Marighella",
+      "years": "1911–1969",
+      "aliases": [
+        "Marighella"
+      ]
+    },
+    {
+      "name": "Casimiro de Abreu",
+      "years": "1839–1860",
+      "aliases": []
+    },
+    {
+      "name": "Castro Alves",
+      "years": "1847–1871",
+      "aliases": []
+    },
+    {
+      "name": "Cecília Meireles",
+      "years": "1901–1964",
+      "aliases": []
+    },
+    {
+      "name": "Celso Furtado",
+      "years": "1920–2004",
+      "aliases": []
+    },
+    {
+      "name": "César Lattes",
+      "years": "1924–2005",
+      "aliases": []
+    },
+    {
+      "name": "Chica da Silva",
+      "years": "1732–1796",
+      "aliases": []
+    },
+    {
+      "name": "Chico Mendes",
+      "years": "1944–1988",
+      "aliases": []
+    },
+    {
+      "name": "Chiquinha Gonzaga",
+      "years": "1847–1935",
+      "aliases": []
+    },
+    {
+      "name": "Cipriano Barata",
+      "years": "1762–1838",
+      "aliases": []
+    },
+    {
+      "name": "Cláudio Manuel da Costa",
+      "years": "1729–1789",
+      "aliases": []
+    },
+    {
+      "name": "Clóvis Beviláqua",
+      "years": "1859–1944",
+      "aliases": []
+    },
+    {
+      "name": "Conde d'Eu",
+      "years": "1842–1922",
+      "aliases": [
+        "Gastão de Orléans"
+      ]
+    },
+    {
+      "name": "Costa e Silva",
+      "years": "1899–1969",
+      "aliases": [
+        "Artur da Costa e Silva"
+      ]
+    },
+    {
+      "name": "Cruz e Sousa",
+      "years": "1861–1898",
+      "aliases": []
+    },
+    {
+      "name": "Darcy Ribeiro",
+      "years": "1922–1997",
+      "aliases": []
+    },
+    {
+      "name": "Delfim Moreira",
+      "years": "1868–1920",
+      "aliases": []
+    },
+    {
+      "name": "Delmiro Gouveia",
+      "years": "1863–1917",
+      "aliases": []
+    },
+    {
+      "name": "Deodoro da Fonseca",
+      "years": "1827–1892",
+      "aliases": [
+        "Marechal Deodoro"
+      ]
+    },
+    {
+      "name": "Di Cavalcanti",
+      "years": "1897–1976",
+      "aliases": [
+        "Emiliano Di Cavalcanti"
+      ]
+    },
+    {
+      "name": "Diogo Antônio Feijó",
+      "years": "1784–1843",
+      "aliases": [
+        "Regente Feijó"
+      ]
+    },
+    {
+      "name": "Dom João VI",
+      "years": "1767–1826",
+      "aliases": []
+    },
+    {
+      "name": "Dom Pedro I",
+      "years": "1798–1834",
+      "aliases": []
+    },
+    {
+      "name": "Dom Pedro II",
+      "years": "1825–1891",
+      "aliases": []
+    },
+    {
+      "name": "Dom Vital",
+      "years": "1844–1878",
+      "aliases": []
+    },
+    {
+      "name": "Dragão do Mar",
+      "years": "1839–1914",
+      "aliases": [
+        "Francisco José do Nascimento"
+      ]
+    },
+    {
+      "name": "Duque de Caxias",
+      "years": "1803–1880",
+      "aliases": [
+        "Luís Alves de Lima e Silva"
+      ]
+    },
+    {
+      "name": "Edgard Roquette-Pinto",
+      "years": "1884–1954",
+      "aliases": [
+        "Roquette-Pinto"
+      ]
+    },
+    {
+      "name": "Eduardo Prado",
+      "years": "1860–1901",
+      "aliases": []
+    },
+    {
+      "name": "Emílio Garrastazu Médici",
+      "years": "1905–1985",
+      "aliases": [
+        "Médici"
+      ]
+    },
+    {
+      "name": "Epitácio Pessoa",
+      "years": "1865–1942",
+      "aliases": []
+    },
+    {
+      "name": "Ernesto Geisel",
+      "years": "1907–1996",
+      "aliases": [
+        "Geisel"
+      ]
+    },
+    {
+      "name": "Euclides da Cunha",
+      "years": "1866–1909",
+      "aliases": []
+    },
+    {
+      "name": "Eurico Gaspar Dutra",
+      "years": "1883–1974",
+      "aliases": [
+        "Gaspar Dutra"
+      ]
+    },
+    {
+      "name": "Eusébio de Queirós",
+      "years": "1812–1868",
+      "aliases": []
+    },
+    {
+      "name": "Evaristo da Veiga",
+      "years": "1799–1837",
+      "aliases": []
+    },
+    {
+      "name": "Fagundes Varela",
+      "years": "1841–1875",
+      "aliases": []
+    },
+    {
+      "name": "Fernão Dias Pais",
+      "years": "1608–1681",
+      "aliases": [
+        "Fernão Dias"
+      ]
+    },
+    {
+      "name": "Floriano Peixoto",
+      "years": "1839–1895",
+      "aliases": [
+        "Marechal Floriano"
+      ]
+    },
+    {
+      "name": "Francisco Adolfo de Varnhagen",
+      "years": "1816–1878",
+      "aliases": [
+        "Visconde de Porto Seguro"
+      ]
+    },
+    {
+      "name": "Francisco Glicério",
+      "years": "1846–1916",
+      "aliases": []
+    },
+    {
+      "name": "Francisco Julião",
+      "years": "1915–1999",
+      "aliases": []
+    },
+    {
+      "name": "Francisco Otaviano",
+      "years": "1825–1889",
+      "aliases": []
+    },
+    {
+      "name": "Frei Caneca",
+      "years": "1779–1825",
+      "aliases": []
+    },
+    {
+      "name": "Frei Tito",
+      "years": "1945–1974",
+      "aliases": []
+    },
+    {
+      "name": "Gaspar da Silveira Martins",
+      "years": "1835–1901",
+      "aliases": []
+    },
+    {
+      "name": "Getúlio Vargas",
+      "years": "1882–1954",
+      "aliases": [
+        "Vargas"
+      ]
+    },
+    {
+      "name": "Gilberto Freyre",
+      "years": "1900–1987",
+      "aliases": []
+    },
+    {
+      "name": "Gonçalves Dias",
+      "years": "1823–1864",
+      "aliases": []
+    },
+    {
+      "name": "Graça Aranha",
+      "years": "1868–1931",
+      "aliases": []
+    },
+    {
+      "name": "Graciliano Ramos",
+      "years": "1892–1953",
+      "aliases": []
+    },
+    {
+      "name": "Gregório de Matos",
+      "years": "1636–1696",
+      "aliases": [
+        "Boca do Inferno"
+      ]
+    },
+    {
+      "name": "Gumercindo Saraiva",
+      "years": "1852–1894",
+      "aliases": []
+    },
+    {
+      "name": "Heitor Villa-Lobos",
+      "years": "1887–1959",
+      "aliases": [
+        "Villa-Lobos"
+      ]
+    },
+    {
+      "name": "Henrique Teixeira Lott",
+      "years": "1894–1984",
+      "aliases": [
+        "Marechal Lott"
+      ]
+    },
+    {
+      "name": "Hermes da Fonseca",
+      "years": "1855–1923",
+      "aliases": []
+    },
+    {
+      "name": "Hipólito José da Costa",
+      "years": "1774–1823",
+      "aliases": [
+        "Hipólito da Costa"
+      ]
+    },
+    {
+      "name": "Humberto de Alencar Castelo Branco",
+      "years": "1897–1967",
+      "aliases": [
+        "Castelo Branco"
+      ]
+    },
+    {
+      "name": "Imperatriz Leopoldina",
+      "years": "1797–1826",
+      "aliases": [
+        "Maria Leopoldina"
+      ]
+    },
+    {
+      "name": "Imperatriz Teresa Cristina",
+      "years": "1822–1889",
+      "aliases": [
+        "Teresa Cristina"
+      ]
+    },
+    {
+      "name": "Irmã Dulce",
+      "years": "1914–1992",
+      "aliases": [
+        "Santa Dulce dos Pobres"
+      ]
+    },
+    {
+      "name": "Jânio Quadros",
+      "years": "1917–1992",
+      "aliases": []
+    },
+    {
+      "name": "João Alfredo",
+      "years": "1835–1919",
+      "aliases": [
+        "Conselheiro João Alfredo"
+      ]
+    },
+    {
+      "name": "João Batista Figueiredo",
+      "years": "1918–1999",
+      "aliases": [
+        "João Figueiredo"
+      ]
+    },
+    {
+      "name": "João Cândido",
+      "years": "1880–1969",
+      "aliases": [
+        "Almirante Negro"
+      ]
+    },
+    {
+      "name": "João Goulart",
+      "years": "1919–1976",
+      "aliases": [
+        "Jango"
+      ]
+    },
+    {
+      "name": "João Ribeiro",
+      "years": "1860–1934",
+      "aliases": []
+    },
+    {
+      "name": "Joaquim Manuel de Macedo",
+      "years": "1820–1882",
+      "aliases": []
+    },
+    {
+      "name": "Joaquim Nabuco",
+      "years": "1849–1910",
+      "aliases": []
+    },
+    {
+      "name": "José Bonifácio",
+      "years": "1763–1838",
+      "aliases": [
+        "José Bonifácio de Andrada e Silva",
+        "Patriarca da Independência"
+      ]
+    },
+    {
+      "name": "José Clemente Pereira",
+      "years": "1787–1854",
+      "aliases": []
+    },
+    {
+      "name": "José de Alencar",
+      "years": "1829–1877",
+      "aliases": []
+    },
+    {
+      "name": "José do Patrocínio",
+      "years": "1853–1905",
+      "aliases": []
+    },
+    {
+      "name": "José Veríssimo",
+      "years": "1857–1916",
+      "aliases": []
+    },
+    {
+      "name": "Jovita Feitosa",
+      "years": "1848–1867",
+      "aliases": []
+    },
+    {
+      "name": "Júlio de Castilhos",
+      "years": "1860–1903",
+      "aliases": []
+    },
+    {
+      "name": "Júlio Prestes",
+      "years": "1882–1946",
+      "aliases": []
+    },
+    {
+      "name": "Juscelino Kubitschek",
+      "years": "1902–1976",
+      "aliases": [
+        "JK"
+      ]
+    },
+    {
+      "name": "Lampião",
+      "years": "1898–1938",
+      "aliases": [
+        "Virgulino Ferreira da Silva"
+      ]
+    },
+    {
+      "name": "Landell de Moura",
+      "years": "1861–1928",
+      "aliases": [
+        "Padre Landell de Moura"
+      ]
+    },
+    {
+      "name": "Lauro Müller",
+      "years": "1863–1926",
+      "aliases": []
+    },
+    {
+      "name": "Leonel Brizola",
+      "years": "1922–2004",
+      "aliases": [
+        "Brizola"
+      ]
+    },
+    {
+      "name": "Lima Barreto",
+      "years": "1881–1922",
+      "aliases": []
+    },
+    {
+      "name": "Lopes Trovão",
+      "years": "1848–1925",
+      "aliases": []
+    },
+    {
+      "name": "Luís Carlos Prestes",
+      "years": "1898–1990",
+      "aliases": [
+        "Prestes"
+      ]
+    },
+    {
+      "name": "Luís Gama",
+      "years": "1830–1882",
+      "aliases": []
+    },
+    {
+      "name": "Machado de Assis",
+      "years": "1839–1908",
+      "aliases": []
+    },
+    {
+      "name": "Manuel Bandeira",
+      "years": "1886–1968",
+      "aliases": []
+    },
+    {
+      "name": "Manuel da Nóbrega",
+      "years": "1517–1570",
+      "aliases": [
+        "Padre Manuel da Nóbrega"
+      ]
+    },
+    {
+      "name": "Manuel de Araújo Porto-Alegre",
+      "years": "1806–1879",
+      "aliases": []
+    },
+    {
+      "name": "Maria Bonita",
+      "years": "1911–1938",
+      "aliases": []
+    },
+    {
+      "name": "Maria Quitéria",
+      "years": "1792–1853",
+      "aliases": []
+    },
+    {
+      "name": "Mário de Andrade",
+      "years": "1893–1945",
+      "aliases": []
+    },
+    {
+      "name": "Marquês de Olinda",
+      "years": "1793–1870",
+      "aliases": [
+        "Pedro de Araújo Lima"
+      ]
+    },
+    {
+      "name": "Marquês de Paraná",
+      "years": "1801–1856",
+      "aliases": [
+        "Honório Hermeto Carneiro Leão"
+      ]
+    },
+    {
+      "name": "Marquês de Sapucaí",
+      "years": "1793–1875",
+      "aliases": [
+        "Cândido José de Araújo Viana"
+      ]
+    },
+    {
+      "name": "Marquesa de Santos",
+      "years": "1797–1867",
+      "aliases": [
+        "Domitila de Castro"
+      ]
+    },
+    {
+      "name": "Martim Afonso de Sousa",
+      "years": "1500–1564",
+      "aliases": []
+    },
+    {
+      "name": "Martins Pena",
+      "years": "1815–1848",
+      "aliases": []
+    },
+    {
+      "name": "Maurício de Nassau",
+      "years": "1604–1679",
+      "aliases": [
+        "João Maurício de Nassau"
+      ]
+    },
+    {
+      "name": "Mem de Sá",
+      "years": "1500–1572",
+      "aliases": []
+    },
+    {
+      "name": "Mestre Ataíde",
+      "years": "1762–1830",
+      "aliases": [
+        "Manuel da Costa Ataíde"
+      ]
+    },
+    {
+      "name": "Miguel Couto",
+      "years": "1865–1934",
+      "aliases": []
+    },
+    {
+      "name": "Monteiro Lobato",
+      "years": "1882–1948",
+      "aliases": []
+    },
+    {
+      "name": "Nilo Peçanha",
+      "years": "1867–1924",
+      "aliases": []
+    },
+    {
+      "name": "Nísia Floresta",
+      "years": "1810–1885",
+      "aliases": []
+    },
+    {
+      "name": "Olavo Bilac",
+      "years": "1865–1918",
+      "aliases": []
+    },
+    {
+      "name": "Olga Benário",
+      "years": "1908–1942",
+      "aliases": [
+        "Olga Benário Prestes"
+      ]
+    },
+    {
+      "name": "Oscar Niemeyer",
+      "years": "1907–2012",
+      "aliases": [
+        "Niemeyer"
+      ]
+    },
+    {
+      "name": "Osório",
+      "years": "1808–1879",
+      "aliases": [
+        "General Osório",
+        "Manuel Luís Osório"
+      ]
+    },
+    {
+      "name": "Oswald de Andrade",
+      "years": "1890–1954",
+      "aliases": []
+    },
+    {
+      "name": "Oswaldo Aranha",
+      "years": "1894–1960",
+      "aliases": []
+    },
+    {
+      "name": "Oswaldo Cruz",
+      "years": "1872–1917",
+      "aliases": []
+    },
+    {
+      "name": "Padre Antônio Vieira",
+      "years": "1608–1697",
+      "aliases": [
+        "Antônio Vieira"
+      ]
+    },
+    {
+      "name": "Padre Cícero",
+      "years": "1844–1934",
+      "aliases": [
+        "Cícero Romão Batista",
+        "Padim Ciço"
+      ]
+    },
+    {
+      "name": "Padre José de Anchieta",
+      "years": "1534–1597",
+      "aliases": [
+        "José de Anchieta",
+        "São José de Anchieta"
+      ]
+    },
+    {
+      "name": "Paulo Freire",
+      "years": "1921–1997",
+      "aliases": []
+    },
+    {
+      "name": "Pedro Américo",
+      "years": "1843–1905",
+      "aliases": []
+    },
+    {
+      "name": "Pedro Lessa",
+      "years": "1859–1921",
+      "aliases": []
+    },
+    {
+      "name": "Pedro Teixeira",
+      "years": "1575–1641",
+      "aliases": []
+    },
+    {
+      "name": "Pereira Passos",
+      "years": "1836–1913",
+      "aliases": [
+        "Francisco Pereira Passos"
+      ]
+    },
+    {
+      "name": "Pero Vaz de Caminha",
+      "years": "1450–1500",
+      "aliases": []
+    },
+    {
+      "name": "Pinheiro Machado",
+      "years": "1851–1915",
+      "aliases": []
+    },
+    {
+      "name": "Plínio Salgado",
+      "years": "1895–1975",
+      "aliases": []
+    },
+    {
+      "name": "Princesa Isabel",
+      "years": "1846–1921",
+      "aliases": []
+    },
+    {
+      "name": "Prudente de Morais",
+      "years": "1841–1902",
+      "aliases": []
+    },
+    {
+      "name": "Quintino Bocaiúva",
+      "years": "1836–1912",
+      "aliases": []
+    },
+    {
+      "name": "Rachel de Queiroz",
+      "years": "1910–2003",
+      "aliases": []
+    },
+    {
+      "name": "Raposo Tavares",
+      "years": "1598–1658",
+      "aliases": [
+        "Antônio Raposo Tavares"
+      ]
+    },
+    {
+      "name": "Raul Pompeia",
+      "years": "1863–1895",
+      "aliases": []
+    },
+    {
+      "name": "Rodrigues Alves",
+      "years": "1848–1919",
+      "aliases": [
+        "Francisco de Paula Rodrigues Alves"
+      ]
+    },
+    {
+      "name": "Rui Barbosa",
+      "years": "1849–1923",
+      "aliases": []
+    },
+    {
+      "name": "Saldanha da Gama",
+      "years": "1846–1895",
+      "aliases": [
+        "Almirante Saldanha da Gama"
+      ]
+    },
+    {
+      "name": "Sebastião Leme",
+      "years": "1882–1942",
+      "aliases": [
+        "Cardeal Leme"
+      ]
+    },
+    {
+      "name": "Sérgio Buarque de Holanda",
+      "years": "1902–1982",
+      "aliases": []
+    },
+    {
+      "name": "Silva Jardim",
+      "years": "1860–1891",
+      "aliases": []
+    },
+    {
+      "name": "Silvério dos Reis",
+      "years": "1756–1819",
+      "aliases": [
+        "Joaquim Silvério dos Reis"
+      ]
+    },
+    {
+      "name": "Silvio Romero",
+      "years": "1851–1914",
+      "aliases": []
+    },
+    {
+      "name": "Sóror Joana Angélica",
+      "years": "1761–1822",
+      "aliases": [
+        "Joana Angélica"
+      ]
+    },
+    {
+      "name": "Tancredo Neves",
+      "years": "1910–1985",
+      "aliases": []
+    },
+    {
+      "name": "Tarsila do Amaral",
+      "years": "1886–1973",
+      "aliases": []
+    },
+    {
+      "name": "Teixeira de Freitas",
+      "years": "1816–1883",
+      "aliases": [
+        "Augusto Teixeira de Freitas"
+      ]
+    },
+    {
+      "name": "Teófilo Ottoni",
+      "years": "1807–1869",
+      "aliases": []
+    },
+    {
+      "name": "Tiradentes",
+      "years": "1746–1792",
+      "aliases": [
+        "Joaquim José da Silva Xavier"
+      ]
+    },
+    {
+      "name": "Tobias Barreto",
+      "years": "1839–1889",
+      "aliases": []
+    },
+    {
+      "name": "Tomás Antônio Gonzaga",
+      "years": "1744–1810",
+      "aliases": []
+    },
+    {
+      "name": "Tomé de Sousa",
+      "years": "1503–1579",
+      "aliases": []
+    },
+    {
+      "name": "Ulysses Guimarães",
+      "years": "1916–1992",
+      "aliases": []
+    },
+    {
+      "name": "Urbano Santos",
+      "years": "1859–1922",
+      "aliases": []
+    },
+    {
+      "name": "Venceslau Brás",
+      "years": "1868–1966",
+      "aliases": [
+        "Wenceslau Braz"
+      ]
+    },
+    {
+      "name": "Victor Meirelles",
+      "years": "1832–1903",
+      "aliases": []
+    },
+    {
+      "name": "Visconde de Cairu",
+      "years": "1756–1835",
+      "aliases": [
+        "José da Silva Lisboa"
+      ]
+    },
+    {
+      "name": "Visconde de Ouro Preto",
+      "years": "1836–1912",
+      "aliases": [
+        "Afonso Celso de Assis Figueiredo"
+      ]
+    },
+    {
+      "name": "Visconde de Taunay",
+      "years": "1843–1899",
+      "aliases": [
+        "Alfredo d'Escragnolle Taunay"
+      ]
+    },
+    {
+      "name": "Visconde do Rio Branco",
+      "years": "1819–1880",
+      "aliases": [
+        "José Maria da Silva Paranhos"
+      ]
+    },
+    {
+      "name": "Vital Brazil",
+      "years": "1865–1950",
+      "aliases": []
+    },
+    {
+      "name": "Washington Luís",
+      "years": "1869–1957",
+      "aliases": []
+    },
+    {
+      "name": "Zumbi dos Palmares",
+      "years": "1655–1695",
+      "aliases": [
+        "Zumbi"
+      ]
+    }
+  ]
+}

@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 223 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 256 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 223, 'Should load all 223 lists (157 PT + 33 EN + 33 ES)');
+  assert.equal(lists.length, 256, 'Should load all 256 lists (188 PT + 34 EN + 34 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -157,6 +157,37 @@ test('loadAllLists loads all 223 lists sorted alphabetically and validates item 
     '100-sobrenomes-mais-comuns-brasil',
     'objetos-com-a-letra-t',
     '100-maiores-cidades-do-brasil',
+    'doces-e-sobremesas',
+    '200-filmes-ate-1959',
+    '200-filmes-anos-1960',
+    '200-filmes-anos-1970',
+    '200-filmes-anos-1980',
+    '200-filmes-anos-1990',
+    '200-filmes-anos-2000',
+    '200-filmes-anos-2010',
+    '200-pontos-turisticos-mundiais',
+    '200-pontos-turisticos-brasileiros',
+    '200-personalidades-historicas-mundiais',
+    '200-personalidades-historicas-brasileiras',
+    '200-personalidades-brasileiras-seculo-xx',
+    '200-mitologia-grega',
+    '200-personagens-de-anime',
+    '200-personagens-de-anime-shonen',
+    '200-personagens-da-shonen-jump',
+    'personagens-de-cavaleiros-do-zodiaco',
+    '200-personagens-de-naruto',
+    '200-personagens-de-one-piece',
+    '200-personagens-de-dragon-ball',
+    '200-personagens-da-disney',
+    '200-personagens-da-pixar',
+    'pokemons-primeira-geracao',
+    'pokemons-segunda-geracao',
+    '200-personagens-dc-comics',
+    '200-herois-dc-comics',
+    '200-viloes-dc-comics',
+    '200-personagens-marvel-comics',
+    '200-herois-marvel-comics',
+    '200-viloes-marvel-comics',
     ...Array.from({ length: 26 }, (_, i) => `cidades-letra-${String.fromCharCode(97 + i)}`)
   ];
 
@@ -177,6 +208,11 @@ test('loadAllLists loads all 223 lists sorted alphabetically and validates item 
       /^\d+\s+/.test(list.title),
       false,
       `${list.slug} title should not start with item count: ${list.title}`
+    );
+    assert.equal(
+      /mais\s+famos/i.test(list.title),
+      false,
+      `${list.slug} title should not contain "mais famosos/famosas": ${list.title}`
     );
     assert.ok(list.items.length > 0, `${list.slug} should have items`);
     if (list.slug === '200-clubes-de-futebol-do-mundo') {
@@ -431,12 +467,12 @@ test('HTTP server serves API endpoints, SPA routes, and 404 responses', async ()
     const enRes = await fetch(`${baseUrl}/api/lists?lang=en`);
     assert.equal(enRes.status, 200);
     const enJson = await enRes.json();
-    assert.equal(enJson.total, 33);
+    assert.equal(enJson.total, 34);
 
     const esRes = await fetch(`${baseUrl}/api/lists?lang=es`);
     assert.equal(esRes.status, 200);
     const esJson = await esRes.json();
-    assert.equal(esJson.total, 33);
+    assert.equal(esJson.total, 34);
 
     // SPA routes
     for (const route of ['/', '/listas', '/idiomas', '/jogo/tem-na-bolsa-de-mulher', '/jogo/en-animals']) {
@@ -493,7 +529,8 @@ test('language practice lists include English and Spanish with Portuguese transl
     'en-capitals-of-asia',
     'en-capitals-of-europe',
     'en-capitals-of-oceania',
-    'en-vegetables'
+    'en-vegetables',
+    'en-sweets-and-desserts'
   ];
   const expectedEsSlugs = [
     'es-animales',
@@ -528,7 +565,8 @@ test('language practice lists include English and Spanish with Portuguese transl
     'es-capitales-de-asia',
     'es-capitales-de-europa',
     'es-capitales-de-oceania',
-    'es-verduras-y-hortalizas'
+    'es-verduras-y-hortalizas',
+    'es-dulces-y-postres'
   ];
 
   const bySlug = new Map(lists.map((l) => [l.slug, l]));
@@ -750,8 +788,8 @@ test('subcategories organize Cinema and Música and new artist, tech, and surnam
     cinema.subcategories.map((s) => [s.name, s.count]),
     [
       ['Elenco e Direção', 3],
-      ['Filmes', 12],
-      ['Personagens', 5]
+      ['Filmes', 19],
+      ['Personagens', 7]
     ]
   );
   assert.equal(cinema.ungroupedLists.length, 0);
@@ -901,12 +939,125 @@ test('authors, vegetables, meats, bbq, tech, mansion, and haters lists validate'
   }
 });
 
+test('movie eras, landmarks, history, mythology, anime, disney, pixar, pokemon, and comics lists validate', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+  const categories = groupByCategory(lists.filter((l) => l.language === 'pt'));
+  const catByName = new Map(categories.map((c) => [c.name, c]));
+
+  assert.equal(catByName.get('Anime e Mangá')?.count, 7);
+  assert.equal(catByName.get('História e Mitologia')?.count, 4);
+
+  const quadrinhos = catByName.get('Quadrinhos');
+  assert.ok(quadrinhos);
+  assert.deepEqual(
+    quadrinhos.subcategories.map((s) => [s.name, s.count]),
+    [
+      ['DC Comics', 3],
+      ['Marvel Comics', 3]
+    ]
+  );
+  assert.equal(quadrinhos.ungroupedLists.length, 1);
+
+  const movieEraBounds = [
+    ['200-filmes-ate-1959', 1902, 1959],
+    ['200-filmes-anos-1960', 1960, 1969],
+    ['200-filmes-anos-1970', 1970, 1979],
+    ['200-filmes-anos-1980', 1980, 1989],
+    ['200-filmes-anos-1990', 1990, 1999],
+    ['200-filmes-anos-2000', 2000, 2009],
+    ['200-filmes-anos-2010', 2010, 2019]
+  ];
+  for (const [slug, minYear, maxYear] of movieEraBounds) {
+    const list = bySlug.get(slug);
+    assert.ok(list, `Missing movie era list: ${slug}`);
+    assert.equal(list.category, 'Cinema');
+    assert.equal(list.subcategory, 'Filmes');
+    assert.equal(list.itemCount, 200);
+    assert.equal(list.hasYears, true);
+    assert.equal(list.yearsLabel, 'Ano');
+    for (const item of list.items) {
+      assert.match(item.years, /^\d{4}$/, `${slug}: invalid year on "${item.name}"`);
+      const year = Number(item.years);
+      assert.ok(
+        year >= minYear && year <= maxYear,
+        `${slug}: year ${year} out of range [${minYear}, ${maxYear}] for "${item.name}"`
+      );
+    }
+  }
+
+  const worldLandmarks = bySlug.get('200-pontos-turisticos-mundiais');
+  assert.equal(worldLandmarks?.clueLabel, 'País');
+  for (const item of worldLandmarks.items) {
+    assert.match(item.clue, /^[A-Z]{3}$/);
+  }
+
+  const brLandmarks = bySlug.get('200-pontos-turisticos-brasileiros');
+  assert.equal(brLandmarks?.clueLabel, 'Estado');
+  for (const item of brLandmarks.items) {
+    assert.match(item.clue, /^[A-Z]{2}$/);
+  }
+
+  const worldHistory = bySlug.get('200-personalidades-historicas-mundiais');
+  assert.equal(worldHistory?.clueLabel, 'País');
+  assert.equal(worldHistory?.yearsLabel, 'Nasc./Falec.');
+  for (const item of worldHistory.items) {
+    assert.match(item.clue, /^[A-Z]{3}$/);
+    assert.ok(item.years.length > 0);
+  }
+
+  for (const slug of ['200-personalidades-historicas-brasileiras', '200-personalidades-brasileiras-seculo-xx']) {
+    const list = bySlug.get(slug);
+    assert.equal(list?.yearsLabel, 'Nasc./Falec.');
+    for (const item of list.items) {
+      assert.match(item.years, /^\d{4}(–\d{4})?$/);
+    }
+  }
+
+  const cdz = bySlug.get('personagens-de-cavaleiros-do-zodiaco');
+  assert.ok(cdz && cdz.itemCount >= 140 && cdz.itemCount <= 200);
+  const seiya = cdz.items.find((i) => i.name === 'Seiya de Pégaso');
+  assert.ok(seiya && seiya.aliases.includes('Seiya'), 'CDZ must display Seiya de Pégaso and accept Seiya');
+
+  const gen1 = bySlug.get('pokemons-primeira-geracao');
+  assert.equal(gen1?.category, 'Games');
+  assert.equal(gen1?.itemCount, 151);
+  assert.equal(gen1?.clueLabel, 'Tipo');
+
+  const gen2 = bySlug.get('pokemons-segunda-geracao');
+  assert.equal(gen2?.category, 'Games');
+  assert.equal(gen2?.itemCount, 100);
+  assert.equal(gen2?.clueLabel, 'Tipo');
+
+  for (const slug of [
+    '200-personagens-da-disney',
+    '200-personagens-da-pixar',
+    '200-mitologia-grega',
+    '200-personagens-de-anime',
+    '200-personagens-de-anime-shonen',
+    '200-personagens-da-shonen-jump',
+    '200-personagens-de-naruto',
+    '200-personagens-de-one-piece',
+    '200-personagens-de-dragon-ball',
+    '200-personagens-dc-comics',
+    '200-herois-dc-comics',
+    '200-viloes-dc-comics',
+    '200-personagens-marvel-comics',
+    '200-herois-marvel-comics',
+    '200-viloes-marvel-comics'
+  ]) {
+    const list = bySlug.get(slug);
+    assert.ok(list && list.itemCount === 200, `${slug} must have 200 items`);
+    assert.equal(list.hasClues, true, `${slug} must have clues`);
+  }
+});
+
 test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 223);
-    assert.ok(result.totalCategories >= 17);
+    assert.equal(result.totalLists, 256);
+    assert.ok(result.totalCategories >= 19);
     assert.equal(result.totalLanguages, 2);
 
     const indexHtml = fs.readFileSync(path.join(tempOut, 'index.html'), 'utf8');
@@ -924,8 +1075,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 223);
-    assert.equal(listsJson.lists.length, 223);
+    assert.equal(listsJson.total, 256);
+    assert.equal(listsJson.lists.length, 256);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);

@@ -1,0 +1,1024 @@
+{
+  "slug": "personagens-de-cavaleiros-do-zodiaco",
+  "title": "Personagens de Cavaleiros do Zodíaco",
+  "category": "Anime e Mangá",
+  "language": "pt",
+  "clueLabel": "Classe",
+  "description": "Personagens icônicos de Os Cavaleiros do Zodíaco (Saint Seiya), incluindo Cavaleiros de Bronze, Prata, Ouro, Negros, de Aço, Guerreiros Deuses, Marinas, Espectros, deuses e aliados.",
+  "tags": [
+    "cavaleiros do zodiaco",
+    "saint seiya",
+    "anime",
+    "personagens"
+  ],
+  "items": [
+    {
+      "name": "Saori Kido",
+      "clue": "Deusa",
+      "aliases": [
+        "Saori",
+        "Atena",
+        "Athena"
+      ]
+    },
+    {
+      "name": "Poseidon",
+      "clue": "Deus",
+      "aliases": [
+        "Julian Solo"
+      ]
+    },
+    {
+      "name": "Hades",
+      "clue": "Deus"
+    },
+    {
+      "name": "Thanatos",
+      "clue": "Deus"
+    },
+    {
+      "name": "Hypnos",
+      "clue": "Deus"
+    },
+    {
+      "name": "Odin",
+      "clue": "Deus"
+    },
+    {
+      "name": "Éris",
+      "clue": "Deusa"
+    },
+    {
+      "name": "Febo Abel",
+      "clue": "Deus",
+      "aliases": [
+        "Abel"
+      ]
+    },
+    {
+      "name": "Lúcifer",
+      "clue": "Anjo Caído"
+    },
+    {
+      "name": "Ártemis",
+      "clue": "Deusa"
+    },
+    {
+      "name": "Apolo",
+      "clue": "Deus"
+    },
+    {
+      "name": "Seiya de Pégaso",
+      "clue": "Cavaleiro de Bronze",
+      "aliases": [
+        "Seiya"
+      ]
+    },
+    {
+      "name": "Shiryu de Dragão",
+      "clue": "Cavaleiro de Bronze",
+      "aliases": [
+        "Shiryu"
+      ]
+    },
+    {
+      "name": "Hyoga de Cisne",
+      "clue": "Cavaleiro de Bronze",
+      "aliases": [
+        "Hyoga"
+      ]
+    },
+    {
+      "name": "Shun de Andrômeda",
+      "clue": "Cavaleiro de Bronze",
+      "aliases": [
+        "Shun"
+      ]
+    },
+    {
+      "name": "Ikki de Fênix",
+      "clue": "Cavaleiro de Bronze",
+      "aliases": [
+        "Ikki"
+      ]
+    },
+    {
+      "name": "Jabu de Unicórnio",
+      "clue": "Cavaleiro de Bronze",
+      "aliases": [
+        "Jabu"
+      ]
+    },
+    {
+      "name": "Ichi de Hidra",
+      "clue": "Cavaleiro de Bronze",
+      "aliases": [
+        "Ichi"
+      ]
+    },
+    {
+      "name": "Geki de Urso",
+      "clue": "Cavaleiro de Bronze",
+      "aliases": [
+        "Geki"
+      ]
+    },
+    {
+      "name": "Nachi de Lobo",
+      "clue": "Cavaleiro de Bronze",
+      "aliases": [
+        "Nachi"
+      ]
+    },
+    {
+      "name": "Ban de Leão Menor",
+      "clue": "Cavaleiro de Bronze",
+      "aliases": [
+        "Ban"
+      ]
+    },
+    {
+      "name": "June de Camaleão",
+      "clue": "Cavaleiro de Bronze",
+      "aliases": [
+        "June"
+      ]
+    },
+    {
+      "name": "Sho de Tucano",
+      "clue": "Cavaleiro de Aço",
+      "aliases": [
+        "Sho",
+        "Sho do Céu"
+      ]
+    },
+    {
+      "name": "Daichi de Raposa",
+      "clue": "Cavaleiro de Aço",
+      "aliases": [
+        "Daichi",
+        "Daichi da Terra"
+      ]
+    },
+    {
+      "name": "Ushio de Peixe-Espada",
+      "clue": "Cavaleiro de Aço",
+      "aliases": [
+        "Ushio",
+        "Ushio do Mar"
+      ]
+    },
+    {
+      "name": "Mu de Áries",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Mu"
+      ]
+    },
+    {
+      "name": "Aldebaran de Touro",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Aldebaran"
+      ]
+    },
+    {
+      "name": "Saga de Gêmeos",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Saga"
+      ]
+    },
+    {
+      "name": "Kanon de Gêmeos",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Kanon",
+        "Kanon de Dragão Marinho"
+      ]
+    },
+    {
+      "name": "Máscara da Morte de Câncer",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Máscara da Morte",
+        "Deathmask"
+      ]
+    },
+    {
+      "name": "Aiolia de Leão",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Aiolia"
+      ]
+    },
+    {
+      "name": "Shaka de Virgem",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Shaka"
+      ]
+    },
+    {
+      "name": "Dohko de Libra",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Dohko",
+        "Mestre Ancião"
+      ]
+    },
+    {
+      "name": "Milo de Escorpião",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Milo"
+      ]
+    },
+    {
+      "name": "Aiolos de Sagitário",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Aiolos"
+      ]
+    },
+    {
+      "name": "Shura de Capricórnio",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Shura"
+      ]
+    },
+    {
+      "name": "Camus de Aquário",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Camus"
+      ]
+    },
+    {
+      "name": "Afrodite de Peixes",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Afrodite"
+      ]
+    },
+    {
+      "name": "Shion de Áries",
+      "clue": "Cavaleiro de Ouro",
+      "aliases": [
+        "Shion",
+        "Grande Mestre Shion"
+      ]
+    },
+    {
+      "name": "Marin de Águia",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Marin"
+      ]
+    },
+    {
+      "name": "Shaina de Cobra",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Shaina"
+      ]
+    },
+    {
+      "name": "Misty de Lagarto",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Misty"
+      ]
+    },
+    {
+      "name": "Moses de Baleia",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Moses"
+      ]
+    },
+    {
+      "name": "Asterion de Cães de Caça",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Asterion"
+      ]
+    },
+    {
+      "name": "Babel de Centauro",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Babel"
+      ]
+    },
+    {
+      "name": "Jamian de Corvo",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Jamian"
+      ]
+    },
+    {
+      "name": "Capella de Auriga",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Capella"
+      ]
+    },
+    {
+      "name": "Dante de Cérbero",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Dante"
+      ]
+    },
+    {
+      "name": "Algol de Perseu",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Algol"
+      ]
+    },
+    {
+      "name": "Algethi de Hércules",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Algethi"
+      ]
+    },
+    {
+      "name": "Sirius de Cão Maior",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Sirius"
+      ]
+    },
+    {
+      "name": "Dio de Mosca",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Dio"
+      ]
+    },
+    {
+      "name": "Ptolomeu de Flecha",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Ptolomeu",
+        "Tremy",
+        "Tremy de Flecha"
+      ]
+    },
+    {
+      "name": "Daidalos de Cefeu",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Daidalos",
+        "Albiore",
+        "Albiore de Cefeu"
+      ]
+    },
+    {
+      "name": "Orfeu de Lira",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Orfeu"
+      ]
+    },
+    {
+      "name": "Aracne de Tarântula",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Aracne"
+      ]
+    },
+    {
+      "name": "Shiva de Pavão",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Shiva"
+      ]
+    },
+    {
+      "name": "Agora de Lótus",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Agora"
+      ]
+    },
+    {
+      "name": "Cavaleiro de Cristal",
+      "clue": "Cavaleiro de Prata",
+      "aliases": [
+        "Cristal",
+        "Mestre Cristal"
+      ]
+    },
+    {
+      "name": "Spartan",
+      "clue": "Cavaleiro de Prata"
+    },
+    {
+      "name": "Pégaso Negro",
+      "clue": "Cavaleiro Negro"
+    },
+    {
+      "name": "Dragão Negro",
+      "clue": "Cavaleiro Negro"
+    },
+    {
+      "name": "Cisne Negro",
+      "clue": "Cavaleiro Negro"
+    },
+    {
+      "name": "Andrômeda Negro",
+      "clue": "Cavaleiro Negro"
+    },
+    {
+      "name": "Fênix Negro",
+      "clue": "Cavaleiro Negro"
+    },
+    {
+      "name": "Jango",
+      "clue": "Cavaleiro Negro"
+    },
+    {
+      "name": "Hilda de Polaris",
+      "clue": "Representante de Odin",
+      "aliases": [
+        "Hilda"
+      ]
+    },
+    {
+      "name": "Freya",
+      "clue": "Aliada",
+      "aliases": [
+        "Flare"
+      ]
+    },
+    {
+      "name": "Siegfried de Dubhe",
+      "clue": "Guerreiro Deus de Asgard",
+      "aliases": [
+        "Siegfried"
+      ]
+    },
+    {
+      "name": "Hagen de Merak",
+      "clue": "Guerreiro Deus de Asgard",
+      "aliases": [
+        "Hagen"
+      ]
+    },
+    {
+      "name": "Thor de Phecda",
+      "clue": "Guerreiro Deus de Asgard",
+      "aliases": [
+        "Thor"
+      ]
+    },
+    {
+      "name": "Alberich de Megrez",
+      "clue": "Guerreiro Deus de Asgard",
+      "aliases": [
+        "Alberich"
+      ]
+    },
+    {
+      "name": "Fenrir de Alioth",
+      "clue": "Guerreiro Deus de Asgard",
+      "aliases": [
+        "Fenrir"
+      ]
+    },
+    {
+      "name": "Shido de Mizar",
+      "clue": "Guerreiro Deus de Asgard",
+      "aliases": [
+        "Shido",
+        "Syd"
+      ]
+    },
+    {
+      "name": "Bado de Alcor",
+      "clue": "Guerreiro Deus de Asgard",
+      "aliases": [
+        "Bado",
+        "Bud"
+      ]
+    },
+    {
+      "name": "Mime de Benetnasch",
+      "clue": "Guerreiro Deus de Asgard",
+      "aliases": [
+        "Mime"
+      ]
+    },
+    {
+      "name": "Bian de Cavalo Marinho",
+      "clue": "Marina de Poseidon",
+      "aliases": [
+        "Bian",
+        "Baian"
+      ]
+    },
+    {
+      "name": "Io de Scylla",
+      "clue": "Marina de Poseidon",
+      "aliases": [
+        "Io"
+      ]
+    },
+    {
+      "name": "Krishna de Chrysaor",
+      "clue": "Marina de Poseidon",
+      "aliases": [
+        "Krishna"
+      ]
+    },
+    {
+      "name": "Kasa de Lymnades",
+      "clue": "Marina de Poseidon",
+      "aliases": [
+        "Kasa"
+      ]
+    },
+    {
+      "name": "Isaak de Kraken",
+      "clue": "Marina de Poseidon",
+      "aliases": [
+        "Isaak",
+        "Isaac"
+      ]
+    },
+    {
+      "name": "Sorento de Sirene",
+      "clue": "Marina de Poseidon",
+      "aliases": [
+        "Sorento"
+      ]
+    },
+    {
+      "name": "Thetis de Sereia",
+      "clue": "Marina de Poseidon",
+      "aliases": [
+        "Thetis"
+      ]
+    },
+    {
+      "name": "Pandora",
+      "clue": "Comandante de Hades"
+    },
+    {
+      "name": "Radamanthys de Wyvern",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Radamanthys"
+      ]
+    },
+    {
+      "name": "Minos de Griffon",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Minos"
+      ]
+    },
+    {
+      "name": "Aiacos de Garuda",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Aiacos"
+      ]
+    },
+    {
+      "name": "Caronte de Aqueronte",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Caronte",
+        "Charon",
+        "Charon de Aqueronte"
+      ]
+    },
+    {
+      "name": "Lune de Balron",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Lune",
+        "René de Balron"
+      ]
+    },
+    {
+      "name": "Pharaoh de Esfinge",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Pharaoh",
+        "Faraó de Esfinge"
+      ]
+    },
+    {
+      "name": "Myu de Papillon",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Myu"
+      ]
+    },
+    {
+      "name": "Niobe de Deep",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Niobe"
+      ]
+    },
+    {
+      "name": "Giganto de Ciclope",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Giganto"
+      ]
+    },
+    {
+      "name": "Raimi de Verme",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Raimi"
+      ]
+    },
+    {
+      "name": "Zelos de Sapo",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Zelos"
+      ]
+    },
+    {
+      "name": "Valentine de Harpia",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Valentine"
+      ]
+    },
+    {
+      "name": "Rock de Golem",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Rock"
+      ]
+    },
+    {
+      "name": "Iwan de Troll",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Iwan",
+        "Ivan de Troll"
+      ]
+    },
+    {
+      "name": "Phlegyas de Lycaon",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Phlegyas"
+      ]
+    },
+    {
+      "name": "Stand de Besouro Mortal",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Stand"
+      ]
+    },
+    {
+      "name": "Gordon de Minotauro",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Gordon"
+      ]
+    },
+    {
+      "name": "Queen de Alraune",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Queen"
+      ]
+    },
+    {
+      "name": "Sylphid de Basilisco",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Sylphid"
+      ]
+    },
+    {
+      "name": "Ox de Górgona",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Ox"
+      ]
+    },
+    {
+      "name": "Miles de Elfo",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Miles"
+      ]
+    },
+    {
+      "name": "Cube de Dullahan",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Cube"
+      ]
+    },
+    {
+      "name": "Markino de Esqueleto",
+      "clue": "Espectro de Hades",
+      "aliases": [
+        "Markino"
+      ]
+    },
+    {
+      "name": "Mitsumasa Kido",
+      "clue": "Aliado",
+      "aliases": [
+        "Mitsumasa"
+      ]
+    },
+    {
+      "name": "Tatsumi",
+      "clue": "Aliado",
+      "aliases": [
+        "Tokumaru Tatsumi"
+      ]
+    },
+    {
+      "name": "Kiki",
+      "clue": "Aliado"
+    },
+    {
+      "name": "Shunrei",
+      "clue": "Aliada"
+    },
+    {
+      "name": "Seika",
+      "clue": "Aliada"
+    },
+    {
+      "name": "Miho",
+      "clue": "Aliada"
+    },
+    {
+      "name": "Esmeralda",
+      "clue": "Aliada"
+    },
+    {
+      "name": "Natassia",
+      "clue": "Aliada"
+    },
+    {
+      "name": "Jacob",
+      "clue": "Aliado"
+    },
+    {
+      "name": "Eurídice",
+      "clue": "Aliada",
+      "aliases": [
+        "Eurydice"
+      ]
+    },
+    {
+      "name": "Cassios",
+      "clue": "Aprendiz do Santuário"
+    },
+    {
+      "name": "Guilty",
+      "clue": "Mestre"
+    },
+    {
+      "name": "Ohko",
+      "clue": "Aprendiz dos Cinco Picos"
+    },
+    {
+      "name": "Docrates",
+      "clue": "Cavaleiro do Santuário"
+    },
+    {
+      "name": "Cavaleiro das Chamas",
+      "clue": "Cavaleiro do Santuário",
+      "aliases": [
+        "Ennetsu"
+      ]
+    },
+    {
+      "name": "Geist",
+      "clue": "Cavaleiro Fantasma"
+    },
+    {
+      "name": "Leda",
+      "clue": "Cavaleiro do Santuário"
+    },
+    {
+      "name": "Spica",
+      "clue": "Cavaleiro do Santuário"
+    },
+    {
+      "name": "Phaeton",
+      "clue": "Chefe da Guarda do Santuário"
+    },
+    {
+      "name": "Gigas",
+      "clue": "Conselheiro do Santuário"
+    },
+    {
+      "name": "Jaga de Órion",
+      "clue": "Cavaleiro Fantasma de Éris",
+      "aliases": [
+        "Jaga"
+      ]
+    },
+    {
+      "name": "Yan de Escudo",
+      "clue": "Cavaleiro Fantasma de Éris",
+      "aliases": [
+        "Yan"
+      ]
+    },
+    {
+      "name": "Christ de Cruzeiro do Sul",
+      "clue": "Cavaleiro Fantasma de Éris",
+      "aliases": [
+        "Christ"
+      ]
+    },
+    {
+      "name": "Durval",
+      "clue": "Representante de Odin (Filme)",
+      "aliases": [
+        "Dorbal"
+      ]
+    },
+    {
+      "name": "Loki de Asgard",
+      "clue": "Guerreiro Deus (Filme)",
+      "aliases": [
+        "Loki"
+      ]
+    },
+    {
+      "name": "Atlas de Carina",
+      "clue": "Cavaleiro da Coroa do Sol",
+      "aliases": [
+        "Atlas"
+      ]
+    },
+    {
+      "name": "Jaô de Lince",
+      "clue": "Cavaleiro da Coroa do Sol",
+      "aliases": [
+        "Jaô"
+      ]
+    },
+    {
+      "name": "Berenike de Coma Berenices",
+      "clue": "Cavaleiro da Coroa do Sol",
+      "aliases": [
+        "Berenike"
+      ]
+    },
+    {
+      "name": "Belzebu de Serafim",
+      "clue": "Anjo Caído",
+      "aliases": [
+        "Belzebu"
+      ]
+    },
+    {
+      "name": "Astaroth de Querubim",
+      "clue": "Anjo Caído",
+      "aliases": [
+        "Astaroth"
+      ]
+    },
+    {
+      "name": "Eligor de Virtude",
+      "clue": "Anjo Caído",
+      "aliases": [
+        "Eligor"
+      ]
+    },
+    {
+      "name": "Moa de Trono",
+      "clue": "Anjo Caído",
+      "aliases": [
+        "Moa"
+      ]
+    },
+    {
+      "name": "Touma de Ícaro",
+      "clue": "Anjo Celestial",
+      "aliases": [
+        "Touma",
+        "Ícaro"
+      ]
+    },
+    {
+      "name": "Tenma de Pégaso",
+      "clue": "Cavaleiro de Bronze (The Lost Canvas)",
+      "aliases": [
+        "Tenma"
+      ]
+    },
+    {
+      "name": "Sasha",
+      "clue": "Deusa (The Lost Canvas)"
+    },
+    {
+      "name": "Alone",
+      "clue": "Receptáculo de Hades (The Lost Canvas)"
+    },
+    {
+      "name": "Yato de Unicórnio",
+      "clue": "Cavaleiro de Bronze (The Lost Canvas)",
+      "aliases": [
+        "Yato"
+      ]
+    },
+    {
+      "name": "Yuzuriha de Grou",
+      "clue": "Cavaleiro de Prata (The Lost Canvas)",
+      "aliases": [
+        "Yuzuriha"
+      ]
+    },
+    {
+      "name": "Albafica de Peixes",
+      "clue": "Cavaleiro de Ouro (The Lost Canvas)",
+      "aliases": [
+        "Albafica"
+      ]
+    },
+    {
+      "name": "Manigold de Câncer",
+      "clue": "Cavaleiro de Ouro (The Lost Canvas)",
+      "aliases": [
+        "Manigold"
+      ]
+    },
+    {
+      "name": "El Cid de Capricórnio",
+      "clue": "Cavaleiro de Ouro (The Lost Canvas)",
+      "aliases": [
+        "El Cid"
+      ]
+    },
+    {
+      "name": "Asmita de Virgem",
+      "clue": "Cavaleiro de Ouro (The Lost Canvas)",
+      "aliases": [
+        "Asmita"
+      ]
+    },
+    {
+      "name": "Degel de Aquário",
+      "clue": "Cavaleiro de Ouro (The Lost Canvas)",
+      "aliases": [
+        "Degel"
+      ]
+    },
+    {
+      "name": "Kardia de Escorpião",
+      "clue": "Cavaleiro de Ouro (The Lost Canvas)",
+      "aliases": [
+        "Kardia"
+      ]
+    },
+    {
+      "name": "Sisifo de Sagitário",
+      "clue": "Cavaleiro de Ouro (The Lost Canvas)",
+      "aliases": [
+        "Sisifo"
+      ]
+    },
+    {
+      "name": "Hasgard de Touro",
+      "clue": "Cavaleiro de Ouro (The Lost Canvas)",
+      "aliases": [
+        "Hasgard",
+        "Rasgado"
+      ]
+    },
+    {
+      "name": "Regulus de Leão",
+      "clue": "Cavaleiro de Ouro (The Lost Canvas)",
+      "aliases": [
+        "Regulus"
+      ]
+    },
+    {
+      "name": "Kagaho de Benu",
+      "clue": "Espectro de Hades (The Lost Canvas)",
+      "aliases": [
+        "Kagaho"
+      ]
+    }
+  ]
+}

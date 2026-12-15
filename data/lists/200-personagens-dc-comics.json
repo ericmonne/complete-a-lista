@@ -1,0 +1,1385 @@
+{
+  "slug": "200-personagens-dc-comics",
+  "title": "Personagens da DC Comics",
+  "category": "Quadrinhos",
+  "subcategory": "DC Comics",
+  "language": "pt",
+  "clueLabel": "Papel / Núcleo",
+  "description": "Heróis, vilões e personagens de apoio icônicos do universo DC Comics, de A a Z.",
+  "tags": [
+    "quadrinhos",
+    "dc comics",
+    "super-heróis",
+    "vilões",
+    "personagens"
+  ],
+  "items": [
+    {
+      "name": "Aço",
+      "clue": "Herói · Superfamília",
+      "aliases": [
+        "Steel",
+        "John Henry Irons"
+      ]
+    },
+    {
+      "name": "Adam Strange",
+      "clue": "Herói · Cósmico"
+    },
+    {
+      "name": "Adão Negro",
+      "clue": "Vilão · Shazam",
+      "aliases": [
+        "Black Adam",
+        "Teth-Adam"
+      ]
+    },
+    {
+      "name": "Alan Scott",
+      "clue": "Herói · Sociedade da Justiça",
+      "aliases": [
+        "Lanterna Verde Original"
+      ]
+    },
+    {
+      "name": "Alfred Pennyworth",
+      "clue": "Apoio · Gotham",
+      "aliases": [
+        "Alfred"
+      ]
+    },
+    {
+      "name": "Alvo Humano",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Human Target",
+        "Christopher Chance"
+      ]
+    },
+    {
+      "name": "Amanda Waller",
+      "clue": "Apoio · Esquadrão Suicida"
+    },
+    {
+      "name": "Amazo",
+      "clue": "Vilão · Liga da Justiça"
+    },
+    {
+      "name": "Anti-Monitor",
+      "clue": "Vilão · Multiverso",
+      "aliases": [
+        "Antimonitor",
+        "Mobius"
+      ]
+    },
+    {
+      "name": "Aquaman",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Arthur Curry"
+      ]
+    },
+    {
+      "name": "Ares",
+      "clue": "Vilão · Mulher-Maravilha"
+    },
+    {
+      "name": "Arlequina",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Harley Quinn",
+        "Harleen Quinzel"
+      ]
+    },
+    {
+      "name": "Arqueiro Verde",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Green Arrow",
+        "Oliver Queen"
+      ]
+    },
+    {
+      "name": "Arraia Negra",
+      "clue": "Vilão · Atlântida",
+      "aliases": [
+        "Black Manta",
+        "David Hyde"
+      ]
+    },
+    {
+      "name": "Arsenal",
+      "clue": "Herói · Novos Titãs",
+      "aliases": [
+        "Roy Harper",
+        "Ricardito"
+      ]
+    },
+    {
+      "name": "Asa Noturna",
+      "clue": "Herói · Batfamília",
+      "aliases": [
+        "Nightwing",
+        "Dick Grayson"
+      ]
+    },
+    {
+      "name": "Átomo",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "The Atom",
+        "Ray Palmer",
+        "Eléktron"
+      ]
+    },
+    {
+      "name": "Atrocitus",
+      "clue": "Vilão · Tropa dos Lanternas Vermelhos"
+    },
+    {
+      "name": "Azrael",
+      "clue": "Herói · Batfamília",
+      "aliases": [
+        "Jean-Paul Valley"
+      ]
+    },
+    {
+      "name": "Bane",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Eduardo Dorrance"
+      ]
+    },
+    {
+      "name": "Batgirl",
+      "clue": "Herói · Batfamília",
+      "aliases": [
+        "Barbara Gordon"
+      ]
+    },
+    {
+      "name": "Batman",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Bruce Wayne",
+        "Homem-Morcego"
+      ]
+    },
+    {
+      "name": "Batman Que Ri",
+      "clue": "Vilão · Multiverso das Trevas",
+      "aliases": [
+        "The Batman Who Laughs"
+      ]
+    },
+    {
+      "name": "Batwoman",
+      "clue": "Herói · Batfamília",
+      "aliases": [
+        "Kate Kane"
+      ]
+    },
+    {
+      "name": "Besouro Azul",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Blue Beetle",
+        "Jaime Reyes"
+      ]
+    },
+    {
+      "name": "Bizarro",
+      "clue": "Vilão · Metrópolis"
+    },
+    {
+      "name": "Brainiac",
+      "clue": "Vilão · Metrópolis",
+      "aliases": [
+        "Vril Dox"
+      ]
+    },
+    {
+      "name": "Brainiac 5",
+      "clue": "Herói · Legião dos Super-Heróis",
+      "aliases": [
+        "Querl Dox"
+      ]
+    },
+    {
+      "name": "Caçador de Marte",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Martian Manhunter",
+        "J'onn J'onzz",
+        "Ajax"
+      ]
+    },
+    {
+      "name": "Caçadora",
+      "clue": "Herói · Aves de Rapina",
+      "aliases": [
+        "Huntress",
+        "Helena Bertinelli"
+      ]
+    },
+    {
+      "name": "Canário Negro",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Black Canary",
+        "Dinah Lance"
+      ]
+    },
+    {
+      "name": "Capitão Átomo",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Captain Atom",
+        "Nathaniel Adam"
+      ]
+    },
+    {
+      "name": "Capitão Bumerangue",
+      "clue": "Vilão · Central City",
+      "aliases": [
+        "Captain Boomerang",
+        "Digger Harkness"
+      ]
+    },
+    {
+      "name": "Capitão Frio",
+      "clue": "Vilão · Central City",
+      "aliases": [
+        "Captain Cold",
+        "Leonard Snart"
+      ]
+    },
+    {
+      "name": "Capuz Vermelho",
+      "clue": "Anti-herói · Batfamília",
+      "aliases": [
+        "Red Hood",
+        "Jason Todd"
+      ]
+    },
+    {
+      "name": "Cara-de-Barro",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Clayface",
+        "Basil Karlo"
+      ]
+    },
+    {
+      "name": "Carol Ferris",
+      "clue": "Apoio · Costa Esmeralda"
+    },
+    {
+      "name": "Cat Grant",
+      "clue": "Apoio · Metrópolis"
+    },
+    {
+      "name": "Chapeleiro Louco",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Mad Hatter",
+        "Jervis Tetch"
+      ]
+    },
+    {
+      "name": "Charada",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Riddler",
+        "Edward Nygma"
+      ]
+    },
+    {
+      "name": "Cheetah",
+      "clue": "Vilão · Themyscira",
+      "aliases": [
+        "Mulher-Leopardo",
+        "Barbara Minerva"
+      ]
+    },
+    {
+      "name": "Chefe",
+      "clue": "Herói · Patrulha do Destino",
+      "aliases": [
+        "The Chief",
+        "Niles Caulder"
+      ]
+    },
+    {
+      "name": "Choque",
+      "clue": "Herói · Milestone",
+      "aliases": [
+        "Static",
+        "Virgil Hawkins"
+      ]
+    },
+    {
+      "name": "Ciborgue",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Cyborg",
+        "Victor Stone"
+      ]
+    },
+    {
+      "name": "Ciborgue Superman",
+      "clue": "Vilão · Metrópolis",
+      "aliases": [
+        "Cyborg Superman",
+        "Hank Henshaw"
+      ]
+    },
+    {
+      "name": "Circe",
+      "clue": "Vilão · Themyscira"
+    },
+    {
+      "name": "Columba",
+      "clue": "Herói · Novos Titãs",
+      "aliases": [
+        "Dove",
+        "Dawn Granger"
+      ]
+    },
+    {
+      "name": "Comissário Gordon",
+      "clue": "Apoio · Gotham",
+      "aliases": [
+        "James Gordon",
+        "Jim Gordon"
+      ]
+    },
+    {
+      "name": "Conde Vertigo",
+      "clue": "Vilão · Star City",
+      "aliases": [
+        "Count Vertigo",
+        "Werner Vertigo"
+      ]
+    },
+    {
+      "name": "Constantine",
+      "clue": "Herói · Liga da Justiça Sombria",
+      "aliases": [
+        "John Constantine"
+      ]
+    },
+    {
+      "name": "Coringa",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Joker"
+      ]
+    },
+    {
+      "name": "Coruja",
+      "clue": "Vilão · Sindicato do Crime",
+      "aliases": [
+        "Owlman",
+        "Thomas Wayne Jr."
+      ]
+    },
+    {
+      "name": "Crocodilo",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Killer Croc",
+        "Waylon Jones"
+      ]
+    },
+    {
+      "name": "Damian Wayne",
+      "clue": "Herói · Batfamília",
+      "aliases": [
+        "Robin V"
+      ]
+    },
+    {
+      "name": "Darkseid",
+      "clue": "Vilão · Apokolips",
+      "aliases": [
+        "Uxas"
+      ]
+    },
+    {
+      "name": "Desafiador",
+      "clue": "Herói · Liga da Justiça Sombria",
+      "aliases": [
+        "Deadman",
+        "Boston Brand"
+      ]
+    },
+    {
+      "name": "Despero",
+      "clue": "Vilão · Cósmico"
+    },
+    {
+      "name": "Doomsday",
+      "clue": "Vilão · Metrópolis",
+      "aliases": [
+        "Apocalypse"
+      ]
+    },
+    {
+      "name": "Doutor Luz",
+      "clue": "Vilão · Novos Titãs",
+      "aliases": [
+        "Doctor Light",
+        "Arthur Light"
+      ]
+    },
+    {
+      "name": "Doutor Meia-Noite",
+      "clue": "Herói · Sociedade da Justiça",
+      "aliases": [
+        "Doctor Mid-Nite",
+        "Charles McNider"
+      ]
+    },
+    {
+      "name": "Doutor Sivana",
+      "clue": "Vilão · Shazam",
+      "aliases": [
+        "Doctor Sivana",
+        "Thaddeus Sivana"
+      ]
+    },
+    {
+      "name": "Duas-Caras",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Two-Face",
+        "Harvey Dent"
+      ]
+    },
+    {
+      "name": "Eclipso",
+      "clue": "Vilão · Liga da Justiça"
+    },
+    {
+      "name": "Esmaga-Átomo",
+      "clue": "Herói · Sociedade da Justiça",
+      "aliases": [
+        "Atom Smasher",
+        "Albert Rothstein"
+      ]
+    },
+    {
+      "name": "Espantalho",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Scarecrow",
+        "Jonathan Crane"
+      ]
+    },
+    {
+      "name": "Espectro",
+      "clue": "Herói · Sociedade da Justiça",
+      "aliases": [
+        "The Spectre",
+        "Jim Corrigan"
+      ]
+    },
+    {
+      "name": "Estelar",
+      "clue": "Herói · Novos Titãs",
+      "aliases": [
+        "Starfire",
+        "Koriand'r"
+      ]
+    },
+    {
+      "name": "Etéreo",
+      "clue": "Herói · Liga da Justiça Sombria",
+      "aliases": [
+        "Phantom Stranger"
+      ]
+    },
+    {
+      "name": "Etrigan",
+      "clue": "Anti-herói · Liga da Justiça Sombria",
+      "aliases": [
+        "Jason Blood",
+        "Demônio Etrigan"
+      ]
+    },
+    {
+      "name": "Etta Candy",
+      "clue": "Apoio · Themyscira"
+    },
+    {
+      "name": "Exterminador",
+      "clue": "Vilão · Novos Titãs",
+      "aliases": [
+        "Deathstroke",
+        "Slade Wilson"
+      ]
+    },
+    {
+      "name": "Felix Fausto",
+      "clue": "Vilão · Magia",
+      "aliases": [
+        "Felix Faust"
+      ]
+    },
+    {
+      "name": "Flash",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Barry Allen"
+      ]
+    },
+    {
+      "name": "Flash Reverso",
+      "clue": "Vilão · Central City",
+      "aliases": [
+        "Reverse-Flash",
+        "Eobard Thawne"
+      ]
+    },
+    {
+      "name": "Fogo",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Fire",
+        "Beatriz da Costa"
+      ]
+    },
+    {
+      "name": "Gavião Negro",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Hawkman",
+        "Carter Hall"
+      ]
+    },
+    {
+      "name": "Gelo",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Ice",
+        "Tora Olafsdotter"
+      ]
+    },
+    {
+      "name": "General Zod",
+      "clue": "Vilão · Krypton",
+      "aliases": [
+        "Zod",
+        "Dru-Zod"
+      ]
+    },
+    {
+      "name": "Giganta",
+      "clue": "Vilão · Legião do Mal",
+      "aliases": [
+        "Doris Zuel"
+      ]
+    },
+    {
+      "name": "Gladiador Dourado",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Booster Gold",
+        "Michael Jon Carter"
+      ]
+    },
+    {
+      "name": "Gorila Grodd",
+      "clue": "Vilão · Central City",
+      "aliases": [
+        "Gorilla Grodd"
+      ]
+    },
+    {
+      "name": "Grande Barda",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Big Barda",
+        "Barda Free"
+      ]
+    },
+    {
+      "name": "Guy Gardner",
+      "clue": "Herói · Tropa dos Lanternas Verdes"
+    },
+    {
+      "name": "Harvey Bullock",
+      "clue": "Apoio · Gotham"
+    },
+    {
+      "name": "Henry Allen",
+      "clue": "Apoio · Central City"
+    },
+    {
+      "name": "Hera Venenosa",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Poison Ivy",
+        "Pamela Isley"
+      ]
+    },
+    {
+      "name": "Hipólita",
+      "clue": "Apoio · Themyscira",
+      "aliases": [
+        "Queen Hippolyta",
+        "Rainha Hipólita"
+      ]
+    },
+    {
+      "name": "Homem-Animal",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Animal Man",
+        "Buddy Baker"
+      ]
+    },
+    {
+      "name": "Homem-Borracha",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Plastic Man",
+        "Patrick O'Brian"
+      ]
+    },
+    {
+      "name": "Homem-Elástico",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Elongated Man",
+        "Ralph Dibny"
+      ]
+    },
+    {
+      "name": "Homem-Negativo",
+      "clue": "Herói · Patrulha do Destino",
+      "aliases": [
+        "Negative Man",
+        "Larry Trainor"
+      ]
+    },
+    {
+      "name": "Homem-Robô",
+      "clue": "Herói · Patrulha do Destino",
+      "aliases": [
+        "Robotman",
+        "Cliff Steele"
+      ]
+    },
+    {
+      "name": "Hugo Strange",
+      "clue": "Vilão · Gotham"
+    },
+    {
+      "name": "Impulso",
+      "clue": "Herói · Justiça Jovem",
+      "aliases": [
+        "Impulse",
+        "Bart Allen"
+      ]
+    },
+    {
+      "name": "Iris West",
+      "clue": "Apoio · Central City"
+    },
+    {
+      "name": "Irmão Sangue",
+      "clue": "Vilão · Novos Titãs",
+      "aliases": [
+        "Brother Blood",
+        "Sebastian Blood"
+      ]
+    },
+    {
+      "name": "Jay Garrick",
+      "clue": "Herói · Sociedade da Justiça",
+      "aliases": [
+        "Flash Original",
+        "Joel Ciclone"
+      ]
+    },
+    {
+      "name": "Jessica Cruz",
+      "clue": "Herói · Tropa dos Lanternas Verdes"
+    },
+    {
+      "name": "Jimmy Olsen",
+      "clue": "Apoio · Metrópolis"
+    },
+    {
+      "name": "John Stewart",
+      "clue": "Herói · Tropa dos Lanternas Verdes"
+    },
+    {
+      "name": "Jonah Hex",
+      "clue": "Anti-herói · Velho Oeste DC"
+    },
+    {
+      "name": "Jonathan Kent",
+      "clue": "Apoio · Smallville",
+      "aliases": [
+        "Pa Kent"
+      ]
+    },
+    {
+      "name": "Jor-El",
+      "clue": "Apoio · Krypton"
+    },
+    {
+      "name": "Katana",
+      "clue": "Herói · Renegados",
+      "aliases": [
+        "Tatsu Yamashiro"
+      ]
+    },
+    {
+      "name": "Kid Flash",
+      "clue": "Herói · Novos Titãs",
+      "aliases": [
+        "Wally West"
+      ]
+    },
+    {
+      "name": "Kilowog",
+      "clue": "Herói · Tropa dos Lanternas Verdes"
+    },
+    {
+      "name": "Krypto",
+      "clue": "Herói · Superfamília",
+      "aliases": [
+        "Krypto, o Supercão"
+      ]
+    },
+    {
+      "name": "Kyle Rayner",
+      "clue": "Herói · Tropa dos Lanternas Verdes"
+    },
+    {
+      "name": "Lady Shiva",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Sandra Wu-San"
+      ]
+    },
+    {
+      "name": "Lana Lang",
+      "clue": "Apoio · Smallville"
+    },
+    {
+      "name": "Lanterna Verde",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Green Lantern",
+        "Hal Jordan"
+      ]
+    },
+    {
+      "name": "Lara Lor-Van",
+      "clue": "Apoio · Krypton"
+    },
+    {
+      "name": "Larfleeze",
+      "clue": "Vilão · Cósmico",
+      "aliases": [
+        "Agente Laranja"
+      ]
+    },
+    {
+      "name": "Leslie Thompkins",
+      "clue": "Apoio · Gotham"
+    },
+    {
+      "name": "Lex Luthor",
+      "clue": "Vilão · Metrópolis",
+      "aliases": [
+        "Luthor"
+      ]
+    },
+    {
+      "name": "Linda Park",
+      "clue": "Apoio · Central City"
+    },
+    {
+      "name": "Lobo",
+      "clue": "Anti-herói · Cósmico"
+    },
+    {
+      "name": "Lobo da Estepe",
+      "clue": "Vilão · Apokolips",
+      "aliases": [
+        "Steppenwolf"
+      ]
+    },
+    {
+      "name": "Lois Lane",
+      "clue": "Apoio · Metrópolis"
+    },
+    {
+      "name": "Lucius Fox",
+      "clue": "Apoio · Gotham"
+    },
+    {
+      "name": "Mago do Tempo",
+      "clue": "Vilão · Central City",
+      "aliases": [
+        "Weather Wizard",
+        "Mark Mardon"
+      ]
+    },
+    {
+      "name": "Malcolm Merlyn",
+      "clue": "Vilão · Star City",
+      "aliases": [
+        "Merlyn",
+        "Arqueiro Negro"
+      ]
+    },
+    {
+      "name": "Mão Negra",
+      "clue": "Vilão · Tropa dos Lanternas Negros",
+      "aliases": [
+        "Black Hand",
+        "William Hand"
+      ]
+    },
+    {
+      "name": "Martha Kent",
+      "clue": "Apoio · Smallville",
+      "aliases": [
+        "Ma Kent"
+      ]
+    },
+    {
+      "name": "Martha Wayne",
+      "clue": "Apoio · Gotham"
+    },
+    {
+      "name": "Máscara Negra",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Black Mask",
+        "Roman Sionis"
+      ]
+    },
+    {
+      "name": "Maxwell Lord",
+      "clue": "Vilão · Liga da Justiça"
+    },
+    {
+      "name": "Mera",
+      "clue": "Apoio · Atlântida"
+    },
+    {
+      "name": "Mestre dos Espelhos",
+      "clue": "Vilão · Central City",
+      "aliases": [
+        "Mirror Master",
+        "Sam Scudder"
+      ]
+    },
+    {
+      "name": "Mestre dos Mares",
+      "clue": "Vilão · Atlântida",
+      "aliases": [
+        "Ocean Master",
+        "Orm Marius"
+      ]
+    },
+    {
+      "name": "Metallo",
+      "clue": "Vilão · Metrópolis",
+      "aliases": [
+        "John Corben"
+      ]
+    },
+    {
+      "name": "Metamorfo",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Metamorpho",
+        "Rex Mason"
+      ]
+    },
+    {
+      "name": "Miss Marte",
+      "clue": "Herói · Justiça Jovem",
+      "aliases": [
+        "Miss Martian",
+        "M'gann M'orzz"
+      ]
+    },
+    {
+      "name": "Moça-Maravilha",
+      "clue": "Herói · Novos Titãs",
+      "aliases": [
+        "Wonder Girl",
+        "Donna Troy"
+      ]
+    },
+    {
+      "name": "Mongul",
+      "clue": "Vilão · Cósmico"
+    },
+    {
+      "name": "Monstro do Pântano",
+      "clue": "Herói · Liga da Justiça Sombria",
+      "aliases": [
+        "Swamp Thing",
+        "Alec Holland"
+      ]
+    },
+    {
+      "name": "Morcego Humano",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Man-Bat",
+        "Kirk Langstrom"
+      ]
+    },
+    {
+      "name": "Morte",
+      "clue": "Entidade · Vertigo",
+      "aliases": [
+        "Death of the Endless"
+      ]
+    },
+    {
+      "name": "Mr. Mxyzptlk",
+      "clue": "Vilão · Metrópolis",
+      "aliases": [
+        "Mister Mxyzptlk",
+        "Senhor Mxyzptlk"
+      ]
+    },
+    {
+      "name": "Mulher-Elástica",
+      "clue": "Herói · Patrulha do Destino",
+      "aliases": [
+        "Elasti-Girl",
+        "Rita Farr"
+      ]
+    },
+    {
+      "name": "Mulher-Gato",
+      "clue": "Anti-herói · Gotham",
+      "aliases": [
+        "Catwoman",
+        "Selina Kyle"
+      ]
+    },
+    {
+      "name": "Mulher-Gavião",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Hawkgirl",
+        "Shayera Hol"
+      ]
+    },
+    {
+      "name": "Mulher-Maravilha",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Wonder Woman",
+        "Diana Prince"
+      ]
+    },
+    {
+      "name": "Mutano",
+      "clue": "Herói · Novos Titãs",
+      "aliases": [
+        "Beast Boy",
+        "Garfield Logan"
+      ]
+    },
+    {
+      "name": "Nekron",
+      "clue": "Vilão · Tropa dos Lanternas Negros"
+    },
+    {
+      "name": "Nevasca",
+      "clue": "Vilão · Esquadrão Suicida",
+      "aliases": [
+        "Killer Frost",
+        "Caitlin Snow"
+      ]
+    },
+    {
+      "name": "Nora Allen",
+      "clue": "Apoio · Central City"
+    },
+    {
+      "name": "Nuclear",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Firestorm",
+        "Ronnie Raymond"
+      ]
+    },
+    {
+      "name": "Onda Térmica",
+      "clue": "Vilão · Central City",
+      "aliases": [
+        "Heat Wave",
+        "Mick Rory"
+      ]
+    },
+    {
+      "name": "Órfã",
+      "clue": "Herói · Batfamília",
+      "aliases": [
+        "Orphan",
+        "Cassandra Cain"
+      ]
+    },
+    {
+      "name": "Órion",
+      "clue": "Herói · Novos Deuses"
+    },
+    {
+      "name": "Pacificador",
+      "clue": "Anti-herói · Esquadrão Suicida",
+      "aliases": [
+        "Peacemaker",
+        "Christopher Smith"
+      ]
+    },
+    {
+      "name": "Pantera",
+      "clue": "Herói · Sociedade da Justiça",
+      "aliases": [
+        "Wildcat",
+        "Ted Grant"
+      ]
+    },
+    {
+      "name": "Parallax",
+      "clue": "Vilão · Cósmico"
+    },
+    {
+      "name": "Parasita",
+      "clue": "Vilão · Metrópolis",
+      "aliases": [
+        "Parasite",
+        "Rudy Jones"
+      ]
+    },
+    {
+      "name": "Perry White",
+      "clue": "Apoio · Metrópolis"
+    },
+    {
+      "name": "Pinguim",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Penguin",
+        "Oswald Cobblepot"
+      ]
+    },
+    {
+      "name": "Pistoleiro",
+      "clue": "Vilão · Esquadrão Suicida",
+      "aliases": [
+        "Deadshot",
+        "Floyd Lawton"
+      ]
+    },
+    {
+      "name": "Poderosa",
+      "clue": "Herói · Superfamília",
+      "aliases": [
+        "Power Girl",
+        "Kara Zor-L"
+      ]
+    },
+    {
+      "name": "Questão",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "The Question",
+        "Vic Sage"
+      ]
+    },
+    {
+      "name": "Ra's al Ghul",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Ras al Ghul"
+      ]
+    },
+    {
+      "name": "Raio Negro",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Black Lightning",
+        "Jefferson Pierce"
+      ]
+    },
+    {
+      "name": "Rapina",
+      "clue": "Herói · Novos Titãs",
+      "aliases": [
+        "Hawk",
+        "Hank Hall"
+      ]
+    },
+    {
+      "name": "Ravena",
+      "clue": "Herói · Novos Titãs",
+      "aliases": [
+        "Raven",
+        "Rachel Roth"
+      ]
+    },
+    {
+      "name": "Rei Tubarão",
+      "clue": "Vilão · Esquadrão Suicida",
+      "aliases": [
+        "King Shark",
+        "Nanaue"
+      ]
+    },
+    {
+      "name": "Renee Montoya",
+      "clue": "Apoio · Gotham",
+      "aliases": [
+        "Questão II"
+      ]
+    },
+    {
+      "name": "Robin",
+      "clue": "Herói · Batfamília",
+      "aliases": [
+        "Tim Drake"
+      ]
+    },
+    {
+      "name": "Senhor Destino",
+      "clue": "Herói · Sociedade da Justiça",
+      "aliases": [
+        "Doctor Fate",
+        "Kent Nelson"
+      ]
+    },
+    {
+      "name": "Senhor Frio",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Mr. Freeze",
+        "Victor Fries"
+      ]
+    },
+    {
+      "name": "Senhor Incrível",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Mister Terrific",
+        "Michael Holt"
+      ]
+    },
+    {
+      "name": "Senhor Milagre",
+      "clue": "Herói · Novos Deuses",
+      "aliases": [
+        "Mister Miracle",
+        "Scott Free"
+      ]
+    },
+    {
+      "name": "Shazam",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Capitão Marvel",
+        "Billy Batson"
+      ]
+    },
+    {
+      "name": "Silêncio",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Hush",
+        "Thomas Elliot"
+      ]
+    },
+    {
+      "name": "Sinestro",
+      "clue": "Vilão · Tropa Sinestro",
+      "aliases": [
+        "Thaal Sinestro"
+      ]
+    },
+    {
+      "name": "Snapper Carr",
+      "clue": "Apoio · Liga da Justiça",
+      "aliases": [
+        "Lucas Carr"
+      ]
+    },
+    {
+      "name": "Solomon Grundy",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Cyrus Gold"
+      ]
+    },
+    {
+      "name": "Sonho",
+      "clue": "Entidade · Vertigo",
+      "aliases": [
+        "Morpheus",
+        "Sandman (Morpheus)"
+      ]
+    },
+    {
+      "name": "Stargirl",
+      "clue": "Herói · Sociedade da Justiça",
+      "aliases": [
+        "Courtney Whitmore"
+      ]
+    },
+    {
+      "name": "Starro",
+      "clue": "Vilão · Liga da Justiça",
+      "aliases": [
+        "Starro, o Conquistador"
+      ]
+    },
+    {
+      "name": "Steve Trevor",
+      "clue": "Apoio · Themyscira"
+    },
+    {
+      "name": "Superboy",
+      "clue": "Herói · Superfamília",
+      "aliases": [
+        "Conner Kent"
+      ]
+    },
+    {
+      "name": "Supergirl",
+      "clue": "Herói · Superfamília",
+      "aliases": [
+        "Kara Zor-El"
+      ]
+    },
+    {
+      "name": "Superman",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Super-Homem",
+        "Clark Kent"
+      ]
+    },
+    {
+      "name": "Talia al Ghul",
+      "clue": "Vilão · Gotham"
+    },
+    {
+      "name": "Ted Kord",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Besouro Azul Clássico"
+      ]
+    },
+    {
+      "name": "Thomas Wayne",
+      "clue": "Apoio · Gotham"
+    },
+    {
+      "name": "Tom Kalmaku",
+      "clue": "Apoio · Costa Esmeralda"
+    },
+    {
+      "name": "Tornado Vermelho",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Red Tornado",
+        "John Smith"
+      ]
+    },
+    {
+      "name": "Trapaceiro",
+      "clue": "Vilão · Central City",
+      "aliases": [
+        "Trickster",
+        "James Jesse"
+      ]
+    },
+    {
+      "name": "Trigon",
+      "clue": "Vilão · Novos Titãs"
+    },
+    {
+      "name": "Ultraman",
+      "clue": "Vilão · Sindicato do Crime",
+      "aliases": [
+        "Kal-Il"
+      ]
+    },
+    {
+      "name": "Vandal Savage",
+      "clue": "Vilão · Legião do Mal",
+      "aliases": [
+        "Vandar Adg"
+      ]
+    },
+    {
+      "name": "Vicki Vale",
+      "clue": "Apoio · Gotham"
+    },
+    {
+      "name": "Vixen",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Mari McCabe"
+      ]
+    },
+    {
+      "name": "Vovó Bondade",
+      "clue": "Vilão · Apokolips",
+      "aliases": [
+        "Granny Goodness"
+      ]
+    },
+    {
+      "name": "Vulko",
+      "clue": "Apoio · Atlântida",
+      "aliases": [
+        "Nuidis Vulko"
+      ]
+    },
+    {
+      "name": "Yara Flor",
+      "clue": "Herói · Themyscira",
+      "aliases": [
+        "Moça-Maravilha Brasileira"
+      ]
+    },
+    {
+      "name": "Zatanna",
+      "clue": "Herói · Liga da Justiça",
+      "aliases": [
+        "Zatanna Zatara"
+      ]
+    },
+    {
+      "name": "Zoom",
+      "clue": "Vilão · Central City",
+      "aliases": [
+        "Hunter Zolomon"
+      ]
+    },
+    {
+      "name": "Zsasz",
+      "clue": "Vilão · Gotham",
+      "aliases": [
+        "Victor Zsasz"
+      ]
+    }
+  ]
+}

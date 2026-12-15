@@ -1,0 +1,1214 @@
+{
+  "slug": "200-pontos-turisticos-brasileiros",
+  "title": "Pontos turísticos brasileiros",
+  "category": "Geografia",
+  "language": "pt",
+  "clueLabel": "Estado",
+  "description": "Os 200 pontos turísticos, praias, parques, museus e monumentos mais emblemáticos do Brasil, de A a Z.",
+  "tags": [
+    "brasil",
+    "geografia",
+    "turismo",
+    "pontos turisticos",
+    "viagem"
+  ],
+  "items": [
+    {
+      "name": "Abrolhos",
+      "clue": "BA",
+      "aliases": [
+        "Parque Nacional Marinho dos Abrolhos"
+      ]
+    },
+    {
+      "name": "Alter do Chão",
+      "clue": "PA",
+      "aliases": [
+        "Vila de Alter do Chão"
+      ]
+    },
+    {
+      "name": "Arcos da Lapa",
+      "clue": "RJ",
+      "aliases": [
+        "Aqueduto da Carioca"
+      ]
+    },
+    {
+      "name": "Arquipélago de Anavilhanas",
+      "clue": "AM",
+      "aliases": [
+        "Parque Nacional de Anavilhanas"
+      ]
+    },
+    {
+      "name": "Avenida Paulista",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Baía dos Porcos",
+      "clue": "PE",
+      "aliases": []
+    },
+    {
+      "name": "Bairro da Liberdade",
+      "clue": "SP",
+      "aliases": [
+        "Liberdade"
+      ]
+    },
+    {
+      "name": "Beach Park",
+      "clue": "CE",
+      "aliases": []
+    },
+    {
+      "name": "Beco do Batman",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Beto Carrero World",
+      "clue": "SC",
+      "aliases": []
+    },
+    {
+      "name": "Bondinho de Santa Teresa",
+      "clue": "RJ",
+      "aliases": [
+        "Bonde de Santa Teresa"
+      ]
+    },
+    {
+      "name": "Buraco das Araras",
+      "clue": "MS",
+      "aliases": []
+    },
+    {
+      "name": "Cânion do Xingó",
+      "clue": "SE",
+      "aliases": [
+        "Cânions do Xingó"
+      ]
+    },
+    {
+      "name": "Cânion Itaimbezinho",
+      "clue": "RS",
+      "aliases": [
+        "Itaimbezinho"
+      ]
+    },
+    {
+      "name": "Cânions de Capitólio",
+      "clue": "MG",
+      "aliases": [
+        "Mirante dos Cânions"
+      ]
+    },
+    {
+      "name": "Cascata do Caracol",
+      "clue": "RS",
+      "aliases": [
+        "Parque do Caracol"
+      ]
+    },
+    {
+      "name": "Cataratas do Iguaçu",
+      "clue": "PR",
+      "aliases": [
+        "Parque Nacional do Iguaçu"
+      ]
+    },
+    {
+      "name": "Catedral da Sé",
+      "clue": "SP",
+      "aliases": [
+        "Catedral Metropolitana de São Paulo"
+      ]
+    },
+    {
+      "name": "Catedral de Brasília",
+      "clue": "DF",
+      "aliases": [
+        "Catedral Metropolitana de Brasília"
+      ]
+    },
+    {
+      "name": "Catedral de Pedra",
+      "clue": "RS",
+      "aliases": [
+        "Catedral Nossa Senhora de Lourdes"
+      ]
+    },
+    {
+      "name": "Centro Dragão do Mar",
+      "clue": "CE",
+      "aliases": [
+        "Dragão do Mar"
+      ]
+    },
+    {
+      "name": "Centro Histórico de Diamantina",
+      "clue": "MG",
+      "aliases": [
+        "Diamantina"
+      ]
+    },
+    {
+      "name": "Centro Histórico de Olinda",
+      "clue": "PE",
+      "aliases": [
+        "Olinda"
+      ]
+    },
+    {
+      "name": "Centro Histórico de Ouro Preto",
+      "clue": "MG",
+      "aliases": [
+        "Ouro Preto"
+      ]
+    },
+    {
+      "name": "Centro Histórico de Paraty",
+      "clue": "RJ",
+      "aliases": [
+        "Paraty"
+      ]
+    },
+    {
+      "name": "Centro Histórico de São Luís",
+      "clue": "MA",
+      "aliases": [
+        "São Luís"
+      ]
+    },
+    {
+      "name": "Centro Histórico de Tiradentes",
+      "clue": "MG",
+      "aliases": [
+        "Tiradentes"
+      ]
+    },
+    {
+      "name": "Chapada das Mesas",
+      "clue": "MA",
+      "aliases": [
+        "Parque Nacional da Chapada das Mesas"
+      ]
+    },
+    {
+      "name": "Chapada Diamantina",
+      "clue": "BA",
+      "aliases": [
+        "Parque Nacional da Chapada Diamantina"
+      ]
+    },
+    {
+      "name": "Chapada dos Guimarães",
+      "clue": "MT",
+      "aliases": [
+        "Parque Nacional da Chapada dos Guimarães"
+      ]
+    },
+    {
+      "name": "Chapada dos Veadeiros",
+      "clue": "GO",
+      "aliases": [
+        "Parque Nacional da Chapada dos Veadeiros"
+      ]
+    },
+    {
+      "name": "Cidade de Goiás",
+      "clue": "GO",
+      "aliases": [
+        "Goiás Velho"
+      ]
+    },
+    {
+      "name": "Confeitaria Colombo",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Congresso Nacional",
+      "clue": "DF",
+      "aliases": []
+    },
+    {
+      "name": "Conjunto Moderno da Pampulha",
+      "clue": "MG",
+      "aliases": [
+        "Igreja da Pampulha",
+        "Igreja de São Francisco de Assis"
+      ]
+    },
+    {
+      "name": "Convento da Penha",
+      "clue": "ES",
+      "aliases": []
+    },
+    {
+      "name": "Cristo Redentor",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Dedo de Deus",
+      "clue": "RJ",
+      "aliases": [
+        "Parque Nacional da Serra dos Órgãos"
+      ]
+    },
+    {
+      "name": "Delta do Parnaíba",
+      "clue": "PI",
+      "aliases": []
+    },
+    {
+      "name": "Dunas de Genipabu",
+      "clue": "RN",
+      "aliases": [
+        "Genipabu"
+      ]
+    },
+    {
+      "name": "Dunas de Itaúnas",
+      "clue": "ES",
+      "aliases": [
+        "Itaúnas"
+      ]
+    },
+    {
+      "name": "Edifício Copan",
+      "clue": "SP",
+      "aliases": [
+        "Copan"
+      ]
+    },
+    {
+      "name": "Edifício Itália",
+      "clue": "SP",
+      "aliases": [
+        "Terraço Itália"
+      ]
+    },
+    {
+      "name": "Elevador Lacerda",
+      "clue": "BA",
+      "aliases": []
+    },
+    {
+      "name": "Encontro das Águas",
+      "clue": "AM",
+      "aliases": []
+    },
+    {
+      "name": "Escadaria Selarón",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Estação da Luz",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Estação das Docas",
+      "clue": "PA",
+      "aliases": []
+    },
+    {
+      "name": "Estádio do Maracanã",
+      "clue": "RJ",
+      "aliases": [
+        "Maracanã"
+      ]
+    },
+    {
+      "name": "Estátua do Laçador",
+      "clue": "RS",
+      "aliases": [
+        "Monumento ao Laçador"
+      ]
+    },
+    {
+      "name": "Estrada da Graciosa",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Estrada de Ferro Madeira-Mamoré",
+      "clue": "RO",
+      "aliases": []
+    },
+    {
+      "name": "Farol da Barra",
+      "clue": "BA",
+      "aliases": []
+    },
+    {
+      "name": "Farol do Cabo Branco",
+      "clue": "PB",
+      "aliases": []
+    },
+    {
+      "name": "Farol Santander",
+      "clue": "SP",
+      "aliases": [
+        "Banespão",
+        "Edifício Altino Arantes"
+      ]
+    },
+    {
+      "name": "Fernando de Noronha",
+      "clue": "PE",
+      "aliases": [
+        "Arquipélago de Fernando de Noronha"
+      ]
+    },
+    {
+      "name": "Fervedouro do Ceiça",
+      "clue": "TO",
+      "aliases": []
+    },
+    {
+      "name": "Floresta da Tijuca",
+      "clue": "RJ",
+      "aliases": [
+        "Parque Nacional da Tijuca"
+      ]
+    },
+    {
+      "name": "Fortaleza de São José de Macapá",
+      "clue": "AP",
+      "aliases": []
+    },
+    {
+      "name": "Forte de Copacabana",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Forte dos Reis Magos",
+      "clue": "RN",
+      "aliases": []
+    },
+    {
+      "name": "Forte Príncipe da Beira",
+      "clue": "RO",
+      "aliases": []
+    },
+    {
+      "name": "Fundação Iberê Camargo",
+      "clue": "RS",
+      "aliases": []
+    },
+    {
+      "name": "Gruta de Ubajara",
+      "clue": "CE",
+      "aliases": [
+        "Parque Nacional de Ubajara"
+      ]
+    },
+    {
+      "name": "Gruta do Lago Azul",
+      "clue": "MS",
+      "aliases": [
+        "Bonito"
+      ]
+    },
+    {
+      "name": "Hopi Hari",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Horto do Padre Cícero",
+      "clue": "CE",
+      "aliases": [
+        "Estátua de Padre Cícero"
+      ]
+    },
+    {
+      "name": "Hot Park",
+      "clue": "GO",
+      "aliases": [
+        "Rio Quente"
+      ]
+    },
+    {
+      "name": "Igreja do Bonfim",
+      "clue": "BA",
+      "aliases": [
+        "Igreja Nosso Senhor do Bonfim"
+      ]
+    },
+    {
+      "name": "Ilha de Marajó",
+      "clue": "PA",
+      "aliases": [
+        "Marajó"
+      ]
+    },
+    {
+      "name": "Ilha do Bananal",
+      "clue": "TO",
+      "aliases": []
+    },
+    {
+      "name": "Ilha do Campeche",
+      "clue": "SC",
+      "aliases": []
+    },
+    {
+      "name": "Ilha do Mel",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Ilha Grande",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Ilhabela",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Instituto Inhotim",
+      "clue": "MG",
+      "aliases": [
+        "Inhotim"
+      ]
+    },
+    {
+      "name": "Instituto Ricardo Brennand",
+      "clue": "PE",
+      "aliases": []
+    },
+    {
+      "name": "Jalapão",
+      "clue": "TO",
+      "aliases": [
+        "Parque Estadual do Jalapão"
+      ]
+    },
+    {
+      "name": "Jardim Botânico de Curitiba",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Jardim Botânico do Rio de Janeiro",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Jericoacoara",
+      "clue": "CE",
+      "aliases": [
+        "Praia de Jericoacoara",
+        "Vila de Jericoacoara"
+      ]
+    },
+    {
+      "name": "Lago Negro",
+      "clue": "RS",
+      "aliases": []
+    },
+    {
+      "name": "Lagoa da Conceição",
+      "clue": "SC",
+      "aliases": []
+    },
+    {
+      "name": "Lagoa Rodrigo de Freitas",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Lajedo de Pai Mateus",
+      "clue": "PB",
+      "aliases": []
+    },
+    {
+      "name": "Lençóis Maranhenses",
+      "clue": "MA",
+      "aliases": [
+        "Parque Nacional dos Lençóis Maranhenses"
+      ]
+    },
+    {
+      "name": "Maior Cajueiro do Mundo",
+      "clue": "RN",
+      "aliases": [
+        "Cajueiro de Pirangi"
+      ]
+    },
+    {
+      "name": "Mangal das Garças",
+      "clue": "PA",
+      "aliases": []
+    },
+    {
+      "name": "Marco Zero do Equador",
+      "clue": "AP",
+      "aliases": []
+    },
+    {
+      "name": "Marco Zero do Recife",
+      "clue": "PE",
+      "aliases": []
+    },
+    {
+      "name": "MASP",
+      "clue": "SP",
+      "aliases": [
+        "Museu de Arte de São Paulo"
+      ]
+    },
+    {
+      "name": "Memorial da América Latina",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Memorial JK",
+      "clue": "DF",
+      "aliases": []
+    },
+    {
+      "name": "Mercado Central de Belo Horizonte",
+      "clue": "MG",
+      "aliases": []
+    },
+    {
+      "name": "Mercado Modelo",
+      "clue": "BA",
+      "aliases": []
+    },
+    {
+      "name": "Mercado Municipal Adolpho Lisboa",
+      "clue": "AM",
+      "aliases": []
+    },
+    {
+      "name": "Mercado Municipal de São Paulo",
+      "clue": "SP",
+      "aliases": [
+        "Mercadão"
+      ]
+    },
+    {
+      "name": "Mercado Ver-o-Peso",
+      "clue": "PA",
+      "aliases": [
+        "Ver-o-Peso"
+      ]
+    },
+    {
+      "name": "Mini Mundo",
+      "clue": "RS",
+      "aliases": []
+    },
+    {
+      "name": "Mirante Dona Marta",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Monte Roraima",
+      "clue": "RR",
+      "aliases": [
+        "Parque Nacional do Monte Roraima"
+      ]
+    },
+    {
+      "name": "Morro de São Paulo",
+      "clue": "BA",
+      "aliases": []
+    },
+    {
+      "name": "Morro do Careca",
+      "clue": "RN",
+      "aliases": []
+    },
+    {
+      "name": "Morro Dois Irmãos",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Mosteiro de São Bento",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Museu da Amazônia",
+      "clue": "AM",
+      "aliases": [
+        "MUSA"
+      ]
+    },
+    {
+      "name": "Museu da Gente Sergipana",
+      "clue": "SE",
+      "aliases": []
+    },
+    {
+      "name": "Museu da Língua Portuguesa",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Museu de Arte Contemporânea de Niterói",
+      "clue": "RJ",
+      "aliases": [
+        "MAC de Niterói"
+      ]
+    },
+    {
+      "name": "Museu do Amanhã",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Museu do Futebol",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Museu do Ipiranga",
+      "clue": "SP",
+      "aliases": [
+        "Museu Paulista"
+      ]
+    },
+    {
+      "name": "Museu Imperial",
+      "clue": "RJ",
+      "aliases": [
+        "Museu Imperial de Petrópolis"
+      ]
+    },
+    {
+      "name": "Museu Oscar Niemeyer",
+      "clue": "PR",
+      "aliases": [
+        "Museu do Olho"
+      ]
+    },
+    {
+      "name": "Ópera de Arame",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Orla de Atalaia",
+      "clue": "SE",
+      "aliases": []
+    },
+    {
+      "name": "Palácio da Alvorada",
+      "clue": "DF",
+      "aliases": []
+    },
+    {
+      "name": "Palácio do Catete",
+      "clue": "RJ",
+      "aliases": [
+        "Museu da República"
+      ]
+    },
+    {
+      "name": "Palácio do Planalto",
+      "clue": "DF",
+      "aliases": []
+    },
+    {
+      "name": "Pantanal",
+      "clue": "MT",
+      "aliases": []
+    },
+    {
+      "name": "Pão de Açúcar",
+      "clue": "RJ",
+      "aliases": [
+        "Morro da Urca"
+      ]
+    },
+    {
+      "name": "Parque da Cidade Sarah Kubitschek",
+      "clue": "DF",
+      "aliases": [
+        "Parque da Cidade"
+      ]
+    },
+    {
+      "name": "Parque da Redenção",
+      "clue": "RS",
+      "aliases": [
+        "Parque Farroupilha"
+      ]
+    },
+    {
+      "name": "Parque das Aves",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Parque Estadual da Pedra Azul",
+      "clue": "ES",
+      "aliases": [
+        "Pedra Azul"
+      ]
+    },
+    {
+      "name": "Parque Estadual de Vila Velha",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Parque Estadual Turístico do Alto Ribeira",
+      "clue": "SP",
+      "aliases": [
+        "PETAR"
+      ]
+    },
+    {
+      "name": "Parque Ibirapuera",
+      "clue": "SP",
+      "aliases": [
+        "Ibirapuera"
+      ]
+    },
+    {
+      "name": "Parque Lage",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Parque Nacional da Serra da Capivara",
+      "clue": "PI",
+      "aliases": [
+        "Serra da Capivara"
+      ]
+    },
+    {
+      "name": "Parque Nacional da Serra do Divisor",
+      "clue": "AC",
+      "aliases": [
+        "Serra do Divisor"
+      ]
+    },
+    {
+      "name": "Parque Nacional de Sete Cidades",
+      "clue": "PI",
+      "aliases": []
+    },
+    {
+      "name": "Parque Tanguá",
+      "clue": "PR",
+      "aliases": []
+    },
+    {
+      "name": "Parque Unipraias",
+      "clue": "SC",
+      "aliases": []
+    },
+    {
+      "name": "Parque Vila Germânica",
+      "clue": "SC",
+      "aliases": [
+        "Vila Germânica"
+      ]
+    },
+    {
+      "name": "Parrachos de Maracajaú",
+      "clue": "RN",
+      "aliases": [
+        "Maracajaú"
+      ]
+    },
+    {
+      "name": "Pátio do Colégio",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Pedra da Gávea",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Pelourinho",
+      "clue": "BA",
+      "aliases": []
+    },
+    {
+      "name": "Pico da Bandeira",
+      "clue": "MG",
+      "aliases": [
+        "Parque Nacional do Caparaó"
+      ]
+    },
+    {
+      "name": "Pinacoteca de São Paulo",
+      "clue": "SP",
+      "aliases": [
+        "Pinacoteca"
+      ]
+    },
+    {
+      "name": "Piscinas Naturais de Maragogi",
+      "clue": "AL",
+      "aliases": [
+        "Maragogi"
+      ]
+    },
+    {
+      "name": "Ponta do Seixas",
+      "clue": "PB",
+      "aliases": []
+    },
+    {
+      "name": "Ponte Hercílio Luz",
+      "clue": "SC",
+      "aliases": []
+    },
+    {
+      "name": "Ponte JK",
+      "clue": "DF",
+      "aliases": [
+        "Ponte Juscelino Kubitschek"
+      ]
+    },
+    {
+      "name": "Porto de Galinhas",
+      "clue": "PE",
+      "aliases": [
+        "Praia de Porto de Galinhas"
+      ]
+    },
+    {
+      "name": "Praça da Liberdade",
+      "clue": "MG",
+      "aliases": []
+    },
+    {
+      "name": "Praça dos Três Poderes",
+      "clue": "DF",
+      "aliases": []
+    },
+    {
+      "name": "Praia da Graciosa",
+      "clue": "TO",
+      "aliases": []
+    },
+    {
+      "name": "Praia da Joaquina",
+      "clue": "SC",
+      "aliases": [
+        "Joaquina"
+      ]
+    },
+    {
+      "name": "Praia de Boa Viagem",
+      "clue": "PE",
+      "aliases": []
+    },
+    {
+      "name": "Praia de Bombinhas",
+      "clue": "SC",
+      "aliases": [
+        "Bombinhas"
+      ]
+    },
+    {
+      "name": "Praia de Canoa Quebrada",
+      "clue": "CE",
+      "aliases": [
+        "Canoa Quebrada"
+      ]
+    },
+    {
+      "name": "Praia de Copacabana",
+      "clue": "RJ",
+      "aliases": [
+        "Copacabana"
+      ]
+    },
+    {
+      "name": "Praia de Ipanema",
+      "clue": "RJ",
+      "aliases": [
+        "Ipanema"
+      ]
+    },
+    {
+      "name": "Praia de Maresias",
+      "clue": "SP",
+      "aliases": [
+        "Maresias"
+      ]
+    },
+    {
+      "name": "Praia de Pipa",
+      "clue": "RN",
+      "aliases": [
+        "Pipa"
+      ]
+    },
+    {
+      "name": "Praia de Tambaba",
+      "clue": "PB",
+      "aliases": [
+        "Tambaba"
+      ]
+    },
+    {
+      "name": "Praia do Espelho",
+      "clue": "BA",
+      "aliases": []
+    },
+    {
+      "name": "Praia do Farol",
+      "clue": "RJ",
+      "aliases": [
+        "Arraial do Cabo"
+      ]
+    },
+    {
+      "name": "Praia do Forte",
+      "clue": "BA",
+      "aliases": []
+    },
+    {
+      "name": "Praia do Francês",
+      "clue": "AL",
+      "aliases": []
+    },
+    {
+      "name": "Praia do Futuro",
+      "clue": "CE",
+      "aliases": []
+    },
+    {
+      "name": "Praia do Gunga",
+      "clue": "AL",
+      "aliases": []
+    },
+    {
+      "name": "Praia do Rosa",
+      "clue": "SC",
+      "aliases": []
+    },
+    {
+      "name": "Praia do Sancho",
+      "clue": "PE",
+      "aliases": []
+    },
+    {
+      "name": "Praia dos Carneiros",
+      "clue": "PE",
+      "aliases": [
+        "Carneiros"
+      ]
+    },
+    {
+      "name": "Praia Mole",
+      "clue": "SC",
+      "aliases": []
+    },
+    {
+      "name": "Rio da Prata",
+      "clue": "MS",
+      "aliases": [
+        "Recanto Ecológico Rio da Prata"
+      ]
+    },
+    {
+      "name": "Rua 25 de Março",
+      "clue": "SP",
+      "aliases": [
+        "Vinte e Cinco de Março"
+      ]
+    },
+    {
+      "name": "Rua Coberta",
+      "clue": "RS",
+      "aliases": []
+    },
+    {
+      "name": "Rua das Pedras",
+      "clue": "RJ",
+      "aliases": [
+        "Búzios"
+      ]
+    },
+    {
+      "name": "Ruínas de São Miguel das Missões",
+      "clue": "RS",
+      "aliases": [
+        "São Miguel das Missões"
+      ]
+    },
+    {
+      "name": "Sambódromo da Marquês de Sapucaí",
+      "clue": "RJ",
+      "aliases": [
+        "Sapucaí"
+      ]
+    },
+    {
+      "name": "Santuário do Bom Jesus de Matosinhos",
+      "clue": "MG",
+      "aliases": [
+        "Congonhas"
+      ]
+    },
+    {
+      "name": "Santuário Dom Bosco",
+      "clue": "DF",
+      "aliases": []
+    },
+    {
+      "name": "Santuário Nacional de Aparecida",
+      "clue": "SP",
+      "aliases": [
+        "Basílica de Aparecida"
+      ]
+    },
+    {
+      "name": "Serra do Cipó",
+      "clue": "MG",
+      "aliases": [
+        "Parque Nacional da Serra do Cipó"
+      ]
+    },
+    {
+      "name": "Serra do Rio do Rastro",
+      "clue": "SC",
+      "aliases": []
+    },
+    {
+      "name": "Serra do Tepequém",
+      "clue": "RR",
+      "aliases": [
+        "Tepequém"
+      ]
+    },
+    {
+      "name": "Teatro Amazonas",
+      "clue": "AM",
+      "aliases": []
+    },
+    {
+      "name": "Teatro Municipal de São Paulo",
+      "clue": "SP",
+      "aliases": [
+        "Theatro Municipal de São Paulo"
+      ]
+    },
+    {
+      "name": "Theatro da Paz",
+      "clue": "PA",
+      "aliases": []
+    },
+    {
+      "name": "Theatro José de Alencar",
+      "clue": "CE",
+      "aliases": []
+    },
+    {
+      "name": "Theatro Municipal do Rio de Janeiro",
+      "clue": "RJ",
+      "aliases": []
+    },
+    {
+      "name": "Torre de TV de Brasília",
+      "clue": "DF",
+      "aliases": []
+    },
+    {
+      "name": "Transpantaneira",
+      "clue": "MT",
+      "aliases": []
+    },
+    {
+      "name": "Usina do Gasômetro",
+      "clue": "RS",
+      "aliases": []
+    },
+    {
+      "name": "Usina Hidrelétrica de Itaipu",
+      "clue": "PR",
+      "aliases": [
+        "Itaipu"
+      ]
+    },
+    {
+      "name": "Vale da Lua",
+      "clue": "GO",
+      "aliases": []
+    },
+    {
+      "name": "Vale do Anhangabaú",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Vale do Catimbau",
+      "clue": "PE",
+      "aliases": [
+        "Parque Nacional do Catimbau"
+      ]
+    },
+    {
+      "name": "Vale do Pati",
+      "clue": "BA",
+      "aliases": []
+    },
+    {
+      "name": "Vale dos Dinossauros",
+      "clue": "PB",
+      "aliases": []
+    },
+    {
+      "name": "Vale dos Vinhedos",
+      "clue": "RS",
+      "aliases": []
+    },
+    {
+      "name": "Viaduto do Chá",
+      "clue": "SP",
+      "aliases": []
+    },
+    {
+      "name": "Viaduto Santa Tereza",
+      "clue": "MG",
+      "aliases": []
+    },
+    {
+      "name": "Vila Capivari",
+      "clue": "SP",
+      "aliases": [
+        "Campos do Jordão"
+      ]
+    },
+    {
+      "name": "Vila de Trancoso",
+      "clue": "BA",
+      "aliases": [
+        "Trancoso"
+      ]
+    },
+    {
+      "name": "Zoológico de São Paulo",
+      "clue": "SP",
+      "aliases": []
+    }
+  ]
+}

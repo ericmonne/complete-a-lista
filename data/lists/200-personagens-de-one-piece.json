@@ -1,0 +1,1125 @@
+{
+  "slug": "200-personagens-de-one-piece",
+  "title": "Personagens de One Piece",
+  "category": "Anime e Mangá",
+  "language": "pt",
+  "clueLabel": "Grupo",
+  "description": "Principais piratas, marinheiros, imperadores, revolucionários e aliados de One Piece.",
+  "tags": [
+    "one piece",
+    "anime",
+    "manga",
+    "personagens"
+  ],
+  "items": [
+    {
+      "name": "Alvida",
+      "clue": "Piratas da Alvida"
+    },
+    {
+      "name": "Aramaki",
+      "aliases": [
+        "Ryokugyu",
+        "Touro Verde"
+      ],
+      "clue": "Marinha"
+    },
+    {
+      "name": "Arlong",
+      "clue": "Piratas do Arlong"
+    },
+    {
+      "name": "Ashura Doji",
+      "clue": "Wano"
+    },
+    {
+      "name": "Avalo Pizarro",
+      "clue": "Piratas do Barba Negra"
+    },
+    {
+      "name": "Baby 5",
+      "clue": "Grande Frota do Chapéu de Palha"
+    },
+    {
+      "name": "Bartholomew Kuma",
+      "aliases": [
+        "Kuma"
+      ],
+      "clue": "Exército Revolucionário"
+    },
+    {
+      "name": "Bartolomeo",
+      "clue": "Grande Frota do Chapéu de Palha"
+    },
+    {
+      "name": "Basil Hawkins",
+      "aliases": [
+        "Hawkins"
+      ],
+      "clue": "Piratas Hawkins"
+    },
+    {
+      "name": "Bellamy",
+      "clue": "Piratas Bellamy"
+    },
+    {
+      "name": "Bellemere",
+      "clue": "East Blue"
+    },
+    {
+      "name": "Belo Betty",
+      "clue": "Exército Revolucionário"
+    },
+    {
+      "name": "Benn Beckman",
+      "aliases": [
+        "Beckman"
+      ],
+      "clue": "Piratas do Ruivo"
+    },
+    {
+      "name": "Bentham",
+      "aliases": [
+        "Bon Clay",
+        "Mr 2"
+      ],
+      "clue": "Baroque Works"
+    },
+    {
+      "name": "Bepo",
+      "clue": "Piratas Heart"
+    },
+    {
+      "name": "Black Maria",
+      "clue": "Piratas das Feras"
+    },
+    {
+      "name": "Blueno",
+      "clue": "CP0"
+    },
+    {
+      "name": "Boa Hancock",
+      "aliases": [
+        "Hancock"
+      ],
+      "clue": "Piratas Kuja"
+    },
+    {
+      "name": "Boa Marigold",
+      "aliases": [
+        "Marigold"
+      ],
+      "clue": "Piratas Kuja"
+    },
+    {
+      "name": "Boa Sandersonia",
+      "aliases": [
+        "Sandersonia"
+      ],
+      "clue": "Piratas Kuja"
+    },
+    {
+      "name": "Borsalino",
+      "aliases": [
+        "Kizaru"
+      ],
+      "clue": "Marinha"
+    },
+    {
+      "name": "Brogy",
+      "clue": "Elbaf"
+    },
+    {
+      "name": "Brook",
+      "clue": "Chapéus de Palha"
+    },
+    {
+      "name": "Buggy",
+      "clue": "Cross Guild"
+    },
+    {
+      "name": "Caesar Clown",
+      "aliases": [
+        "Caesar"
+      ],
+      "clue": "Punk Hazard"
+    },
+    {
+      "name": "Camie",
+      "clue": "Ilha dos Homens-Peixe"
+    },
+    {
+      "name": "Capone Bege",
+      "aliases": [
+        "Bege"
+      ],
+      "clue": "Piratas Fire Tank"
+    },
+    {
+      "name": "Carrot",
+      "clue": "Zou"
+    },
+    {
+      "name": "Catarina Devon",
+      "aliases": [
+        "Devon"
+      ],
+      "clue": "Piratas do Barba Negra"
+    },
+    {
+      "name": "Cavendish",
+      "clue": "Grande Frota do Chapéu de Palha"
+    },
+    {
+      "name": "Charlotte Chiffon",
+      "aliases": [
+        "Chiffon"
+      ],
+      "clue": "Piratas Fire Tank"
+    },
+    {
+      "name": "Charlotte Cracker",
+      "aliases": [
+        "Cracker"
+      ],
+      "clue": "Piratas da Big Mom"
+    },
+    {
+      "name": "Charlotte Katakuri",
+      "aliases": [
+        "Katakuri"
+      ],
+      "clue": "Piratas da Big Mom"
+    },
+    {
+      "name": "Charlotte Linlin",
+      "aliases": [
+        "Big Mom",
+        "Linlin"
+      ],
+      "clue": "Yonkou"
+    },
+    {
+      "name": "Charlotte Lola",
+      "aliases": [
+        "Lola"
+      ],
+      "clue": "Piratas Rolling"
+    },
+    {
+      "name": "Charlotte Perospero",
+      "aliases": [
+        "Perospero"
+      ],
+      "clue": "Piratas da Big Mom"
+    },
+    {
+      "name": "Charlotte Pudding",
+      "aliases": [
+        "Pudding"
+      ],
+      "clue": "Piratas da Big Mom"
+    },
+    {
+      "name": "Charlotte Smoothie",
+      "aliases": [
+        "Smoothie"
+      ],
+      "clue": "Piratas da Big Mom"
+    },
+    {
+      "name": "Crocodile",
+      "aliases": [
+        "Mr 0"
+      ],
+      "clue": "Cross Guild"
+    },
+    {
+      "name": "Crocus",
+      "clue": "Piratas do Roger"
+    },
+    {
+      "name": "Dalton",
+      "clue": "Drum"
+    },
+    {
+      "name": "Daz Bonez",
+      "aliases": [
+        "Mr 1"
+      ],
+      "clue": "Cross Guild"
+    },
+    {
+      "name": "Denjiro",
+      "aliases": [
+        "Kyoshiro"
+      ],
+      "clue": "Wano"
+    },
+    {
+      "name": "Diamante",
+      "clue": "Família Donquixote"
+    },
+    {
+      "name": "Doc Q",
+      "clue": "Piratas do Barba Negra"
+    },
+    {
+      "name": "Don Krieg",
+      "aliases": [
+        "Krieg"
+      ],
+      "clue": "Piratas do Krieg"
+    },
+    {
+      "name": "Donquixote Doflamingo",
+      "aliases": [
+        "Doflamingo",
+        "Joker"
+      ],
+      "clue": "Família Donquixote"
+    },
+    {
+      "name": "Donquixote Rosinante",
+      "aliases": [
+        "Corazon",
+        "Rosinante"
+      ],
+      "clue": "Marinha"
+    },
+    {
+      "name": "Dorry",
+      "clue": "Elbaf"
+    },
+    {
+      "name": "Dracule Mihawk",
+      "aliases": [
+        "Mihawk"
+      ],
+      "clue": "Cross Guild"
+    },
+    {
+      "name": "Edward Newgate",
+      "aliases": [
+        "Barba Branca",
+        "Newgate"
+      ],
+      "clue": "Piratas do Barba Branca"
+    },
+    {
+      "name": "Edward Weevil",
+      "aliases": [
+        "Weevil"
+      ],
+      "clue": "Shichibukai"
+    },
+    {
+      "name": "Emporio Ivankov",
+      "aliases": [
+        "Ivankov"
+      ],
+      "clue": "Exército Revolucionário"
+    },
+    {
+      "name": "Enel",
+      "clue": "Skypiea"
+    },
+    {
+      "name": "Ethanbaron V. Nusjuro",
+      "aliases": [
+        "Nusjuro"
+      ],
+      "clue": "Gorosei"
+    },
+    {
+      "name": "Eustass Kid",
+      "aliases": [
+        "Kid"
+      ],
+      "clue": "Piratas Kid"
+    },
+    {
+      "name": "Figarland Garling",
+      "aliases": [
+        "Garling"
+      ],
+      "clue": "Cavaleiros Sagrados"
+    },
+    {
+      "name": "Fisher Tiger",
+      "clue": "Piratas do Sol"
+    },
+    {
+      "name": "Foxy",
+      "clue": "Piratas do Foxy"
+    },
+    {
+      "name": "Franky",
+      "aliases": [
+        "Cutty Flam"
+      ],
+      "clue": "Chapéus de Palha"
+    },
+    {
+      "name": "Galdino",
+      "aliases": [
+        "Mr 3"
+      ],
+      "clue": "Cross Guild"
+    },
+    {
+      "name": "Gan Fall",
+      "clue": "Skypiea"
+    },
+    {
+      "name": "Gecko Moria",
+      "aliases": [
+        "Moria"
+      ],
+      "clue": "Thriller Bark"
+    },
+    {
+      "name": "Gol D. Roger",
+      "aliases": [
+        "Roger",
+        "Gold Roger"
+      ],
+      "clue": "Piratas do Roger"
+    },
+    {
+      "name": "Hack",
+      "clue": "Exército Revolucionário"
+    },
+    {
+      "name": "Hajrudin",
+      "clue": "Grande Frota do Chapéu de Palha"
+    },
+    {
+      "name": "Hannyabal",
+      "clue": "Impel Down"
+    },
+    {
+      "name": "Hatchan",
+      "aliases": [
+        "Hachi"
+      ],
+      "clue": "Piratas do Arlong"
+    },
+    {
+      "name": "Helmeppo",
+      "clue": "Marinha"
+    },
+    {
+      "name": "Hina",
+      "clue": "Marinha"
+    },
+    {
+      "name": "Hiriluk",
+      "aliases": [
+        "Dr Hiriluk"
+      ],
+      "clue": "Drum"
+    },
+    {
+      "name": "Hody Jones",
+      "aliases": [
+        "Hody"
+      ],
+      "clue": "Novos Piratas Homens-Peixe"
+    },
+    {
+      "name": "Hogback",
+      "aliases": [
+        "Dr Hogback"
+      ],
+      "clue": "Thriller Bark"
+    },
+    {
+      "name": "Iceburg",
+      "clue": "Water 7"
+    },
+    {
+      "name": "Imu",
+      "clue": "Governo Mundial"
+    },
+    {
+      "name": "Inazuma",
+      "clue": "Exército Revolucionário"
+    },
+    {
+      "name": "Inuarashi",
+      "clue": "Zou"
+    },
+    {
+      "name": "Issho",
+      "aliases": [
+        "Fujitora"
+      ],
+      "clue": "Marinha"
+    },
+    {
+      "name": "Jabra",
+      "clue": "CP9"
+    },
+    {
+      "name": "Jack",
+      "clue": "Piratas das Feras"
+    },
+    {
+      "name": "Jaguar D. Saul",
+      "aliases": [
+        "Saul"
+      ],
+      "clue": "Marinha"
+    },
+    {
+      "name": "Jaygarcia Saturn",
+      "aliases": [
+        "Saturn"
+      ],
+      "clue": "Gorosei"
+    },
+    {
+      "name": "Jesus Burgess",
+      "aliases": [
+        "Burgess"
+      ],
+      "clue": "Piratas do Barba Negra"
+    },
+    {
+      "name": "Jewelry Bonney",
+      "aliases": [
+        "Bonney"
+      ],
+      "clue": "Piratas Bonney"
+    },
+    {
+      "name": "Jinbe",
+      "aliases": [
+        "Jimbei"
+      ],
+      "clue": "Chapéus de Palha"
+    },
+    {
+      "name": "Jozu",
+      "clue": "Piratas do Barba Branca"
+    },
+    {
+      "name": "Kaku",
+      "clue": "CP0"
+    },
+    {
+      "name": "Kalifa",
+      "clue": "CP0"
+    },
+    {
+      "name": "Kanjuro",
+      "clue": "Wano"
+    },
+    {
+      "name": "Karasu",
+      "clue": "Exército Revolucionário"
+    },
+    {
+      "name": "Karoo",
+      "clue": "Alabasta"
+    },
+    {
+      "name": "Kawamatsu",
+      "clue": "Wano"
+    },
+    {
+      "name": "Kaya",
+      "clue": "East Blue"
+    },
+    {
+      "name": "Kikunojo",
+      "aliases": [
+        "Kiku",
+        "Okiku"
+      ],
+      "clue": "Wano"
+    },
+    {
+      "name": "Killer",
+      "clue": "Piratas Kid"
+    },
+    {
+      "name": "Kin'emon",
+      "aliases": [
+        "Kinemon"
+      ],
+      "clue": "Wano"
+    },
+    {
+      "name": "King",
+      "aliases": [
+        "Alber"
+      ],
+      "clue": "Piratas das Feras"
+    },
+    {
+      "name": "Koala",
+      "clue": "Exército Revolucionário"
+    },
+    {
+      "name": "Koby",
+      "aliases": [
+        "Coby"
+      ],
+      "clue": "Marinha"
+    },
+    {
+      "name": "Kokoro",
+      "clue": "Water 7"
+    },
+    {
+      "name": "Kong",
+      "clue": "Governo Mundial"
+    },
+    {
+      "name": "Kozuki Hiyori",
+      "aliases": [
+        "Hiyori",
+        "Komurasaki"
+      ],
+      "clue": "Wano"
+    },
+    {
+      "name": "Kozuki Momonosuke",
+      "aliases": [
+        "Momonosuke"
+      ],
+      "clue": "Wano"
+    },
+    {
+      "name": "Kozuki Oden",
+      "aliases": [
+        "Oden"
+      ],
+      "clue": "Piratas do Barba Branca"
+    },
+    {
+      "name": "Kozuki Toki",
+      "aliases": [
+        "Toki"
+      ],
+      "clue": "Wano"
+    },
+    {
+      "name": "Kureha",
+      "aliases": [
+        "Dra Kureha"
+      ],
+      "clue": "Drum"
+    },
+    {
+      "name": "Kuro",
+      "aliases": [
+        "Klahadore"
+      ],
+      "clue": "Piratas Black Cat"
+    },
+    {
+      "name": "Kuroobi",
+      "clue": "Piratas do Arlong"
+    },
+    {
+      "name": "Kurozumi Orochi",
+      "aliases": [
+        "Orochi"
+      ],
+      "clue": "Wano"
+    },
+    {
+      "name": "Kuzan",
+      "aliases": [
+        "Aokiji"
+      ],
+      "clue": "Piratas do Barba Negra"
+    },
+    {
+      "name": "Kyros",
+      "clue": "Dressrosa"
+    },
+    {
+      "name": "Laboon",
+      "clue": "Grand Line"
+    },
+    {
+      "name": "Laffitte",
+      "clue": "Piratas do Barba Negra"
+    },
+    {
+      "name": "Leo",
+      "clue": "Grande Frota do Chapéu de Palha"
+    },
+    {
+      "name": "Lilith",
+      "clue": "Egghead"
+    },
+    {
+      "name": "Lindbergh",
+      "clue": "Exército Revolucionário"
+    },
+    {
+      "name": "Lucky Roux",
+      "clue": "Piratas do Ruivo"
+    },
+    {
+      "name": "Magellan",
+      "clue": "Impel Down"
+    },
+    {
+      "name": "Marco",
+      "clue": "Piratas do Barba Branca"
+    },
+    {
+      "name": "Marcus Mars",
+      "aliases": [
+        "Mars"
+      ],
+      "clue": "Gorosei"
+    },
+    {
+      "name": "Marshall D. Teach",
+      "aliases": [
+        "Barba Negra",
+        "Teach"
+      ],
+      "clue": "Yonkou"
+    },
+    {
+      "name": "Monet",
+      "clue": "Família Donquixote"
+    },
+    {
+      "name": "Monkey D. Dragon",
+      "aliases": [
+        "Dragon"
+      ],
+      "clue": "Exército Revolucionário"
+    },
+    {
+      "name": "Monkey D. Garp",
+      "aliases": [
+        "Garp"
+      ],
+      "clue": "Marinha"
+    },
+    {
+      "name": "Monkey D. Luffy",
+      "aliases": [
+        "Luffy",
+        "Ruffy"
+      ],
+      "clue": "Chapéus de Palha"
+    },
+    {
+      "name": "Mont Blanc Cricket",
+      "aliases": [
+        "Cricket"
+      ],
+      "clue": "Jaya"
+    },
+    {
+      "name": "Mont Blanc Noland",
+      "aliases": [
+        "Noland"
+      ],
+      "clue": "North Blue"
+    },
+    {
+      "name": "Morley",
+      "clue": "Exército Revolucionário"
+    },
+    {
+      "name": "Nami",
+      "clue": "Chapéus de Palha"
+    },
+    {
+      "name": "Nefertari Cobra",
+      "aliases": [
+        "Cobra"
+      ],
+      "clue": "Alabasta"
+    },
+    {
+      "name": "Nefertari Vivi",
+      "aliases": [
+        "Vivi"
+      ],
+      "clue": "Alabasta"
+    },
+    {
+      "name": "Nekomamushi",
+      "clue": "Zou"
+    },
+    {
+      "name": "Neptune",
+      "aliases": [
+        "Rei Netuno"
+      ],
+      "clue": "Ilha dos Homens-Peixe"
+    },
+    {
+      "name": "Nico Robin",
+      "aliases": [
+        "Robin"
+      ],
+      "clue": "Chapéus de Palha"
+    },
+    {
+      "name": "Oars",
+      "clue": "Thriller Bark"
+    },
+    {
+      "name": "Otohime",
+      "aliases": [
+        "Rainha Otohime"
+      ],
+      "clue": "Ilha dos Homens-Peixe"
+    },
+    {
+      "name": "Pedro",
+      "clue": "Zou"
+    },
+    {
+      "name": "Pekoms",
+      "clue": "Piratas da Big Mom"
+    },
+    {
+      "name": "Pell",
+      "clue": "Alabasta"
+    },
+    {
+      "name": "Perona",
+      "clue": "Thriller Bark"
+    },
+    {
+      "name": "Pica",
+      "clue": "Família Donquixote"
+    },
+    {
+      "name": "Portgas D. Ace",
+      "aliases": [
+        "Ace"
+      ],
+      "clue": "Piratas do Barba Branca"
+    },
+    {
+      "name": "Queen",
+      "clue": "Piratas das Feras"
+    },
+    {
+      "name": "Raizo",
+      "clue": "Wano"
+    },
+    {
+      "name": "Rebecca",
+      "clue": "Dressrosa"
+    },
+    {
+      "name": "Rob Lucci",
+      "aliases": [
+        "Lucci"
+      ],
+      "clue": "CP0"
+    },
+    {
+      "name": "Rocks D. Xebec",
+      "aliases": [
+        "Xebec"
+      ],
+      "clue": "Piratas Rocks"
+    },
+    {
+      "name": "Roronoa Zoro",
+      "aliases": [
+        "Zoro"
+      ],
+      "clue": "Chapéus de Palha"
+    },
+    {
+      "name": "Ryuma",
+      "clue": "Wano"
+    },
+    {
+      "name": "Sabo",
+      "clue": "Exército Revolucionário"
+    },
+    {
+      "name": "Sai",
+      "clue": "Grande Frota do Chapéu de Palha"
+    },
+    {
+      "name": "Sakazuki",
+      "aliases": [
+        "Akainu"
+      ],
+      "clue": "Marinha"
+    },
+    {
+      "name": "Sanji",
+      "aliases": [
+        "Vinsmoke Sanji"
+      ],
+      "clue": "Chapéus de Palha"
+    },
+    {
+      "name": "Sanjuan Wolf",
+      "clue": "Piratas do Barba Negra"
+    },
+    {
+      "name": "Scopper Gaban",
+      "aliases": [
+        "Gaban"
+      ],
+      "clue": "Piratas do Roger"
+    },
+    {
+      "name": "Scratchmen Apoo",
+      "aliases": [
+        "Apoo"
+      ],
+      "clue": "Piratas On Air"
+    },
+    {
+      "name": "Sengoku",
+      "clue": "Marinha"
+    },
+    {
+      "name": "Señor Pink",
+      "aliases": [
+        "Senor Pink"
+      ],
+      "clue": "Família Donquixote"
+    },
+    {
+      "name": "Sentomaru",
+      "clue": "Marinha"
+    },
+    {
+      "name": "Shakuyaku",
+      "aliases": [
+        "Shakky"
+      ],
+      "clue": "Sabaody"
+    },
+    {
+      "name": "Shanks",
+      "aliases": [
+        "Ruivo"
+      ],
+      "clue": "Yonkou"
+    },
+    {
+      "name": "Shepherd Ju Peter",
+      "aliases": [
+        "Ju Peter"
+      ],
+      "clue": "Gorosei"
+    },
+    {
+      "name": "Shiki",
+      "clue": "Piratas do Leão Dourado"
+    },
+    {
+      "name": "Shirahoshi",
+      "clue": "Ilha dos Homens-Peixe"
+    },
+    {
+      "name": "Shiryu",
+      "clue": "Piratas do Barba Negra"
+    },
+    {
+      "name": "Silvers Rayleigh",
+      "aliases": [
+        "Rayleigh"
+      ],
+      "clue": "Piratas do Roger"
+    },
+    {
+      "name": "Smoker",
+      "clue": "Marinha"
+    },
+    {
+      "name": "Spandam",
+      "clue": "CP9"
+    },
+    {
+      "name": "Stussy",
+      "clue": "CP0"
+    },
+    {
+      "name": "Sugar",
+      "clue": "Família Donquixote"
+    },
+    {
+      "name": "Tama",
+      "aliases": [
+        "Otama"
+      ],
+      "clue": "Wano"
+    },
+    {
+      "name": "Tashigi",
+      "clue": "Marinha"
+    },
+    {
+      "name": "Tony Tony Chopper",
+      "aliases": [
+        "Chopper"
+      ],
+      "clue": "Chapéus de Palha"
+    },
+    {
+      "name": "Topman Warcury",
+      "aliases": [
+        "Warcury"
+      ],
+      "clue": "Gorosei"
+    },
+    {
+      "name": "Trafalgar D. Water Law",
+      "aliases": [
+        "Law",
+        "Trafalgar Law"
+      ],
+      "clue": "Piratas Heart"
+    },
+    {
+      "name": "Trebol",
+      "clue": "Família Donquixote"
+    },
+    {
+      "name": "Tsuru",
+      "clue": "Marinha"
+    },
+    {
+      "name": "Ulti",
+      "clue": "Piratas das Feras"
+    },
+    {
+      "name": "Urouge",
+      "clue": "Piratas Fallen Monk"
+    },
+    {
+      "name": "Usopp",
+      "aliases": [
+        "Sogeking"
+      ],
+      "clue": "Chapéus de Palha"
+    },
+    {
+      "name": "Van Augur",
+      "clue": "Piratas do Barba Negra"
+    },
+    {
+      "name": "Vander Decken IX",
+      "aliases": [
+        "Vander Decken"
+      ],
+      "clue": "Piratas Voadores"
+    },
+    {
+      "name": "Vasco Shot",
+      "clue": "Piratas do Barba Negra"
+    },
+    {
+      "name": "Vegapunk",
+      "aliases": [
+        "Dr Vegapunk"
+      ],
+      "clue": "Governo Mundial"
+    },
+    {
+      "name": "Vergo",
+      "clue": "Família Donquixote"
+    },
+    {
+      "name": "Vinsmoke Ichiji",
+      "aliases": [
+        "Ichiji"
+      ],
+      "clue": "Germa 66"
+    },
+    {
+      "name": "Vinsmoke Judge",
+      "aliases": [
+        "Judge"
+      ],
+      "clue": "Germa 66"
+    },
+    {
+      "name": "Vinsmoke Niji",
+      "aliases": [
+        "Niji"
+      ],
+      "clue": "Germa 66"
+    },
+    {
+      "name": "Vinsmoke Reiju",
+      "aliases": [
+        "Reiju"
+      ],
+      "clue": "Germa 66"
+    },
+    {
+      "name": "Vinsmoke Yonji",
+      "aliases": [
+        "Yonji"
+      ],
+      "clue": "Germa 66"
+    },
+    {
+      "name": "Viola",
+      "clue": "Dressrosa"
+    },
+    {
+      "name": "Vista",
+      "clue": "Piratas do Barba Branca"
+    },
+    {
+      "name": "Wapol",
+      "clue": "Drum"
+    },
+    {
+      "name": "Who's-Who",
+      "aliases": [
+        "Whos Who"
+      ],
+      "clue": "Piratas das Feras"
+    },
+    {
+      "name": "Wyper",
+      "clue": "Skypiea"
+    },
+    {
+      "name": "X Drake",
+      "aliases": [
+        "Drake"
+      ],
+      "clue": "Marinha"
+    },
+    {
+      "name": "Yamato",
+      "clue": "Wano"
+    },
+    {
+      "name": "Yasopp",
+      "clue": "Piratas do Ruivo"
+    },
+    {
+      "name": "Zeff",
+      "aliases": [
+        "Perna Vermelha"
+      ],
+      "clue": "Baratie"
+    },
+    {
+      "name": "Zunesha",
+      "clue": "Zou"
+    }
+  ]
+}

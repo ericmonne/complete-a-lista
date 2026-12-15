@@ -1,0 +1,1384 @@
+{
+  "slug": "200-filmes-anos-1970",
+  "title": "Filmes dos anos 1970",
+  "category": "Cinema",
+  "subcategory": "Filmes",
+  "language": "pt",
+  "yearsLabel": "Ano",
+  "description": "Filmes clássicos e marcantes do cinema lançados entre 1970 e 1979, com ano de estreia original e títulos em português e no original.",
+  "tags": [
+    "cinema",
+    "filmes",
+    "anos 1970",
+    "decadas"
+  ],
+  "items": [
+    {
+      "name": "007 - O Espião que Me Amava",
+      "years": "1977",
+      "aliases": [
+        "The Spy Who Loved Me"
+      ]
+    },
+    {
+      "name": "007 - Os Diamantes São Eternos",
+      "years": "1971",
+      "aliases": [
+        "Diamonds Are Forever"
+      ]
+    },
+    {
+      "name": "007 - Viva e Deixe Morrer",
+      "years": "1973",
+      "aliases": [
+        "Live and Let Die"
+      ]
+    },
+    {
+      "name": "007 contra o Foguete da Morte",
+      "years": "1979",
+      "aliases": [
+        "Moonraker"
+      ]
+    },
+    {
+      "name": "007 contra o Homem com a Pistola de Ouro",
+      "years": "1974",
+      "aliases": [
+        "The Man with the Golden Gun"
+      ]
+    },
+    {
+      "name": "A Árvore dos Tamancos",
+      "years": "1978",
+      "aliases": [
+        "L'albero degli zoccoli",
+        "The Tree of Wooden Clogs"
+      ]
+    },
+    {
+      "name": "A Batalha do Chile",
+      "years": "1975",
+      "aliases": [
+        "La batalla de Chile"
+      ]
+    },
+    {
+      "name": "A Conversação",
+      "years": "1974",
+      "aliases": [
+        "The Conversation"
+      ]
+    },
+    {
+      "name": "A Dama do Lotação",
+      "years": "1978",
+      "aliases": [
+        "Lady on the Bus"
+      ]
+    },
+    {
+      "name": "A Fantástica Fábrica de Chocolate",
+      "years": "1971",
+      "aliases": [
+        "Willy Wonka & the Chocolate Factory"
+      ]
+    },
+    {
+      "name": "A Filha de Ryan",
+      "years": "1970",
+      "aliases": [
+        "Ryan's Daughter"
+      ]
+    },
+    {
+      "name": "A Garota do Adeus",
+      "years": "1977",
+      "aliases": [
+        "The Goodbye Girl"
+      ]
+    },
+    {
+      "name": "A Mãe e a Puta",
+      "years": "1973",
+      "aliases": [
+        "La Maman et la Putain",
+        "The Mother and the Whore"
+      ]
+    },
+    {
+      "name": "A Mulher Nota 10",
+      "years": "1979",
+      "aliases": [
+        "10"
+      ]
+    },
+    {
+      "name": "A Noite Americana",
+      "years": "1973",
+      "aliases": [
+        "La Nuit américaine",
+        "Day for Night"
+      ]
+    },
+    {
+      "name": "A Pantera Cor-de-Rosa Ataca Novamente",
+      "years": "1976",
+      "aliases": [
+        "The Pink Panther Strikes Again"
+      ]
+    },
+    {
+      "name": "A Profecia",
+      "years": "1976",
+      "aliases": [
+        "The Omen"
+      ]
+    },
+    {
+      "name": "A Síndrome da China",
+      "years": "1979",
+      "aliases": [
+        "The China Syndrome"
+      ]
+    },
+    {
+      "name": "A Última Sessão de Cinema",
+      "years": "1971",
+      "aliases": [
+        "The Last Picture Show"
+      ]
+    },
+    {
+      "name": "A Vida de Brian",
+      "years": "1979",
+      "aliases": [
+        "Monty Python's Life of Brian",
+        "Life of Brian"
+      ]
+    },
+    {
+      "name": "A Vingança da Pantera Cor-de-Rosa",
+      "years": "1978",
+      "aliases": [
+        "Revenge of the Pink Panther"
+      ]
+    },
+    {
+      "name": "Aeroporto",
+      "years": "1970",
+      "aliases": [
+        "Airport"
+      ]
+    },
+    {
+      "name": "Agarre-me Se Puderes",
+      "years": "1977",
+      "aliases": [
+        "Smokey and the Bandit"
+      ]
+    },
+    {
+      "name": "Aguirre, a Cólera dos Deuses",
+      "years": "1972",
+      "aliases": [
+        "Aguirre, der Zorn Gottes",
+        "Aguirre, the Wrath of God"
+      ]
+    },
+    {
+      "name": "Alice nas Cidades",
+      "years": "1974",
+      "aliases": [
+        "Alice in den Städten",
+        "Alice in the Cities"
+      ]
+    },
+    {
+      "name": "Alice Não Mora Mais Aqui",
+      "years": "1974",
+      "aliases": [
+        "Alice Doesn't Live Here Anymore"
+      ]
+    },
+    {
+      "name": "Alien, o Oitavo Passageiro",
+      "years": "1979",
+      "aliases": [
+        "Alien"
+      ]
+    },
+    {
+      "name": "All That Jazz - O Show Deve Continuar",
+      "years": "1979",
+      "aliases": [
+        "All That Jazz"
+      ]
+    },
+    {
+      "name": "Alta Ansiedade",
+      "years": "1977",
+      "aliases": [
+        "High Anxiety"
+      ]
+    },
+    {
+      "name": "Amarcord",
+      "years": "1973",
+      "aliases": []
+    },
+    {
+      "name": "Amargo Regresso",
+      "years": "1978",
+      "aliases": [
+        "Coming Home"
+      ]
+    },
+    {
+      "name": "Apocalypse Now",
+      "years": "1979",
+      "aliases": []
+    },
+    {
+      "name": "Aquele Obscuro Objeto do Desejo",
+      "years": "1977",
+      "aliases": [
+        "Cet obscur objet du désir",
+        "That Obscure Object of Desire"
+      ]
+    },
+    {
+      "name": "Aristogatas",
+      "years": "1970",
+      "aliases": [
+        "The Aristocats"
+      ]
+    },
+    {
+      "name": "Assassinato no Expresso do Oriente",
+      "years": "1974",
+      "aliases": [
+        "Murder on the Orient Express"
+      ]
+    },
+    {
+      "name": "Banzé no Oeste",
+      "years": "1974",
+      "aliases": [
+        "Blazing Saddles"
+      ]
+    },
+    {
+      "name": "Barry Lyndon",
+      "years": "1975",
+      "aliases": []
+    },
+    {
+      "name": "Bernardo e Bianca",
+      "years": "1977",
+      "aliases": [
+        "The Rescuers"
+      ]
+    },
+    {
+      "name": "Bye Bye Brasil",
+      "years": "1979",
+      "aliases": []
+    },
+    {
+      "name": "Cabaret",
+      "years": "1972",
+      "aliases": []
+    },
+    {
+      "name": "Caminhos Perigosos",
+      "years": "1973",
+      "aliases": [
+        "Mean Streets"
+      ]
+    },
+    {
+      "name": "Carrie, a Estranha",
+      "years": "1976",
+      "aliases": [
+        "Carrie"
+      ]
+    },
+    {
+      "name": "Céline e Julie Vão de Barco",
+      "years": "1974",
+      "aliases": [
+        "Céline et Julie vont en bateau",
+        "Celine and Julie Go Boating"
+      ]
+    },
+    {
+      "name": "Chinatown",
+      "years": "1974",
+      "aliases": []
+    },
+    {
+      "name": "Cinco Peças Fáceis",
+      "years": "1970",
+      "aliases": [
+        "Five Easy Pieces"
+      ]
+    },
+    {
+      "name": "Clube dos Cafajestes",
+      "years": "1978",
+      "aliases": [
+        "National Lampoon's Animal House",
+        "Animal House"
+      ]
+    },
+    {
+      "name": "Contatos Imediatos do Terceiro Grau",
+      "years": "1977",
+      "aliases": [
+        "Close Encounters of the Third Kind"
+      ]
+    },
+    {
+      "name": "Corações e Mentes",
+      "years": "1974",
+      "aliases": [
+        "Hearts and Minds"
+      ]
+    },
+    {
+      "name": "Corrida da Morte - Ano 2000",
+      "years": "1975",
+      "aliases": [
+        "Death Race 2000"
+      ]
+    },
+    {
+      "name": "Corrida Silenciosa",
+      "years": "1972",
+      "aliases": [
+        "Silent Running"
+      ]
+    },
+    {
+      "name": "De Volta ao Planeta dos Macacos",
+      "years": "1970",
+      "aliases": [
+        "Beneath the Planet of the Apes"
+      ]
+    },
+    {
+      "name": "Dersu Uzala",
+      "years": "1975",
+      "aliases": []
+    },
+    {
+      "name": "Desejo de Matar",
+      "years": "1974",
+      "aliases": [
+        "Death Wish"
+      ]
+    },
+    {
+      "name": "Despertar dos Mortos",
+      "years": "1978",
+      "aliases": [
+        "Dawn of the Dead",
+        "O Despertar dos Mortos"
+      ]
+    },
+    {
+      "name": "Dias de Paraíso",
+      "years": "1978",
+      "aliases": [
+        "Days of Heaven"
+      ]
+    },
+    {
+      "name": "Domingo, Maldito Domingo",
+      "years": "1971",
+      "aliases": [
+        "Sunday Bloody Sunday"
+      ]
+    },
+    {
+      "name": "Dona Flor e Seus Dois Maridos",
+      "years": "1976",
+      "aliases": []
+    },
+    {
+      "name": "El Topo",
+      "years": "1970",
+      "aliases": []
+    },
+    {
+      "name": "Encurralado",
+      "years": "1971",
+      "aliases": [
+        "Duel"
+      ]
+    },
+    {
+      "name": "Ensina-Me a Viver",
+      "years": "1971",
+      "aliases": [
+        "Harold and Maude"
+      ]
+    },
+    {
+      "name": "Eraserhead",
+      "years": "1977",
+      "aliases": []
+    },
+    {
+      "name": "Esposas em Conflito",
+      "years": "1975",
+      "aliases": [
+        "The Stepford Wives",
+        "As Esposas de Stepford"
+      ]
+    },
+    {
+      "name": "Frenesi",
+      "years": "1972",
+      "aliases": [
+        "Frenzy"
+      ]
+    },
+    {
+      "name": "Fuga do Planeta dos Macacos",
+      "years": "1971",
+      "aliases": [
+        "Escape from the Planet of the Apes"
+      ]
+    },
+    {
+      "name": "Fuga do Século 23",
+      "years": "1976",
+      "aliases": [
+        "Logan's Run"
+      ]
+    },
+    {
+      "name": "Gimme Shelter",
+      "years": "1970",
+      "aliases": []
+    },
+    {
+      "name": "Golpe de Mestre",
+      "years": "1973",
+      "aliases": [
+        "The Sting"
+      ]
+    },
+    {
+      "name": "Gritos e Sussurros",
+      "years": "1972",
+      "aliases": [
+        "Viskningar och rop",
+        "Cries and Whispers"
+      ]
+    },
+    {
+      "name": "Halloween: A Noite do Terror",
+      "years": "1978",
+      "aliases": [
+        "Halloween"
+      ]
+    },
+    {
+      "name": "Inferno na Torre",
+      "years": "1974",
+      "aliases": [
+        "The Towering Inferno"
+      ]
+    },
+    {
+      "name": "Invasores de Corpos",
+      "years": "1978",
+      "aliases": [
+        "Invasion of the Body Snatchers"
+      ]
+    },
+    {
+      "name": "Inverno de Sangue em Veneza",
+      "years": "1973",
+      "aliases": [
+        "Don't Look Now"
+      ]
+    },
+    {
+      "name": "Iracema: Uma Transa Amazônica",
+      "years": "1975",
+      "aliases": []
+    },
+    {
+      "name": "Jeanne Dielman",
+      "years": "1975",
+      "aliases": [
+        "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles"
+      ]
+    },
+    {
+      "name": "Jeremiah Johnson",
+      "years": "1972",
+      "aliases": [
+        "Mais Forte que a Vingança"
+      ]
+    },
+    {
+      "name": "Jesus Cristo Superstar",
+      "years": "1973",
+      "aliases": [
+        "Jesus Christ Superstar"
+      ]
+    },
+    {
+      "name": "Julia",
+      "years": "1977",
+      "aliases": []
+    },
+    {
+      "name": "Klute - O Passado Condena",
+      "years": "1971",
+      "aliases": [
+        "Klute"
+      ]
+    },
+    {
+      "name": "Kramer vs. Kramer",
+      "years": "1979",
+      "aliases": []
+    },
+    {
+      "name": "Lacombe Lucien",
+      "years": "1974",
+      "aliases": []
+    },
+    {
+      "name": "Laranja Mecânica",
+      "years": "1971",
+      "aliases": [
+        "A Clockwork Orange"
+      ]
+    },
+    {
+      "name": "Loucuras de Verão",
+      "years": "1973",
+      "aliases": [
+        "American Graffiti"
+      ]
+    },
+    {
+      "name": "Love Story - Uma História de Amor",
+      "years": "1970",
+      "aliases": [
+        "Love Story"
+      ]
+    },
+    {
+      "name": "Lua de Papel",
+      "years": "1973",
+      "aliases": [
+        "Paper Moon"
+      ]
+    },
+    {
+      "name": "Lúcio Flávio, o Passageiro da Agonia",
+      "years": "1977",
+      "aliases": []
+    },
+    {
+      "name": "M.A.S.H.",
+      "years": "1970",
+      "aliases": []
+    },
+    {
+      "name": "Mad Max",
+      "years": "1979",
+      "aliases": []
+    },
+    {
+      "name": "Manhattan",
+      "years": "1979",
+      "aliases": []
+    },
+    {
+      "name": "McCabe & Mrs. Miller",
+      "years": "1971",
+      "aliases": [
+        "Quando os Homens São Homens"
+      ]
+    },
+    {
+      "name": "Monty Python em Busca do Cálice Sagrado",
+      "years": "1975",
+      "aliases": [
+        "Monty Python and the Holy Grail"
+      ]
+    },
+    {
+      "name": "Morte em Veneza",
+      "years": "1971",
+      "aliases": [
+        "Morte a Venezia",
+        "Death in Venice"
+      ]
+    },
+    {
+      "name": "Morte no Nilo",
+      "years": "1978",
+      "aliases": [
+        "Death on the Nile"
+      ]
+    },
+    {
+      "name": "Muito Além do Jardim",
+      "years": "1979",
+      "aliases": [
+        "Being There"
+      ]
+    },
+    {
+      "name": "Nashville",
+      "years": "1975",
+      "aliases": []
+    },
+    {
+      "name": "Noivo Neurótico, Noiva Nervosa",
+      "years": "1977",
+      "aliases": [
+        "Annie Hall"
+      ]
+    },
+    {
+      "name": "Nos Tempos da Brilhantina",
+      "years": "1978",
+      "aliases": [
+        "Grease"
+      ]
+    },
+    {
+      "name": "Nosferatu, o Vampiro da Noite",
+      "years": "1979",
+      "aliases": [
+        "Nosferatu: Phantom der Nacht",
+        "Nosferatu the Vampyre"
+      ]
+    },
+    {
+      "name": "Novecento",
+      "years": "1976",
+      "aliases": [
+        "1900"
+      ]
+    },
+    {
+      "name": "O Amor à Tarde",
+      "years": "1972",
+      "aliases": [
+        "L'Amour l'après-midi",
+        "Love in the Afternoon"
+      ]
+    },
+    {
+      "name": "O Campeão",
+      "years": "1979",
+      "aliases": [
+        "The Champ"
+      ]
+    },
+    {
+      "name": "O Casamento de Maria Braun",
+      "years": "1978",
+      "aliases": [
+        "Die Ehe der Maria Braun",
+        "The Marriage of Maria Braun"
+      ]
+    },
+    {
+      "name": "O Cavaleiro Elétrico",
+      "years": "1979",
+      "aliases": [
+        "The Electric Horseman"
+      ]
+    },
+    {
+      "name": "O Céu Pode Esperar",
+      "years": "1978",
+      "aliases": [
+        "Heaven Can Wait"
+      ]
+    },
+    {
+      "name": "O Conformista",
+      "years": "1970",
+      "aliases": [
+        "Il conformista",
+        "The Conformist"
+      ]
+    },
+    {
+      "name": "O Destino do Poseidon",
+      "years": "1972",
+      "aliases": [
+        "The Poseidon Adventure"
+      ]
+    },
+    {
+      "name": "O Discreto Charme da Burguesia",
+      "years": "1972",
+      "aliases": [
+        "Le Charme discret de la bourgeoisie",
+        "The Discreet Charm of the Bourgeoisie"
+      ]
+    },
+    {
+      "name": "O Dorminhoco",
+      "years": "1973",
+      "aliases": [
+        "Sleeper"
+      ]
+    },
+    {
+      "name": "O Enigma de Kaspar Hauser",
+      "years": "1974",
+      "aliases": [
+        "Jeder für sich und Gott gegen alle"
+      ]
+    },
+    {
+      "name": "O Espelho",
+      "years": "1975",
+      "aliases": [
+        "Zerkalo",
+        "The Mirror"
+      ]
+    },
+    {
+      "name": "O Estranho Sem Nome",
+      "years": "1973",
+      "aliases": [
+        "High Plains Drifter"
+      ]
+    },
+    {
+      "name": "O Exorcista",
+      "years": "1973",
+      "aliases": [
+        "The Exorcist"
+      ]
+    },
+    {
+      "name": "O Expresso da Meia-Noite",
+      "years": "1978",
+      "aliases": [
+        "Midnight Express"
+      ]
+    },
+    {
+      "name": "O Fantasma da Liberdade",
+      "years": "1974",
+      "aliases": [
+        "Le Fantôme de la liberté",
+        "The Phantom of Liberty"
+      ]
+    },
+    {
+      "name": "O Fantasma do Paraíso",
+      "years": "1974",
+      "aliases": [
+        "Phantom of the Paradise"
+      ]
+    },
+    {
+      "name": "O Franco-Atirador",
+      "years": "1978",
+      "aliases": [
+        "The Deer Hunter"
+      ]
+    },
+    {
+      "name": "O Grande Gatsby",
+      "years": "1974",
+      "aliases": [
+        "The Great Gatsby"
+      ]
+    },
+    {
+      "name": "O Homem de Mármore",
+      "years": "1977",
+      "aliases": [
+        "Człowiek z marmuru",
+        "Man of Marble"
+      ]
+    },
+    {
+      "name": "O Homem de Palha",
+      "years": "1973",
+      "aliases": [
+        "The Wicker Man"
+      ]
+    },
+    {
+      "name": "O Homem que Caiu na Terra",
+      "years": "1976",
+      "aliases": [
+        "The Man Who Fell to Earth"
+      ]
+    },
+    {
+      "name": "O Homem que Queria Ser Rei",
+      "years": "1975",
+      "aliases": [
+        "The Man Who Would Be King"
+      ]
+    },
+    {
+      "name": "O Império dos Sentidos",
+      "years": "1976",
+      "aliases": [
+        "Ai no corrida",
+        "In the Realm of the Senses"
+      ]
+    },
+    {
+      "name": "O Inquilino",
+      "years": "1976",
+      "aliases": [
+        "Le Locataire",
+        "The Tenant"
+      ]
+    },
+    {
+      "name": "O Jardim dos Finzi-Contini",
+      "years": "1970",
+      "aliases": [
+        "Il giardino dei Finzi-Contini",
+        "The Garden of the Finzi-Continis"
+      ]
+    },
+    {
+      "name": "O Jovem Frankenstein",
+      "years": "1974",
+      "aliases": [
+        "Young Frankenstein"
+      ]
+    },
+    {
+      "name": "O Massacre da Serra Elétrica",
+      "years": "1974",
+      "aliases": [
+        "The Texas Chain Saw Massacre"
+      ]
+    },
+    {
+      "name": "O Medo Devora a Alma",
+      "years": "1974",
+      "aliases": [
+        "Angst essen Seele auf",
+        "Ali: Fear Eats the Soul"
+      ]
+    },
+    {
+      "name": "O Menino Selvagem",
+      "years": "1970",
+      "aliases": [
+        "L'Enfant sauvage",
+        "The Wild Child"
+      ]
+    },
+    {
+      "name": "O Mensageiro",
+      "years": "1971",
+      "aliases": [
+        "The Go-Between"
+      ]
+    },
+    {
+      "name": "O Pai Patrão",
+      "years": "1977",
+      "aliases": [
+        "Padre Padrone"
+      ]
+    },
+    {
+      "name": "O Pássaro das Plumas de Cristal",
+      "years": "1970",
+      "aliases": [
+        "L'uccello dalle piume di cristallo",
+        "The Bird with the Crystal Plumage"
+      ]
+    },
+    {
+      "name": "O Pequeno Príncipe",
+      "years": "1974",
+      "aliases": [
+        "The Little Prince"
+      ]
+    },
+    {
+      "name": "O Poderoso Chefão",
+      "years": "1972",
+      "aliases": [
+        "The Godfather"
+      ]
+    },
+    {
+      "name": "O Poderoso Chefão II",
+      "years": "1974",
+      "aliases": [
+        "The Godfather Part II",
+        "O Poderoso Chefão Parte II"
+      ]
+    },
+    {
+      "name": "O Que é que Há, Velhinho?",
+      "years": "1972",
+      "aliases": [
+        "What's Up, Doc?"
+      ]
+    },
+    {
+      "name": "O Retorno da Pantera Cor-de-Rosa",
+      "years": "1975",
+      "aliases": [
+        "The Return of the Pink Panther"
+      ]
+    },
+    {
+      "name": "O Sequestro do Metrô",
+      "years": "1974",
+      "aliases": [
+        "The Taking of Pelham One Two Three"
+      ]
+    },
+    {
+      "name": "O Tambor",
+      "years": "1979",
+      "aliases": [
+        "Die Blechtrommel",
+        "The Tin Drum"
+      ]
+    },
+    {
+      "name": "O Último Detalhe",
+      "years": "1973",
+      "aliases": [
+        "The Last Detail"
+      ]
+    },
+    {
+      "name": "O Último Golpe",
+      "years": "1974",
+      "aliases": [
+        "Thunderbolt and Lightfoot"
+      ]
+    },
+    {
+      "name": "O Último Pistoleiro",
+      "years": "1976",
+      "aliases": [
+        "The Shootist"
+      ]
+    },
+    {
+      "name": "O Último Tango em Paris",
+      "years": "1972",
+      "aliases": [
+        "Ultimo tango a Parigi",
+        "Last Tango in Paris"
+      ]
+    },
+    {
+      "name": "Operação Dragão",
+      "years": "1973",
+      "aliases": [
+        "Enter the Dragon"
+      ]
+    },
+    {
+      "name": "Operação França",
+      "years": "1971",
+      "aliases": [
+        "The French Connection"
+      ]
+    },
+    {
+      "name": "Operação França II",
+      "years": "1975",
+      "aliases": [
+        "French Connection II"
+      ]
+    },
+    {
+      "name": "Os Duelistas",
+      "years": "1977",
+      "aliases": [
+        "The Duellists"
+      ]
+    },
+    {
+      "name": "Os Embalos de Sábado à Noite",
+      "years": "1977",
+      "aliases": [
+        "Saturday Night Fever"
+      ]
+    },
+    {
+      "name": "Os Três Mosqueteiros",
+      "years": "1973",
+      "aliases": [
+        "The Three Musketeers"
+      ]
+    },
+    {
+      "name": "Papillon",
+      "years": "1973",
+      "aliases": []
+    },
+    {
+      "name": "Pat Garrett & Billy the Kid",
+      "years": "1973",
+      "aliases": []
+    },
+    {
+      "name": "Patton - Rebelde ou Herói?",
+      "years": "1970",
+      "aliases": [
+        "Patton"
+      ]
+    },
+    {
+      "name": "Pequeno Grande Homem",
+      "years": "1970",
+      "aliases": [
+        "Little Big Man"
+      ]
+    },
+    {
+      "name": "Performance",
+      "years": "1970",
+      "aliases": []
+    },
+    {
+      "name": "Perseguidor Implacável",
+      "years": "1971",
+      "aliases": [
+        "Dirty Harry"
+      ]
+    },
+    {
+      "name": "Picnic na Montanha Misteriosa",
+      "years": "1975",
+      "aliases": [
+        "Picnic at Hanging Rock"
+      ]
+    },
+    {
+      "name": "Profissão: Repórter",
+      "years": "1975",
+      "aliases": [
+        "Professione: reporter",
+        "The Passenger"
+      ]
+    },
+    {
+      "name": "Profondo Rosso",
+      "years": "1975",
+      "aliases": [
+        "Prelúdio para Matar",
+        "Deep Red"
+      ]
+    },
+    {
+      "name": "Rede de Intrigas",
+      "years": "1976",
+      "aliases": [
+        "Network"
+      ]
+    },
+    {
+      "name": "Robin Hood",
+      "years": "1973",
+      "aliases": []
+    },
+    {
+      "name": "Rocky II - A Revanche",
+      "years": "1979",
+      "aliases": [
+        "Rocky II"
+      ]
+    },
+    {
+      "name": "Rocky: Um Lutador",
+      "years": "1976",
+      "aliases": [
+        "Rocky"
+      ]
+    },
+    {
+      "name": "Salò ou os 120 Dias de Sodoma",
+      "years": "1975",
+      "aliases": [
+        "Salò, or the 120 Days of Sodom"
+      ]
+    },
+    {
+      "name": "São Bernardo",
+      "years": "1972",
+      "aliases": [
+        "S. Bernardo"
+      ]
+    },
+    {
+      "name": "Serpico",
+      "years": "1973",
+      "aliases": []
+    },
+    {
+      "name": "Shampoo",
+      "years": "1975",
+      "aliases": []
+    },
+    {
+      "name": "Sob o Domínio do Medo",
+      "years": "1971",
+      "aliases": [
+        "Straw Dogs"
+      ]
+    },
+    {
+      "name": "Solaris",
+      "years": "1972",
+      "aliases": [
+        "Solyaris"
+      ]
+    },
+    {
+      "name": "Sonata de Outono",
+      "years": "1978",
+      "aliases": [
+        "Höstsonaten",
+        "Autumn Sonata"
+      ]
+    },
+    {
+      "name": "Soylent Green",
+      "years": "1973",
+      "aliases": [
+        "No Mundo de 2020"
+      ]
+    },
+    {
+      "name": "Stalker",
+      "years": "1979",
+      "aliases": []
+    },
+    {
+      "name": "Star Trek: O Filme",
+      "years": "1979",
+      "aliases": [
+        "Star Trek: The Motion Picture",
+        "Jornada nas Estrelas: O Filme"
+      ]
+    },
+    {
+      "name": "Star Wars: Episódio IV - Uma Nova Esperança",
+      "years": "1977",
+      "aliases": [
+        "Star Wars",
+        "Guerra nas Estrelas"
+      ]
+    },
+    {
+      "name": "Superman: O Filme",
+      "years": "1978",
+      "aliases": [
+        "Superman",
+        "Superman: The Movie"
+      ]
+    },
+    {
+      "name": "Suspiria",
+      "years": "1977",
+      "aliases": []
+    },
+    {
+      "name": "Taxi Driver: Motorista de Táxi",
+      "years": "1976",
+      "aliases": [
+        "Taxi Driver"
+      ]
+    },
+    {
+      "name": "Terra de Ninguém",
+      "years": "1973",
+      "aliases": [
+        "Badlands"
+      ]
+    },
+    {
+      "name": "Terror em Amityville",
+      "years": "1979",
+      "aliases": [
+        "The Amityville Horror"
+      ]
+    },
+    {
+      "name": "The Rocky Horror Picture Show",
+      "years": "1975",
+      "aliases": []
+    },
+    {
+      "name": "THX 1138",
+      "years": "1971",
+      "aliases": []
+    },
+    {
+      "name": "Todos os Homens do Presidente",
+      "years": "1976",
+      "aliases": [
+        "All the President's Men"
+      ]
+    },
+    {
+      "name": "Tora! Tora! Tora!",
+      "years": "1970",
+      "aliases": []
+    },
+    {
+      "name": "Trama Macabra",
+      "years": "1976",
+      "aliases": [
+        "Family Plot"
+      ]
+    },
+    {
+      "name": "Três Dias do Condor",
+      "years": "1975",
+      "aliases": [
+        "Three Days of the Condor"
+      ]
+    },
+    {
+      "name": "Tubarão",
+      "years": "1975",
+      "aliases": [
+        "Jaws"
+      ]
+    },
+    {
+      "name": "Tubarão 2",
+      "years": "1978",
+      "aliases": [
+        "Jaws 2"
+      ]
+    },
+    {
+      "name": "Um Dia de Cão",
+      "years": "1975",
+      "aliases": [
+        "Dog Day Afternoon"
+      ]
+    },
+    {
+      "name": "Um Estranho no Ninho",
+      "years": "1975",
+      "aliases": [
+        "One Flew Over the Cuckoo's Nest"
+      ]
+    },
+    {
+      "name": "Um Homem Chamado Cavalo",
+      "years": "1970",
+      "aliases": [
+        "A Man Called Horse"
+      ]
+    },
+    {
+      "name": "Um Violinista no Telhado",
+      "years": "1971",
+      "aliases": [
+        "Fiddler on the Roof"
+      ]
+    },
+    {
+      "name": "Uma Mulher Sob Influência",
+      "years": "1974",
+      "aliases": [
+        "A Woman Under the Influence"
+      ]
+    },
+    {
+      "name": "Uma Ponte Longe Demais",
+      "years": "1977",
+      "aliases": [
+        "A Bridge Too Far"
+      ]
+    },
+    {
+      "name": "Verão de 42",
+      "years": "1971",
+      "aliases": [
+        "Summer of '42"
+      ]
+    },
+    {
+      "name": "Viagem Maldita",
+      "years": "1977",
+      "aliases": [
+        "The Hills Have Eyes"
+      ]
+    },
+    {
+      "name": "Violência e Paixão",
+      "years": "1974",
+      "aliases": [
+        "Gruppo di famiglia in un interno",
+        "Conversation Piece"
+      ]
+    },
+    {
+      "name": "Walkabout",
+      "years": "1971",
+      "aliases": [
+        "A Longa Caminhada"
+      ]
+    },
+    {
+      "name": "Warriors: Os Selvagens da Noite",
+      "years": "1979",
+      "aliases": [
+        "The Warriors"
+      ]
+    },
+    {
+      "name": "Westworld: Onde Ninguém Tem Alma",
+      "years": "1973",
+      "aliases": [
+        "Westworld"
+      ]
+    },
+    {
+      "name": "Woodstock",
+      "years": "1970",
+      "aliases": []
+    },
+    {
+      "name": "Xica da Silva",
+      "years": "1976",
+      "aliases": []
+    },
+    {
+      "name": "Zabriskie Point",
+      "years": "1970",
+      "aliases": []
+    },
+    {
+      "name": "Zardoz",
+      "years": "1974",
+      "aliases": []
+    }
+  ]
+}
