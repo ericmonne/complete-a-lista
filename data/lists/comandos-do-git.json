@@ -1,0 +1,305 @@
+{
+  "slug": "comandos-do-git",
+  "title": "Comandos do Git",
+  "category": "Tecnologia",
+  "language": "pt",
+  "clueLabel": "Área",
+  "description": "Principais comandos e subcomandos do sistema de controle de versão Git.",
+  "tags": [
+    "desenvolvimento",
+    "git",
+    "programacao",
+    "tecnologia",
+    "terminal"
+  ],
+  "items": [
+    {
+      "name": "git add",
+      "clue": "Staging / Índice"
+    },
+    {
+      "name": "git am",
+      "clue": "Patches / E-mail"
+    },
+    {
+      "name": "git apply",
+      "clue": "Patches"
+    },
+    {
+      "name": "git archive",
+      "clue": "Exportação"
+    },
+    {
+      "name": "git bisect",
+      "clue": "Depuração"
+    },
+    {
+      "name": "git blame",
+      "clue": "Histórico / Inspeção"
+    },
+    {
+      "name": "git branch",
+      "clue": "Branches"
+    },
+    {
+      "name": "git bundle",
+      "clue": "Empacotamento"
+    },
+    {
+      "name": "git cat-file",
+      "clue": "Plumbing / Objetos"
+    },
+    {
+      "name": "git check-ignore",
+      "clue": "Inspeção"
+    },
+    {
+      "name": "git checkout",
+      "clue": "Branches / Restauração"
+    },
+    {
+      "name": "git cherry-pick",
+      "clue": "Commits"
+    },
+    {
+      "name": "git clean",
+      "clue": "Limpeza"
+    },
+    {
+      "name": "git clone",
+      "clue": "Repositório Remoto"
+    },
+    {
+      "name": "git commit",
+      "clue": "Commits"
+    },
+    {
+      "name": "git config",
+      "clue": "Configuração"
+    },
+    {
+      "name": "git count-objects",
+      "clue": "Plumbing / Repositório"
+    },
+    {
+      "name": "git credential",
+      "clue": "Autenticação"
+    },
+    {
+      "name": "git describe",
+      "clue": "Tags / Referências"
+    },
+    {
+      "name": "git diff",
+      "clue": "Comparação"
+    },
+    {
+      "name": "git difftool",
+      "clue": "Comparação"
+    },
+    {
+      "name": "git fetch",
+      "clue": "Repositório Remoto"
+    },
+    {
+      "name": "git filter-branch",
+      "clue": "Reescrita de Histórico"
+    },
+    {
+      "name": "git format-patch",
+      "clue": "Patches"
+    },
+    {
+      "name": "git fsck",
+      "clue": "Manutenção / Integridade"
+    },
+    {
+      "name": "git gc",
+      "clue": "Manutenção / Limpeza"
+    },
+    {
+      "name": "git grep",
+      "clue": "Busca"
+    },
+    {
+      "name": "git hash-object",
+      "clue": "Plumbing / Objetos"
+    },
+    {
+      "name": "git help",
+      "clue": "Ajuda"
+    },
+    {
+      "name": "git init",
+      "clue": "Inicialização"
+    },
+    {
+      "name": "git log",
+      "clue": "Histórico"
+    },
+    {
+      "name": "git ls-files",
+      "clue": "Plumbing / Índice"
+    },
+    {
+      "name": "git ls-remote",
+      "clue": "Repositório Remoto"
+    },
+    {
+      "name": "git ls-tree",
+      "clue": "Plumbing / Árvores"
+    },
+    {
+      "name": "git maintenance",
+      "clue": "Manutenção"
+    },
+    {
+      "name": "git merge",
+      "clue": "Integração"
+    },
+    {
+      "name": "git mergetool",
+      "clue": "Conflitos"
+    },
+    {
+      "name": "git mv",
+      "clue": "Arquivos"
+    },
+    {
+      "name": "git notes",
+      "clue": "Anotações"
+    },
+    {
+      "name": "git pull",
+      "clue": "Repositório Remoto"
+    },
+    {
+      "name": "git push",
+      "clue": "Repositório Remoto"
+    },
+    {
+      "name": "git range-diff",
+      "clue": "Comparação"
+    },
+    {
+      "name": "git rebase",
+      "clue": "Reescrita / Integração"
+    },
+    {
+      "name": "git reflog",
+      "clue": "Histórico / Recuperação"
+    },
+    {
+      "name": "git remote",
+      "clue": "Repositório Remoto"
+    },
+    {
+      "name": "git repack",
+      "clue": "Manutenção"
+    },
+    {
+      "name": "git replace",
+      "clue": "Objetos"
+    },
+    {
+      "name": "git request-pull",
+      "clue": "Colaboração"
+    },
+    {
+      "name": "git rerere",
+      "clue": "Conflitos"
+    },
+    {
+      "name": "git reset",
+      "clue": "Desfazer / Ponteiros"
+    },
+    {
+      "name": "git restore",
+      "clue": "Restauração"
+    },
+    {
+      "name": "git rev-list",
+      "clue": "Plumbing / Histórico"
+    },
+    {
+      "name": "git rev-parse",
+      "clue": "Plumbing / Referências"
+    },
+    {
+      "name": "git revert",
+      "clue": "Desfazer"
+    },
+    {
+      "name": "git rm",
+      "clue": "Arquivos"
+    },
+    {
+      "name": "git shortlog",
+      "clue": "Histórico / Resumo"
+    },
+    {
+      "name": "git show",
+      "clue": "Inspeção"
+    },
+    {
+      "name": "git show-ref",
+      "clue": "Plumbing / Referências"
+    },
+    {
+      "name": "git sparse-checkout",
+      "clue": "Working Tree"
+    },
+    {
+      "name": "git stash",
+      "clue": "Área Temporária"
+    },
+    {
+      "name": "git status",
+      "clue": "Estado"
+    },
+    {
+      "name": "git submodule",
+      "clue": "Submódulos"
+    },
+    {
+      "name": "git subtree",
+      "clue": "Subárvores"
+    },
+    {
+      "name": "git switch",
+      "clue": "Branches"
+    },
+    {
+      "name": "git symbolic-ref",
+      "clue": "Plumbing / Referências"
+    },
+    {
+      "name": "git tag",
+      "clue": "Tags"
+    },
+    {
+      "name": "git update-index",
+      "clue": "Plumbing / Índice"
+    },
+    {
+      "name": "git update-ref",
+      "clue": "Plumbing / Referências"
+    },
+    {
+      "name": "git verify-commit",
+      "clue": "Assinatura"
+    },
+    {
+      "name": "git verify-tag",
+      "clue": "Assinatura"
+    },
+    {
+      "name": "git whatchanged",
+      "clue": "Histórico"
+    },
+    {
+      "name": "git worktree",
+      "clue": "Working Tree"
+    }
+  ]
+}

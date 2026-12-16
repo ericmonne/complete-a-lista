@@ -1,0 +1,817 @@
+{
+  "slug": "200-cidades-europeias",
+  "title": "Cidades europeias",
+  "category": "Geografia",
+  "subcategory": "Cidades por Região",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Grandes capitais, metrópoles e cidades históricas do continente europeu.",
+  "tags": [
+    "cidades",
+    "europa",
+    "geografia",
+    "turismo"
+  ],
+  "items": [
+    {
+      "name": "Aalborg",
+      "clue": "DIN"
+    },
+    {
+      "name": "Aarhus",
+      "clue": "DIN"
+    },
+    {
+      "name": "Aberdeen",
+      "clue": "GBR"
+    },
+    {
+      "name": "Alicante",
+      "clue": "ESP"
+    },
+    {
+      "name": "Almería",
+      "clue": "ESP"
+    },
+    {
+      "name": "Amsterdã",
+      "clue": "HOL"
+    },
+    {
+      "name": "Ancona",
+      "clue": "ITA"
+    },
+    {
+      "name": "Antuérpia",
+      "clue": "BEL"
+    },
+    {
+      "name": "Atenas",
+      "clue": "GRE"
+    },
+    {
+      "name": "Augsburgo",
+      "clue": "ALE"
+    },
+    {
+      "name": "Aveiro",
+      "clue": "POR"
+    },
+    {
+      "name": "Avignon",
+      "clue": "FRA"
+    },
+    {
+      "name": "Badajoz",
+      "clue": "ESP"
+    },
+    {
+      "name": "Barcelona",
+      "clue": "ESP"
+    },
+    {
+      "name": "Bari",
+      "clue": "ITA"
+    },
+    {
+      "name": "Basileia",
+      "clue": "SUI"
+    },
+    {
+      "name": "Belfast",
+      "clue": "GBR"
+    },
+    {
+      "name": "Belgrado",
+      "clue": "SER"
+    },
+    {
+      "name": "Bérgamo",
+      "clue": "ITA"
+    },
+    {
+      "name": "Bergen",
+      "clue": "NOR"
+    },
+    {
+      "name": "Berlim",
+      "clue": "ALE"
+    },
+    {
+      "name": "Berna",
+      "clue": "SUI"
+    },
+    {
+      "name": "Bilbao",
+      "clue": "ESP"
+    },
+    {
+      "name": "Birmingham",
+      "clue": "GBR"
+    },
+    {
+      "name": "Bochum",
+      "clue": "ALE"
+    },
+    {
+      "name": "Bolonha",
+      "clue": "ITA"
+    },
+    {
+      "name": "Bona",
+      "clue": "ALE"
+    },
+    {
+      "name": "Bordéus",
+      "clue": "FRA"
+    },
+    {
+      "name": "Braga",
+      "clue": "POR"
+    },
+    {
+      "name": "Bratislava",
+      "clue": "ESQ"
+    },
+    {
+      "name": "Bremen",
+      "clue": "ALE"
+    },
+    {
+      "name": "Bréscia",
+      "clue": "ITA"
+    },
+    {
+      "name": "Brest",
+      "clue": "FRA"
+    },
+    {
+      "name": "Bristol",
+      "clue": "GBR"
+    },
+    {
+      "name": "Brno",
+      "clue": "CHE"
+    },
+    {
+      "name": "Bruges",
+      "clue": "BEL"
+    },
+    {
+      "name": "Bruxelas",
+      "clue": "BEL"
+    },
+    {
+      "name": "Bucareste",
+      "clue": "ROM"
+    },
+    {
+      "name": "Budapeste",
+      "clue": "HUN"
+    },
+    {
+      "name": "Burgos",
+      "clue": "ESP"
+    },
+    {
+      "name": "Cádis",
+      "clue": "ESP"
+    },
+    {
+      "name": "Caen",
+      "clue": "FRA"
+    },
+    {
+      "name": "Cagliari",
+      "clue": "ITA"
+    },
+    {
+      "name": "Caniá",
+      "clue": "GRE"
+    },
+    {
+      "name": "Cannes",
+      "clue": "FRA"
+    },
+    {
+      "name": "Cardiff",
+      "clue": "GBR"
+    },
+    {
+      "name": "Cartagena",
+      "clue": "ESP"
+    },
+    {
+      "name": "Catânia",
+      "clue": "ITA"
+    },
+    {
+      "name": "Charleroi",
+      "clue": "BEL"
+    },
+    {
+      "name": "Clermont-Ferrand",
+      "clue": "FRA"
+    },
+    {
+      "name": "Cluj-Napoca",
+      "clue": "ROM"
+    },
+    {
+      "name": "Coimbra",
+      "clue": "POR"
+    },
+    {
+      "name": "Colônia",
+      "clue": "ALE"
+    },
+    {
+      "name": "Constança",
+      "clue": "ROM"
+    },
+    {
+      "name": "Copenhague",
+      "clue": "DIN"
+    },
+    {
+      "name": "Córdoba",
+      "clue": "ESP"
+    },
+    {
+      "name": "Cork",
+      "clue": "IRL"
+    },
+    {
+      "name": "Corunha",
+      "clue": "ESP"
+    },
+    {
+      "name": "Cracóvia",
+      "clue": "POL"
+    },
+    {
+      "name": "Debrecen",
+      "clue": "HUN"
+    },
+    {
+      "name": "Dijon",
+      "clue": "FRA"
+    },
+    {
+      "name": "Dnipro",
+      "clue": "UCR"
+    },
+    {
+      "name": "Dortmund",
+      "clue": "ALE"
+    },
+    {
+      "name": "Dresden",
+      "clue": "ALE"
+    },
+    {
+      "name": "Dublin",
+      "clue": "IRL"
+    },
+    {
+      "name": "Dubrovnik",
+      "clue": "CRO"
+    },
+    {
+      "name": "Duisburgo",
+      "clue": "ALE"
+    },
+    {
+      "name": "Düsseldorf",
+      "clue": "ALE"
+    },
+    {
+      "name": "Ecaterimburgo",
+      "clue": "RUS"
+    },
+    {
+      "name": "Edimburgo",
+      "clue": "GBR"
+    },
+    {
+      "name": "Eindhoven",
+      "clue": "HOL"
+    },
+    {
+      "name": "Erfurt",
+      "clue": "ALE"
+    },
+    {
+      "name": "Espoo",
+      "clue": "FIN"
+    },
+    {
+      "name": "Essen",
+      "clue": "ALE"
+    },
+    {
+      "name": "Estocolmo",
+      "clue": "SUE"
+    },
+    {
+      "name": "Estrasburgo",
+      "clue": "FRA"
+    },
+    {
+      "name": "Faro",
+      "clue": "POR"
+    },
+    {
+      "name": "Florença",
+      "clue": "ITA"
+    },
+    {
+      "name": "Frankfurt",
+      "clue": "ALE"
+    },
+    {
+      "name": "Friburgo",
+      "clue": "ALE"
+    },
+    {
+      "name": "Funchal",
+      "clue": "POR"
+    },
+    {
+      "name": "Galway",
+      "clue": "IRL"
+    },
+    {
+      "name": "Gante",
+      "clue": "BEL"
+    },
+    {
+      "name": "Gdansk",
+      "clue": "POL"
+    },
+    {
+      "name": "Genebra",
+      "clue": "SUI"
+    },
+    {
+      "name": "Gênova",
+      "clue": "ITA"
+    },
+    {
+      "name": "Glasgow",
+      "clue": "GBR"
+    },
+    {
+      "name": "Gotemburgo",
+      "clue": "SUE"
+    },
+    {
+      "name": "Granada",
+      "clue": "ESP"
+    },
+    {
+      "name": "Graz",
+      "clue": "AUT"
+    },
+    {
+      "name": "Grenoble",
+      "clue": "FRA"
+    },
+    {
+      "name": "Groningen",
+      "clue": "HOL"
+    },
+    {
+      "name": "Guimarães",
+      "clue": "POR"
+    },
+    {
+      "name": "Haia",
+      "clue": "HOL"
+    },
+    {
+      "name": "Hamburgo",
+      "clue": "ALE"
+    },
+    {
+      "name": "Hanôver",
+      "clue": "ALE"
+    },
+    {
+      "name": "Heidelberg",
+      "clue": "ALE"
+    },
+    {
+      "name": "Helsinque",
+      "clue": "FIN"
+    },
+    {
+      "name": "Heraclião",
+      "clue": "GRE"
+    },
+    {
+      "name": "Iași",
+      "clue": "ROM"
+    },
+    {
+      "name": "Innsbruck",
+      "clue": "AUT"
+    },
+    {
+      "name": "Ioannina",
+      "clue": "GRE"
+    },
+    {
+      "name": "Jerez de la Frontera",
+      "clue": "ESP"
+    },
+    {
+      "name": "Karlsruhe",
+      "clue": "ALE"
+    },
+    {
+      "name": "Katowice",
+      "clue": "POL"
+    },
+    {
+      "name": "Kharkiv",
+      "clue": "UCR"
+    },
+    {
+      "name": "Kiel",
+      "clue": "ALE"
+    },
+    {
+      "name": "Kiev",
+      "clue": "UCR"
+    },
+    {
+      "name": "Košice",
+      "clue": "ESQ"
+    },
+    {
+      "name": "Larissa",
+      "clue": "GRE"
+    },
+    {
+      "name": "Las Palmas",
+      "clue": "ESP"
+    },
+    {
+      "name": "Lausanne",
+      "clue": "SUI"
+    },
+    {
+      "name": "Le Havre",
+      "clue": "FRA"
+    },
+    {
+      "name": "Leeds",
+      "clue": "GBR"
+    },
+    {
+      "name": "Leipzig",
+      "clue": "ALE"
+    },
+    {
+      "name": "Leiria",
+      "clue": "POR"
+    },
+    {
+      "name": "León",
+      "clue": "ESP"
+    },
+    {
+      "name": "Liège",
+      "clue": "BEL"
+    },
+    {
+      "name": "Lille",
+      "clue": "FRA"
+    },
+    {
+      "name": "Limerick",
+      "clue": "IRL"
+    },
+    {
+      "name": "Limoges",
+      "clue": "FRA"
+    },
+    {
+      "name": "Linz",
+      "clue": "AUT"
+    },
+    {
+      "name": "Lisboa",
+      "clue": "POR"
+    },
+    {
+      "name": "Liubliana",
+      "clue": "ESL"
+    },
+    {
+      "name": "Liverpool",
+      "clue": "GBR"
+    },
+    {
+      "name": "Londres",
+      "clue": "GBR"
+    },
+    {
+      "name": "Lovaina",
+      "clue": "BEL"
+    },
+    {
+      "name": "Lübeck",
+      "clue": "ALE"
+    },
+    {
+      "name": "Lublin",
+      "clue": "POL"
+    },
+    {
+      "name": "Lucerna",
+      "clue": "SUI"
+    },
+    {
+      "name": "Lugano",
+      "clue": "SUI"
+    },
+    {
+      "name": "Luxemburgo",
+      "clue": "LUX"
+    },
+    {
+      "name": "Lviv",
+      "clue": "UCR"
+    },
+    {
+      "name": "Lyon",
+      "clue": "FRA"
+    },
+    {
+      "name": "Maastricht",
+      "clue": "HOL"
+    },
+    {
+      "name": "Madrid",
+      "clue": "ESP"
+    },
+    {
+      "name": "Mainz",
+      "clue": "ALE"
+    },
+    {
+      "name": "Málaga",
+      "clue": "ESP"
+    },
+    {
+      "name": "Malmö",
+      "clue": "SUE"
+    },
+    {
+      "name": "Manchester",
+      "clue": "GBR"
+    },
+    {
+      "name": "Mannheim",
+      "clue": "ALE"
+    },
+    {
+      "name": "Maribor",
+      "clue": "ESL"
+    },
+    {
+      "name": "Marselha",
+      "clue": "FRA"
+    },
+    {
+      "name": "Messina",
+      "clue": "ITA"
+    },
+    {
+      "name": "Metz",
+      "clue": "FRA"
+    },
+    {
+      "name": "Milão",
+      "clue": "ITA"
+    },
+    {
+      "name": "Minsk",
+      "clue": "BLR"
+    },
+    {
+      "name": "Módena",
+      "clue": "ITA"
+    },
+    {
+      "name": "Mônaco",
+      "clue": "MON"
+    },
+    {
+      "name": "Montpellier",
+      "clue": "FRA"
+    },
+    {
+      "name": "Moscou",
+      "clue": "RUS"
+    },
+    {
+      "name": "Mulhouse",
+      "clue": "FRA"
+    },
+    {
+      "name": "Munique",
+      "clue": "ALE"
+    },
+    {
+      "name": "Münster",
+      "clue": "ALE"
+    },
+    {
+      "name": "Múrcia",
+      "clue": "ESP"
+    },
+    {
+      "name": "Nancy",
+      "clue": "FRA"
+    },
+    {
+      "name": "Nantes",
+      "clue": "FRA"
+    },
+    {
+      "name": "Nápoles",
+      "clue": "ITA"
+    },
+    {
+      "name": "Newcastle",
+      "clue": "GBR"
+    },
+    {
+      "name": "Nice",
+      "clue": "FRA"
+    },
+    {
+      "name": "Nicósia",
+      "clue": "CHP"
+    },
+    {
+      "name": "Nîmes",
+      "clue": "FRA"
+    },
+    {
+      "name": "Niš",
+      "clue": "SER"
+    },
+    {
+      "name": "Nizhny Novgorod",
+      "clue": "RUS"
+    },
+    {
+      "name": "Nottingham",
+      "clue": "GBR"
+    },
+    {
+      "name": "Novi Sad",
+      "clue": "SER"
+    },
+    {
+      "name": "Novosibirsk",
+      "clue": "RUS"
+    },
+    {
+      "name": "Nuremberg",
+      "clue": "ALE"
+    },
+    {
+      "name": "Odense",
+      "clue": "DIN"
+    },
+    {
+      "name": "Odessa",
+      "clue": "UCR"
+    },
+    {
+      "name": "Orléans",
+      "clue": "FRA"
+    },
+    {
+      "name": "Oslo",
+      "clue": "NOR"
+    },
+    {
+      "name": "Ostrava",
+      "clue": "CHE"
+    },
+    {
+      "name": "Oviedo",
+      "clue": "ESP"
+    },
+    {
+      "name": "Oxford",
+      "clue": "GBR"
+    },
+    {
+      "name": "Pádua",
+      "clue": "ITA"
+    },
+    {
+      "name": "Évora",
+      "clue": "POR"
+    },
+    {
+      "name": "Łódź",
+      "clue": "POL"
+    },
+    {
+      "name": "Valência",
+      "clue": "ESP"
+    },
+    {
+      "name": "Valeta",
+      "clue": "MLT"
+    },
+    {
+      "name": "Valladolid",
+      "clue": "ESP"
+    },
+    {
+      "name": "Varna",
+      "clue": "BUL"
+    },
+    {
+      "name": "Varsóvia",
+      "clue": "POL"
+    },
+    {
+      "name": "Veneza",
+      "clue": "ITA"
+    },
+    {
+      "name": "Verona",
+      "clue": "ITA"
+    },
+    {
+      "name": "Viena",
+      "clue": "AUT"
+    },
+    {
+      "name": "Vigo",
+      "clue": "ESP"
+    },
+    {
+      "name": "Vilnius",
+      "clue": "LIT"
+    },
+    {
+      "name": "Viseu",
+      "clue": "POR"
+    },
+    {
+      "name": "Vladivostok",
+      "clue": "RUS"
+    },
+    {
+      "name": "Volgogrado",
+      "clue": "RUS"
+    },
+    {
+      "name": "Volos",
+      "clue": "GRE"
+    },
+    {
+      "name": "Wiesbaden",
+      "clue": "ALE"
+    },
+    {
+      "name": "Wrocław",
+      "clue": "POL"
+    },
+    {
+      "name": "Wuppertal",
+      "clue": "ALE"
+    },
+    {
+      "name": "York",
+      "clue": "GBR"
+    },
+    {
+      "name": "Zagreb",
+      "clue": "CRO"
+    },
+    {
+      "name": "Zaporíjia",
+      "clue": "UCR"
+    },
+    {
+      "name": "Zaragoza",
+      "clue": "ESP"
+    },
+    {
+      "name": "Zurique",
+      "clue": "SUI"
+    }
+  ]
+}

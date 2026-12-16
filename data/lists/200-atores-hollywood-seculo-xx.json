@@ -1,0 +1,1019 @@
+{
+  "slug": "200-atores-hollywood-seculo-xx",
+  "title": "Atores de Hollywood de cinema e TV do século XX",
+  "category": "Cinema",
+  "subcategory": "Elenco e Direção",
+  "language": "pt",
+  "clueLabel": "País",
+  "yearsLabel": "Nasc./Falec.",
+  "description": "Grandes atores clássicos de Hollywood e da TV no século XX.",
+  "tags": [
+    "atores",
+    "cinema",
+    "hollywood",
+    "seculo xx",
+    "tv"
+  ],
+  "items": [
+    {
+      "name": "Alan Alda",
+      "years": "1936",
+      "clue": "EUA"
+    },
+    {
+      "name": "Alan Arkin",
+      "years": "1934–2023",
+      "clue": "EUA"
+    },
+    {
+      "name": "Alan Rickman",
+      "years": "1946–2016",
+      "clue": "GBR"
+    },
+    {
+      "name": "Albert Finney",
+      "years": "1936–2019",
+      "clue": "GBR"
+    },
+    {
+      "name": "Alec Guinness",
+      "years": "1914–2000",
+      "clue": "GBR"
+    },
+    {
+      "name": "Al Pacino",
+      "years": "1940",
+      "clue": "EUA"
+    },
+    {
+      "name": "Anthony Perkins",
+      "years": "1932–1992",
+      "clue": "EUA"
+    },
+    {
+      "name": "Anthony Quinn",
+      "years": "1915–2001",
+      "clue": "MEX"
+    },
+    {
+      "name": "Arthur Kennedy",
+      "years": "1914–1990",
+      "clue": "EUA"
+    },
+    {
+      "name": "Bela Lugosi",
+      "years": "1882–1956",
+      "clue": "HUN"
+    },
+    {
+      "name": "Ben Gazzara",
+      "years": "1930–2012",
+      "clue": "EUA"
+    },
+    {
+      "name": "Bill Murray",
+      "years": "1950",
+      "clue": "EUA"
+    },
+    {
+      "name": "Bing Crosby",
+      "years": "1903–1977",
+      "clue": "EUA"
+    },
+    {
+      "name": "Bob Hope",
+      "years": "1903–2003",
+      "clue": "EUA"
+    },
+    {
+      "name": "Boris Karloff",
+      "years": "1887–1969",
+      "clue": "GBR"
+    },
+    {
+      "name": "Bruce Lee",
+      "years": "1940–1973",
+      "clue": "EUA"
+    },
+    {
+      "name": "Bruce Willis",
+      "years": "1955",
+      "clue": "EUA"
+    },
+    {
+      "name": "Burt Lancaster",
+      "years": "1913–1994",
+      "clue": "EUA"
+    },
+    {
+      "name": "Burt Reynolds",
+      "years": "1936–2018",
+      "clue": "EUA"
+    },
+    {
+      "name": "Buster Keaton",
+      "years": "1895–1966",
+      "clue": "EUA"
+    },
+    {
+      "name": "Cary Grant",
+      "years": "1904–1986",
+      "clue": "GBR"
+    },
+    {
+      "name": "Charlton Heston",
+      "years": "1923–2008",
+      "clue": "EUA"
+    },
+    {
+      "name": "Charlie Chaplin",
+      "years": "1889–1977",
+      "clue": "GBR"
+    },
+    {
+      "name": "Chevy Chase",
+      "years": "1943",
+      "clue": "EUA"
+    },
+    {
+      "name": "Christopher Lee",
+      "years": "1922–2015",
+      "clue": "GBR"
+    },
+    {
+      "name": "Christopher Lloyd",
+      "years": "1938",
+      "clue": "EUA"
+    },
+    {
+      "name": "Christopher Reeve",
+      "years": "1952–2004",
+      "clue": "EUA"
+    },
+    {
+      "name": "Christopher Walken",
+      "years": "1943",
+      "clue": "EUA"
+    },
+    {
+      "name": "Chuck Norris",
+      "years": "1940",
+      "clue": "EUA"
+    },
+    {
+      "name": "Clark Gable",
+      "years": "1901–1960",
+      "clue": "EUA"
+    },
+    {
+      "name": "Claude Rains",
+      "years": "1889–1967",
+      "clue": "GBR"
+    },
+    {
+      "name": "Cliff Robertson",
+      "years": "1923–2011",
+      "clue": "EUA"
+    },
+    {
+      "name": "Clint Eastwood",
+      "years": "1930",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dan Aykroyd",
+      "years": "1952",
+      "clue": "CAN"
+    },
+    {
+      "name": "Danny Glover",
+      "years": "1946",
+      "clue": "EUA"
+    },
+    {
+      "name": "David Bowie",
+      "years": "1947–2016",
+      "clue": "GBR"
+    },
+    {
+      "name": "David Niven",
+      "years": "1910–1983",
+      "clue": "GBR"
+    },
+    {
+      "name": "Dean Martin",
+      "years": "1917–1995",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dennis Hopper",
+      "years": "1936–2010",
+      "clue": "EUA"
+    },
+    {
+      "name": "Denzel Washington",
+      "years": "1954",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dick Van Dyke",
+      "years": "1925",
+      "clue": "EUA"
+    },
+    {
+      "name": "Donald Sutherland",
+      "years": "1935–2024",
+      "clue": "CAN"
+    },
+    {
+      "name": "Douglas Fairbanks",
+      "years": "1883–1939",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dustin Hoffman",
+      "years": "1937",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ed Asner",
+      "years": "1929–2021",
+      "clue": "EUA"
+    },
+    {
+      "name": "Eddie Murphy",
+      "years": "1961",
+      "clue": "EUA"
+    },
+    {
+      "name": "Edward G. Robinson",
+      "years": "1893–1973",
+      "clue": "EUA"
+    },
+    {
+      "name": "Eli Wallach",
+      "years": "1915–2014",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ernest Borgnine",
+      "years": "1917–2012",
+      "clue": "EUA"
+    },
+    {
+      "name": "Errol Flynn",
+      "years": "1909–1959",
+      "clue": "AUS"
+    },
+    {
+      "name": "Frank Sinatra",
+      "years": "1915–1998",
+      "clue": "EUA"
+    },
+    {
+      "name": "Fred Astaire",
+      "years": "1899–1987",
+      "clue": "EUA"
+    },
+    {
+      "name": "Fred MacMurray",
+      "years": "1908–1991",
+      "clue": "EUA"
+    },
+    {
+      "name": "Fredric March",
+      "years": "1897–1975",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gary Cooper",
+      "years": "1901–1961",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gene Hackman",
+      "years": "1930",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gene Kelly",
+      "years": "1912–1996",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gene Wilder",
+      "years": "1933–2016",
+      "clue": "EUA"
+    },
+    {
+      "name": "George C. Scott",
+      "years": "1927–1999",
+      "clue": "EUA"
+    },
+    {
+      "name": "George Kennedy",
+      "years": "1925–2016",
+      "clue": "EUA"
+    },
+    {
+      "name": "George Peppard",
+      "years": "1928–1994",
+      "clue": "EUA"
+    },
+    {
+      "name": "Glenn Ford",
+      "years": "1916–2006",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gregory Peck",
+      "years": "1916–2003",
+      "clue": "EUA"
+    },
+    {
+      "name": "Groucho Marx",
+      "years": "1890–1977",
+      "clue": "EUA"
+    },
+    {
+      "name": "Hal Holbrook",
+      "years": "1925–2021",
+      "clue": "EUA"
+    },
+    {
+      "name": "Harold Lloyd",
+      "years": "1893–1971",
+      "clue": "EUA"
+    },
+    {
+      "name": "Harrison Ford",
+      "years": "1942",
+      "clue": "EUA"
+    },
+    {
+      "name": "Harvey Keitel",
+      "years": "1939",
+      "clue": "EUA"
+    },
+    {
+      "name": "Henry Fonda",
+      "years": "1905–1982",
+      "clue": "EUA"
+    },
+    {
+      "name": "Henry Winkler",
+      "years": "1945",
+      "clue": "EUA"
+    },
+    {
+      "name": "Humphrey Bogart",
+      "years": "1899–1957",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ian Holm",
+      "years": "1931–2020",
+      "clue": "GBR"
+    },
+    {
+      "name": "Jack Lemmon",
+      "years": "1925–2001",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jack Nicholson",
+      "years": "1937",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jack Palance",
+      "years": "1919–2006",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jackie Gleason",
+      "years": "1916–1987",
+      "clue": "EUA"
+    },
+    {
+      "name": "James Cagney",
+      "years": "1899–1986",
+      "clue": "EUA"
+    },
+    {
+      "name": "James Coburn",
+      "years": "1928–2002",
+      "clue": "EUA"
+    },
+    {
+      "name": "James Dean",
+      "years": "1931–1955",
+      "clue": "EUA"
+    },
+    {
+      "name": "James Garner",
+      "years": "1928–2014",
+      "clue": "EUA"
+    },
+    {
+      "name": "James Mason",
+      "years": "1909–1984",
+      "clue": "GBR"
+    },
+    {
+      "name": "James Stewart",
+      "years": "1908–1997",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jason Robards",
+      "years": "1922–2000",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jeff Bridges",
+      "years": "1949",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jerry Lewis",
+      "years": "1926–2017",
+      "clue": "EUA"
+    },
+    {
+      "name": "Joe Pesci",
+      "years": "1943",
+      "clue": "EUA"
+    },
+    {
+      "name": "John Cassavetes",
+      "years": "1929–1989",
+      "clue": "EUA"
+    },
+    {
+      "name": "John Cleese",
+      "years": "1939",
+      "clue": "GBR"
+    },
+    {
+      "name": "John Goodman",
+      "years": "1952",
+      "clue": "EUA"
+    },
+    {
+      "name": "John Hurt",
+      "years": "1940–2017",
+      "clue": "GBR"
+    },
+    {
+      "name": "John Malkovich",
+      "years": "1953",
+      "clue": "EUA"
+    },
+    {
+      "name": "John Travolta",
+      "years": "1954",
+      "clue": "EUA"
+    },
+    {
+      "name": "John Wayne",
+      "years": "1907–1979",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jon Voight",
+      "years": "1938",
+      "clue": "EUA"
+    },
+    {
+      "name": "José Ferrer",
+      "years": "1912–1992",
+      "clue": "EUA"
+    },
+    {
+      "name": "Karl Malden",
+      "years": "1912–2009",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kevin Costner",
+      "years": "1955",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kevin Kline",
+      "years": "1947",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kirk Douglas",
+      "years": "1916–2020",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kurt Russell",
+      "years": "1951",
+      "clue": "EUA"
+    },
+    {
+      "name": "Laurence Olivier",
+      "years": "1907–1989",
+      "clue": "GBR"
+    },
+    {
+      "name": "Lee Marvin",
+      "years": "1924–1987",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lee Van Cleef",
+      "years": "1925–1989",
+      "clue": "EUA"
+    },
+    {
+      "name": "Leonard Nimoy",
+      "years": "1931–2015",
+      "clue": "EUA"
+    },
+    {
+      "name": "Leslie Nielsen",
+      "years": "1926–2010",
+      "clue": "CAN"
+    },
+    {
+      "name": "Lon Chaney",
+      "years": "1883–1930",
+      "clue": "EUA"
+    },
+    {
+      "name": "Louis Gossett Jr.",
+      "years": "1936–2024",
+      "clue": "EUA"
+    },
+    {
+      "name": "Malcolm McDowell",
+      "years": "1943",
+      "clue": "GBR"
+    },
+    {
+      "name": "Marlon Brando",
+      "years": "1924–2004",
+      "clue": "EUA"
+    },
+    {
+      "name": "Martin Landau",
+      "years": "1928–2017",
+      "clue": "EUA"
+    },
+    {
+      "name": "Martin Sheen",
+      "years": "1940",
+      "clue": "EUA"
+    },
+    {
+      "name": "Mel Brooks",
+      "years": "1926",
+      "clue": "EUA"
+    },
+    {
+      "name": "Mel Gibson",
+      "years": "1956",
+      "clue": "EUA"
+    },
+    {
+      "name": "Michael Caine",
+      "years": "1933",
+      "clue": "GBR"
+    },
+    {
+      "name": "Michael Douglas",
+      "years": "1944",
+      "clue": "EUA"
+    },
+    {
+      "name": "Michael J. Fox",
+      "years": "1961",
+      "clue": "CAN"
+    },
+    {
+      "name": "Mickey Rooney",
+      "years": "1920–2014",
+      "clue": "EUA"
+    },
+    {
+      "name": "Montgomery Clift",
+      "years": "1920–1966",
+      "clue": "EUA"
+    },
+    {
+      "name": "Morgan Freeman",
+      "years": "1937",
+      "clue": "EUA"
+    },
+    {
+      "name": "Nick Nolte",
+      "years": "1941",
+      "clue": "EUA"
+    },
+    {
+      "name": "Omar Sharif",
+      "years": "1932–2015",
+      "clue": "EGI"
+    },
+    {
+      "name": "Orson Welles",
+      "years": "1915–1985",
+      "clue": "EUA"
+    },
+    {
+      "name": "Patrick Swayze",
+      "years": "1952–2009",
+      "clue": "EUA"
+    },
+    {
+      "name": "Paul Newman",
+      "years": "1925–2008",
+      "clue": "EUA"
+    },
+    {
+      "name": "Peter Falk",
+      "years": "1927–2011",
+      "clue": "EUA"
+    },
+    {
+      "name": "Peter Finch",
+      "years": "1916–1977",
+      "clue": "GBR"
+    },
+    {
+      "name": "Peter Fonda",
+      "years": "1940–2019",
+      "clue": "EUA"
+    },
+    {
+      "name": "Peter Lorre",
+      "years": "1904–1964",
+      "clue": "HUN"
+    },
+    {
+      "name": "Peter O'Toole",
+      "years": "1932–2013",
+      "clue": "GBR"
+    },
+    {
+      "name": "Peter Sellers",
+      "years": "1925–1980",
+      "clue": "GBR"
+    },
+    {
+      "name": "Peter Ustinov",
+      "years": "1921–2004",
+      "clue": "GBR"
+    },
+    {
+      "name": "Philip Seymour Hoffman",
+      "years": "1967–2014",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ray Liotta",
+      "years": "1954–2022",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ray Milland",
+      "years": "1907–1986",
+      "clue": "GBR"
+    },
+    {
+      "name": "Rex Harrison",
+      "years": "1908–1990",
+      "clue": "GBR"
+    },
+    {
+      "name": "Richard Burton",
+      "years": "1925–1984",
+      "clue": "GBR"
+    },
+    {
+      "name": "Richard Dreyfuss",
+      "years": "1947",
+      "clue": "EUA"
+    },
+    {
+      "name": "Richard Gere",
+      "years": "1949",
+      "clue": "EUA"
+    },
+    {
+      "name": "Richard Harris",
+      "years": "1930–2002",
+      "clue": "IRL"
+    },
+    {
+      "name": "Richard Pryor",
+      "years": "1940–2005",
+      "clue": "EUA"
+    },
+    {
+      "name": "River Phoenix",
+      "years": "1970–1993",
+      "clue": "EUA"
+    },
+    {
+      "name": "Robert De Niro",
+      "years": "1943",
+      "clue": "EUA"
+    },
+    {
+      "name": "Robert Duvall",
+      "years": "1931",
+      "clue": "EUA"
+    },
+    {
+      "name": "Robert Mitchum",
+      "years": "1917–1997",
+      "clue": "EUA"
+    },
+    {
+      "name": "Robert Redford",
+      "years": "1936",
+      "clue": "EUA"
+    },
+    {
+      "name": "Robert Ryan",
+      "years": "1909–1973",
+      "clue": "EUA"
+    },
+    {
+      "name": "Robert Shaw",
+      "years": "1927–1978",
+      "clue": "GBR"
+    },
+    {
+      "name": "Robert Stack",
+      "years": "1919–2003",
+      "clue": "EUA"
+    },
+    {
+      "name": "Robert Taylor",
+      "years": "1911–1969",
+      "clue": "EUA"
+    },
+    {
+      "name": "Robin Williams",
+      "years": "1951–2014",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rock Hudson",
+      "years": "1925–1985",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rod Steiger",
+      "years": "1925–2002",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rod Taylor",
+      "years": "1930–2015",
+      "clue": "AUS"
+    },
+    {
+      "name": "Ronald Colman",
+      "years": "1891–1958",
+      "clue": "GBR"
+    },
+    {
+      "name": "Roy Scheider",
+      "years": "1932–2008",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rudolph Valentino",
+      "years": "1895–1926",
+      "clue": "ITA"
+    },
+    {
+      "name": "Rutger Hauer",
+      "years": "1944–2019",
+      "clue": "HOL"
+    },
+    {
+      "name": "Ryan O'Neal",
+      "years": "1941–2023",
+      "clue": "EUA"
+    },
+    {
+      "name": "Sam Neill",
+      "years": "1947",
+      "clue": "NZE"
+    },
+    {
+      "name": "Sam Shepard",
+      "years": "1943–2017",
+      "clue": "EUA"
+    },
+    {
+      "name": "Sean Connery",
+      "years": "1930–2020",
+      "clue": "GBR"
+    },
+    {
+      "name": "Sidney Poitier",
+      "years": "1927–2022",
+      "clue": "EUA"
+    },
+    {
+      "name": "Spencer Tracy",
+      "years": "1900–1967",
+      "clue": "EUA"
+    },
+    {
+      "name": "Stan Laurel",
+      "years": "1890–1965",
+      "clue": "GBR"
+    },
+    {
+      "name": "Steve Martin",
+      "years": "1945",
+      "clue": "EUA"
+    },
+    {
+      "name": "Steve McQueen",
+      "years": "1930–1980",
+      "clue": "EUA"
+    },
+    {
+      "name": "Sylvester Stallone",
+      "years": "1946",
+      "clue": "EUA"
+    },
+    {
+      "name": "Telly Savalas",
+      "years": "1922–1994",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tim Allen",
+      "years": "1953",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tim Robbins",
+      "years": "1958",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tommy Lee Jones",
+      "years": "1946",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tony Curtis",
+      "years": "1925–2010",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tyrone Power",
+      "years": "1914–1958",
+      "clue": "EUA"
+    },
+    {
+      "name": "Val Kilmer",
+      "years": "1959",
+      "clue": "EUA"
+    },
+    {
+      "name": "Van Heflin",
+      "years": "1908–1971",
+      "clue": "EUA"
+    },
+    {
+      "name": "Victor Mature",
+      "years": "1913–1999",
+      "clue": "EUA"
+    },
+    {
+      "name": "Vincent Price",
+      "years": "1911–1993",
+      "clue": "EUA"
+    },
+    {
+      "name": "Walter Matthau",
+      "years": "1920–2000",
+      "clue": "EUA"
+    },
+    {
+      "name": "Warren Beatty",
+      "years": "1937",
+      "clue": "EUA"
+    },
+    {
+      "name": "Willem Dafoe",
+      "years": "1955",
+      "clue": "EUA"
+    },
+    {
+      "name": "William Holden",
+      "years": "1918–1981",
+      "clue": "EUA"
+    },
+    {
+      "name": "William Powell",
+      "years": "1892–1984",
+      "clue": "EUA"
+    },
+    {
+      "name": "William Shatner",
+      "years": "1931",
+      "clue": "CAN"
+    },
+    {
+      "name": "Yul Brynner",
+      "years": "1920–1985",
+      "clue": "RUS"
+    },
+    {
+      "name": "Oliver Hardy",
+      "years": "1892–1957",
+      "clue": "EUA"
+    },
+    {
+      "name": "Buddy Ebsen",
+      "years": "1908–2003",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lee Majors",
+      "years": "1939",
+      "clue": "EUA"
+    },
+    {
+      "name": "David Hasselhoff",
+      "years": "1952",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tom Selleck",
+      "years": "1945",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ted Danson",
+      "years": "1947",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kelsey Grammer",
+      "years": "1955",
+      "clue": "EUA"
+    },
+    {
+      "name": "Carroll O'Connor",
+      "years": "1924–2001",
+      "clue": "EUA"
+    },
+    {
+      "name": "Redd Foxx",
+      "years": "1922–1991",
+      "clue": "EUA"
+    },
+    {
+      "name": "James Gandolfini",
+      "years": "1961–2013",
+      "clue": "EUA"
+    },
+    {
+      "name": "Michael Landon",
+      "years": "1936–1991",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lorne Greene",
+      "years": "1915–1987",
+      "clue": "CAN"
+    },
+    {
+      "name": "John Ritter",
+      "years": "1948–2003",
+      "clue": "EUA"
+    },
+    {
+      "name": "Matthew Perry",
+      "years": "1969–2023",
+      "clue": "EUA"
+    },
+    {
+      "name": "Burgess Meredith",
+      "years": "1907–1997",
+      "clue": "EUA"
+    },
+    {
+      "name": "George Burns",
+      "years": "1896–1996",
+      "clue": "EUA"
+    }
+  ]
+}

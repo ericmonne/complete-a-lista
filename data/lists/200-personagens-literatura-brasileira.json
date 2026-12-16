@@ -1,0 +1,855 @@
+{
+  "slug": "200-personagens-literatura-brasileira",
+  "title": "Personagens da literatura brasileira",
+  "category": "Literatura",
+  "language": "pt",
+  "clueLabel": "Obra",
+  "description": "Personagens marcantes dos grandes romances, contos e obras da literatura brasileira.",
+  "tags": [
+    "brasil",
+    "literatura",
+    "livros",
+    "personagens"
+  ],
+  "items": [
+    {
+      "name": "Abigail",
+      "clue": "skip"
+    },
+    {
+      "name": "Afonso Henriques",
+      "clue": "skip"
+    },
+    {
+      "name": "Alberto",
+      "clue": "skip"
+    },
+    {
+      "name": "Albuquerque",
+      "clue": "skip"
+    },
+    {
+      "name": "Almeida",
+      "clue": "skip"
+    },
+    {
+      "name": "Alzira",
+      "clue": "skip"
+    },
+    {
+      "name": "Ana Terra",
+      "clue": "O Tempo e o Vento"
+    },
+    {
+      "name": "Anastácio",
+      "clue": "skip"
+    },
+    {
+      "name": "André",
+      "clue": "Lavoura Arcaica"
+    },
+    {
+      "name": "Aníbal",
+      "clue": "skip"
+    },
+    {
+      "name": "Antônio Conselheiro",
+      "clue": "Os Sertões"
+    },
+    {
+      "name": "Araci",
+      "clue": "skip"
+    },
+    {
+      "name": "Aurélia Camargo",
+      "clue": "Senhora"
+    },
+    {
+      "name": "Baleia",
+      "clue": "Vidas Secas"
+    },
+    {
+      "name": "Bento Santiago",
+      "clue": "Dom Casmurro",
+      "aliases": [
+        "Bentinho"
+      ]
+    },
+    {
+      "name": "Bertoleza",
+      "clue": "O Cortiço"
+    },
+    {
+      "name": "Bibiana Terra",
+      "clue": "O Tempo e o Vento"
+    },
+    {
+      "name": "Brás Cubas",
+      "clue": "Memórias Póstumas de Brás Cubas"
+    },
+    {
+      "name": "Cabocla",
+      "clue": "Cabocla"
+    },
+    {
+      "name": "Capitu",
+      "clue": "Dom Casmurro",
+      "aliases": [
+        "Capitolina"
+      ]
+    },
+    {
+      "name": "Capitão Rodrigo Cambará",
+      "clue": "O Tempo e o Vento",
+      "aliases": [
+        "Rodrigo Cambará"
+      ]
+    },
+    {
+      "name": "Carlos Eduardo da Maia",
+      "clue": "skip"
+    },
+    {
+      "name": "Carolina",
+      "clue": "A Moreninha",
+      "aliases": [
+        "Moreninha"
+      ]
+    },
+    {
+      "name": "Catarina",
+      "clue": "skip"
+    },
+    {
+      "name": "Ceci",
+      "clue": "O Guarani",
+      "aliases": [
+        "Cecília"
+      ]
+    },
+    {
+      "name": "Chicó",
+      "clue": "O Auto da Compadecida"
+    },
+    {
+      "name": "Clara dos Anjos",
+      "clue": "Clara dos Anjos"
+    },
+    {
+      "name": "Clementina",
+      "clue": "skip"
+    },
+    {
+      "name": "Cobra Norato",
+      "clue": "Cobra Norato"
+    },
+    {
+      "name": "Conceição",
+      "clue": "Missa do Galo / O Quinze"
+    },
+    {
+      "name": "Conselheiro Aires",
+      "clue": "Memorial de Aires / Esaú e Jacó"
+    },
+    {
+      "name": "Coronel Aureliano",
+      "clue": "skip"
+    },
+    {
+      "name": "Coronel Melk",
+      "clue": "skip"
+    },
+    {
+      "name": "Cuca",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Diadorim",
+      "clue": "Grande Sertão: Veredas"
+    },
+    {
+      "name": "Dina",
+      "clue": "skip"
+    },
+    {
+      "name": "Diogo",
+      "clue": "skip"
+    },
+    {
+      "name": "Dona Benta",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Dona Flor",
+      "clue": "Dona Flor e Seus Dois Maridos"
+    },
+    {
+      "name": "Dona Guidinha",
+      "clue": "Dona Guidinha do Poço"
+    },
+    {
+      "name": "Dona Plácida",
+      "clue": "Memórias Póstumas de Brás Cubas"
+    },
+    {
+      "name": "Dora",
+      "clue": "Capitães da Areia"
+    },
+    {
+      "name": "Emília",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Enéas",
+      "clue": "skip"
+    },
+    {
+      "name": "Ernesto",
+      "clue": "skip"
+    },
+    {
+      "name": "Esaú",
+      "clue": "Esaú e Jacó"
+    },
+    {
+      "name": "Escobar",
+      "clue": "Dom Casmurro"
+    },
+    {
+      "name": "Estela",
+      "clue": "skip"
+    },
+    {
+      "name": "Ezequiel",
+      "clue": "Dom Casmurro"
+    },
+    {
+      "name": "Fabiano",
+      "clue": "Vidas Secas"
+    },
+    {
+      "name": "Félix",
+      "clue": "skip"
+    },
+    {
+      "name": "Fernando",
+      "clue": "skip"
+    },
+    {
+      "name": "Firmino",
+      "clue": "O Cortiço"
+    },
+    {
+      "name": "Florípedes",
+      "clue": "skip"
+    },
+    {
+      "name": "Gabriela",
+      "clue": "Gabriela, Cravo e Canela"
+    },
+    {
+      "name": "Gato",
+      "clue": "Capitães da Areia"
+    },
+    {
+      "name": "Glória",
+      "clue": "Dom Casmurro",
+      "aliases": [
+        "Dona Glória"
+      ]
+    },
+    {
+      "name": "Guiomar",
+      "clue": "A Mão e a Luva"
+    },
+    {
+      "name": "Helena",
+      "clue": "Helena"
+    },
+    {
+      "name": "Hermógenes",
+      "clue": "Grande Sertão: Veredas"
+    },
+    {
+      "name": "Honório",
+      "clue": "skip"
+    },
+    {
+      "name": "Iracema",
+      "clue": "Iracema"
+    },
+    {
+      "name": "Isaura",
+      "clue": "A Escrava Isaura"
+    },
+    {
+      "name": "Jeca Tatu",
+      "clue": "Urupês"
+    },
+    {
+      "name": "Jerônimo",
+      "clue": "O Cortiço"
+    },
+    {
+      "name": "Jéssica",
+      "clue": "skip"
+    },
+    {
+      "name": "João Grilo",
+      "clue": "O Auto da Compadecida"
+    },
+    {
+      "name": "João Romão",
+      "clue": "O Cortiço"
+    },
+    {
+      "name": "Joca Ramiro",
+      "clue": "Grande Sertão: Veredas"
+    },
+    {
+      "name": "José Dias",
+      "clue": "Dom Casmurro"
+    },
+    {
+      "name": "José Paulino",
+      "clue": "Menino de Engenho"
+    },
+    {
+      "name": "Juca",
+      "clue": "skip"
+    },
+    {
+      "name": "Júlia",
+      "clue": "skip"
+    },
+    {
+      "name": "Lúcio",
+      "clue": "Bom-Crioulo",
+      "aliases": [
+        "skip"
+      ]
+    },
+    {
+      "name": "Luís da Silva",
+      "clue": "Angústia"
+    },
+    {
+      "name": "Luzia-Homem",
+      "clue": "Luzia-Homem"
+    },
+    {
+      "name": "Macabéa",
+      "clue": "A Hora da Estrela"
+    },
+    {
+      "name": "Macunaíma",
+      "clue": "Macunaíma"
+    },
+    {
+      "name": "Madalena",
+      "clue": "São Bernardo"
+    },
+    {
+      "name": "Mafalda",
+      "clue": "skip"
+    },
+    {
+      "name": "Magda",
+      "clue": "skip"
+    },
+    {
+      "name": "Malvina",
+      "clue": "Gabriela, Cravo e Canela"
+    },
+    {
+      "name": "Manoel",
+      "clue": "skip"
+    },
+    {
+      "name": "Marcela",
+      "clue": "Memórias Póstumas de Brás Cubas"
+    },
+    {
+      "name": "Maria",
+      "clue": "skip"
+    },
+    {
+      "name": "Maria Moura",
+      "clue": "Memorial de Maria Moura"
+    },
+    {
+      "name": "Martim",
+      "clue": "Iracema"
+    },
+    {
+      "name": "Matraga",
+      "clue": "A Hora e Vez de Augusto Matraga",
+      "aliases": [
+        "Augusto Matraga"
+      ]
+    },
+    {
+      "name": "Menino Maluquinho",
+      "clue": "O Menino Maluquinho"
+    },
+    {
+      "name": "Miranda",
+      "clue": "O Cortiço"
+    },
+    {
+      "name": "Moacir",
+      "clue": "Iracema"
+    },
+    {
+      "name": "Nacib Saad",
+      "clue": "Gabriela, Cravo e Canela",
+      "aliases": [
+        "Nacib"
+      ]
+    },
+    {
+      "name": "Narizinho",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Nhozinho",
+      "clue": "skip"
+    },
+    {
+      "name": "Nunes",
+      "clue": "skip"
+    },
+    {
+      "name": "Olívia",
+      "clue": "Olhai os Lírios do Campo"
+    },
+    {
+      "name": "Olímpico de Jesus",
+      "clue": "A Hora da Estrela"
+    },
+    {
+      "name": "Oswaldo",
+      "clue": "skip"
+    },
+    {
+      "name": "Padre Amaro",
+      "clue": "skip"
+    },
+    {
+      "name": "Padre Lopes",
+      "clue": "skip"
+    },
+    {
+      "name": "Paulo Honório",
+      "clue": "São Bernardo"
+    },
+    {
+      "name": "Pedro Bala",
+      "clue": "Capitães da Areia"
+    },
+    {
+      "name": "Pedro Páramo",
+      "clue": "skip"
+    },
+    {
+      "name": "Peri",
+      "clue": "O Guarani"
+    },
+    {
+      "name": "Policarpo Quaresma",
+      "clue": "Triste Fim de Policarpo Quaresma",
+      "aliases": [
+        "Major Quaresma"
+      ]
+    },
+    {
+      "name": "Pombinha",
+      "clue": "O Cortiço"
+    },
+    {
+      "name": "Professor",
+      "clue": "Capitães da Areia"
+    },
+    {
+      "name": "Quincas Berro d'Água",
+      "clue": "A Morte e a Morte de Quincas Berro d'Água"
+    },
+    {
+      "name": "Quincas Borba",
+      "clue": "Quincas Borba / Memórias Póstumas"
+    },
+    {
+      "name": "Rabicó",
+      "clue": "Sítio do Picapau Amarelo",
+      "aliases": [
+        "Marquês de Rabicó"
+      ]
+    },
+    {
+      "name": "Rafael",
+      "clue": "skip"
+    },
+    {
+      "name": "Raimundo",
+      "clue": "O Mulato"
+    },
+    {
+      "name": "Reinaldo",
+      "clue": "skip"
+    },
+    {
+      "name": "Riobaldo",
+      "clue": "Grande Sertão: Veredas"
+    },
+    {
+      "name": "Rita Baiana",
+      "clue": "O Cortiço"
+    },
+    {
+      "name": "Rodrigo",
+      "clue": "O Tempo e o Vento"
+    },
+    {
+      "name": "Rubião",
+      "clue": "Quincas Borba"
+    },
+    {
+      "name": "Saci-Pererê",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Sebastião",
+      "clue": "skip"
+    },
+    {
+      "name": "Sem-Pernas",
+      "clue": "Capitães da Areia"
+    },
+    {
+      "name": "Sinhá Vitória",
+      "clue": "Vidas Secas"
+    },
+    {
+      "name": "Sofia",
+      "clue": "Quincas Borba"
+    },
+    {
+      "name": "Sonia",
+      "clue": "skip"
+    },
+    {
+      "name": "Tereza Batista",
+      "clue": "Tereza Batista Cansada de Guerra"
+    },
+    {
+      "name": "Tia Nastácia",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Tieta do Agreste",
+      "clue": "Tieta do Agreste",
+      "aliases": [
+        "Tieta"
+      ]
+    },
+    {
+      "name": "Vadinho",
+      "clue": "Dona Flor e Seus Dois Maridos"
+    },
+    {
+      "name": "Vespúcio",
+      "clue": "skip"
+    },
+    {
+      "name": "Virgília",
+      "clue": "Memórias Póstumas de Brás Cubas"
+    },
+    {
+      "name": "Visconde de Sabugosa",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Volta Seca",
+      "clue": "Capitães da Areia"
+    },
+    {
+      "name": "Zé Bebelo",
+      "clue": "Grande Sertão: Veredas"
+    },
+    {
+      "name": "Zé Lins",
+      "clue": "skip"
+    },
+    {
+      "name": "Zé do Burro",
+      "clue": "O Pagador de Promessas"
+    },
+    {
+      "name": "Zé Pequeno",
+      "clue": "Cidade de Deus"
+    },
+    {
+      "name": "Zezé",
+      "clue": "Meu Pé de Laranja Lima"
+    },
+    {
+      "name": "Zulmira",
+      "clue": "skip"
+    },
+    {
+      "name": "Amaro",
+      "clue": "Bom-Crioulo"
+    },
+    {
+      "name": "Augusto",
+      "clue": "A Moreninha"
+    },
+    {
+      "name": "Berenice",
+      "clue": "skip"
+    },
+    {
+      "name": "Bento",
+      "clue": "skip"
+    },
+    {
+      "name": "Branca",
+      "clue": "skip"
+    },
+    {
+      "name": "Carlinhos",
+      "clue": "Menino de Engenho"
+    },
+    {
+      "name": "Cândido Neves",
+      "clue": "Pai contra Mãe"
+    },
+    {
+      "name": "Chico Bento",
+      "clue": "Turma da Mônica"
+    },
+    {
+      "name": "Coração de Lata",
+      "clue": "skip"
+    },
+    {
+      "name": "Dona Tonica",
+      "clue": "skip"
+    },
+    {
+      "name": "Doutor Teodoro",
+      "clue": "A Noiva do Golfinho"
+    },
+    {
+      "name": "Eduardo",
+      "clue": "skip"
+    },
+    {
+      "name": "Eugênio",
+      "clue": "Olhai os Lírios do Campo"
+    },
+    {
+      "name": "Fábio",
+      "clue": "skip"
+    },
+    {
+      "name": "Fernão",
+      "clue": "skip"
+    },
+    {
+      "name": "Floriano Terra",
+      "clue": "O Tempo e o Vento"
+    },
+    {
+      "name": "G.H.",
+      "clue": "A Paixão Segundo G.H."
+    },
+    {
+      "name": "Gabriel",
+      "clue": "skip"
+    },
+    {
+      "name": "Galvão",
+      "clue": "skip"
+    },
+    {
+      "name": "Guedes",
+      "clue": "skip"
+    },
+    {
+      "name": "Guma",
+      "clue": "Mar Morto"
+    },
+    {
+      "name": "Henrique",
+      "clue": "skip"
+    },
+    {
+      "name": "Inácio",
+      "clue": "skip"
+    },
+    {
+      "name": "Iolanda",
+      "clue": "skip"
+    },
+    {
+      "name": "Isabela",
+      "clue": "skip"
+    },
+    {
+      "name": "Jacinto",
+      "clue": "skip"
+    },
+    {
+      "name": "Jairo",
+      "clue": "skip"
+    },
+    {
+      "name": "Joana",
+      "clue": "Perto do Coração Selvagem"
+    },
+    {
+      "name": "Jorge",
+      "clue": "skip"
+    },
+    {
+      "name": "José",
+      "clue": "skip"
+    },
+    {
+      "name": "Lívia",
+      "clue": "Mar Morto"
+    },
+    {
+      "name": "Lobo Neves",
+      "clue": "Memórias Póstumas de Brás Cubas"
+    },
+    {
+      "name": "Lucíola",
+      "clue": "Lucíola"
+    },
+    {
+      "name": "Lúcia",
+      "clue": "skip"
+    },
+    {
+      "name": "Luís",
+      "clue": "skip"
+    },
+    {
+      "name": "Maneco",
+      "clue": "skip"
+    },
+    {
+      "name": "Manuela",
+      "clue": "A Casa das Sete Mulheres"
+    },
+    {
+      "name": "Marcelo",
+      "clue": "skip"
+    },
+    {
+      "name": "Marcos",
+      "clue": "skip"
+    },
+    {
+      "name": "Margarida",
+      "clue": "skip"
+    },
+    {
+      "name": "Maria Clara",
+      "clue": "skip"
+    },
+    {
+      "name": "Mário",
+      "clue": "skip"
+    },
+    {
+      "name": "Matheus",
+      "clue": "skip"
+    },
+    {
+      "name": "Mestre José Amaro",
+      "clue": "Fogo Morto"
+    },
+    {
+      "name": "Nando",
+      "clue": "skip"
+    },
+    {
+      "name": "Nélson",
+      "clue": "skip"
+    },
+    {
+      "name": "Nilo",
+      "clue": "skip"
+    },
+    {
+      "name": "Nízia",
+      "clue": "skip"
+    },
+    {
+      "name": "Norma",
+      "clue": "skip"
+    },
+    {
+      "name": "Odete",
+      "clue": "skip"
+    },
+    {
+      "name": "Olga",
+      "clue": "Olga"
+    },
+    {
+      "name": "Onofre",
+      "clue": "skip"
+    },
+    {
+      "name": "Orlando",
+      "clue": "skip"
+    },
+    {
+      "name": "Osvaldo",
+      "clue": "skip"
+    },
+    {
+      "name": "Otávio",
+      "clue": "skip"
+    },
+    {
+      "name": "Padre João",
+      "clue": "O Pagador de Promessas"
+    },
+    {
+      "name": "Palha",
+      "clue": "Quincas Borba",
+      "aliases": [
+        "Cristiano Palha"
+      ]
+    },
+    {
+      "name": "Pascoal",
+      "clue": "skip"
+    },
+    {
+      "name": "Patrícia",
+      "clue": "skip"
+    },
+    {
+      "name": "Paulo",
+      "clue": "Esaú e Jacó"
+    },
+    {
+      "name": "Pedro",
+      "clue": "Esaú e Jacó"
+    },
+    {
+      "name": "Pedrinho",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Piedade",
+      "clue": "O Cortiço"
+    }
+  ]
+}

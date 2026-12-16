@@ -1,0 +1,818 @@
+{
+  "slug": "200-cidades-anglo-americanas",
+  "title": "Cidades anglo-americanas",
+  "category": "Geografia",
+  "subcategory": "Cidades por Região",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Principais cidades dos Estados Unidos e do Canadá.",
+  "tags": [
+    "america do norte",
+    "canada",
+    "cidades",
+    "eua",
+    "geografia"
+  ],
+  "items": [
+    {
+      "name": "Abbotsford",
+      "clue": "CAN"
+    },
+    {
+      "name": "Akron",
+      "clue": "EUA"
+    },
+    {
+      "name": "Albany",
+      "clue": "EUA"
+    },
+    {
+      "name": "Albuquerque",
+      "clue": "EUA"
+    },
+    {
+      "name": "Allentown",
+      "clue": "EUA"
+    },
+    {
+      "name": "Amarillo",
+      "clue": "EUA"
+    },
+    {
+      "name": "Anaheim",
+      "clue": "EUA"
+    },
+    {
+      "name": "Anchorage",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ann Arbor",
+      "clue": "EUA"
+    },
+    {
+      "name": "Arlington",
+      "clue": "EUA"
+    },
+    {
+      "name": "Asheville",
+      "clue": "EUA"
+    },
+    {
+      "name": "Atlanta",
+      "clue": "EUA"
+    },
+    {
+      "name": "Aurora",
+      "clue": "EUA"
+    },
+    {
+      "name": "Austin",
+      "clue": "EUA"
+    },
+    {
+      "name": "Bakersfield",
+      "clue": "EUA"
+    },
+    {
+      "name": "Baltimore",
+      "clue": "EUA"
+    },
+    {
+      "name": "Barrie",
+      "clue": "CAN"
+    },
+    {
+      "name": "Baton Rouge",
+      "clue": "EUA"
+    },
+    {
+      "name": "Bellevue",
+      "clue": "EUA"
+    },
+    {
+      "name": "Berkeley",
+      "clue": "EUA"
+    },
+    {
+      "name": "Birmingham",
+      "clue": "EUA"
+    },
+    {
+      "name": "Bismarck",
+      "clue": "EUA"
+    },
+    {
+      "name": "Boca Raton",
+      "clue": "EUA"
+    },
+    {
+      "name": "Boise",
+      "clue": "EUA"
+    },
+    {
+      "name": "Boston",
+      "clue": "EUA"
+    },
+    {
+      "name": "Boulder",
+      "clue": "EUA"
+    },
+    {
+      "name": "Brampton",
+      "clue": "CAN"
+    },
+    {
+      "name": "Buffalo",
+      "clue": "EUA"
+    },
+    {
+      "name": "Burbank",
+      "clue": "EUA"
+    },
+    {
+      "name": "Burnaby",
+      "clue": "CAN"
+    },
+    {
+      "name": "Calgary",
+      "clue": "CAN"
+    },
+    {
+      "name": "Cambridge",
+      "clue": "EUA"
+    },
+    {
+      "name": "Cape Coral",
+      "clue": "EUA"
+    },
+    {
+      "name": "Cedar Rapids",
+      "clue": "EUA"
+    },
+    {
+      "name": "Charleston",
+      "clue": "EUA"
+    },
+    {
+      "name": "Charlotte",
+      "clue": "EUA"
+    },
+    {
+      "name": "Charlottetown",
+      "clue": "CAN"
+    },
+    {
+      "name": "Chattanooga",
+      "clue": "EUA"
+    },
+    {
+      "name": "Cheyenne",
+      "clue": "EUA"
+    },
+    {
+      "name": "Chicago",
+      "clue": "EUA"
+    },
+    {
+      "name": "Cincinnati",
+      "clue": "EUA"
+    },
+    {
+      "name": "Clearwater",
+      "clue": "EUA"
+    },
+    {
+      "name": "Cleveland",
+      "clue": "EUA"
+    },
+    {
+      "name": "Colorado Springs",
+      "clue": "EUA"
+    },
+    {
+      "name": "Columbia",
+      "clue": "EUA"
+    },
+    {
+      "name": "Columbus",
+      "clue": "EUA"
+    },
+    {
+      "name": "Concord",
+      "clue": "EUA"
+    },
+    {
+      "name": "Corpus Christi",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dallas",
+      "clue": "EUA"
+    },
+    {
+      "name": "Davenport",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dayton",
+      "clue": "EUA"
+    },
+    {
+      "name": "Denver",
+      "clue": "EUA"
+    },
+    {
+      "name": "Des Moines",
+      "clue": "EUA"
+    },
+    {
+      "name": "Detroit",
+      "clue": "EUA"
+    },
+    {
+      "name": "Duluth",
+      "clue": "EUA"
+    },
+    {
+      "name": "Durham",
+      "clue": "EUA"
+    },
+    {
+      "name": "Edmonton",
+      "clue": "CAN"
+    },
+    {
+      "name": "El Paso",
+      "clue": "EUA"
+    },
+    {
+      "name": "Erie",
+      "clue": "EUA"
+    },
+    {
+      "name": "Eugene",
+      "clue": "EUA"
+    },
+    {
+      "name": "Evansville",
+      "clue": "EUA"
+    },
+    {
+      "name": "Fargo",
+      "clue": "EUA"
+    },
+    {
+      "name": "Fayetteville",
+      "clue": "EUA"
+    },
+    {
+      "name": "Flint",
+      "clue": "EUA"
+    },
+    {
+      "name": "Fort Collins",
+      "clue": "EUA"
+    },
+    {
+      "name": "Fort Lauderdale",
+      "clue": "EUA"
+    },
+    {
+      "name": "Fort Worth",
+      "clue": "EUA"
+    },
+    {
+      "name": "Fredericton",
+      "clue": "CAN"
+    },
+    {
+      "name": "Fremont",
+      "clue": "EUA"
+    },
+    {
+      "name": "Fresno",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gainesville",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gatineau",
+      "clue": "CAN"
+    },
+    {
+      "name": "Glendale",
+      "clue": "EUA"
+    },
+    {
+      "name": "Grand Rapids",
+      "clue": "EUA"
+    },
+    {
+      "name": "Green Bay",
+      "clue": "EUA"
+    },
+    {
+      "name": "Greensboro",
+      "clue": "EUA"
+    },
+    {
+      "name": "Guelph",
+      "clue": "CAN"
+    },
+    {
+      "name": "Halifax",
+      "clue": "CAN"
+    },
+    {
+      "name": "Hamilton",
+      "clue": "CAN"
+    },
+    {
+      "name": "Harrisburg",
+      "clue": "EUA"
+    },
+    {
+      "name": "Hartford",
+      "clue": "EUA"
+    },
+    {
+      "name": "Honolulu",
+      "clue": "EUA"
+    },
+    {
+      "name": "Houston",
+      "clue": "EUA"
+    },
+    {
+      "name": "Huntsville",
+      "clue": "EUA"
+    },
+    {
+      "name": "Indianapolis",
+      "clue": "EUA"
+    },
+    {
+      "name": "Irvine",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jackson",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jacksonville",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jersey City",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kalamazoo",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kansas City",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kelowna",
+      "clue": "CAN"
+    },
+    {
+      "name": "Kingston",
+      "clue": "CAN"
+    },
+    {
+      "name": "Kitchener",
+      "clue": "CAN"
+    },
+    {
+      "name": "Knoxville",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lansing",
+      "clue": "EUA"
+    },
+    {
+      "name": "Laredo",
+      "clue": "EUA"
+    },
+    {
+      "name": "Las Vegas",
+      "clue": "EUA"
+    },
+    {
+      "name": "Laval",
+      "clue": "CAN"
+    },
+    {
+      "name": "Lexington",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lincoln",
+      "clue": "EUA"
+    },
+    {
+      "name": "Little Rock",
+      "clue": "EUA"
+    },
+    {
+      "name": "London",
+      "clue": "CAN"
+    },
+    {
+      "name": "Long Beach",
+      "clue": "EUA"
+    },
+    {
+      "name": "Longueuil",
+      "clue": "CAN"
+    },
+    {
+      "name": "Los Angeles",
+      "clue": "EUA"
+    },
+    {
+      "name": "Louisville",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lubbock",
+      "clue": "EUA"
+    },
+    {
+      "name": "Macon",
+      "clue": "EUA"
+    },
+    {
+      "name": "Madison",
+      "clue": "EUA"
+    },
+    {
+      "name": "Markham",
+      "clue": "CAN"
+    },
+    {
+      "name": "Memphis",
+      "clue": "EUA"
+    },
+    {
+      "name": "Mesa",
+      "clue": "EUA"
+    },
+    {
+      "name": "Miami",
+      "clue": "EUA"
+    },
+    {
+      "name": "Milwaukee",
+      "clue": "EUA"
+    },
+    {
+      "name": "Minneapolis",
+      "clue": "EUA"
+    },
+    {
+      "name": "Mississauga",
+      "clue": "CAN"
+    },
+    {
+      "name": "Mobile",
+      "clue": "EUA"
+    },
+    {
+      "name": "Modesto",
+      "clue": "EUA"
+    },
+    {
+      "name": "Moncton",
+      "clue": "CAN"
+    },
+    {
+      "name": "Montgomery",
+      "clue": "EUA"
+    },
+    {
+      "name": "Montreal",
+      "clue": "CAN"
+    },
+    {
+      "name": "Myrtle Beach",
+      "clue": "EUA"
+    },
+    {
+      "name": "Nashville",
+      "clue": "EUA"
+    },
+    {
+      "name": "New Haven",
+      "clue": "EUA"
+    },
+    {
+      "name": "New Orleans",
+      "clue": "EUA"
+    },
+    {
+      "name": "Newark",
+      "clue": "EUA"
+    },
+    {
+      "name": "Newport News",
+      "clue": "EUA"
+    },
+    {
+      "name": "Norfolk",
+      "clue": "EUA"
+    },
+    {
+      "name": "Nova York",
+      "clue": "EUA"
+    },
+    {
+      "name": "Oakland",
+      "clue": "EUA"
+    },
+    {
+      "name": "Oakville",
+      "clue": "CAN"
+    },
+    {
+      "name": "Oklahoma City",
+      "clue": "EUA"
+    },
+    {
+      "name": "Omaha",
+      "clue": "EUA"
+    },
+    {
+      "name": "Orlando",
+      "clue": "EUA"
+    },
+    {
+      "name": "Oshawa",
+      "clue": "CAN"
+    },
+    {
+      "name": "Ottawa",
+      "clue": "CAN"
+    },
+    {
+      "name": "Oxnard",
+      "clue": "EUA"
+    },
+    {
+      "name": "Palm Springs",
+      "clue": "EUA"
+    },
+    {
+      "name": "Pasadena",
+      "clue": "EUA"
+    },
+    {
+      "name": "Paterson",
+      "clue": "EUA"
+    },
+    {
+      "name": "Pensacola",
+      "clue": "EUA"
+    },
+    {
+      "name": "Peoria",
+      "clue": "EUA"
+    },
+    {
+      "name": "Philadelphia",
+      "clue": "EUA"
+    },
+    {
+      "name": "Phoenix",
+      "clue": "EUA"
+    },
+    {
+      "name": "Pittsburgh",
+      "clue": "EUA"
+    },
+    {
+      "name": "Plano",
+      "clue": "EUA"
+    },
+    {
+      "name": "Portland",
+      "clue": "EUA"
+    },
+    {
+      "name": "Providence",
+      "clue": "EUA"
+    },
+    {
+      "name": "Quebec",
+      "clue": "CAN"
+    },
+    {
+      "name": "Raleigh",
+      "clue": "EUA"
+    },
+    {
+      "name": "Regina",
+      "clue": "CAN"
+    },
+    {
+      "name": "Reno",
+      "clue": "EUA"
+    },
+    {
+      "name": "Richmond",
+      "clue": "EUA"
+    },
+    {
+      "name": "Richmond (Canadá)",
+      "clue": "CAN"
+    },
+    {
+      "name": "Richmond Hill",
+      "clue": "CAN"
+    },
+    {
+      "name": "Riverside",
+      "clue": "EUA"
+    },
+    {
+      "name": "Roanoke",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rochester",
+      "clue": "EUA"
+    },
+    {
+      "name": "Sacramento",
+      "clue": "EUA"
+    },
+    {
+      "name": "Saint Paul",
+      "clue": "EUA"
+    },
+    {
+      "name": "Salem",
+      "clue": "EUA"
+    },
+    {
+      "name": "Salt Lake City",
+      "clue": "EUA"
+    },
+    {
+      "name": "San Antonio",
+      "clue": "EUA"
+    },
+    {
+      "name": "San Bernardino",
+      "clue": "EUA"
+    },
+    {
+      "name": "San Diego",
+      "clue": "EUA"
+    },
+    {
+      "name": "San Francisco",
+      "clue": "EUA"
+    },
+    {
+      "name": "San Jose",
+      "clue": "EUA"
+    },
+    {
+      "name": "Santa Ana",
+      "clue": "EUA"
+    },
+    {
+      "name": "Santa Barbara",
+      "clue": "EUA"
+    },
+    {
+      "name": "Santa Clara",
+      "clue": "EUA"
+    },
+    {
+      "name": "Santa Fe",
+      "clue": "EUA"
+    },
+    {
+      "name": "Santa Monica",
+      "clue": "EUA"
+    },
+    {
+      "name": "Saskatoon",
+      "clue": "CAN"
+    },
+    {
+      "name": "Savannah",
+      "clue": "EUA"
+    },
+    {
+      "name": "Scottsdale",
+      "clue": "EUA"
+    },
+    {
+      "name": "Seattle",
+      "clue": "EUA"
+    },
+    {
+      "name": "Sherbrooke",
+      "clue": "CAN"
+    },
+    {
+      "name": "Shreveport",
+      "clue": "EUA"
+    },
+    {
+      "name": "Sioux Falls",
+      "clue": "EUA"
+    },
+    {
+      "name": "Spokane",
+      "clue": "EUA"
+    },
+    {
+      "name": "Springfield",
+      "clue": "EUA"
+    },
+    {
+      "name": "St. John's",
+      "clue": "CAN"
+    },
+    {
+      "name": "St. Louis",
+      "clue": "EUA"
+    },
+    {
+      "name": "St. Petersburg",
+      "clue": "EUA"
+    },
+    {
+      "name": "Stockton",
+      "clue": "EUA"
+    },
+    {
+      "name": "Vancouver",
+      "clue": "CAN"
+    },
+    {
+      "name": "Vaughan",
+      "clue": "CAN"
+    },
+    {
+      "name": "Victoria",
+      "clue": "CAN"
+    },
+    {
+      "name": "Virginia Beach",
+      "clue": "EUA"
+    },
+    {
+      "name": "Washington, D.C.",
+      "clue": "EUA"
+    },
+    {
+      "name": "Waterloo",
+      "clue": "CAN"
+    },
+    {
+      "name": "Whitehorse",
+      "clue": "CAN"
+    },
+    {
+      "name": "Wichita",
+      "clue": "EUA"
+    },
+    {
+      "name": "Windsor",
+      "clue": "CAN"
+    },
+    {
+      "name": "Winnipeg",
+      "clue": "CAN"
+    },
+    {
+      "name": "Winston-Salem",
+      "clue": "EUA"
+    },
+    {
+      "name": "Worcester",
+      "clue": "EUA"
+    },
+    {
+      "name": "Yellowknife",
+      "clue": "CAN"
+    },
+    {
+      "name": "Yonkers",
+      "clue": "EUA"
+    }
+  ]
+}

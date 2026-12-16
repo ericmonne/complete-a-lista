@@ -1,0 +1,898 @@
+{
+  "slug": "200-personagens-literatura-mundial",
+  "title": "Personagens da literatura mundial",
+  "category": "Literatura",
+  "language": "pt",
+  "clueLabel": "Obra",
+  "description": "Personagens icônicos de clássicos e grandes obras da literatura universal.",
+  "tags": [
+    "classicos",
+    "literatura",
+    "livros",
+    "personagens"
+  ],
+  "items": [
+    {
+      "name": "Abade Faria",
+      "clue": "O Conde de Monte Cristo"
+    },
+    {
+      "name": "Acab",
+      "clue": "Moby Dick",
+      "aliases": [
+        "Capitão Ahab",
+        "Ahab"
+      ]
+    },
+    {
+      "name": "Adso de Melk",
+      "clue": "O Nome da Rosa"
+    },
+    {
+      "name": "Aladdin",
+      "clue": "As Mil e Uma Noites"
+    },
+    {
+      "name": "Alice",
+      "clue": "Alice no País das Maravilhas"
+    },
+    {
+      "name": "Ali Babá",
+      "clue": "As Mil e Uma Noites"
+    },
+    {
+      "name": "Alyosha Karamazov",
+      "clue": "Os Irmãos Karamázov"
+    },
+    {
+      "name": "Amleto",
+      "clue": "skip"
+    },
+    {
+      "name": "Ana Karenina",
+      "clue": "Ana Karenina",
+      "aliases": [
+        "Anna Karenina"
+      ]
+    },
+    {
+      "name": "Anne Shirley",
+      "clue": "Anne de Green Gables"
+    },
+    {
+      "name": "Antígona",
+      "clue": "Antígona"
+    },
+    {
+      "name": "Aquiles",
+      "clue": "Ilíada"
+    },
+    {
+      "name": "Aramis",
+      "clue": "Os Três Mosqueteiros"
+    },
+    {
+      "name": "Artur",
+      "clue": "Ciclo Arturiano",
+      "aliases": [
+        "Rei Artur"
+      ]
+    },
+    {
+      "name": "Aslan",
+      "clue": "As Crônicas de Nárnia"
+    },
+    {
+      "name": "Athos",
+      "clue": "Os Três Mosqueteiros"
+    },
+    {
+      "name": "Atticus Finch",
+      "clue": "O Sol é para Todos"
+    },
+    {
+      "name": "Aureliano Buendía",
+      "clue": "Cem Anos de Solidão",
+      "aliases": [
+        "Coronel Aureliano Buendía"
+      ]
+    },
+    {
+      "name": "Beatriz",
+      "clue": "A Divina Comédia"
+    },
+    {
+      "name": "Becky Sharp",
+      "clue": "Feira das Vaidades"
+    },
+    {
+      "name": "Beowulf",
+      "clue": "Beowulf"
+    },
+    {
+      "name": "Bilbo Bolseiro",
+      "clue": "O Hobbit / O Senhor dos Anéis"
+    },
+    {
+      "name": "Branca de Neve",
+      "clue": "Contos dos Irmãos Grimm"
+    },
+    {
+      "name": "Brutus",
+      "clue": "Júlio César"
+    },
+    {
+      "name": "Cândido",
+      "clue": "Cândido, ou o Otimismo"
+    },
+    {
+      "name": "Capitão Gancho",
+      "clue": "Peter Pan"
+    },
+    {
+      "name": "Capitão Nemo",
+      "clue": "Vinte Mil Léguas Submarinas"
+    },
+    {
+      "name": "Carmilla",
+      "clue": "Carmilla"
+    },
+    {
+      "name": "Carrie White",
+      "clue": "Carrie, a Estranha"
+    },
+    {
+      "name": "Cersei Lannister",
+      "clue": "As Crônicas de Gelo e Fogo"
+    },
+    {
+      "name": "Charles Darnay",
+      "clue": "Um Conto de Duas Cidades"
+    },
+    {
+      "name": "Charlotte",
+      "clue": "A Teia de Charlotte"
+    },
+    {
+      "name": "Chapeuzinho Vermelho",
+      "clue": "Contos de Fadas"
+    },
+    {
+      "name": "Cinderela",
+      "clue": "Contos de Fadas"
+    },
+    {
+      "name": "Clarissa Dalloway",
+      "clue": "Mrs. Dalloway"
+    },
+    {
+      "name": "Clarisse McClellan",
+      "clue": "Fahrenheit 451"
+    },
+    {
+      "name": "Claudio",
+      "clue": "skip"
+    },
+    {
+      "name": "Conde Drácula",
+      "clue": "Drácula",
+      "aliases": [
+        "Drácula"
+      ]
+    },
+    {
+      "name": "Conde de Monte Cristo",
+      "clue": "O Conde de Monte Cristo"
+    },
+    {
+      "name": "Conde Olaf",
+      "clue": "Desventuras em Série"
+    },
+    {
+      "name": "Cosette",
+      "clue": "Os Miseráveis"
+    },
+    {
+      "name": "Daenerys Targaryen",
+      "clue": "As Crônicas de Gelo e Fogo"
+    },
+    {
+      "name": "Dante Alighieri",
+      "clue": "A Divina Comédia"
+    },
+    {
+      "name": "David Copperfield",
+      "clue": "David Copperfield"
+    },
+    {
+      "name": "Desdêmona",
+      "clue": "Otelo"
+    },
+    {
+      "name": "Dom Quixote",
+      "clue": "Dom Quixote",
+      "aliases": [
+        "Don Quixote"
+      ]
+    },
+    {
+      "name": "Dorian Gray",
+      "clue": "O Retrato de Dorian Gray"
+    },
+    {
+      "name": "Dorothy Gale",
+      "clue": "O Mágico de Oz"
+    },
+    {
+      "name": "Dr. Jekyll",
+      "clue": "O Médico e o Monstro"
+    },
+    {
+      "name": "Dr. Watson",
+      "clue": "Sherlock Holmes",
+      "aliases": [
+        "John Watson"
+      ]
+    },
+    {
+      "name": "Dulcineia del Toboso",
+      "clue": "Dom Quixote",
+      "aliases": [
+        "Dulcineia"
+      ]
+    },
+    {
+      "name": "Ebenezer Scrooge",
+      "clue": "Um Conto de Natal"
+    },
+    {
+      "name": "Eddard Stark",
+      "clue": "As Crônicas de Gelo e Fogo",
+      "aliases": [
+        "Ned Stark"
+      ]
+    },
+    {
+      "name": "Édipo",
+      "clue": "Édipo Rei"
+    },
+    {
+      "name": "Elizabeth Bennet",
+      "clue": "Orgulho e Preconceito"
+    },
+    {
+      "name": "Emma Bovary",
+      "clue": "Madame Bovary",
+      "aliases": [
+        "Madame Bovary"
+      ]
+    },
+    {
+      "name": "Emma Woodhouse",
+      "clue": "Emma"
+    },
+    {
+      "name": "Enkidu",
+      "clue": "Epopeia de Gilgamesh"
+    },
+    {
+      "name": "Esmeralda",
+      "clue": "O Corcunda de Notre-Dame"
+    },
+    {
+      "name": "Estella",
+      "clue": "Grandes Esperanças"
+    },
+    {
+      "name": "Eugenio Onegin",
+      "clue": "Eugênio Onegin"
+    },
+    {
+      "name": "Fagin",
+      "clue": "Oliver Twist"
+    },
+    {
+      "name": "Fausto",
+      "clue": "Fausto"
+    },
+    {
+      "name": "Ferdinand",
+      "clue": "skip"
+    },
+    {
+      "name": "Fitzwilliam Darcy",
+      "clue": "Orgulho e Preconceito",
+      "aliases": [
+        "Mr. Darcy"
+      ]
+    },
+    {
+      "name": "Florentino Ariza",
+      "clue": "O Amor nos Tempos do Cólera"
+    },
+    {
+      "name": "Frankenstein",
+      "clue": "Frankenstein"
+    },
+    {
+      "name": "Frodo Bolseiro",
+      "clue": "O Senhor dos Anéis"
+    },
+    {
+      "name": "Gandalf",
+      "clue": "O Hobbit / O Senhor dos Anéis"
+    },
+    {
+      "name": "Gargântua",
+      "clue": "Gargântua e Pantagruel"
+    },
+    {
+      "name": "Gavroche",
+      "clue": "Os Miseráveis"
+    },
+    {
+      "name": "Geralt de Rívia",
+      "clue": "The Witcher"
+    },
+    {
+      "name": "Gilgamesh",
+      "clue": "Epopeia de Gilgamesh"
+    },
+    {
+      "name": "Gollum",
+      "clue": "O Hobbit / O Senhor dos Anéis"
+    },
+    {
+      "name": "Gregor Samsa",
+      "clue": "A Metamorfose"
+    },
+    {
+      "name": "Guinevere",
+      "clue": "Ciclo Arturiano"
+    },
+    {
+      "name": "Guy Montag",
+      "clue": "Fahrenheit 451"
+    },
+    {
+      "name": "Hamlet",
+      "clue": "Hamlet"
+    },
+    {
+      "name": "Hannibal Lecter",
+      "clue": "O Silêncio dos Inocentes"
+    },
+    {
+      "name": "Hans Castorp",
+      "clue": "A Montanha Mágica"
+    },
+    {
+      "name": "Harry Haller",
+      "clue": "O Lobo da Estepe"
+    },
+    {
+      "name": "Harry Potter",
+      "clue": "Harry Potter"
+    },
+    {
+      "name": "Heathcliff",
+      "clue": "O Morro dos Ventos Uivantes"
+    },
+    {
+      "name": "Heitor",
+      "clue": "Ilíada"
+    },
+    {
+      "name": "Hercule Poirot",
+      "clue": "O Assassinato no Expresso do Oriente"
+    },
+    {
+      "name": "Hermione Granger",
+      "clue": "Harry Potter"
+    },
+    {
+      "name": "Hester Prynne",
+      "clue": "A Letra Escarlate"
+    },
+    {
+      "name": "Holden Caulfield",
+      "clue": "O Apanhador no Campo de Centeio"
+    },
+    {
+      "name": "Huckleberry Finn",
+      "clue": "As Aventuras de Huckleberry Finn"
+    },
+    {
+      "name": "Iago",
+      "clue": "Otelo"
+    },
+    {
+      "name": "Inácio J. Reilly",
+      "clue": "Uma Confraria de Tolos"
+    },
+    {
+      "name": "Inspetor Javert",
+      "clue": "Os Miseráveis",
+      "aliases": [
+        "Javert"
+      ]
+    },
+    {
+      "name": "Irene Adler",
+      "clue": "Sherlock Holmes"
+    },
+    {
+      "name": "Ishmael",
+      "clue": "Moby Dick"
+    },
+    {
+      "name": "Ivan Ilyitch",
+      "clue": "A Morte de Ivan Ilitch"
+    },
+    {
+      "name": "Ivan Karamazov",
+      "clue": "Os Irmãos Karamázov"
+    },
+    {
+      "name": "Jay Gatsby",
+      "clue": "O Grande Gatsby",
+      "aliases": [
+        "Gatsby"
+      ]
+    },
+    {
+      "name": "Jane Eyre",
+      "clue": "Jane Eyre"
+    },
+    {
+      "name": "Jean Valjean",
+      "clue": "Os Miseráveis"
+    },
+    {
+      "name": "Jo March",
+      "clue": "Mulherzinhas"
+    },
+    {
+      "name": "John Silver",
+      "clue": "A Ilha do Tesouro",
+      "aliases": [
+        "Long John Silver"
+      ]
+    },
+    {
+      "name": "Jon Snow",
+      "clue": "As Crônicas de Gelo e Fogo"
+    },
+    {
+      "name": "José Arcadio Buendía",
+      "clue": "Cem Anos de Solidão"
+    },
+    {
+      "name": "Joanna",
+      "clue": "skip"
+    },
+    {
+      "name": "Julieta Capuleto",
+      "clue": "Romeu e Julieta",
+      "aliases": [
+        "Julieta"
+      ]
+    },
+    {
+      "name": "Katniss Everdeen",
+      "clue": "Jogos Vorazes"
+    },
+    {
+      "name": "Kowalski",
+      "clue": "skip"
+    },
+    {
+      "name": "Lady Macbeth",
+      "clue": "Macbeth"
+    },
+    {
+      "name": "Lancelot",
+      "clue": "Ciclo Arturiano"
+    },
+    {
+      "name": "Leopold Bloom",
+      "clue": "Ulisses"
+    },
+    {
+      "name": "Lisbeth Salander",
+      "clue": "Os Homens que Não Amavam as Mulheres"
+    },
+    {
+      "name": "Lestat de Lioncourt",
+      "clue": "Entrevista com o Vampiro"
+    },
+    {
+      "name": "Lolita",
+      "clue": "Lolita",
+      "aliases": [
+        "Dolores Haze"
+      ]
+    },
+    {
+      "name": "Lord Henry Wotton",
+      "clue": "O Retrato de Dorian Gray"
+    },
+    {
+      "name": "Lord Voldemort",
+      "clue": "Harry Potter"
+    },
+    {
+      "name": "Macbeth",
+      "clue": "Macbeth"
+    },
+    {
+      "name": "Madame Defarge",
+      "clue": "Um Conto de Duas Cidades"
+    },
+    {
+      "name": "Mafalda",
+      "clue": "skip"
+    },
+    {
+      "name": "Margarida",
+      "clue": "O Mestre e Margarida / Fausto"
+    },
+    {
+      "name": "Mary Poppins",
+      "clue": "Mary Poppins"
+    },
+    {
+      "name": "Matilda Wormwood",
+      "clue": "Matilda"
+    },
+    {
+      "name": "Mefistófeles",
+      "clue": "Fausto"
+    },
+    {
+      "name": "Merlin",
+      "clue": "Ciclo Arturiano"
+    },
+    {
+      "name": "Mina Harker",
+      "clue": "Drácula"
+    },
+    {
+      "name": "Miss Havisham",
+      "clue": "Grandes Esperanças"
+    },
+    {
+      "name": "Miss Marple",
+      "clue": "Agatha Christie"
+    },
+    {
+      "name": "Molly Bloom",
+      "clue": "Ulisses"
+    },
+    {
+      "name": "Mowgli",
+      "clue": "O Livro da Selva",
+      "aliases": [
+        "Mogli"
+      ]
+    },
+    {
+      "name": "Mr. Hyde",
+      "clue": "skip"
+    },
+    {
+      "name": "Myshkin",
+      "clue": "O Idiota",
+      "aliases": [
+        "Príncipe Myshkin"
+      ]
+    },
+    {
+      "name": "Natasha Rostova",
+      "clue": "Guerra e Paz"
+    },
+    {
+      "name": "Nemo",
+      "clue": "skip"
+    },
+    {
+      "name": "Nick Carraway",
+      "clue": "O Grande Gatsby"
+    },
+    {
+      "name": "O Pequeno Príncipe",
+      "clue": "O Pequeno Príncipe"
+    },
+    {
+      "name": "Odisseu",
+      "clue": "Odisseia",
+      "aliases": [
+        "Ulisses"
+      ]
+    },
+    {
+      "name": "Ofélia",
+      "clue": "Hamlet"
+    },
+    {
+      "name": "Oliver Twist",
+      "clue": "Oliver Twist"
+    },
+    {
+      "name": "Orlando",
+      "clue": "Orlando"
+    },
+    {
+      "name": "Otelo",
+      "clue": "Otelo"
+    },
+    {
+      "name": "Paddington",
+      "clue": "Urso Paddington"
+    },
+    {
+      "name": "Pantagruel",
+      "clue": "Gargântua e Pantagruel"
+    },
+    {
+      "name": "Paul Atreides",
+      "clue": "Duna"
+    },
+    {
+      "name": "Pedro Páramo",
+      "clue": "Pedro Páramo"
+    },
+    {
+      "name": "Penélope",
+      "clue": "Odisseia"
+    },
+    {
+      "name": "Pennywise",
+      "clue": "It: A Coisa"
+    },
+    {
+      "name": "Percy Jackson",
+      "clue": "Percy Jackson e os Olimpianos"
+    },
+    {
+      "name": "Peter Pan",
+      "clue": "Peter Pan"
+    },
+    {
+      "name": "Phileas Fogg",
+      "clue": "A Volta ao Mundo em 80 Dias"
+    },
+    {
+      "name": "Pierre Bezukhov",
+      "clue": "Guerra e Paz"
+    },
+    {
+      "name": "Pinóquio",
+      "clue": "As Aventuras de Pinóquio"
+    },
+    {
+      "name": "Pip",
+      "clue": "Grandes Esperanças"
+    },
+    {
+      "name": "Pollyanna",
+      "clue": "Pollyanna"
+    },
+    {
+      "name": "Porthos",
+      "clue": "Os Três Mosqueteiros"
+    },
+    {
+      "name": "Professor Moriarty",
+      "clue": "Sherlock Holmes",
+      "aliases": [
+        "Moriarty"
+      ]
+    },
+    {
+      "name": "Próspero",
+      "clue": "A Tempestade"
+    },
+    {
+      "name": "Quasímodo",
+      "clue": "O Corcunda de Notre-Dame"
+    },
+    {
+      "name": "Raskólnikov",
+      "clue": "Crime e Castigo",
+      "aliases": [
+        "Rodion Raskólnikov"
+      ]
+    },
+    {
+      "name": "Rebecca",
+      "clue": "Rebecca"
+    },
+    {
+      "name": "Rei Lear",
+      "clue": "Rei Lear"
+    },
+    {
+      "name": "Robinson Crusoé",
+      "clue": "Robinson Crusoé"
+    },
+    {
+      "name": "Romeu Montéquio",
+      "clue": "Romeu e Julieta",
+      "aliases": [
+        "Romeu"
+      ]
+    },
+    {
+      "name": "Sancho Pança",
+      "clue": "Dom Quixote"
+    },
+    {
+      "name": "Santiago",
+      "clue": "O Velho e o Mar / O Alquimista"
+    },
+    {
+      "name": "Scarlett O'Hara",
+      "clue": "E o Vento Levou"
+    },
+    {
+      "name": "Sherazade",
+      "clue": "As Mil e Uma Noites",
+      "aliases": [
+        "Sheherazade"
+      ]
+    },
+    {
+      "name": "Sherlock Holmes",
+      "clue": "Sherlock Holmes"
+    },
+    {
+      "name": "Shylock",
+      "clue": "O Mercador de Veneza"
+    },
+    {
+      "name": "Siddhartha",
+      "clue": "Sidarta"
+    },
+    {
+      "name": "Sonia Marmeladova",
+      "clue": "Crime e Castigo"
+    },
+    {
+      "name": "Stephen Dedalus",
+      "clue": "Ulisses / Retrato do Artista"
+    },
+    {
+      "name": "Svengali",
+      "clue": "Trilby"
+    },
+    {
+      "name": "Tarzan",
+      "clue": "Tarzan dos Macacos"
+    },
+    {
+      "name": "Tess Durbeyfield",
+      "clue": "Tess of the d'Urbervilles"
+    },
+    {
+      "name": "Tom Sawyer",
+      "clue": "As Aventuras de Tom Sawyer"
+    },
+    {
+      "name": "Tyrion Lannister",
+      "clue": "As Crônicas de Gelo e Fogo"
+    },
+    {
+      "name": "Úrsula Iguarán",
+      "clue": "Cem Anos de Solidão"
+    },
+    {
+      "name": "Valmont",
+      "clue": "Ligações Perigosas"
+    },
+    {
+      "name": "Van Helsing",
+      "clue": "Drácula",
+      "aliases": [
+        "Abraham Van Helsing"
+      ]
+    },
+    {
+      "name": "Victor Frankenstein",
+      "clue": "skip"
+    },
+    {
+      "name": "Virgílio",
+      "clue": "A Divina Comédia"
+    },
+    {
+      "name": "Vlad",
+      "clue": "skip"
+    },
+    {
+      "name": "Werther",
+      "clue": "Os Sofrimentos do Jovem Werther"
+    },
+    {
+      "name": "Willy Wonka",
+      "clue": "A Fantástica Fábrica de Chocolates"
+    },
+    {
+      "name": "Winston Smith",
+      "clue": "1984"
+    },
+    {
+      "name": "Yossarian",
+      "clue": "Ardil-22"
+    },
+    {
+      "name": "Zaratustra",
+      "clue": "Assim Falou Zaratustra"
+    },
+    {
+      "name": "Zorro",
+      "clue": "A Marca do Zorro"
+    },
+    {
+      "name": "D'Artagnan",
+      "clue": "Os Três Mosqueteiros"
+    },
+    {
+      "name": "Edmond Dantès",
+      "clue": "skip"
+    },
+    {
+      "name": "Alice Liddell",
+      "clue": "skip"
+    },
+    {
+      "name": "Big Brother",
+      "clue": "1984",
+      "aliases": [
+        "Grande Irmão"
+      ]
+    },
+    {
+      "name": "Dr. Zhivago",
+      "clue": "Doutor Jivago",
+      "aliases": [
+        "Yuri Zhivago"
+      ]
+    },
+    {
+      "name": "Humbert Humbert",
+      "clue": "Lolita"
+    },
+    {
+      "name": "Ignatius J. Reilly",
+      "clue": "skip"
+    },
+    {
+      "name": "Jekyll",
+      "clue": "skip"
+    },
+    {
+      "name": "Joseph K.",
+      "clue": "O Processo"
+    },
+    {
+      "name": "K.",
+      "clue": "O Castelo"
+    },
+    {
+      "name": "Mr. Rochester",
+      "clue": "Jane Eyre",
+      "aliases": [
+        "Edward Rochester"
+      ]
+    },
+    {
+      "name": "Rama",
+      "clue": "Ramayana"
+    },
+    {
+      "name": "Arjuna",
+      "clue": "Mahabharata"
+    }
+  ]
+}

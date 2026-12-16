@@ -1,0 +1,855 @@
+{
+  "slug": "200-marcas-de-carro",
+  "title": "Marcas de carro",
+  "category": "Cotidiano",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Montadoras e marcas automotivas históricas e atuais de todo o mundo.",
+  "tags": [
+    "automoveis",
+    "carros",
+    "marcas",
+    "veiculos"
+  ],
+  "items": [
+    {
+      "name": "Abarth",
+      "clue": "ITA"
+    },
+    {
+      "name": "AC Cars",
+      "clue": "GBR"
+    },
+    {
+      "name": "Acura",
+      "clue": "JAP"
+    },
+    {
+      "name": "Agrale",
+      "clue": "BRA"
+    },
+    {
+      "name": "Aixam",
+      "clue": "FRA"
+    },
+    {
+      "name": "Alfa Romeo",
+      "clue": "ITA"
+    },
+    {
+      "name": "Alpina",
+      "clue": "ALE"
+    },
+    {
+      "name": "Alpine",
+      "clue": "FRA"
+    },
+    {
+      "name": "AMC",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ariel",
+      "clue": "GBR"
+    },
+    {
+      "name": "Duesenberg",
+      "clue": "EUA"
+    },
+    {
+      "name": "Hispano-Suiza",
+      "clue": "ESP"
+    },
+    {
+      "name": "Nash",
+      "clue": "EUA"
+    },
+    {
+      "name": "W Motors",
+      "clue": "EAU"
+    },
+    {
+      "name": "Aro",
+      "clue": "ROM"
+    },
+    {
+      "name": "Aston Martin",
+      "clue": "GBR"
+    },
+    {
+      "name": "Audi",
+      "clue": "ALE"
+    },
+    {
+      "name": "Austin",
+      "clue": "GBR"
+    },
+    {
+      "name": "Autobianchi",
+      "clue": "ITA"
+    },
+    {
+      "name": "BAIC",
+      "clue": "CHN"
+    },
+    {
+      "name": "Bentley",
+      "clue": "GBR"
+    },
+    {
+      "name": "Bertone",
+      "clue": "ITA"
+    },
+    {
+      "name": "BMW",
+      "clue": "ALE"
+    },
+    {
+      "name": "Borgward",
+      "clue": "ALE"
+    },
+    {
+      "name": "Brabus",
+      "clue": "ALE"
+    },
+    {
+      "name": "Brilliance",
+      "clue": "CHN"
+    },
+    {
+      "name": "Bristol",
+      "clue": "GBR"
+    },
+    {
+      "name": "Bugatti",
+      "clue": "FRA"
+    },
+    {
+      "name": "Buick",
+      "clue": "EUA"
+    },
+    {
+      "name": "BYD",
+      "clue": "CHN"
+    },
+    {
+      "name": "Cadillac",
+      "clue": "EUA"
+    },
+    {
+      "name": "Caterham",
+      "clue": "GBR"
+    },
+    {
+      "name": "Chana",
+      "aliases": [
+        "Changan"
+      ],
+      "clue": "CHN"
+    },
+    {
+      "name": "Chery",
+      "aliases": [
+        "Caoa Chery"
+      ],
+      "clue": "CHN"
+    },
+    {
+      "name": "Chevrolet",
+      "aliases": [
+        "Chevy"
+      ],
+      "clue": "EUA"
+    },
+    {
+      "name": "Chrysler",
+      "clue": "EUA"
+    },
+    {
+      "name": "Citroën",
+      "clue": "FRA"
+    },
+    {
+      "name": "Cupra",
+      "clue": "ESP"
+    },
+    {
+      "name": "Dacia",
+      "clue": "ROM"
+    },
+    {
+      "name": "Daewoo",
+      "clue": "COR"
+    },
+    {
+      "name": "Daihatsu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Datsun",
+      "clue": "JAP"
+    },
+    {
+      "name": "DeLorean",
+      "aliases": [
+        "DMC"
+      ],
+      "clue": "EUA"
+    },
+    {
+      "name": "De Tomaso",
+      "clue": "ITA"
+    },
+    {
+      "name": "DKW",
+      "clue": "ALE"
+    },
+    {
+      "name": "Dodge",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dongfeng",
+      "clue": "CHN"
+    },
+    {
+      "name": "DS Automobiles",
+      "aliases": [
+        "DS"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "Effa",
+      "clue": "URU"
+    },
+    {
+      "name": "Engesa",
+      "clue": "BRA"
+    },
+    {
+      "name": "FAW",
+      "clue": "CHN"
+    },
+    {
+      "name": "Ferrari",
+      "clue": "ITA"
+    },
+    {
+      "name": "Fiat",
+      "clue": "ITA"
+    },
+    {
+      "name": "Fisker",
+      "clue": "EUA"
+    },
+    {
+      "name": "FNM",
+      "clue": "BRA"
+    },
+    {
+      "name": "Ford",
+      "clue": "EUA"
+    },
+    {
+      "name": "Foton",
+      "clue": "CHN"
+    },
+    {
+      "name": "GAC",
+      "clue": "CHN"
+    },
+    {
+      "name": "GAZ",
+      "clue": "RUS"
+    },
+    {
+      "name": "Geely",
+      "clue": "CHN"
+    },
+    {
+      "name": "Genesis",
+      "clue": "COR"
+    },
+    {
+      "name": "Geo",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ginetta",
+      "clue": "GBR"
+    },
+    {
+      "name": "GMC",
+      "clue": "EUA"
+    },
+    {
+      "name": "Great Wall",
+      "aliases": [
+        "GWM"
+      ],
+      "clue": "CHN"
+    },
+    {
+      "name": "Gumpert",
+      "clue": "ALE"
+    },
+    {
+      "name": "Gurgel",
+      "clue": "BRA"
+    },
+    {
+      "name": "Hafei",
+      "clue": "CHN"
+    },
+    {
+      "name": "Haval",
+      "clue": "CHN"
+    },
+    {
+      "name": "Hennessey",
+      "clue": "EUA"
+    },
+    {
+      "name": "Hindustan",
+      "clue": "IND"
+    },
+    {
+      "name": "Holden",
+      "clue": "AUS"
+    },
+    {
+      "name": "Honda",
+      "clue": "JAP"
+    },
+    {
+      "name": "Hongqi",
+      "clue": "CHN"
+    },
+    {
+      "name": "Hummer",
+      "clue": "EUA"
+    },
+    {
+      "name": "Hyundai",
+      "clue": "COR"
+    },
+    {
+      "name": "Infiniti",
+      "clue": "JAP"
+    },
+    {
+      "name": "Innocenti",
+      "clue": "ITA"
+    },
+    {
+      "name": "International",
+      "clue": "EUA"
+    },
+    {
+      "name": "Iso",
+      "clue": "ITA"
+    },
+    {
+      "name": "Isuzu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Iveco",
+      "clue": "ITA"
+    },
+    {
+      "name": "JAC Motors",
+      "aliases": [
+        "JAC"
+      ],
+      "clue": "CHN"
+    },
+    {
+      "name": "Jaecoo",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jaguar",
+      "clue": "GBR"
+    },
+    {
+      "name": "Jeep",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jensen",
+      "clue": "GBR"
+    },
+    {
+      "name": "Jetour",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jinbei",
+      "clue": "CHN"
+    },
+    {
+      "name": "JPX",
+      "clue": "BRA"
+    },
+    {
+      "name": "Karma",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kia",
+      "clue": "COR"
+    },
+    {
+      "name": "Koenigsegg",
+      "clue": "SUE"
+    },
+    {
+      "name": "KTM",
+      "clue": "AUT"
+    },
+    {
+      "name": "Lada",
+      "clue": "RUS"
+    },
+    {
+      "name": "Lamborghini",
+      "clue": "ITA"
+    },
+    {
+      "name": "Lancia",
+      "clue": "ITA"
+    },
+    {
+      "name": "Land Rover",
+      "clue": "GBR"
+    },
+    {
+      "name": "Leapmotor",
+      "clue": "CHN"
+    },
+    {
+      "name": "Lexus",
+      "clue": "JAP"
+    },
+    {
+      "name": "Li Auto",
+      "clue": "CHN"
+    },
+    {
+      "name": "Lifan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Lincoln",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lobini",
+      "clue": "BRA"
+    },
+    {
+      "name": "Lotus",
+      "clue": "GBR"
+    },
+    {
+      "name": "Lucid",
+      "clue": "EUA"
+    },
+    {
+      "name": "Luxgen",
+      "clue": "TAI"
+    },
+    {
+      "name": "Lynk & Co",
+      "clue": "CHN"
+    },
+    {
+      "name": "Mahindra",
+      "clue": "IND"
+    },
+    {
+      "name": "MAN",
+      "clue": "ALE"
+    },
+    {
+      "name": "Marcos",
+      "clue": "GBR"
+    },
+    {
+      "name": "Maruti Suzuki",
+      "clue": "IND"
+    },
+    {
+      "name": "Maserati",
+      "clue": "ITA"
+    },
+    {
+      "name": "Matra",
+      "clue": "FRA"
+    },
+    {
+      "name": "Maybach",
+      "clue": "ALE"
+    },
+    {
+      "name": "Mazda",
+      "clue": "JAP"
+    },
+    {
+      "name": "McLaren",
+      "clue": "GBR"
+    },
+    {
+      "name": "Mercedes-Benz",
+      "aliases": [
+        "Mercedes"
+      ],
+      "clue": "ALE"
+    },
+    {
+      "name": "Mercury",
+      "clue": "EUA"
+    },
+    {
+      "name": "MG",
+      "aliases": [
+        "Morris Garages"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "Mini",
+      "clue": "GBR"
+    },
+    {
+      "name": "Mitsubishi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Miura",
+      "clue": "BRA"
+    },
+    {
+      "name": "Morgan",
+      "clue": "GBR"
+    },
+    {
+      "name": "Morris",
+      "clue": "GBR"
+    },
+    {
+      "name": "Moskvitch",
+      "clue": "RUS"
+    },
+    {
+      "name": "Neta",
+      "clue": "CHN"
+    },
+    {
+      "name": "NIO",
+      "clue": "CHN"
+    },
+    {
+      "name": "Nissan",
+      "clue": "JAP"
+    },
+    {
+      "name": "Noble",
+      "clue": "GBR"
+    },
+    {
+      "name": "NSU",
+      "clue": "ALE"
+    },
+    {
+      "name": "Oldsmobile",
+      "clue": "EUA"
+    },
+    {
+      "name": "Omoda",
+      "clue": "CHN"
+    },
+    {
+      "name": "Opel",
+      "clue": "ALE"
+    },
+    {
+      "name": "Ora",
+      "clue": "CHN"
+    },
+    {
+      "name": "Packard",
+      "clue": "EUA"
+    },
+    {
+      "name": "Pagani",
+      "clue": "ITA"
+    },
+    {
+      "name": "Panhard",
+      "clue": "FRA"
+    },
+    {
+      "name": "Perodua",
+      "clue": "MAL"
+    },
+    {
+      "name": "Peugeot",
+      "clue": "FRA"
+    },
+    {
+      "name": "Pininfarina",
+      "clue": "ITA"
+    },
+    {
+      "name": "Plymouth",
+      "clue": "EUA"
+    },
+    {
+      "name": "Polestar",
+      "clue": "SUE"
+    },
+    {
+      "name": "Pontiac",
+      "clue": "EUA"
+    },
+    {
+      "name": "Porsche",
+      "clue": "ALE"
+    },
+    {
+      "name": "Proton",
+      "clue": "MAL"
+    },
+    {
+      "name": "Puma",
+      "clue": "BRA"
+    },
+    {
+      "name": "RAM",
+      "clue": "EUA"
+    },
+    {
+      "name": "Reliant",
+      "clue": "GBR"
+    },
+    {
+      "name": "Rely",
+      "clue": "CHN"
+    },
+    {
+      "name": "Renault",
+      "clue": "FRA"
+    },
+    {
+      "name": "Rimac",
+      "clue": "CRO"
+    },
+    {
+      "name": "Rivian",
+      "clue": "EUA"
+    },
+    {
+      "name": "Roewe",
+      "clue": "CHN"
+    },
+    {
+      "name": "Rolls-Royce",
+      "clue": "GBR"
+    },
+    {
+      "name": "Rover",
+      "clue": "GBR"
+    },
+    {
+      "name": "Ruf",
+      "clue": "ALE"
+    },
+    {
+      "name": "Saab",
+      "clue": "SUE"
+    },
+    {
+      "name": "Saleen",
+      "clue": "EUA"
+    },
+    {
+      "name": "Samsung",
+      "aliases": [
+        "Renault Samsung"
+      ],
+      "clue": "COR"
+    },
+    {
+      "name": "Santa Matilde",
+      "clue": "BRA"
+    },
+    {
+      "name": "Saturn",
+      "clue": "EUA"
+    },
+    {
+      "name": "Scania",
+      "clue": "SUE"
+    },
+    {
+      "name": "Scion",
+      "clue": "JAP"
+    },
+    {
+      "name": "Seat",
+      "clue": "ESP"
+    },
+    {
+      "name": "Seres",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shelby",
+      "clue": "EUA"
+    },
+    {
+      "name": "Shineray",
+      "clue": "CHN"
+    },
+    {
+      "name": "Simca",
+      "clue": "FRA"
+    },
+    {
+      "name": "Škoda",
+      "clue": "CHE"
+    },
+    {
+      "name": "Smart",
+      "clue": "ALE"
+    },
+    {
+      "name": "Spyker",
+      "clue": "HOL"
+    },
+    {
+      "name": "SsangYong",
+      "aliases": [
+        "KGM"
+      ],
+      "clue": "COR"
+    },
+    {
+      "name": "SSC",
+      "clue": "EUA"
+    },
+    {
+      "name": "Studebaker",
+      "clue": "EUA"
+    },
+    {
+      "name": "Subaru",
+      "clue": "JAP"
+    },
+    {
+      "name": "Sunbeam",
+      "clue": "GBR"
+    },
+    {
+      "name": "Suzuki",
+      "clue": "JAP"
+    },
+    {
+      "name": "TAC",
+      "clue": "BRA"
+    },
+    {
+      "name": "Talbot",
+      "clue": "FRA"
+    },
+    {
+      "name": "Tata Motors",
+      "aliases": [
+        "Tata"
+      ],
+      "clue": "IND"
+    },
+    {
+      "name": "Tatra",
+      "clue": "CHE"
+    },
+    {
+      "name": "Tesla",
+      "clue": "EUA"
+    },
+    {
+      "name": "Toyota",
+      "clue": "JAP"
+    },
+    {
+      "name": "Trabant",
+      "clue": "ALE"
+    },
+    {
+      "name": "Triumph",
+      "clue": "GBR"
+    },
+    {
+      "name": "Troller",
+      "clue": "BRA"
+    },
+    {
+      "name": "TVR",
+      "clue": "GBR"
+    },
+    {
+      "name": "UAZ",
+      "clue": "RUS"
+    },
+    {
+      "name": "Vauxhall",
+      "clue": "GBR"
+    },
+    {
+      "name": "Venturi",
+      "clue": "FRA"
+    },
+    {
+      "name": "VinFast",
+      "clue": "VIE"
+    },
+    {
+      "name": "Volkswagen",
+      "aliases": [
+        "VW"
+      ],
+      "clue": "ALE"
+    },
+    {
+      "name": "Volvo",
+      "clue": "SUE"
+    },
+    {
+      "name": "Wartburg",
+      "clue": "ALE"
+    },
+    {
+      "name": "Wiesmann",
+      "clue": "ALE"
+    },
+    {
+      "name": "Willys",
+      "clue": "EUA"
+    },
+    {
+      "name": "Wuling",
+      "clue": "CHN"
+    },
+    {
+      "name": "XPeng",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zastava",
+      "clue": "SER"
+    }
+  ]
+}

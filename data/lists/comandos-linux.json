@@ -1,0 +1,829 @@
+{
+  "slug": "comandos-linux",
+  "title": "Comandos Linux",
+  "category": "Tecnologia",
+  "language": "pt",
+  "clueLabel": "Categoria",
+  "description": "Principais comandos do terminal Linux e sistemas Unix-like.",
+  "tags": [
+    "bash",
+    "linux",
+    "shell",
+    "tecnologia",
+    "terminal"
+  ],
+  "items": [
+    {
+      "name": "alias",
+      "clue": "Shell"
+    },
+    {
+      "name": "apt",
+      "aliases": [
+        "apt-get"
+      ],
+      "clue": "Pacotes (Debian/Ubuntu)"
+    },
+    {
+      "name": "arch",
+      "clue": "Sistema"
+    },
+    {
+      "name": "arp",
+      "clue": "Rede"
+    },
+    {
+      "name": "at",
+      "clue": "Agendamento"
+    },
+    {
+      "name": "awk",
+      "clue": "Texto / Processamento"
+    },
+    {
+      "name": "basename",
+      "clue": "Caminhos"
+    },
+    {
+      "name": "bash",
+      "clue": "Shell"
+    },
+    {
+      "name": "bc",
+      "clue": "Cálculo"
+    },
+    {
+      "name": "bg",
+      "clue": "Processos / Jobs"
+    },
+    {
+      "name": "blkid",
+      "clue": "Discos"
+    },
+    {
+      "name": "bzip2",
+      "clue": "Compactação"
+    },
+    {
+      "name": "cal",
+      "clue": "Utilidade"
+    },
+    {
+      "name": "cat",
+      "clue": "Arquivos / Texto"
+    },
+    {
+      "name": "cd",
+      "clue": "Diretórios"
+    },
+    {
+      "name": "chage",
+      "clue": "Usuários"
+    },
+    {
+      "name": "chattr",
+      "clue": "Atributos"
+    },
+    {
+      "name": "chgrp",
+      "clue": "Permissões"
+    },
+    {
+      "name": "chmod",
+      "clue": "Permissões"
+    },
+    {
+      "name": "chown",
+      "clue": "Permissões"
+    },
+    {
+      "name": "chroot",
+      "clue": "Sistema"
+    },
+    {
+      "name": "clear",
+      "clue": "Terminal"
+    },
+    {
+      "name": "cmp",
+      "clue": "Comparação"
+    },
+    {
+      "name": "comm",
+      "clue": "Texto"
+    },
+    {
+      "name": "cp",
+      "clue": "Arquivos"
+    },
+    {
+      "name": "crontab",
+      "clue": "Agendamento"
+    },
+    {
+      "name": "curl",
+      "clue": "Rede / HTTP"
+    },
+    {
+      "name": "cut",
+      "clue": "Texto"
+    },
+    {
+      "name": "date",
+      "clue": "Sistema / Data"
+    },
+    {
+      "name": "dd",
+      "clue": "Discos / Cópia"
+    },
+    {
+      "name": "df",
+      "clue": "Discos / Espaço"
+    },
+    {
+      "name": "diff",
+      "clue": "Comparação"
+    },
+    {
+      "name": "dig",
+      "clue": "Rede / DNS"
+    },
+    {
+      "name": "dirname",
+      "clue": "Caminhos"
+    },
+    {
+      "name": "dmesg",
+      "clue": "Kernel / Logs"
+    },
+    {
+      "name": "dnf",
+      "aliases": [
+        "yum"
+      ],
+      "clue": "Pacotes (Fedora/RHEL)"
+    },
+    {
+      "name": "dpkg",
+      "clue": "Pacotes (Debian)"
+    },
+    {
+      "name": "du",
+      "clue": "Discos / Uso"
+    },
+    {
+      "name": "echo",
+      "clue": "Shell / Saída"
+    },
+    {
+      "name": "egrep",
+      "clue": "Busca"
+    },
+    {
+      "name": "env",
+      "clue": "Ambiente"
+    },
+    {
+      "name": "ethtool",
+      "clue": "Rede"
+    },
+    {
+      "name": "exec",
+      "clue": "Shell"
+    },
+    {
+      "name": "exit",
+      "clue": "Shell"
+    },
+    {
+      "name": "export",
+      "clue": "Ambiente"
+    },
+    {
+      "name": "expr",
+      "clue": "Shell"
+    },
+    {
+      "name": "fdisk",
+      "clue": "Discos / Partições"
+    },
+    {
+      "name": "fg",
+      "clue": "Processos / Jobs"
+    },
+    {
+      "name": "file",
+      "clue": "Arquivos / Tipo"
+    },
+    {
+      "name": "find",
+      "clue": "Busca / Arquivos"
+    },
+    {
+      "name": "finger",
+      "clue": "Usuários"
+    },
+    {
+      "name": "fmt",
+      "clue": "Texto"
+    },
+    {
+      "name": "fold",
+      "clue": "Texto"
+    },
+    {
+      "name": "free",
+      "clue": "Memória"
+    },
+    {
+      "name": "fsck",
+      "clue": "Discos / Integridade"
+    },
+    {
+      "name": "ftp",
+      "clue": "Rede"
+    },
+    {
+      "name": "fuser",
+      "clue": "Processos / Arquivos"
+    },
+    {
+      "name": "grep",
+      "clue": "Busca / Texto"
+    },
+    {
+      "name": "groupadd",
+      "clue": "Usuários / Grupos"
+    },
+    {
+      "name": "groups",
+      "clue": "Usuários / Grupos"
+    },
+    {
+      "name": "gunzip",
+      "clue": "Compactação"
+    },
+    {
+      "name": "gzip",
+      "clue": "Compactação"
+    },
+    {
+      "name": "halt",
+      "clue": "Energia / Sistema"
+    },
+    {
+      "name": "head",
+      "clue": "Texto / Arquivos"
+    },
+    {
+      "name": "history",
+      "clue": "Shell"
+    },
+    {
+      "name": "host",
+      "clue": "Rede / DNS"
+    },
+    {
+      "name": "hostname",
+      "clue": "Rede / Sistema"
+    },
+    {
+      "name": "htop",
+      "clue": "Monitoramento"
+    },
+    {
+      "name": "id",
+      "clue": "Usuários"
+    },
+    {
+      "name": "ifconfig",
+      "clue": "Rede"
+    },
+    {
+      "name": "info",
+      "clue": "Documentação"
+    },
+    {
+      "name": "init",
+      "clue": "Sistema"
+    },
+    {
+      "name": "insmod",
+      "clue": "Kernel / Módulos"
+    },
+    {
+      "name": "iostat",
+      "clue": "Monitoramento"
+    },
+    {
+      "name": "ip",
+      "clue": "Rede"
+    },
+    {
+      "name": "iptables",
+      "clue": "Firewall / Rede"
+    },
+    {
+      "name": "jobs",
+      "clue": "Processos / Jobs"
+    },
+    {
+      "name": "join",
+      "clue": "Texto"
+    },
+    {
+      "name": "journalctl",
+      "clue": "Logs / Systemd"
+    },
+    {
+      "name": "kill",
+      "clue": "Processos"
+    },
+    {
+      "name": "killall",
+      "clue": "Processos"
+    },
+    {
+      "name": "last",
+      "clue": "Logs / Usuários"
+    },
+    {
+      "name": "less",
+      "clue": "Paginador / Texto"
+    },
+    {
+      "name": "ln",
+      "clue": "Arquivos / Links"
+    },
+    {
+      "name": "locate",
+      "clue": "Busca"
+    },
+    {
+      "name": "login",
+      "clue": "Usuários"
+    },
+    {
+      "name": "logout",
+      "clue": "Shell"
+    },
+    {
+      "name": "ls",
+      "clue": "Diretórios / Arquivos"
+    },
+    {
+      "name": "lsblk",
+      "clue": "Discos"
+    },
+    {
+      "name": "lscpu",
+      "clue": "Hardware"
+    },
+    {
+      "name": "lsmod",
+      "clue": "Kernel / Módulos"
+    },
+    {
+      "name": "lsof",
+      "clue": "Arquivos Abertos / Rede"
+    },
+    {
+      "name": "lspci",
+      "clue": "Hardware"
+    },
+    {
+      "name": "lsusb",
+      "clue": "Hardware"
+    },
+    {
+      "name": "man",
+      "clue": "Documentação"
+    },
+    {
+      "name": "md5sum",
+      "clue": "Hash / Integridade"
+    },
+    {
+      "name": "mkdir",
+      "clue": "Diretórios"
+    },
+    {
+      "name": "mkfs",
+      "clue": "Discos / Sistema de Arquivos"
+    },
+    {
+      "name": "more",
+      "clue": "Paginador / Texto"
+    },
+    {
+      "name": "mount",
+      "clue": "Discos / Montagem"
+    },
+    {
+      "name": "mv",
+      "clue": "Arquivos"
+    },
+    {
+      "name": "nano",
+      "clue": "Editor de Texto"
+    },
+    {
+      "name": "nc",
+      "aliases": [
+        "netcat"
+      ],
+      "clue": "Rede"
+    },
+    {
+      "name": "netstat",
+      "clue": "Rede"
+    },
+    {
+      "name": "nice",
+      "clue": "Processos / Prioridade"
+    },
+    {
+      "name": "nl",
+      "clue": "Texto"
+    },
+    {
+      "name": "nmcli",
+      "clue": "Rede"
+    },
+    {
+      "name": "nohup",
+      "clue": "Processos"
+    },
+    {
+      "name": "nproc",
+      "clue": "Hardware"
+    },
+    {
+      "name": "nslookup",
+      "clue": "Rede / DNS"
+    },
+    {
+      "name": "od",
+      "clue": "Arquivos / Binário"
+    },
+    {
+      "name": "pacman",
+      "clue": "Pacotes (Arch)"
+    },
+    {
+      "name": "parted",
+      "clue": "Discos / Partições"
+    },
+    {
+      "name": "passwd",
+      "clue": "Usuários"
+    },
+    {
+      "name": "paste",
+      "clue": "Texto"
+    },
+    {
+      "name": "pgrep",
+      "clue": "Processos"
+    },
+    {
+      "name": "ping",
+      "clue": "Rede"
+    },
+    {
+      "name": "pkill",
+      "clue": "Processos"
+    },
+    {
+      "name": "poweroff",
+      "clue": "Energia / Sistema"
+    },
+    {
+      "name": "printenv",
+      "clue": "Ambiente"
+    },
+    {
+      "name": "printf",
+      "clue": "Shell / Saída"
+    },
+    {
+      "name": "ps",
+      "clue": "Processos"
+    },
+    {
+      "name": "pstree",
+      "clue": "Processos"
+    },
+    {
+      "name": "pwd",
+      "clue": "Diretórios"
+    },
+    {
+      "name": "read",
+      "clue": "Shell"
+    },
+    {
+      "name": "readlink",
+      "clue": "Links"
+    },
+    {
+      "name": "reboot",
+      "clue": "Energia / Sistema"
+    },
+    {
+      "name": "renice",
+      "clue": "Processos / Prioridade"
+    },
+    {
+      "name": "rev",
+      "clue": "Texto"
+    },
+    {
+      "name": "rm",
+      "clue": "Arquivos"
+    },
+    {
+      "name": "rmdir",
+      "clue": "Diretórios"
+    },
+    {
+      "name": "route",
+      "clue": "Rede"
+    },
+    {
+      "name": "rpm",
+      "clue": "Pacotes (RPM)"
+    },
+    {
+      "name": "rsync",
+      "clue": "Sincronização / Rede"
+    },
+    {
+      "name": "scp",
+      "clue": "Rede / Cópia SSH"
+    },
+    {
+      "name": "screen",
+      "clue": "Multiplexador"
+    },
+    {
+      "name": "sed",
+      "clue": "Texto / Edição"
+    },
+    {
+      "name": "seq",
+      "clue": "Utilidade"
+    },
+    {
+      "name": "service",
+      "clue": "Serviços"
+    },
+    {
+      "name": "sftp",
+      "clue": "Rede / SSH"
+    },
+    {
+      "name": "sha256sum",
+      "clue": "Hash / Integridade"
+    },
+    {
+      "name": "shutdown",
+      "clue": "Energia / Sistema"
+    },
+    {
+      "name": "sleep",
+      "clue": "Shell"
+    },
+    {
+      "name": "snap",
+      "clue": "Pacotes"
+    },
+    {
+      "name": "sort",
+      "clue": "Texto"
+    },
+    {
+      "name": "split",
+      "clue": "Arquivos"
+    },
+    {
+      "name": "ss",
+      "clue": "Rede / Sockets"
+    },
+    {
+      "name": "ssh",
+      "clue": "Rede / Acesso Remoto"
+    },
+    {
+      "name": "stat",
+      "clue": "Arquivos / Metadados"
+    },
+    {
+      "name": "strace",
+      "clue": "Depuração"
+    },
+    {
+      "name": "su",
+      "clue": "Usuários / Privilégios"
+    },
+    {
+      "name": "sudo",
+      "clue": "Usuários / Privilégios"
+    },
+    {
+      "name": "sync",
+      "clue": "Discos"
+    },
+    {
+      "name": "systemctl",
+      "clue": "Systemd / Serviços"
+    },
+    {
+      "name": "tac",
+      "clue": "Texto"
+    },
+    {
+      "name": "tail",
+      "clue": "Texto / Logs"
+    },
+    {
+      "name": "tar",
+      "clue": "Arquivamento"
+    },
+    {
+      "name": "tcpdump",
+      "clue": "Rede / Pacotes"
+    },
+    {
+      "name": "tee",
+      "clue": "Shell / Redirecionamento"
+    },
+    {
+      "name": "telnet",
+      "clue": "Rede"
+    },
+    {
+      "name": "test",
+      "clue": "Shell"
+    },
+    {
+      "name": "time",
+      "clue": "Desempenho"
+    },
+    {
+      "name": "timedatectl",
+      "clue": "Sistema / Data"
+    },
+    {
+      "name": "tmux",
+      "clue": "Multiplexador"
+    },
+    {
+      "name": "top",
+      "clue": "Monitoramento"
+    },
+    {
+      "name": "touch",
+      "clue": "Arquivos"
+    },
+    {
+      "name": "tr",
+      "clue": "Texto"
+    },
+    {
+      "name": "traceroute",
+      "clue": "Rede"
+    },
+    {
+      "name": "tree",
+      "clue": "Diretórios"
+    },
+    {
+      "name": "truncate",
+      "clue": "Arquivos"
+    },
+    {
+      "name": "tty",
+      "clue": "Terminal"
+    },
+    {
+      "name": "ufw",
+      "clue": "Firewall"
+    },
+    {
+      "name": "umask",
+      "clue": "Permissões"
+    },
+    {
+      "name": "umount",
+      "clue": "Discos / Montagem"
+    },
+    {
+      "name": "uname",
+      "clue": "Sistema / Kernel"
+    },
+    {
+      "name": "uniq",
+      "clue": "Texto"
+    },
+    {
+      "name": "unzip",
+      "clue": "Compactação"
+    },
+    {
+      "name": "uptime",
+      "clue": "Sistema"
+    },
+    {
+      "name": "useradd",
+      "clue": "Usuários"
+    },
+    {
+      "name": "userdel",
+      "clue": "Usuários"
+    },
+    {
+      "name": "usermod",
+      "clue": "Usuários"
+    },
+    {
+      "name": "users",
+      "clue": "Usuários"
+    },
+    {
+      "name": "vi",
+      "aliases": [
+        "vim"
+      ],
+      "clue": "Editor de Texto"
+    },
+    {
+      "name": "vmstat",
+      "clue": "Monitoramento"
+    },
+    {
+      "name": "w",
+      "clue": "Usuários"
+    },
+    {
+      "name": "watch",
+      "clue": "Monitoramento"
+    },
+    {
+      "name": "wc",
+      "clue": "Texto / Contagem"
+    },
+    {
+      "name": "wget",
+      "clue": "Rede / HTTP"
+    },
+    {
+      "name": "whatis",
+      "clue": "Documentação"
+    },
+    {
+      "name": "whereis",
+      "clue": "Busca"
+    },
+    {
+      "name": "which",
+      "clue": "Busca"
+    },
+    {
+      "name": "who",
+      "clue": "Usuários"
+    },
+    {
+      "name": "whoami",
+      "clue": "Usuários"
+    },
+    {
+      "name": "whois",
+      "clue": "Rede / Domínios"
+    },
+    {
+      "name": "xargs",
+      "clue": "Shell"
+    },
+    {
+      "name": "xz",
+      "clue": "Compactação"
+    },
+    {
+      "name": "yes",
+      "clue": "Shell"
+    },
+    {
+      "name": "zcat",
+      "clue": "Compactação / Texto"
+    },
+    {
+      "name": "zip",
+      "clue": "Compactação"
+    },
+    {
+      "name": "zsh",
+      "clue": "Shell"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "slug": "especializacoes-medicas",
+  "title": "Especializações médicas",
+  "category": "Medicina e Saúde",
+  "language": "pt",
+  "description": "Especialidades e áreas de atuação da medicina reconhecidas no Brasil e no mundo.",
+  "tags": [
+    "especialidades",
+    "medicina",
+    "profissoes",
+    "saude"
+  ],
+  "items": [
+    {
+      "name": "Acupuntura"
+    },
+    {
+      "name": "Alergia e Imunologia"
+    },
+    {
+      "name": "Anestesiologia"
+    },
+    {
+      "name": "Angiologia"
+    },
+    {
+      "name": "Cardiologia"
+    },
+    {
+      "name": "Cirurgia Cardiovascular"
+    },
+    {
+      "name": "Cirurgia da Mão"
+    },
+    {
+      "name": "Cirurgia de Cabeça e Pescoço"
+    },
+    {
+      "name": "Cirurgia do Aparelho Digestivo"
+    },
+    {
+      "name": "Cirurgia Geral"
+    },
+    {
+      "name": "Cirurgia Oncológica"
+    },
+    {
+      "name": "Cirurgia Pediátrica"
+    },
+    {
+      "name": "Cirurgia Plástica"
+    },
+    {
+      "name": "Cirurgia Torácica"
+    },
+    {
+      "name": "Cirurgia Vascular"
+    },
+    {
+      "name": "Clínica Médica"
+    },
+    {
+      "name": "Coloproctologia"
+    },
+    {
+      "name": "Dermatologia"
+    },
+    {
+      "name": "Endocrinologia"
+    },
+    {
+      "name": "Endoscopia"
+    },
+    {
+      "name": "Gastroenterologia"
+    },
+    {
+      "name": "Genética Médica"
+    },
+    {
+      "name": "Geriatria"
+    },
+    {
+      "name": "Ginecologia e Obstetrícia"
+    },
+    {
+      "name": "Hematologia e Hemoterapia"
+    },
+    {
+      "name": "Homeopatia"
+    },
+    {
+      "name": "Infectologia"
+    },
+    {
+      "name": "Mastologia"
+    },
+    {
+      "name": "Medicina de Emergência"
+    },
+    {
+      "name": "Medicina de Família e Comunidade"
+    },
+    {
+      "name": "Medicina do Trabalho"
+    },
+    {
+      "name": "Medicina do Tráfego"
+    },
+    {
+      "name": "Medicina Esportiva"
+    },
+    {
+      "name": "Medicina Física e Reabilitação"
+    },
+    {
+      "name": "Medicina Intensiva"
+    },
+    {
+      "name": "Medicina Legal e Perícia Médica"
+    },
+    {
+      "name": "Medicina Nuclear"
+    },
+    {
+      "name": "Medicina Preventiva e Social"
+    },
+    {
+      "name": "Nefrologia"
+    },
+    {
+      "name": "Neurocirurgia"
+    },
+    {
+      "name": "Neurologia"
+    },
+    {
+      "name": "Nutrologia"
+    },
+    {
+      "name": "Oftalmologia"
+    },
+    {
+      "name": "Oncologia Clínica"
+    },
+    {
+      "name": "Ortopedia e Traumatologia"
+    },
+    {
+      "name": "Otorrinolaringologia"
+    },
+    {
+      "name": "Patologia"
+    },
+    {
+      "name": "Patologia Clínica"
+    },
+    {
+      "name": "Pediatria"
+    },
+    {
+      "name": "Pneumologia"
+    },
+    {
+      "name": "Psiquiatria"
+    },
+    {
+      "name": "Radiologia e Diagnóstico por Imagem"
+    },
+    {
+      "name": "Radioterapia"
+    },
+    {
+      "name": "Reumatologia"
+    },
+    {
+      "name": "Urologia"
+    },
+    {
+      "name": "Neonatologia"
+    },
+    {
+      "name": "Hebiatria"
+    },
+    {
+      "name": "Fonoaudiologia"
+    },
+    {
+      "name": "Medicina do Sono"
+    },
+    {
+      "name": "Medicina Paliativa"
+    },
+    {
+      "name": "Toxicologia Médica"
+    },
+    {
+      "name": "Cirurgia Bariátrica"
+    },
+    {
+      "name": "Cirurgia Robótica"
+    },
+    {
+      "name": "Reprodução Humana"
+    },
+    {
+      "name": "Cardiologia Pediátrica"
+    },
+    {
+      "name": "Neurologia Pediátrica"
+    },
+    {
+      "name": "Psiquiatria Infantil"
+    }
+  ]
+}

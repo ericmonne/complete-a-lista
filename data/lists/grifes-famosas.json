@@ -1,0 +1,650 @@
+{
+  "slug": "grifes-famosas",
+  "title": "Grifes famosas",
+  "category": "Moda e Beleza",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Casas de alta-costura, moda de luxo, joalheria e relojoaria de prestígio internacional.",
+  "tags": [
+    "alta-costura",
+    "grifes",
+    "luxo",
+    "moda"
+  ],
+  "items": [
+    {
+      "name": "Acne Studios",
+      "clue": "SUE"
+    },
+    {
+      "name": "Alaïa",
+      "aliases": [
+        "Azzedine Alaïa"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "Alberta Ferretti",
+      "clue": "ITA"
+    },
+    {
+      "name": "Alexander McQueen",
+      "clue": "GBR"
+    },
+    {
+      "name": "Alexander Wang",
+      "clue": "EUA"
+    },
+    {
+      "name": "Alexandre Vauthier",
+      "clue": "FRA"
+    },
+    {
+      "name": "Alexis Mabille",
+      "clue": "FRA"
+    },
+    {
+      "name": "Altuzarra",
+      "clue": "EUA"
+    },
+    {
+      "name": "Amiri",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ann Demeulemeester",
+      "clue": "BEL"
+    },
+    {
+      "name": "Armani Privé",
+      "aliases": [
+        "Giorgio Armani"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Audemars Piguet",
+      "clue": "SUI"
+    },
+    {
+      "name": "Balenciaga",
+      "clue": "ESP"
+    },
+    {
+      "name": "Bally",
+      "clue": "SUI"
+    },
+    {
+      "name": "Balmain",
+      "clue": "FRA"
+    },
+    {
+      "name": "Berluti",
+      "clue": "FRA"
+    },
+    {
+      "name": "Blumarine",
+      "clue": "ITA"
+    },
+    {
+      "name": "Bottega Veneta",
+      "clue": "ITA"
+    },
+    {
+      "name": "Boucheron",
+      "clue": "FRA"
+    },
+    {
+      "name": "Breguet",
+      "clue": "SUI"
+    },
+    {
+      "name": "Breitling",
+      "clue": "SUI"
+    },
+    {
+      "name": "Brioni",
+      "clue": "ITA"
+    },
+    {
+      "name": "Brunello Cucinelli",
+      "clue": "ITA"
+    },
+    {
+      "name": "Bulgari",
+      "aliases": [
+        "Bvlgari"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Burberry",
+      "clue": "GBR"
+    },
+    {
+      "name": "Cacharel",
+      "clue": "FRA"
+    },
+    {
+      "name": "Calvin Klein Collection",
+      "aliases": [
+        "Calvin Klein"
+      ],
+      "clue": "EUA"
+    },
+    {
+      "name": "Carolina Herrera",
+      "clue": "EUA"
+    },
+    {
+      "name": "Cartier",
+      "clue": "FRA"
+    },
+    {
+      "name": "Celine",
+      "clue": "FRA"
+    },
+    {
+      "name": "Chanel",
+      "clue": "FRA"
+    },
+    {
+      "name": "Chaumet",
+      "clue": "FRA"
+    },
+    {
+      "name": "Chloé",
+      "clue": "FRA"
+    },
+    {
+      "name": "Chopard",
+      "clue": "SUI"
+    },
+    {
+      "name": "Christian Dior",
+      "aliases": [
+        "Dior"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "Christian Lacroix",
+      "clue": "FRA"
+    },
+    {
+      "name": "Christian Louboutin",
+      "clue": "FRA"
+    },
+    {
+      "name": "Comme des Garçons",
+      "clue": "JAP"
+    },
+    {
+      "name": "Coperni",
+      "clue": "FRA"
+    },
+    {
+      "name": "Courrèges",
+      "clue": "FRA"
+    },
+    {
+      "name": "Delvaux",
+      "clue": "BEL"
+    },
+    {
+      "name": "Diane von Fürstenberg",
+      "aliases": [
+        "DVF"
+      ],
+      "clue": "EUA"
+    },
+    {
+      "name": "Diesel Black Gold",
+      "clue": "ITA"
+    },
+    {
+      "name": "Dolce & Gabbana",
+      "clue": "ITA"
+    },
+    {
+      "name": "Donna Karan",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dries Van Noten",
+      "clue": "BEL"
+    },
+    {
+      "name": "Dsquared2",
+      "clue": "ITA"
+    },
+    {
+      "name": "Dunhill",
+      "clue": "GBR"
+    },
+    {
+      "name": "Elie Saab",
+      "clue": "LIB"
+    },
+    {
+      "name": "Emanuel Ungaro",
+      "clue": "FRA"
+    },
+    {
+      "name": "Emilio Pucci",
+      "clue": "ITA"
+    },
+    {
+      "name": "Erdem",
+      "clue": "GBR"
+    },
+    {
+      "name": "Ermenegildo Zegna",
+      "aliases": [
+        "Zegna"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Escada",
+      "clue": "ALE"
+    },
+    {
+      "name": "Etro",
+      "clue": "ITA"
+    },
+    {
+      "name": "Fendi",
+      "clue": "ITA"
+    },
+    {
+      "name": "Franck Muller",
+      "clue": "SUI"
+    },
+    {
+      "name": "Giambattista Valli",
+      "clue": "ITA"
+    },
+    {
+      "name": "Gianni Versace",
+      "aliases": [
+        "Versace"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Goyard",
+      "clue": "FRA"
+    },
+    {
+      "name": "Graff",
+      "clue": "GBR"
+    },
+    {
+      "name": "Gucci",
+      "clue": "ITA"
+    },
+    {
+      "name": "Halston",
+      "clue": "EUA"
+    },
+    {
+      "name": "Harry Winston",
+      "clue": "EUA"
+    },
+    {
+      "name": "Helmut Lang",
+      "clue": "AUT"
+    },
+    {
+      "name": "Hermès",
+      "clue": "FRA"
+    },
+    {
+      "name": "Hublot",
+      "clue": "SUI"
+    },
+    {
+      "name": "Hugo Boss",
+      "clue": "ALE"
+    },
+    {
+      "name": "Iris van Herpen",
+      "clue": "HOL"
+    },
+    {
+      "name": "Isabel Marant",
+      "clue": "FRA"
+    },
+    {
+      "name": "Issey Miyake",
+      "clue": "JAP"
+    },
+    {
+      "name": "IWC Schaffhausen",
+      "clue": "SUI"
+    },
+    {
+      "name": "Jacquemus",
+      "clue": "FRA"
+    },
+    {
+      "name": "Jaeger-LeCoultre",
+      "clue": "SUI"
+    },
+    {
+      "name": "Jason Wu",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jean Paul Gaultier",
+      "clue": "FRA"
+    },
+    {
+      "name": "Jil Sander",
+      "clue": "ALE"
+    },
+    {
+      "name": "Jimmy Choo",
+      "clue": "GBR"
+    },
+    {
+      "name": "John Galliano",
+      "clue": "GBR"
+    },
+    {
+      "name": "JW Anderson",
+      "clue": "GBR"
+    },
+    {
+      "name": "Karl Lagerfeld",
+      "clue": "ALE"
+    },
+    {
+      "name": "Kenzo",
+      "clue": "FRA"
+    },
+    {
+      "name": "Khaite",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lanvin",
+      "clue": "FRA"
+    },
+    {
+      "name": "Lemaire",
+      "clue": "FRA"
+    },
+    {
+      "name": "Loewe",
+      "clue": "ESP"
+    },
+    {
+      "name": "Longchamp",
+      "clue": "FRA"
+    },
+    {
+      "name": "Loro Piana",
+      "clue": "ITA"
+    },
+    {
+      "name": "Louis Vuitton",
+      "clue": "FRA"
+    },
+    {
+      "name": "Maison Margiela",
+      "clue": "FRA"
+    },
+    {
+      "name": "Manolo Blahnik",
+      "clue": "ESP"
+    },
+    {
+      "name": "Marc Jacobs",
+      "clue": "EUA"
+    },
+    {
+      "name": "Marchesa",
+      "clue": "EUA"
+    },
+    {
+      "name": "Marni",
+      "clue": "ITA"
+    },
+    {
+      "name": "Max Mara",
+      "clue": "ITA"
+    },
+    {
+      "name": "Michael Kors Collection",
+      "aliases": [
+        "Michael Kors"
+      ],
+      "clue": "EUA"
+    },
+    {
+      "name": "Missoni",
+      "clue": "ITA"
+    },
+    {
+      "name": "Miu Miu",
+      "clue": "ITA"
+    },
+    {
+      "name": "Moncler",
+      "clue": "ITA"
+    },
+    {
+      "name": "Montblanc",
+      "clue": "ALE"
+    },
+    {
+      "name": "Moschino",
+      "clue": "ITA"
+    },
+    {
+      "name": "Mugler",
+      "aliases": [
+        "Thierry Mugler"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "Mulberry",
+      "clue": "GBR"
+    },
+    {
+      "name": "Nina Ricci",
+      "clue": "FRA"
+    },
+    {
+      "name": "Off-White",
+      "clue": "ITA"
+    },
+    {
+      "name": "Omega",
+      "clue": "SUI"
+    },
+    {
+      "name": "Oscar de la Renta",
+      "clue": "EUA"
+    },
+    {
+      "name": "Paco Rabanne",
+      "aliases": [
+        "Rabanne"
+      ],
+      "clue": "ESP"
+    },
+    {
+      "name": "Palm Angels",
+      "clue": "ITA"
+    },
+    {
+      "name": "Patek Philippe",
+      "clue": "SUI"
+    },
+    {
+      "name": "Paul Smith",
+      "clue": "GBR"
+    },
+    {
+      "name": "Piaget",
+      "clue": "SUI"
+    },
+    {
+      "name": "Pierre Cardin",
+      "clue": "FRA"
+    },
+    {
+      "name": "Prada",
+      "clue": "ITA"
+    },
+    {
+      "name": "Proenza Schouler",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ralph Lauren",
+      "clue": "EUA"
+    },
+    {
+      "name": "Richard Mille",
+      "clue": "SUI"
+    },
+    {
+      "name": "Rick Owens",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rimowa",
+      "clue": "ALE"
+    },
+    {
+      "name": "Roberto Cavalli",
+      "clue": "ITA"
+    },
+    {
+      "name": "Rodarte",
+      "clue": "EUA"
+    },
+    {
+      "name": "Roger Vivier",
+      "clue": "FRA"
+    },
+    {
+      "name": "Rolex",
+      "clue": "SUI"
+    },
+    {
+      "name": "Sacai",
+      "clue": "JAP"
+    },
+    {
+      "name": "Saint Laurent",
+      "aliases": [
+        "Yves Saint Laurent",
+        "YSL"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "Salvatore Ferragamo",
+      "aliases": [
+        "Ferragamo"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Schiaparelli",
+      "clue": "FRA"
+    },
+    {
+      "name": "Sonia Rykiel",
+      "clue": "FRA"
+    },
+    {
+      "name": "Stella McCartney",
+      "clue": "GBR"
+    },
+    {
+      "name": "TAG Heuer",
+      "clue": "SUI"
+    },
+    {
+      "name": "The Row",
+      "clue": "EUA"
+    },
+    {
+      "name": "Thom Browne",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tiffany & Co.",
+      "aliases": [
+        "Tiffany"
+      ],
+      "clue": "EUA"
+    },
+    {
+      "name": "Tod's",
+      "aliases": [
+        "Tods"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Tom Ford",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tory Burch",
+      "clue": "EUA"
+    },
+    {
+      "name": "Trussardi",
+      "clue": "ITA"
+    },
+    {
+      "name": "Vacheron Constantin",
+      "clue": "SUI"
+    },
+    {
+      "name": "Valentino",
+      "clue": "ITA"
+    },
+    {
+      "name": "Van Cleef & Arpels",
+      "clue": "FRA"
+    },
+    {
+      "name": "Vera Wang",
+      "clue": "EUA"
+    },
+    {
+      "name": "Vetements",
+      "clue": "SUI"
+    },
+    {
+      "name": "Viktor & Rolf",
+      "clue": "HOL"
+    },
+    {
+      "name": "Vivienne Westwood",
+      "clue": "GBR"
+    },
+    {
+      "name": "Yohji Yamamoto",
+      "clue": "JAP"
+    },
+    {
+      "name": "Zimmermann",
+      "clue": "AUS"
+    },
+    {
+      "name": "Zuhair Murad",
+      "clue": "LIB"
+    }
+  ]
+}

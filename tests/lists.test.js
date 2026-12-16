@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 287 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 316 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 287, 'Should load all 287 lists (219 PT + 34 EN + 34 ES)');
+  assert.equal(lists.length, 316, 'Should load all 316 lists (248 PT + 34 EN + 34 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -219,6 +219,35 @@ test('loadAllLists loads all 287 lists sorted alphabetically and validates item 
     '200-animes-shonen',
     'grandes-sagas-dos-quadrinhos-marvel',
     'grandes-sagas-dos-quadrinhos-dc',
+    '200-atores-brasileiros-cinema-tv',
+    '200-atrizes-brasileiras-cinema-tv',
+    '200-atores-hollywood-seculo-xxi',
+    '200-atores-hollywood-seculo-xx',
+    '200-atrizes-hollywood-seculo-xxi',
+    '200-atrizes-hollywood-seculo-xx',
+    'personagens-de-senhor-dos-aneis',
+    '200-atores-atrizes-mcu',
+    'comandos-do-git',
+    'comandos-linux',
+    '200-personagens-tv-brasileira',
+    '200-personagens-literatura-mundial',
+    '200-personagens-literatura-brasileira',
+    'roupas',
+    '200-marcas-de-carro',
+    '200-marcas-de-roupa',
+    'grifes-famosas',
+    'marcas-de-perfume',
+    'duplas-sertanejas',
+    '200-cidades-arabes',
+    '200-cidades-europeias',
+    '200-cidades-chinesas',
+    '200-cidades-japonesas',
+    '200-cidades-anglo-americanas',
+    '200-cidades-latino-americanas',
+    '200-cidades-africanas',
+    'remedios',
+    'tabela-periodica',
+    'especializacoes-medicas',
     ...Array.from({ length: 26 }, (_, i) => `cidades-letra-${String.fromCharCode(97 + i)}`)
   ];
 
@@ -818,9 +847,9 @@ test('subcategories organize Cinema and Música and new artist, tech, and surnam
   assert.deepEqual(
     cinema.subcategories.map((s) => [s.name, s.count]),
     [
-      ['Elenco e Direção', 3],
+      ['Elenco e Direção', 10],
       ['Filmes', 19],
-      ['Personagens', 9]
+      ['Personagens', 10]
     ]
   );
   assert.equal(cinema.ungroupedLists.length, 0);
@@ -831,7 +860,7 @@ test('subcategories organize Cinema and Música and new artist, tech, and surnam
     musica.subcategories.map((s) => [s.name, s.count]),
     [
       ['K-Pop', 2],
-      ['Música Brasileira', 7],
+      ['Música Brasileira', 8],
       ['Pop', 7],
       ['Rock', 9]
     ]
@@ -1090,7 +1119,7 @@ test('science, ethnicities, reminders subcategories, Harry Potter, Star Wars, BT
   const categories = groupByCategory(lists.filter((l) => l.language === 'pt'));
   const catByName = new Map(categories.map((c) => [c.name, c]));
 
-  assert.equal(catByName.get('Ciência')?.count, 2);
+  assert.equal(catByName.get('Ciência')?.count, 3);
   assert.equal(bySlug.get('astronomia')?.itemCount, 200);
   const constelacoes = bySlug.get('constelacoes');
   assert.equal(constelacoes?.itemCount, 88);
@@ -1244,12 +1273,71 @@ test('anime, shonen anime, Marvel sagas, and DC sagas lists validate', () => {
   assert.ok(groxo && groxo.aliases.includes('Grouxo'), 'Groxo must accept Grouxo alias');
 });
 
+test('actors, MCU, LOTR, tech commands, fashion, cars, sertanejo, regional cities, health, and periodic table validate', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+  const categories = groupByCategory(lists.filter((l) => l.language === 'pt'));
+  const catByName = new Map(categories.map((c) => [c.name, c]));
+
+  assert.equal(catByName.get('Moda e Beleza')?.count, 4);
+  assert.equal(catByName.get('Medicina e Saúde')?.count, 2);
+  assert.equal(catByName.get('Tecnologia')?.count, 3);
+
+  const geo = catByName.get('Geografia');
+  assert.ok(geo);
+  assert.deepEqual(
+    geo.subcategories.map((s) => [s.name, s.count]),
+    [
+      ['Cidades por Letra', 26],
+      ['Cidades por Região', 7]
+    ]
+  );
+
+  const tabela = bySlug.get('tabela-periodica');
+  assert.equal(tabela?.category, 'Ciência');
+  assert.equal(tabela?.itemCount, 118);
+  assert.equal(tabela?.clueLabel, 'Símbolo');
+  assert.equal(tabela?.yearsLabel, 'Nº Atômico');
+
+  assert.ok((bySlug.get('especializacoes-medicas')?.itemCount || 0) >= 60);
+  assert.ok((bySlug.get('remedios')?.itemCount || 0) >= 150);
+  assert.ok((bySlug.get('comandos-do-git')?.itemCount || 0) >= 65);
+  assert.equal(bySlug.get('comandos-linux')?.itemCount, 200);
+  assert.equal(bySlug.get('personagens-de-senhor-dos-aneis')?.category, 'Cinema');
+  assert.equal(bySlug.get('personagens-de-senhor-dos-aneis')?.subcategory, 'Personagens');
+  assert.ok((bySlug.get('personagens-de-senhor-dos-aneis')?.itemCount || 0) >= 75);
+
+  for (const slug of [
+    '200-atores-brasileiros-cinema-tv',
+    '200-atrizes-brasileiras-cinema-tv',
+    '200-atores-hollywood-seculo-xxi',
+    '200-atores-hollywood-seculo-xx',
+    '200-atrizes-hollywood-seculo-xxi',
+    '200-atrizes-hollywood-seculo-xx',
+    '200-atores-atrizes-mcu',
+    '200-personagens-tv-brasileira',
+    '200-personagens-literatura-mundial',
+    '200-personagens-literatura-brasileira',
+    '200-marcas-de-carro',
+    '200-marcas-de-roupa',
+    '200-cidades-arabes',
+    '200-cidades-europeias',
+    '200-cidades-chinesas',
+    '200-cidades-japonesas',
+    '200-cidades-anglo-americanas',
+    '200-cidades-latino-americanas',
+    '200-cidades-africanas'
+  ]) {
+    assert.equal(bySlug.get(slug)?.itemCount, 200, `${slug} must have 200 items`);
+  }
+});
+
 test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 287);
-    assert.ok(result.totalCategories >= 21);
+    assert.equal(result.totalLists, 316);
+    assert.ok(result.totalCategories >= 23);
     assert.equal(result.totalLanguages, 2);
 
     const indexHtml = fs.readFileSync(path.join(tempOut, 'index.html'), 'utf8');
@@ -1267,8 +1355,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 287);
-    assert.equal(listsJson.lists.length, 287);
+    assert.equal(listsJson.total, 316);
+    assert.equal(listsJson.lists.length, 316);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);

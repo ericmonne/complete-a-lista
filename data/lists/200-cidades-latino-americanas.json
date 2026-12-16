@@ -1,0 +1,816 @@
+{
+  "slug": "200-cidades-latino-americanas",
+  "title": "Cidades latino-americanas",
+  "category": "Geografia",
+  "subcategory": "Cidades por Região",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Principais capitais e grandes cidades da América Latina.",
+  "tags": [
+    "america latina",
+    "cidades",
+    "geografia"
+  ],
+  "items": [
+    {
+      "name": "Acapulco",
+      "clue": "MEX"
+    },
+    {
+      "name": "Aguascalientes",
+      "clue": "MEX"
+    },
+    {
+      "name": "Alajuela",
+      "clue": "CRC"
+    },
+    {
+      "name": "Antigua Guatemala",
+      "clue": "GUA"
+    },
+    {
+      "name": "Antofagasta",
+      "clue": "CHI"
+    },
+    {
+      "name": "Aracaju",
+      "clue": "BRA"
+    },
+    {
+      "name": "Arequipa",
+      "clue": "PER"
+    },
+    {
+      "name": "Arica",
+      "clue": "CHI"
+    },
+    {
+      "name": "Armenia",
+      "clue": "COL"
+    },
+    {
+      "name": "Assunção",
+      "clue": "PAR"
+    },
+    {
+      "name": "Avellaneda",
+      "clue": "ARG"
+    },
+    {
+      "name": "Ayacucho",
+      "clue": "PER"
+    },
+    {
+      "name": "Bahía Blanca",
+      "clue": "ARG"
+    },
+    {
+      "name": "Bariloche",
+      "clue": "ARG"
+    },
+    {
+      "name": "Barquisimeto",
+      "clue": "VEN"
+    },
+    {
+      "name": "Barranquilla",
+      "clue": "COL"
+    },
+    {
+      "name": "Belém",
+      "clue": "BRA"
+    },
+    {
+      "name": "Belo Horizonte",
+      "clue": "BRA"
+    },
+    {
+      "name": "Boa Vista",
+      "clue": "BRA"
+    },
+    {
+      "name": "Bogotá",
+      "clue": "COL"
+    },
+    {
+      "name": "Brasília",
+      "clue": "BRA"
+    },
+    {
+      "name": "Bucaramanga",
+      "clue": "COL"
+    },
+    {
+      "name": "Buenos Aires",
+      "clue": "ARG"
+    },
+    {
+      "name": "Cajamarca",
+      "clue": "PER"
+    },
+    {
+      "name": "Cali",
+      "clue": "COL"
+    },
+    {
+      "name": "Callao",
+      "clue": "PER"
+    },
+    {
+      "name": "Camagüey",
+      "clue": "CUB"
+    },
+    {
+      "name": "Campinas",
+      "clue": "BRA"
+    },
+    {
+      "name": "Campo Grande",
+      "clue": "BRA"
+    },
+    {
+      "name": "Cancún",
+      "clue": "MEX"
+    },
+    {
+      "name": "Canelones",
+      "clue": "URU"
+    },
+    {
+      "name": "Caracas",
+      "clue": "VEN"
+    },
+    {
+      "name": "Cartagena das Índias",
+      "clue": "COL"
+    },
+    {
+      "name": "Cartago",
+      "clue": "CRC"
+    },
+    {
+      "name": "Chiclayo",
+      "clue": "PER"
+    },
+    {
+      "name": "Chihuahua",
+      "clue": "MEX"
+    },
+    {
+      "name": "Chimbote",
+      "clue": "PER"
+    },
+    {
+      "name": "Cidade da Guatemala",
+      "clue": "GUA"
+    },
+    {
+      "name": "Cidade do México",
+      "clue": "MEX"
+    },
+    {
+      "name": "Cidade do Panamá",
+      "clue": "PAN"
+    },
+    {
+      "name": "Cienfuegos",
+      "clue": "CUB"
+    },
+    {
+      "name": "Ciudad del Este",
+      "clue": "PAR"
+    },
+    {
+      "name": "Ciudad Guayana",
+      "clue": "VEN"
+    },
+    {
+      "name": "Ciudad Juárez",
+      "clue": "MEX"
+    },
+    {
+      "name": "Cochabamba",
+      "clue": "BOL"
+    },
+    {
+      "name": "Colón",
+      "clue": "PAN"
+    },
+    {
+      "name": "Colônia do Sacramento",
+      "clue": "URU"
+    },
+    {
+      "name": "Concepción",
+      "clue": "CHI"
+    },
+    {
+      "name": "Copiapó",
+      "clue": "CHI"
+    },
+    {
+      "name": "Coquimbo",
+      "clue": "CHI"
+    },
+    {
+      "name": "Córdoba",
+      "clue": "ARG"
+    },
+    {
+      "name": "Corrientes",
+      "clue": "ARG"
+    },
+    {
+      "name": "Cúcuta",
+      "clue": "COL"
+    },
+    {
+      "name": "Cuenca",
+      "clue": "EQU"
+    },
+    {
+      "name": "Cuernavaca",
+      "clue": "MEX"
+    },
+    {
+      "name": "Cuiabá",
+      "clue": "BRA"
+    },
+    {
+      "name": "Culiacán",
+      "clue": "MEX"
+    },
+    {
+      "name": "Curitiba",
+      "clue": "BRA"
+    },
+    {
+      "name": "Cusco",
+      "clue": "PER"
+    },
+    {
+      "name": "David",
+      "clue": "PAN"
+    },
+    {
+      "name": "Durango",
+      "clue": "MEX"
+    },
+    {
+      "name": "El Alto",
+      "clue": "BOL"
+    },
+    {
+      "name": "El Calafate",
+      "clue": "ARG"
+    },
+    {
+      "name": "Encarnación",
+      "clue": "PAR"
+    },
+    {
+      "name": "Esmeraldas",
+      "clue": "EQU"
+    },
+    {
+      "name": "Florianópolis",
+      "clue": "BRA"
+    },
+    {
+      "name": "Fortaleza",
+      "clue": "BRA"
+    },
+    {
+      "name": "Foz do Iguaçu",
+      "clue": "BRA"
+    },
+    {
+      "name": "Goiânia",
+      "clue": "BRA"
+    },
+    {
+      "name": "Granada (Nicarágua)",
+      "clue": "NIC"
+    },
+    {
+      "name": "Guadalajara",
+      "clue": "MEX"
+    },
+    {
+      "name": "Guantánamo",
+      "clue": "CUB"
+    },
+    {
+      "name": "Guarulhos",
+      "clue": "BRA"
+    },
+    {
+      "name": "Guayaquil",
+      "clue": "EQU"
+    },
+    {
+      "name": "Havana",
+      "clue": "CUB"
+    },
+    {
+      "name": "Heredia",
+      "clue": "CRC"
+    },
+    {
+      "name": "Hermosillo",
+      "clue": "MEX"
+    },
+    {
+      "name": "Holguín",
+      "clue": "CUB"
+    },
+    {
+      "name": "Huancayo",
+      "clue": "PER"
+    },
+    {
+      "name": "Ibagué",
+      "clue": "COL"
+    },
+    {
+      "name": "Iquique",
+      "clue": "CHI"
+    },
+    {
+      "name": "Iquitos",
+      "clue": "PER"
+    },
+    {
+      "name": "João Pessoa",
+      "clue": "BRA"
+    },
+    {
+      "name": "Joinville",
+      "clue": "BRA"
+    },
+    {
+      "name": "Juiz de Fora",
+      "clue": "BRA"
+    },
+    {
+      "name": "La Paz",
+      "clue": "BOL"
+    },
+    {
+      "name": "La Plata",
+      "clue": "ARG"
+    },
+    {
+      "name": "La Romana",
+      "clue": "DOM"
+    },
+    {
+      "name": "La Serena",
+      "clue": "CHI"
+    },
+    {
+      "name": "León",
+      "clue": "MEX"
+    },
+    {
+      "name": "León (Nicarágua)",
+      "clue": "NIC"
+    },
+    {
+      "name": "Liberia",
+      "clue": "CRC"
+    },
+    {
+      "name": "Lima",
+      "clue": "PER"
+    },
+    {
+      "name": "Limón",
+      "clue": "CRC"
+    },
+    {
+      "name": "Loja",
+      "clue": "EQU"
+    },
+    {
+      "name": "Londrina",
+      "clue": "BRA"
+    },
+    {
+      "name": "Luque",
+      "clue": "PAR"
+    },
+    {
+      "name": "Macapá",
+      "clue": "BRA"
+    },
+    {
+      "name": "Maceió",
+      "clue": "BRA"
+    },
+    {
+      "name": "Machala",
+      "clue": "EQU"
+    },
+    {
+      "name": "Maldonado",
+      "clue": "URU"
+    },
+    {
+      "name": "Manágua",
+      "clue": "NIC"
+    },
+    {
+      "name": "Manaus",
+      "clue": "BRA"
+    },
+    {
+      "name": "Manizales",
+      "clue": "COL"
+    },
+    {
+      "name": "Manta",
+      "clue": "EQU"
+    },
+    {
+      "name": "Mar del Plata",
+      "clue": "ARG"
+    },
+    {
+      "name": "Maracaibo",
+      "clue": "VEN"
+    },
+    {
+      "name": "Maracay",
+      "clue": "VEN"
+    },
+    {
+      "name": "Matanzas",
+      "clue": "CUB"
+    },
+    {
+      "name": "Maturín",
+      "clue": "VEN"
+    },
+    {
+      "name": "Mazatlán",
+      "clue": "MEX"
+    },
+    {
+      "name": "Medellín",
+      "clue": "COL"
+    },
+    {
+      "name": "Mendoza",
+      "clue": "ARG"
+    },
+    {
+      "name": "Mérida",
+      "clue": "MEX"
+    },
+    {
+      "name": "Mérida (Venezuela)",
+      "clue": "VEN"
+    },
+    {
+      "name": "Mexicali",
+      "clue": "MEX"
+    },
+    {
+      "name": "Montería",
+      "clue": "COL"
+    },
+    {
+      "name": "Monterrey",
+      "clue": "MEX"
+    },
+    {
+      "name": "Montevidéu",
+      "clue": "URU"
+    },
+    {
+      "name": "Morelia",
+      "clue": "MEX"
+    },
+    {
+      "name": "Natal",
+      "clue": "BRA"
+    },
+    {
+      "name": "Neiva",
+      "clue": "COL"
+    },
+    {
+      "name": "Neuquén",
+      "clue": "ARG"
+    },
+    {
+      "name": "Niterói",
+      "clue": "BRA"
+    },
+    {
+      "name": "Oaxaca",
+      "clue": "MEX"
+    },
+    {
+      "name": "Oruro",
+      "clue": "BOL"
+    },
+    {
+      "name": "Pachuca",
+      "clue": "MEX"
+    },
+    {
+      "name": "Palmas",
+      "clue": "BRA"
+    },
+    {
+      "name": "Paraná",
+      "clue": "ARG"
+    },
+    {
+      "name": "Pasto",
+      "clue": "COL"
+    },
+    {
+      "name": "Paysandú",
+      "clue": "URU"
+    },
+    {
+      "name": "Pereira",
+      "clue": "COL"
+    },
+    {
+      "name": "Piura",
+      "clue": "PER"
+    },
+    {
+      "name": "Playa del Carmen",
+      "clue": "MEX"
+    },
+    {
+      "name": "Popayán",
+      "clue": "COL"
+    },
+    {
+      "name": "Porto Alegre",
+      "clue": "BRA"
+    },
+    {
+      "name": "Porto Velho",
+      "clue": "BRA"
+    },
+    {
+      "name": "Portoviejo",
+      "clue": "EQU"
+    },
+    {
+      "name": "Posadas",
+      "clue": "ARG"
+    },
+    {
+      "name": "Potosí",
+      "clue": "BOL"
+    },
+    {
+      "name": "Pucallpa",
+      "clue": "PER"
+    },
+    {
+      "name": "Puebla",
+      "clue": "MEX"
+    },
+    {
+      "name": "Puerto La Cruz",
+      "clue": "VEN"
+    },
+    {
+      "name": "Puerto Montt",
+      "clue": "CHI"
+    },
+    {
+      "name": "Puno",
+      "clue": "PER"
+    },
+    {
+      "name": "Punta Arenas",
+      "clue": "CHI"
+    },
+    {
+      "name": "Punta Cana",
+      "clue": "DOM"
+    },
+    {
+      "name": "Punta del Este",
+      "clue": "URU"
+    },
+    {
+      "name": "Querétaro",
+      "clue": "MEX"
+    },
+    {
+      "name": "Quetzaltenango",
+      "clue": "GUA"
+    },
+    {
+      "name": "Quito",
+      "clue": "EQU"
+    },
+    {
+      "name": "Rancagua",
+      "clue": "CHI"
+    },
+    {
+      "name": "Recife",
+      "clue": "BRA"
+    },
+    {
+      "name": "Resistencia",
+      "clue": "ARG"
+    },
+    {
+      "name": "Ribeirão Preto",
+      "clue": "BRA"
+    },
+    {
+      "name": "Rio Branco",
+      "clue": "BRA"
+    },
+    {
+      "name": "Rio de Janeiro",
+      "clue": "BRA"
+    },
+    {
+      "name": "Rivera",
+      "clue": "URU"
+    },
+    {
+      "name": "Rosário",
+      "clue": "ARG"
+    },
+    {
+      "name": "Salta",
+      "clue": "ARG"
+    },
+    {
+      "name": "Saltillo",
+      "clue": "MEX"
+    },
+    {
+      "name": "Salto",
+      "clue": "URU"
+    },
+    {
+      "name": "Salvador",
+      "clue": "BRA"
+    },
+    {
+      "name": "San Cristóbal",
+      "clue": "VEN"
+    },
+    {
+      "name": "San José",
+      "clue": "CRC"
+    },
+    {
+      "name": "San Juan",
+      "clue": "ARG"
+    },
+    {
+      "name": "San Lorenzo",
+      "clue": "PAR"
+    },
+    {
+      "name": "San Luis Potosí",
+      "clue": "MEX"
+    },
+    {
+      "name": "San Miguel de Tucumán",
+      "clue": "ARG"
+    },
+    {
+      "name": "San Pedro Sula",
+      "clue": "HON"
+    },
+    {
+      "name": "San Salvador",
+      "clue": "ESA"
+    },
+    {
+      "name": "Santa Ana",
+      "clue": "ESA"
+    },
+    {
+      "name": "Santa Clara",
+      "clue": "CUB"
+    },
+    {
+      "name": "Santa Cruz de la Sierra",
+      "clue": "BOL"
+    },
+    {
+      "name": "Santa Fe",
+      "clue": "ARG"
+    },
+    {
+      "name": "Santa Marta",
+      "clue": "COL"
+    },
+    {
+      "name": "Santiago",
+      "clue": "CHI"
+    },
+    {
+      "name": "Santiago de Cuba",
+      "clue": "CUB"
+    },
+    {
+      "name": "Santiago de los Caballeros",
+      "clue": "DOM"
+    },
+    {
+      "name": "Santo Domingo",
+      "clue": "EQU"
+    },
+    {
+      "name": "Santos",
+      "clue": "BRA"
+    },
+    {
+      "name": "São Luís",
+      "clue": "BRA"
+    },
+    {
+      "name": "São Paulo",
+      "clue": "BRA"
+    },
+    {
+      "name": "Sorocaba",
+      "clue": "BRA"
+    },
+    {
+      "name": "Soyapango",
+      "clue": "ESA"
+    },
+    {
+      "name": "Sucre",
+      "clue": "BOL"
+    },
+    {
+      "name": "Tacna",
+      "clue": "PER"
+    },
+    {
+      "name": "Talca",
+      "clue": "CHI"
+    },
+    {
+      "name": "Tampico",
+      "clue": "MEX"
+    },
+    {
+      "name": "Valdivia",
+      "clue": "CHI"
+    },
+    {
+      "name": "Valencia (Venezuela)",
+      "clue": "VEN"
+    },
+    {
+      "name": "Valparaíso",
+      "clue": "CHI"
+    },
+    {
+      "name": "Varadero",
+      "clue": "CUB"
+    },
+    {
+      "name": "Veracruz",
+      "clue": "MEX"
+    },
+    {
+      "name": "Villahermosa",
+      "clue": "MEX"
+    },
+    {
+      "name": "Villavicencio",
+      "clue": "COL"
+    },
+    {
+      "name": "Viña del Mar",
+      "clue": "CHI"
+    },
+    {
+      "name": "Vitória",
+      "clue": "BRA"
+    },
+    {
+      "name": "Xalapa",
+      "clue": "MEX"
+    },
+    {
+      "name": "Zacatecas",
+      "clue": "MEX"
+    }
+  ]
+}

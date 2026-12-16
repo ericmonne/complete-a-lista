@@ -1,0 +1,646 @@
+{
+  "slug": "marcas-de-perfume",
+  "title": "Marcas de perfume",
+  "category": "Moda e Beleza",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Casas de perfumaria, grifes e marcas brasileiras e internacionais de fragrâncias.",
+  "tags": [
+    "beleza",
+    "fragrancias",
+    "marcas",
+    "perfumes"
+  ],
+  "items": [
+    {
+      "name": "Acqua di Parma",
+      "clue": "ITA"
+    },
+    {
+      "name": "Aerin",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ajmal",
+      "clue": "EAU"
+    },
+    {
+      "name": "Amouage",
+      "clue": "OMA"
+    },
+    {
+      "name": "Anna Sui",
+      "clue": "EUA"
+    },
+    {
+      "name": "Antonio Banderas",
+      "clue": "ESP"
+    },
+    {
+      "name": "Ariana Grande",
+      "clue": "EUA"
+    },
+    {
+      "name": "Armaf",
+      "clue": "EAU"
+    },
+    {
+      "name": "Atelier Cologne",
+      "clue": "FRA"
+    },
+    {
+      "name": "Azzaro",
+      "clue": "FRA"
+    },
+    {
+      "name": "Balenciaga",
+      "clue": "ESP"
+    },
+    {
+      "name": "Balmain",
+      "clue": "FRA"
+    },
+    {
+      "name": "Benetton",
+      "clue": "ITA"
+    },
+    {
+      "name": "Beyoncé",
+      "clue": "EUA"
+    },
+    {
+      "name": "Billie Eilish",
+      "clue": "EUA"
+    },
+    {
+      "name": "Boucheron",
+      "clue": "FRA"
+    },
+    {
+      "name": "Britney Spears",
+      "clue": "EUA"
+    },
+    {
+      "name": "Bulgari",
+      "aliases": [
+        "Bvlgari"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Burberry",
+      "clue": "GBR"
+    },
+    {
+      "name": "Byredo",
+      "clue": "SUE"
+    },
+    {
+      "name": "Cacharel",
+      "clue": "FRA"
+    },
+    {
+      "name": "Calvin Klein",
+      "clue": "EUA"
+    },
+    {
+      "name": "Carolina Herrera",
+      "clue": "VEN"
+    },
+    {
+      "name": "Cartier",
+      "clue": "FRA"
+    },
+    {
+      "name": "Celine",
+      "clue": "FRA"
+    },
+    {
+      "name": "Cerruti",
+      "clue": "FRA"
+    },
+    {
+      "name": "Chanel",
+      "clue": "FRA"
+    },
+    {
+      "name": "Chloé",
+      "clue": "FRA"
+    },
+    {
+      "name": "Chopard",
+      "clue": "SUI"
+    },
+    {
+      "name": "Christian Dior",
+      "aliases": [
+        "Dior"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "Christian Louboutin",
+      "clue": "FRA"
+    },
+    {
+      "name": "Clinique",
+      "clue": "EUA"
+    },
+    {
+      "name": "Coach",
+      "clue": "EUA"
+    },
+    {
+      "name": "Comme des Garçons",
+      "clue": "JAP"
+    },
+    {
+      "name": "Creed",
+      "clue": "FRA"
+    },
+    {
+      "name": "Davidoff",
+      "clue": "SUI"
+    },
+    {
+      "name": "Diesel",
+      "clue": "ITA"
+    },
+    {
+      "name": "Diptyque",
+      "clue": "FRA"
+    },
+    {
+      "name": "DKNY",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dolce & Gabbana",
+      "clue": "ITA"
+    },
+    {
+      "name": "Donna Karan",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dossier",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dunhill",
+      "clue": "GBR"
+    },
+    {
+      "name": "Elie Saab",
+      "clue": "LIB"
+    },
+    {
+      "name": "Elizabeth Arden",
+      "clue": "EUA"
+    },
+    {
+      "name": "Emporio Armani",
+      "clue": "ITA"
+    },
+    {
+      "name": "Escada",
+      "clue": "ALE"
+    },
+    {
+      "name": "Estée Lauder",
+      "clue": "EUA"
+    },
+    {
+      "name": "Eudora",
+      "clue": "BRA"
+    },
+    {
+      "name": "Ferrari",
+      "clue": "ITA"
+    },
+    {
+      "name": "Fragonard",
+      "clue": "FRA"
+    },
+    {
+      "name": "Frederic Malle",
+      "clue": "FRA"
+    },
+    {
+      "name": "Gap",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gianni Versace",
+      "aliases": [
+        "Versace"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Giorgio Armani",
+      "aliases": [
+        "Armani"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Givenchy",
+      "clue": "FRA"
+    },
+    {
+      "name": "Granado",
+      "clue": "BRA"
+    },
+    {
+      "name": "Gucci",
+      "clue": "ITA"
+    },
+    {
+      "name": "Guerlain",
+      "clue": "FRA"
+    },
+    {
+      "name": "Guess",
+      "clue": "EUA"
+    },
+    {
+      "name": "Guy Laroche",
+      "clue": "FRA"
+    },
+    {
+      "name": "Hermès",
+      "clue": "FRA"
+    },
+    {
+      "name": "Hollister",
+      "clue": "EUA"
+    },
+    {
+      "name": "Hugo Boss",
+      "aliases": [
+        "Boss"
+      ],
+      "clue": "ALE"
+    },
+    {
+      "name": "Initio Parfums Privés",
+      "clue": "FRA"
+    },
+    {
+      "name": "Issey Miyake",
+      "clue": "JAP"
+    },
+    {
+      "name": "Jacques Bogart",
+      "clue": "FRA"
+    },
+    {
+      "name": "Jequiti",
+      "clue": "BRA"
+    },
+    {
+      "name": "Jean Paul Gaultier",
+      "clue": "FRA"
+    },
+    {
+      "name": "Jennifer Lopez",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jimmy Choo",
+      "clue": "GBR"
+    },
+    {
+      "name": "Jo Malone London",
+      "aliases": [
+        "Jo Malone"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "John Varvatos",
+      "clue": "EUA"
+    },
+    {
+      "name": "Joop!",
+      "clue": "ALE"
+    },
+    {
+      "name": "Juicy Couture",
+      "clue": "EUA"
+    },
+    {
+      "name": "Juliette Has a Gun",
+      "clue": "FRA"
+    },
+    {
+      "name": "Katy Perry",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kayali",
+      "clue": "EAU"
+    },
+    {
+      "name": "Kenzo",
+      "clue": "FRA"
+    },
+    {
+      "name": "Kilian",
+      "aliases": [
+        "By Kilian"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "L'Occitane en Provence",
+      "aliases": [
+        "L'Occitane"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "L'Occitane au Brésil",
+      "clue": "BRA"
+    },
+    {
+      "name": "Lacoste",
+      "clue": "FRA"
+    },
+    {
+      "name": "Lalique",
+      "clue": "FRA"
+    },
+    {
+      "name": "Lancôme",
+      "clue": "FRA"
+    },
+    {
+      "name": "Lanvin",
+      "clue": "FRA"
+    },
+    {
+      "name": "Lattafa",
+      "clue": "EAU"
+    },
+    {
+      "name": "Le Labo",
+      "clue": "EUA"
+    },
+    {
+      "name": "Loewe",
+      "clue": "ESP"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "clue": "FRA"
+    },
+    {
+      "name": "Louis Vuitton",
+      "clue": "FRA"
+    },
+    {
+      "name": "Maison Francis Kurkdjian",
+      "aliases": [
+        "MFK"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "Maison Margiela",
+      "clue": "FRA"
+    },
+    {
+      "name": "Mancera",
+      "clue": "FRA"
+    },
+    {
+      "name": "Marc Jacobs",
+      "clue": "EUA"
+    },
+    {
+      "name": "Mary Kay",
+      "clue": "EUA"
+    },
+    {
+      "name": "Memo Paris",
+      "clue": "FRA"
+    },
+    {
+      "name": "Mercedes-Benz",
+      "clue": "ALE"
+    },
+    {
+      "name": "Michael Kors",
+      "clue": "EUA"
+    },
+    {
+      "name": "Miu Miu",
+      "clue": "ITA"
+    },
+    {
+      "name": "Montale",
+      "clue": "FRA"
+    },
+    {
+      "name": "Montblanc",
+      "clue": "ALE"
+    },
+    {
+      "name": "Moschino",
+      "clue": "ITA"
+    },
+    {
+      "name": "Mugler",
+      "aliases": [
+        "Thierry Mugler"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "Narciso Rodriguez",
+      "clue": "EUA"
+    },
+    {
+      "name": "Natura",
+      "clue": "BRA"
+    },
+    {
+      "name": "Nautica",
+      "clue": "EUA"
+    },
+    {
+      "name": "Nina Ricci",
+      "clue": "FRA"
+    },
+    {
+      "name": "Nishane",
+      "clue": "TUR"
+    },
+    {
+      "name": "O Boticário",
+      "aliases": [
+        "Boticário"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Paco Rabanne",
+      "aliases": [
+        "Rabanne"
+      ],
+      "clue": "ESP"
+    },
+    {
+      "name": "Parfums de Marly",
+      "clue": "FRA"
+    },
+    {
+      "name": "Paris Hilton",
+      "clue": "EUA"
+    },
+    {
+      "name": "Penhaligon's",
+      "aliases": [
+        "Penhaligons"
+      ],
+      "clue": "GBR"
+    },
+    {
+      "name": "Phebo",
+      "clue": "BRA"
+    },
+    {
+      "name": "Pierre Cardin",
+      "clue": "FRA"
+    },
+    {
+      "name": "Police",
+      "clue": "ITA"
+    },
+    {
+      "name": "Prada",
+      "clue": "ITA"
+    },
+    {
+      "name": "Ralph Lauren",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rasasi",
+      "clue": "EAU"
+    },
+    {
+      "name": "Roja Parfums",
+      "clue": "GBR"
+    },
+    {
+      "name": "Roberto Cavalli",
+      "clue": "ITA"
+    },
+    {
+      "name": "Rochas",
+      "clue": "FRA"
+    },
+    {
+      "name": "Roger & Gallet",
+      "clue": "FRA"
+    },
+    {
+      "name": "Saint Laurent",
+      "aliases": [
+        "Yves Saint Laurent",
+        "YSL"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "Salvador Dalí",
+      "clue": "ESP"
+    },
+    {
+      "name": "Salvatore Ferragamo",
+      "aliases": [
+        "Ferragamo"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Serge Lutens",
+      "clue": "FRA"
+    },
+    {
+      "name": "Shakira",
+      "clue": "COL"
+    },
+    {
+      "name": "Shiseido",
+      "clue": "JAP"
+    },
+    {
+      "name": "Sol de Janeiro",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ted Lapidus",
+      "clue": "FRA"
+    },
+    {
+      "name": "Tiffany & Co.",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tiziana Terenzi",
+      "clue": "ITA"
+    },
+    {
+      "name": "Tom Ford",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tommy Hilfiger",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tory Burch",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tous",
+      "clue": "ESP"
+    },
+    {
+      "name": "Trussardi",
+      "clue": "ITA"
+    },
+    {
+      "name": "Valentino",
+      "clue": "ITA"
+    },
+    {
+      "name": "Van Cleef & Arpels",
+      "clue": "FRA"
+    },
+    {
+      "name": "Vera Wang",
+      "clue": "EUA"
+    },
+    {
+      "name": "Victoria's Secret",
+      "clue": "EUA"
+    },
+    {
+      "name": "Viktor & Rolf",
+      "clue": "HOL"
+    },
+    {
+      "name": "Xerjoff",
+      "clue": "ITA"
+    },
+    {
+      "name": "Zara",
+      "clue": "ESP"
+    }
+  ]
+}

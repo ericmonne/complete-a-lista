@@ -1,0 +1,470 @@
+{
+  "slug": "personagens-de-senhor-dos-aneis",
+  "title": "Personagens de Senhor dos Anéis",
+  "category": "Cinema",
+  "subcategory": "Personagens",
+  "language": "pt",
+  "clueLabel": "Raça / Grupo",
+  "description": "Personagens da trilogia cinematográfica de O Senhor dos Anéis.",
+  "tags": [
+    "cinema",
+    "fantasia",
+    "personagens",
+    "senhor dos aneis",
+    "tolkien"
+  ],
+  "items": [
+    {
+      "name": "Aragorn",
+      "clue": "Humano / Guardião",
+      "aliases": [
+        "Passolargo",
+        "Strider"
+      ]
+    },
+    {
+      "name": "Arwen",
+      "clue": "Elfa",
+      "aliases": [
+        "Arwen Undómiel"
+      ]
+    },
+    {
+      "name": "Barbárvore",
+      "clue": "Ent",
+      "aliases": [
+        "Treebeard"
+      ]
+    },
+    {
+      "name": "Bilbo Bolseiro",
+      "clue": "Hobbit",
+      "aliases": [
+        "Bilbo Baggins"
+      ]
+    },
+    {
+      "name": "Boca de Sauron",
+      "clue": "Homem / Númenoreano Negro",
+      "aliases": [
+        "Mouth of Sauron"
+      ]
+    },
+    {
+      "name": "Boromir",
+      "clue": "Humano / Gondor"
+    },
+    {
+      "name": "Celebrían",
+      "clue": "Elfa",
+      "aliases": [
+        "skip"
+      ]
+    },
+    {
+      "name": "Celeborn",
+      "clue": "Elfo",
+      "aliases": [
+        "Senhor de Lothlórien"
+      ]
+    },
+    {
+      "name": "Cirion",
+      "clue": "Humano"
+    },
+    {
+      "name": "Déagol",
+      "clue": "Hobbit / Da Terra do Rio"
+    },
+    {
+      "name": "Denethor",
+      "clue": "Humano / Regente de Gondor"
+    },
+    {
+      "name": "Éomer",
+      "clue": "Humano / Rohan"
+    },
+    {
+      "name": "Éowyn",
+      "clue": "Humana / Rohan"
+    },
+    {
+      "name": "Elrond",
+      "clue": "Meio-Elfo / Valfenda"
+    },
+    {
+      "name": "Erestor",
+      "clue": "Elfo"
+    },
+    {
+      "name": "Faramir",
+      "clue": "Humano / Gondor"
+    },
+    {
+      "name": "Figwit",
+      "clue": "Elfo"
+    },
+    {
+      "name": "Frodo Bolseiro",
+      "clue": "Hobbit",
+      "aliases": [
+        "Frodo Baggins"
+      ]
+    },
+    {
+      "name": "Galadriel",
+      "clue": "Elfa / Lothlórien"
+    },
+    {
+      "name": "Gamling",
+      "clue": "Humano / Rohan"
+    },
+    {
+      "name": "Gandalf",
+      "clue": "Mago / Maia",
+      "aliases": [
+        "Gandalf o Cinzento",
+        "Gandalf o Branco",
+        "Mithrandir"
+      ]
+    },
+    {
+      "name": "Gimli",
+      "clue": "Anão"
+    },
+    {
+      "name": "Glóin",
+      "clue": "Anão"
+    },
+    {
+      "name": "Gollum",
+      "clue": "Hobbit corrompido"
+    },
+    {
+      "name": "Gorbag",
+      "clue": "Orc"
+    },
+    {
+      "name": "Gothmog",
+      "clue": "Orc"
+    },
+    {
+      "name": "Gríma Língua de Cobra",
+      "clue": "Humano / Rohan",
+      "aliases": [
+        "Gríma Wormtongue",
+        "Língua de Cobra"
+      ]
+    },
+    {
+      "name": "Haldir",
+      "clue": "Elfo / Lothlórien"
+    },
+    {
+      "name": "Háma",
+      "clue": "Humano / Rohan"
+    },
+    {
+      "name": "Isildur",
+      "clue": "Humano / Gondor"
+    },
+    {
+      "name": "Laracna",
+      "clue": "Criatura / Aranha",
+      "aliases": [
+        "Shelob"
+      ]
+    },
+    {
+      "name": "Legolas",
+      "clue": "Elfo / Floresta das Trevas"
+    },
+    {
+      "name": "Lurtz",
+      "clue": "Uruk-hai"
+    },
+    {
+      "name": "Madril",
+      "clue": "Humano / Gondor"
+    },
+    {
+      "name": "Merry",
+      "clue": "Hobbit",
+      "aliases": [
+        "Meriadoc Brandebuque",
+        "Meriadoc Brandybuck"
+      ]
+    },
+    {
+      "name": "O Rei Bruxo de Angmar",
+      "clue": "Nazgûl",
+      "aliases": [
+        "Rei Bruxo",
+        "Witch-king of Angmar"
+      ]
+    },
+    {
+      "name": "Pippin",
+      "clue": "Hobbit",
+      "aliases": [
+        "Peregrin Tûk",
+        "Peregrin Took"
+      ]
+    },
+    {
+      "name": "Radagast",
+      "clue": "Mago"
+    },
+    {
+      "name": "Rei dos Mortos",
+      "clue": "Espírito / Montanhas Brancas"
+    },
+    {
+      "name": "Rei Thráin",
+      "clue": "Anão"
+    },
+    {
+      "name": "Rei Théoden",
+      "clue": "Humano / Rohan",
+      "aliases": [
+        "Théoden"
+      ]
+    },
+    {
+      "name": "Rosinha Villa",
+      "clue": "Hobita",
+      "aliases": [
+        "Rosie Cotton"
+      ]
+    },
+    {
+      "name": "Samwise Gamgee",
+      "clue": "Hobbit",
+      "aliases": [
+        "Sam",
+        "Samwise Gamgi"
+      ]
+    },
+    {
+      "name": "Saruman",
+      "clue": "Mago / Maia",
+      "aliases": [
+        "Saruman o Branco"
+      ]
+    },
+    {
+      "name": "Sauron",
+      "clue": "Maia / Senhor do Escuro"
+    },
+    {
+      "name": "Shagrat",
+      "clue": "Orc"
+    },
+    {
+      "name": "Sméagol",
+      "clue": "Hobbit"
+    },
+    {
+      "name": "Tom Bombadil",
+      "clue": "Espírito"
+    },
+    {
+      "name": "Uglúk",
+      "clue": "Uruk-hai"
+    },
+    {
+      "name": "Balrog",
+      "clue": "Demônio de Fogo",
+      "aliases": [
+        "Ruína de Durin"
+      ]
+    },
+    {
+      "name": "Soberano dos Cavaleiros",
+      "clue": "skip"
+    },
+    {
+      "name": "Beregond",
+      "clue": "skip"
+    },
+    {
+      "name": "Bárliman Carrapicho",
+      "clue": "Humano / Bri",
+      "aliases": [
+        "Butterbur"
+      ]
+    },
+    {
+      "name": "Elendil",
+      "clue": "Humano / Númenor"
+    },
+    {
+      "name": "Gil-galad",
+      "clue": "Elfo"
+    },
+    {
+      "name": "Galdor",
+      "clue": "Elfo"
+    },
+    {
+      "name": "Damrod",
+      "clue": "Humano / Gondor"
+    },
+    {
+      "name": "Orophin",
+      "clue": "Elfo"
+    },
+    {
+      "name": "Rúmil",
+      "clue": "Elfo"
+    },
+    {
+      "name": "Théodred",
+      "clue": "Humano / Rohan"
+    },
+    {
+      "name": "Grimbold",
+      "clue": "Humano / Rohan"
+    },
+    {
+      "name": "Irolas",
+      "clue": "Humano / Gondor"
+    },
+    {
+      "name": "Imrahil",
+      "clue": "skip"
+    },
+    {
+      "name": "Morwen",
+      "clue": "Humana / Rohan"
+    },
+    {
+      "name": "Freda",
+      "clue": "Humana / Rohan"
+    },
+    {
+      "name": "Éothain",
+      "clue": "Humano / Rohan"
+    },
+    {
+      "name": "Haleth",
+      "clue": "Humano / Rohan"
+    },
+    {
+      "name": "Aldor",
+      "clue": "Humano / Rohan"
+    },
+    {
+      "name": "Odo Proudfoot",
+      "clue": "Hobbit",
+      "aliases": [
+        "Odo Pé-Soberbo"
+      ]
+    },
+    {
+      "name": "Lobélia Sacola-Bolseiro",
+      "clue": "Hobita"
+    },
+    {
+      "name": "Otho Sacola-Bolseiro",
+      "clue": "Hobbit"
+    },
+    {
+      "name": "Estêvão Villa",
+      "clue": "Hobbit"
+    },
+    {
+      "name": "Maggot",
+      "clue": "Hobbit",
+      "aliases": [
+        "Fazendeiro Maggot"
+      ]
+    },
+    {
+      "name": "Snaga",
+      "clue": "Orc"
+    },
+    {
+      "name": "Mauhúr",
+      "clue": "Uruk-hai"
+    },
+    {
+      "name": "Sharku",
+      "clue": "Orc"
+    },
+    {
+      "name": "Grishnákh",
+      "clue": "Orc"
+    },
+    {
+      "name": "Lugdush",
+      "clue": "Uruk-hai"
+    },
+    {
+      "name": "Morgomir",
+      "clue": "skip"
+    },
+    {
+      "name": "Elessar",
+      "clue": "skip"
+    },
+    {
+      "name": "Meriadoc",
+      "clue": "skip"
+    },
+    {
+      "name": "Peregrin",
+      "clue": "skip"
+    },
+    {
+      "name": "Scadufax",
+      "clue": "Cavalo / Mearas",
+      "aliases": [
+        "Shadowfax"
+      ]
+    },
+    {
+      "name": "Asfaloth",
+      "clue": "Cavalo"
+    },
+    {
+      "name": "Bill, o Pônei",
+      "clue": "Pônei",
+      "aliases": [
+        "Bill"
+      ]
+    },
+    {
+      "name": "Gwaihir",
+      "clue": "Águia"
+    },
+    {
+      "name": "Observador na Água",
+      "clue": "Criatura",
+      "aliases": [
+        "Watcher in the Water"
+      ]
+    },
+    {
+      "name": "Besta Alada",
+      "clue": "Criatura",
+      "aliases": [
+        "Fell Beast"
+      ]
+    },
+    {
+      "name": "Oliphant",
+      "clue": "Criatura",
+      "aliases": [
+        "Mûmakil"
+      ]
+    },
+    {
+      "name": "Cave Troll",
+      "clue": "Criatura",
+      "aliases": [
+        "Troll das Cavernas"
+      ]
+    }
+  ]
+}

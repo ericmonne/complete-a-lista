@@ -1,0 +1,817 @@
+{
+  "slug": "200-cidades-chinesas",
+  "title": "Cidades chinesas",
+  "category": "Geografia",
+  "subcategory": "Cidades por Região",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Principais metrópoles, capitais provinciais e grandes cidades da China.",
+  "tags": [
+    "asia",
+    "china",
+    "cidades",
+    "geografia"
+  ],
+  "items": [
+    {
+      "name": "Anqing",
+      "clue": "CHN"
+    },
+    {
+      "name": "Anshan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Anyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Baoding",
+      "clue": "CHN"
+    },
+    {
+      "name": "Baoji",
+      "clue": "CHN"
+    },
+    {
+      "name": "Baotou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Beihai",
+      "clue": "CHN"
+    },
+    {
+      "name": "Bengbu",
+      "clue": "CHN"
+    },
+    {
+      "name": "Benxi",
+      "clue": "CHN"
+    },
+    {
+      "name": "Binzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Bozhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Cangzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Cantão",
+      "clue": "CHN"
+    },
+    {
+      "name": "Changchun",
+      "clue": "CHN"
+    },
+    {
+      "name": "Changde",
+      "clue": "CHN"
+    },
+    {
+      "name": "Changsha",
+      "clue": "CHN"
+    },
+    {
+      "name": "Changshu",
+      "clue": "CHN"
+    },
+    {
+      "name": "Changzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Chaozhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Chengde",
+      "clue": "CHN"
+    },
+    {
+      "name": "Chengdu",
+      "clue": "CHN"
+    },
+    {
+      "name": "Chenzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Chifeng",
+      "clue": "CHN"
+    },
+    {
+      "name": "Chongqing",
+      "clue": "CHN"
+    },
+    {
+      "name": "Chuzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Dalian",
+      "clue": "CHN"
+    },
+    {
+      "name": "Dandong",
+      "clue": "CHN"
+    },
+    {
+      "name": "Daqing",
+      "clue": "CHN"
+    },
+    {
+      "name": "Datong",
+      "clue": "CHN"
+    },
+    {
+      "name": "Dazhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Deyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Dezhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Dongguan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Dongying",
+      "clue": "CHN"
+    },
+    {
+      "name": "Ezhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Foshan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Fushun",
+      "clue": "CHN"
+    },
+    {
+      "name": "Fuxin",
+      "clue": "CHN"
+    },
+    {
+      "name": "Fuyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Fuzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Ganzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Guilin",
+      "clue": "CHN"
+    },
+    {
+      "name": "Guiyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Haikou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Handan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Hangzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Harbin",
+      "clue": "CHN"
+    },
+    {
+      "name": "Hefei",
+      "clue": "CHN"
+    },
+    {
+      "name": "Hengshui",
+      "clue": "CHN"
+    },
+    {
+      "name": "Hengyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Heyuan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Heze",
+      "clue": "CHN"
+    },
+    {
+      "name": "Hohhot",
+      "clue": "CHN"
+    },
+    {
+      "name": "Hong Kong",
+      "clue": "CHN"
+    },
+    {
+      "name": "Huai'an",
+      "clue": "CHN"
+    },
+    {
+      "name": "Huaibei",
+      "clue": "CHN"
+    },
+    {
+      "name": "Huainan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Huanggang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Huangshan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Huangshi",
+      "clue": "CHN"
+    },
+    {
+      "name": "Huizhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Huludao",
+      "clue": "CHN"
+    },
+    {
+      "name": "Huzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jiamusi",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jiangmen",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jiaojiang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jiaozuo",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jiaxing",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jilin",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jinan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jingdezhen",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jingzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jinhua",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jining",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jinzhong",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jinzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Jiujiang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Kaifeng",
+      "clue": "CHN"
+    },
+    {
+      "name": "Karamay",
+      "clue": "CHN"
+    },
+    {
+      "name": "Kashgar",
+      "clue": "CHN"
+    },
+    {
+      "name": "Kunming",
+      "clue": "CHN"
+    },
+    {
+      "name": "Kunshan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Langfang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Lanzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Leshan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Lhasa",
+      "clue": "CHN"
+    },
+    {
+      "name": "Lianyungang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Liaocheng",
+      "clue": "CHN"
+    },
+    {
+      "name": "Liaoyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Linfen",
+      "clue": "CHN"
+    },
+    {
+      "name": "Linyi",
+      "clue": "CHN"
+    },
+    {
+      "name": "Lishui",
+      "clue": "CHN"
+    },
+    {
+      "name": "Liuzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Lu'an",
+      "clue": "CHN"
+    },
+    {
+      "name": "Luoyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Luzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Ma'anshan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Macau",
+      "clue": "CHN"
+    },
+    {
+      "name": "Maoming",
+      "clue": "CHN"
+    },
+    {
+      "name": "Meizhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Mianyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Mudanjiang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Nanchang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Nanchong",
+      "clue": "CHN"
+    },
+    {
+      "name": "Nanning",
+      "clue": "CHN"
+    },
+    {
+      "name": "Nanquim",
+      "clue": "CHN"
+    },
+    {
+      "name": "Nantong",
+      "clue": "CHN"
+    },
+    {
+      "name": "Nanyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Ningbo",
+      "clue": "CHN"
+    },
+    {
+      "name": "Ningde",
+      "clue": "CHN"
+    },
+    {
+      "name": "Panjin",
+      "clue": "CHN"
+    },
+    {
+      "name": "Panzhihua",
+      "clue": "CHN"
+    },
+    {
+      "name": "Pequim",
+      "clue": "CHN"
+    },
+    {
+      "name": "Pingdingshan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Pingxiang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Putian",
+      "clue": "CHN"
+    },
+    {
+      "name": "Puyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Qingdao",
+      "clue": "CHN"
+    },
+    {
+      "name": "Qingyuan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Qinhuangdao",
+      "clue": "CHN"
+    },
+    {
+      "name": "Qiqihar",
+      "clue": "CHN"
+    },
+    {
+      "name": "Quanzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Qujing",
+      "clue": "CHN"
+    },
+    {
+      "name": "Quzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Rizhao",
+      "clue": "CHN"
+    },
+    {
+      "name": "Sanya",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shangqiu",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shangrao",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shantou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shaoguan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shaoxing",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shaoyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shenyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shenzhen",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shijiazhuang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shiyan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Siping",
+      "clue": "CHN"
+    },
+    {
+      "name": "Suqian",
+      "clue": "CHN"
+    },
+    {
+      "name": "Suzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Tai'an",
+      "clue": "CHN"
+    },
+    {
+      "name": "Taiyuan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Taizhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Tangshan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Tianjin",
+      "clue": "CHN"
+    },
+    {
+      "name": "Tianshui",
+      "clue": "CHN"
+    },
+    {
+      "name": "Ürümqi",
+      "clue": "CHN"
+    },
+    {
+      "name": "Weifang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Weihai",
+      "clue": "CHN"
+    },
+    {
+      "name": "Wenzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Wuhai",
+      "clue": "CHN"
+    },
+    {
+      "name": "Wuhan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Wuhu",
+      "clue": "CHN"
+    },
+    {
+      "name": "Wuxi",
+      "clue": "CHN"
+    },
+    {
+      "name": "Wuzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xangai",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xi'an",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xiamen",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xiangtan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xiangyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xianyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xiaogan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xingtai",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xining",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xinxiang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xinyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xuchang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Xuzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yancheng",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yangjiang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yangquan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yangzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yantai",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yibin",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yichang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yichun",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yinchuan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yingkou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yiwu",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yongzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yueyang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yulin",
+      "clue": "CHN"
+    },
+    {
+      "name": "Yuncheng",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zaozhuang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhangjiagang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhangjiajie",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhangjiakou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhangzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhanjiang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhaoqing",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhengzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhenjiang",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhongshan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhoukou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhoushan",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhuhai",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhumadian",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zhuzhou",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zibo",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zigong",
+      "clue": "CHN"
+    },
+    {
+      "name": "Zunyi",
+      "clue": "CHN"
+    }
+  ]
+}

@@ -1,0 +1,880 @@
+{
+  "slug": "200-marcas-de-roupa",
+  "title": "Marcas de roupa",
+  "category": "Moda e Beleza",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Marcas casuais, esportivas, fast-fashion, nacionais e de luxo do vestuário mundial.",
+  "tags": [
+    "marcas",
+    "moda",
+    "roupas",
+    "vestuario"
+  ],
+  "items": [
+    {
+      "name": "2nd Floor",
+      "clue": "BRA"
+    },
+    {
+      "name": "Abercrombie & Fitch",
+      "clue": "EUA"
+    },
+    {
+      "name": "Acne Studios",
+      "clue": "SUE"
+    },
+    {
+      "name": "Adidas",
+      "clue": "ALE"
+    },
+    {
+      "name": "Aéropostale",
+      "clue": "EUA"
+    },
+    {
+      "name": "Agua de Coco",
+      "clue": "BRA"
+    },
+    {
+      "name": "Alexandre Herchcovitch",
+      "clue": "BRA"
+    },
+    {
+      "name": "Amaro",
+      "clue": "BRA"
+    },
+    {
+      "name": "American Eagle",
+      "clue": "EUA"
+    },
+    {
+      "name": "Animale",
+      "clue": "BRA"
+    },
+    {
+      "name": "Aramis",
+      "clue": "BRA"
+    },
+    {
+      "name": "Arezzo",
+      "clue": "BRA"
+    },
+    {
+      "name": "Armani",
+      "aliases": [
+        "Giorgio Armani"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Asics",
+      "clue": "JAP"
+    },
+    {
+      "name": "Balenciaga",
+      "clue": "ESP"
+    },
+    {
+      "name": "Balmain",
+      "clue": "FRA"
+    },
+    {
+      "name": "Banana Republic",
+      "clue": "EUA"
+    },
+    {
+      "name": "Bape",
+      "aliases": [
+        "A Bathing Ape"
+      ],
+      "clue": "JAP"
+    },
+    {
+      "name": "Baw Clothing",
+      "clue": "BRA"
+    },
+    {
+      "name": "Benetton",
+      "aliases": [
+        "United Colors of Benetton"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Bershka",
+      "clue": "ESP"
+    },
+    {
+      "name": "Billabong",
+      "clue": "AUS"
+    },
+    {
+      "name": "Blue Man",
+      "clue": "BRA"
+    },
+    {
+      "name": "Bobstore",
+      "clue": "BRA"
+    },
+    {
+      "name": "Bottega Veneta",
+      "clue": "ITA"
+    },
+    {
+      "name": "Brooksfield",
+      "clue": "BRA"
+    },
+    {
+      "name": "Burberry",
+      "clue": "GBR"
+    },
+    {
+      "name": "C&A",
+      "clue": "HOL"
+    },
+    {
+      "name": "Calvin Klein",
+      "clue": "EUA"
+    },
+    {
+      "name": "Camisaria Colombo",
+      "clue": "BRA"
+    },
+    {
+      "name": "Cantão",
+      "clue": "BRA"
+    },
+    {
+      "name": "Carhartt",
+      "clue": "EUA"
+    },
+    {
+      "name": "Carolina Herrera",
+      "clue": "VEN"
+    },
+    {
+      "name": "Cartier",
+      "clue": "FRA"
+    },
+    {
+      "name": "Cavalera",
+      "clue": "BRA"
+    },
+    {
+      "name": "Celine",
+      "clue": "FRA"
+    },
+    {
+      "name": "Champion",
+      "clue": "EUA"
+    },
+    {
+      "name": "Chanel",
+      "clue": "FRA"
+    },
+    {
+      "name": "Chloé",
+      "clue": "FRA"
+    },
+    {
+      "name": "Christian Louboutin",
+      "clue": "FRA"
+    },
+    {
+      "name": "Cia. Marítima",
+      "clue": "BRA"
+    },
+    {
+      "name": "Coach",
+      "clue": "EUA"
+    },
+    {
+      "name": "Colcci",
+      "clue": "BRA"
+    },
+    {
+      "name": "Columbia",
+      "clue": "EUA"
+    },
+    {
+      "name": "Comme des Garçons",
+      "clue": "JAP"
+    },
+    {
+      "name": "Converse",
+      "clue": "EUA"
+    },
+    {
+      "name": "Cotton On",
+      "clue": "AUS"
+    },
+    {
+      "name": "Crawford",
+      "clue": "BRA"
+    },
+    {
+      "name": "Crocs",
+      "clue": "EUA"
+    },
+    {
+      "name": "Damyller",
+      "clue": "BRA"
+    },
+    {
+      "name": "Decathlon",
+      "clue": "FRA"
+    },
+    {
+      "name": "Desigual",
+      "clue": "ESP"
+    },
+    {
+      "name": "Dickies",
+      "clue": "EUA"
+    },
+    {
+      "name": "Diesel",
+      "clue": "ITA"
+    },
+    {
+      "name": "Dior",
+      "aliases": [
+        "Christian Dior"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "DKNY",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dolce & Gabbana",
+      "clue": "ITA"
+    },
+    {
+      "name": "Dudalina",
+      "clue": "BRA"
+    },
+    {
+      "name": "Element",
+      "clue": "EUA"
+    },
+    {
+      "name": "Elie Saab",
+      "clue": "LIB"
+    },
+    {
+      "name": "Ellus",
+      "clue": "BRA"
+    },
+    {
+      "name": "Emporio Armani",
+      "clue": "ITA"
+    },
+    {
+      "name": "Ermenegildo Zegna",
+      "aliases": [
+        "Zegna"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Escada",
+      "clue": "ALE"
+    },
+    {
+      "name": "Ecko Unltd.",
+      "aliases": [
+        "Marc Ecko"
+      ],
+      "clue": "EUA"
+    },
+    {
+      "name": "Everlast",
+      "clue": "EUA"
+    },
+    {
+      "name": "Farm",
+      "aliases": [
+        "Farm Rio"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Fatal Surf",
+      "clue": "BRA"
+    },
+    {
+      "name": "Fendi",
+      "clue": "ITA"
+    },
+    {
+      "name": "Fila",
+      "clue": "ITA"
+    },
+    {
+      "name": "Forever 21",
+      "clue": "EUA"
+    },
+    {
+      "name": "Forum",
+      "clue": "BRA"
+    },
+    {
+      "name": "Fred Perry",
+      "clue": "GBR"
+    },
+    {
+      "name": "Fruit of the Loom",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gap",
+      "clue": "EUA"
+    },
+    {
+      "name": "Givenchy",
+      "clue": "FRA"
+    },
+    {
+      "name": "Gucci",
+      "clue": "ITA"
+    },
+    {
+      "name": "Guess",
+      "clue": "EUA"
+    },
+    {
+      "name": "H&M",
+      "clue": "SUE"
+    },
+    {
+      "name": "Hang Loose",
+      "clue": "EUA"
+    },
+    {
+      "name": "Havaianas",
+      "clue": "BRA"
+    },
+    {
+      "name": "Hering",
+      "aliases": [
+        "Cia. Hering"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Hermès",
+      "clue": "FRA"
+    },
+    {
+      "name": "High Company",
+      "clue": "BRA"
+    },
+    {
+      "name": "Hollister",
+      "clue": "EUA"
+    },
+    {
+      "name": "Hope",
+      "clue": "BRA"
+    },
+    {
+      "name": "Hugo Boss",
+      "aliases": [
+        "Boss"
+      ],
+      "clue": "ALE"
+    },
+    {
+      "name": "Hurley",
+      "clue": "EUA"
+    },
+    {
+      "name": "Individual",
+      "clue": "BRA"
+    },
+    {
+      "name": "Insider",
+      "clue": "BRA"
+    },
+    {
+      "name": "Isabel Marant",
+      "clue": "FRA"
+    },
+    {
+      "name": "Issey Miyake",
+      "clue": "JAP"
+    },
+    {
+      "name": "Jacquemus",
+      "clue": "FRA"
+    },
+    {
+      "name": "Jean Paul Gaultier",
+      "clue": "FRA"
+    },
+    {
+      "name": "Jimmy Choo",
+      "clue": "GBR"
+    },
+    {
+      "name": "John John",
+      "clue": "BRA"
+    },
+    {
+      "name": "Jordan",
+      "aliases": [
+        "Air Jordan"
+      ],
+      "clue": "EUA"
+    },
+    {
+      "name": "Kappa",
+      "clue": "ITA"
+    },
+    {
+      "name": "Kate Spade",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kenzo",
+      "clue": "FRA"
+    },
+    {
+      "name": "Kipling",
+      "clue": "BEL"
+    },
+    {
+      "name": "Kith",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lacoste",
+      "clue": "FRA"
+    },
+    {
+      "name": "Lanvin",
+      "clue": "FRA"
+    },
+    {
+      "name": "Le Lis Blanc",
+      "clue": "BRA"
+    },
+    {
+      "name": "Lee",
+      "clue": "EUA"
+    },
+    {
+      "name": "Levi's",
+      "aliases": [
+        "Levis"
+      ],
+      "clue": "EUA"
+    },
+    {
+      "name": "Loewe",
+      "clue": "ESP"
+    },
+    {
+      "name": "Lojas Marisa",
+      "aliases": [
+        "Marisa"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Lojas Renner",
+      "aliases": [
+        "Renner"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Lojas Riachuelo",
+      "aliases": [
+        "Riachuelo"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Longchamp",
+      "clue": "FRA"
+    },
+    {
+      "name": "Louis Vuitton",
+      "clue": "FRA"
+    },
+    {
+      "name": "Lululemon",
+      "clue": "CAN"
+    },
+    {
+      "name": "Lupo",
+      "clue": "BRA"
+    },
+    {
+      "name": "Maison Margiela",
+      "clue": "FRA"
+    },
+    {
+      "name": "Malwee",
+      "clue": "BRA"
+    },
+    {
+      "name": "Mango",
+      "clue": "ESP"
+    },
+    {
+      "name": "Marc Jacobs",
+      "clue": "EUA"
+    },
+    {
+      "name": "Maresia",
+      "clue": "BRA"
+    },
+    {
+      "name": "Massimo Dutti",
+      "clue": "ESP"
+    },
+    {
+      "name": "Max Mara",
+      "clue": "ITA"
+    },
+    {
+      "name": "Melissa",
+      "clue": "BRA"
+    },
+    {
+      "name": "Michael Kors",
+      "clue": "EUA"
+    },
+    {
+      "name": "Miu Miu",
+      "clue": "ITA"
+    },
+    {
+      "name": "Mizuno",
+      "clue": "JAP"
+    },
+    {
+      "name": "Moncler",
+      "clue": "ITA"
+    },
+    {
+      "name": "Mormaii",
+      "clue": "BRA"
+    },
+    {
+      "name": "Moschino",
+      "clue": "ITA"
+    },
+    {
+      "name": "Nautica",
+      "clue": "EUA"
+    },
+    {
+      "name": "New Balance",
+      "clue": "EUA"
+    },
+    {
+      "name": "New Era",
+      "clue": "EUA"
+    },
+    {
+      "name": "Nike",
+      "clue": "EUA"
+    },
+    {
+      "name": "Oakley",
+      "clue": "EUA"
+    },
+    {
+      "name": "Off-White",
+      "clue": "ITA"
+    },
+    {
+      "name": "Old Navy",
+      "clue": "EUA"
+    },
+    {
+      "name": "Olympikus",
+      "clue": "BRA"
+    },
+    {
+      "name": "Osklen",
+      "clue": "BRA"
+    },
+    {
+      "name": "Oxer",
+      "clue": "BRA"
+    },
+    {
+      "name": "Patagonia",
+      "clue": "EUA"
+    },
+    {
+      "name": "Pepe Jeans",
+      "clue": "GBR"
+    },
+    {
+      "name": "Pernambucanas",
+      "clue": "BRA"
+    },
+    {
+      "name": "Pierre Cardin",
+      "clue": "FRA"
+    },
+    {
+      "name": "Piet",
+      "clue": "BRA"
+    },
+    {
+      "name": "Polo Ralph Lauren",
+      "aliases": [
+        "Ralph Lauren"
+      ],
+      "clue": "EUA"
+    },
+    {
+      "name": "Polo Wear",
+      "clue": "BRA"
+    },
+    {
+      "name": "Prada",
+      "clue": "ITA"
+    },
+    {
+      "name": "Primark",
+      "clue": "IRL"
+    },
+    {
+      "name": "Pull&Bear",
+      "aliases": [
+        "Pull and Bear"
+      ],
+      "clue": "ESP"
+    },
+    {
+      "name": "Puma",
+      "clue": "ALE"
+    },
+    {
+      "name": "Quiksilver",
+      "clue": "AUS"
+    },
+    {
+      "name": "Reebok",
+      "clue": "EUA"
+    },
+    {
+      "name": "Reserva",
+      "clue": "BRA"
+    },
+    {
+      "name": "Richard's",
+      "aliases": [
+        "Richards"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Rick Owens",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rip Curl",
+      "clue": "AUS"
+    },
+    {
+      "name": "Roberto Cavalli",
+      "clue": "ITA"
+    },
+    {
+      "name": "Roxy",
+      "clue": "AUS"
+    },
+    {
+      "name": "Saint Laurent",
+      "aliases": [
+        "Yves Saint Laurent",
+        "YSL"
+      ],
+      "clue": "FRA"
+    },
+    {
+      "name": "Salvatore Ferragamo",
+      "aliases": [
+        "Ferragamo"
+      ],
+      "clue": "ITA"
+    },
+    {
+      "name": "Santa Lolla",
+      "clue": "BRA"
+    },
+    {
+      "name": "Schutz",
+      "clue": "BRA"
+    },
+    {
+      "name": "Shein",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shoulder",
+      "clue": "BRA"
+    },
+    {
+      "name": "Skechers",
+      "clue": "EUA"
+    },
+    {
+      "name": "Sommer",
+      "clue": "BRA"
+    },
+    {
+      "name": "Speedo",
+      "clue": "AUS"
+    },
+    {
+      "name": "Stone Island",
+      "clue": "ITA"
+    },
+    {
+      "name": "Stradivarius",
+      "clue": "ESP"
+    },
+    {
+      "name": "Stüssy",
+      "clue": "EUA"
+    },
+    {
+      "name": "Supreme",
+      "clue": "EUA"
+    },
+    {
+      "name": "The North Face",
+      "clue": "EUA"
+    },
+    {
+      "name": "Thrasher",
+      "clue": "EUA"
+    },
+    {
+      "name": "Timberland",
+      "clue": "EUA"
+    },
+    {
+      "name": "TNG",
+      "clue": "BRA"
+    },
+    {
+      "name": "Tom Ford",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tommy Hilfiger",
+      "clue": "EUA"
+    },
+    {
+      "name": "Topper",
+      "clue": "BRA"
+    },
+    {
+      "name": "Topshop",
+      "clue": "GBR"
+    },
+    {
+      "name": "Tory Burch",
+      "clue": "EUA"
+    },
+    {
+      "name": "Track&Field",
+      "aliases": [
+        "Track and Field"
+      ],
+      "clue": "BRA"
+    },
+    {
+      "name": "Triton",
+      "clue": "BRA"
+    },
+    {
+      "name": "Triumph",
+      "clue": "SUI"
+    },
+    {
+      "name": "Umbro",
+      "clue": "GBR"
+    },
+    {
+      "name": "Under Armour",
+      "clue": "EUA"
+    },
+    {
+      "name": "Uniqlo",
+      "clue": "JAP"
+    },
+    {
+      "name": "Urban Outfitters",
+      "clue": "EUA"
+    },
+    {
+      "name": "Valentino",
+      "clue": "ITA"
+    },
+    {
+      "name": "Valisere",
+      "clue": "BRA"
+    },
+    {
+      "name": "Vans",
+      "clue": "EUA"
+    },
+    {
+      "name": "Versace",
+      "clue": "ITA"
+    },
+    {
+      "name": "Via Veneto",
+      "clue": "BRA"
+    },
+    {
+      "name": "Victoria's Secret",
+      "aliases": [
+        "Victorias Secret"
+      ],
+      "clue": "EUA"
+    },
+    {
+      "name": "Vila Romana",
+      "clue": "BRA"
+    },
+    {
+      "name": "Vivienne Westwood",
+      "clue": "GBR"
+    },
+    {
+      "name": "Volcom",
+      "clue": "EUA"
+    },
+    {
+      "name": "Wrangler",
+      "clue": "EUA"
+    },
+    {
+      "name": "Yohji Yamamoto",
+      "clue": "JAP"
+    },
+    {
+      "name": "Youcom",
+      "clue": "BRA"
+    },
+    {
+      "name": "Zara",
+      "clue": "ESP"
+    }
+  ]
+}

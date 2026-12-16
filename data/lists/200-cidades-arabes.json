@@ -1,0 +1,827 @@
+{
+  "slug": "200-cidades-arabes",
+  "title": "Cidades árabes",
+  "category": "Geografia",
+  "subcategory": "Cidades por Região",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Principais cidades e metrópoles dos países do mundo árabe.",
+  "tags": [
+    "arabes",
+    "cidades",
+    "geografia",
+    "oriente medio",
+    "norte da africa"
+  ],
+  "items": [
+    {
+      "name": "Abha",
+      "clue": "ASA"
+    },
+    {
+      "name": "Abu Dhabi",
+      "clue": "EAU"
+    },
+    {
+      "name": "Aden",
+      "clue": "IEM"
+    },
+    {
+      "name": "Agadir",
+      "clue": "MAR"
+    },
+    {
+      "name": "Al Ain",
+      "clue": "EAU"
+    },
+    {
+      "name": "Al Hofuf",
+      "clue": "ASA"
+    },
+    {
+      "name": "Al Hudaydah",
+      "clue": "IEM"
+    },
+    {
+      "name": "Al Jubail",
+      "clue": "ASA"
+    },
+    {
+      "name": "Al Khobar",
+      "clue": "ASA"
+    },
+    {
+      "name": "Al Khor",
+      "clue": "CAT"
+    },
+    {
+      "name": "Al Mukalla",
+      "clue": "IEM"
+    },
+    {
+      "name": "Al Wakrah",
+      "clue": "CAT"
+    },
+    {
+      "name": "Al-Hasakah",
+      "clue": "SIR"
+    },
+    {
+      "name": "Al-Raqqa",
+      "clue": "SIR"
+    },
+    {
+      "name": "Alepo",
+      "clue": "SIR"
+    },
+    {
+      "name": "Alexandria",
+      "clue": "EGI"
+    },
+    {
+      "name": "Amã",
+      "clue": "JOR"
+    },
+    {
+      "name": "Annaba",
+      "clue": "ALG"
+    },
+    {
+      "name": "Aqaba",
+      "clue": "JOR"
+    },
+    {
+      "name": "Arbil",
+      "clue": "IRA"
+    },
+    {
+      "name": "Argel",
+      "aliases": [
+        "Algiers"
+      ],
+      "clue": "ALG"
+    },
+    {
+      "name": "Ariana",
+      "clue": "TUN"
+    },
+    {
+      "name": "Assiut",
+      "clue": "EGI"
+    },
+    {
+      "name": "Assuã",
+      "clue": "EGI"
+    },
+    {
+      "name": "Atbara",
+      "clue": "SUD"
+    },
+    {
+      "name": "Baalbek",
+      "clue": "LIB"
+    },
+    {
+      "name": "Bagdá",
+      "clue": "IRA"
+    },
+    {
+      "name": "Basra",
+      "clue": "IRA"
+    },
+    {
+      "name": "Batna",
+      "clue": "ALG"
+    },
+    {
+      "name": "Béchar",
+      "clue": "ALG"
+    },
+    {
+      "name": "Beirute",
+      "clue": "LIB"
+    },
+    {
+      "name": "Béjaïa",
+      "clue": "ALG"
+    },
+    {
+      "name": "Belém",
+      "clue": "PAL"
+    },
+    {
+      "name": "Ben Arous",
+      "clue": "TUN"
+    },
+    {
+      "name": "Benghazi",
+      "clue": "LBA"
+    },
+    {
+      "name": "Benha",
+      "clue": "EGI"
+    },
+    {
+      "name": "Beni Mellal",
+      "clue": "MAR"
+    },
+    {
+      "name": "Beni Suef",
+      "clue": "EGI"
+    },
+    {
+      "name": "Berbera",
+      "clue": "SOM"
+    },
+    {
+      "name": "Biblos",
+      "clue": "LIB"
+    },
+    {
+      "name": "Biskra",
+      "clue": "ALG"
+    },
+    {
+      "name": "Bizerte",
+      "clue": "TUN"
+    },
+    {
+      "name": "Blida",
+      "clue": "ALG"
+    },
+    {
+      "name": "Bordj Bou Arréridj",
+      "clue": "ALG"
+    },
+    {
+      "name": "Buraydah",
+      "clue": "ASA"
+    },
+    {
+      "name": "Cairo",
+      "clue": "EGI"
+    },
+    {
+      "name": "Cartum",
+      "clue": "SUD"
+    },
+    {
+      "name": "Cartum Norte",
+      "clue": "SUD"
+    },
+    {
+      "name": "Casablanca",
+      "clue": "MAR"
+    },
+    {
+      "name": "Chefchaouen",
+      "clue": "MAR"
+    },
+    {
+      "name": "Chlef",
+      "clue": "ALG"
+    },
+    {
+      "name": "Cidade do Kuwait",
+      "aliases": [
+        "Kuwait City"
+      ],
+      "clue": "KWT"
+    },
+    {
+      "name": "Constantina",
+      "clue": "ALG"
+    },
+    {
+      "name": "Damanhur",
+      "clue": "EGI"
+    },
+    {
+      "name": "Damasco",
+      "clue": "SIR"
+    },
+    {
+      "name": "Damieta",
+      "clue": "EGI"
+    },
+    {
+      "name": "Dammam",
+      "clue": "ASA"
+    },
+    {
+      "name": "Deir ez-Zor",
+      "clue": "SIR"
+    },
+    {
+      "name": "Derna",
+      "clue": "LBA"
+    },
+    {
+      "name": "Dhahran",
+      "clue": "ASA"
+    },
+    {
+      "name": "Djelfa",
+      "clue": "ALG"
+    },
+    {
+      "name": "Djibuti",
+      "aliases": [
+        "Djibouti"
+      ],
+      "clue": "DJI"
+    },
+    {
+      "name": "Doha",
+      "clue": "CAT"
+    },
+    {
+      "name": "Dubai",
+      "clue": "EAU"
+    },
+    {
+      "name": "El Alamein",
+      "clue": "EGI"
+    },
+    {
+      "name": "El Fasher",
+      "clue": "SUD"
+    },
+    {
+      "name": "El Jadida",
+      "clue": "MAR"
+    },
+    {
+      "name": "El Obeid",
+      "clue": "SUD"
+    },
+    {
+      "name": "El Oued",
+      "clue": "ALG"
+    },
+    {
+      "name": "El-Mahalla El-Kubra",
+      "clue": "EGI"
+    },
+    {
+      "name": "Essaouira",
+      "clue": "MAR"
+    },
+    {
+      "name": "Faium",
+      "clue": "EGI"
+    },
+    {
+      "name": "Fallujah",
+      "clue": "IRA"
+    },
+    {
+      "name": "Fez",
+      "clue": "MAR"
+    },
+    {
+      "name": "Fujeira",
+      "clue": "EAU"
+    },
+    {
+      "name": "Gabès",
+      "clue": "TUN"
+    },
+    {
+      "name": "Gafsa",
+      "clue": "TUN"
+    },
+    {
+      "name": "Gaza",
+      "clue": "PAL"
+    },
+    {
+      "name": "Ghardaïa",
+      "clue": "ALG"
+    },
+    {
+      "name": "Giza",
+      "clue": "EGI"
+    },
+    {
+      "name": "Ha'il",
+      "clue": "ASA"
+    },
+    {
+      "name": "Hama",
+      "clue": "SIR"
+    },
+    {
+      "name": "Hargeisa",
+      "clue": "SOM"
+    },
+    {
+      "name": "Hawalli",
+      "clue": "KWT"
+    },
+    {
+      "name": "Hebron",
+      "clue": "PAL"
+    },
+    {
+      "name": "Homs",
+      "clue": "SIR"
+    },
+    {
+      "name": "Hurghada",
+      "clue": "EGI"
+    },
+    {
+      "name": "Ibb",
+      "clue": "IEM"
+    },
+    {
+      "name": "Irbid",
+      "clue": "JOR"
+    },
+    {
+      "name": "Ismailia",
+      "clue": "EGI"
+    },
+    {
+      "name": "Jazan",
+      "clue": "ASA"
+    },
+    {
+      "name": "Jbeil",
+      "clue": "LIB"
+    },
+    {
+      "name": "Jeddah",
+      "clue": "ASA"
+    },
+    {
+      "name": "Jerash",
+      "clue": "JOR"
+    },
+    {
+      "name": "Jericó",
+      "clue": "PAL"
+    },
+    {
+      "name": "Jerusalém Oriental",
+      "clue": "PAL"
+    },
+    {
+      "name": "Jijel",
+      "clue": "ALG"
+    },
+    {
+      "name": "Jubail",
+      "clue": "ASA"
+    },
+    {
+      "name": "Kairouan",
+      "clue": "TUN"
+    },
+    {
+      "name": "Karbala",
+      "clue": "IRA"
+    },
+    {
+      "name": "Kassala",
+      "clue": "SUD"
+    },
+    {
+      "name": "Kasserine",
+      "clue": "TUN"
+    },
+    {
+      "name": "Kenitra",
+      "clue": "MAR"
+    },
+    {
+      "name": "Khan Yunis",
+      "clue": "PAL"
+    },
+    {
+      "name": "Khouribga",
+      "clue": "MAR"
+    },
+    {
+      "name": "Kirkuk",
+      "clue": "IRA"
+    },
+    {
+      "name": "Kismayo",
+      "clue": "SOM"
+    },
+    {
+      "name": "Kosti",
+      "clue": "SUD"
+    },
+    {
+      "name": "Laayoune",
+      "clue": "MAR"
+    },
+    {
+      "name": "Lataquia",
+      "clue": "SIR"
+    },
+    {
+      "name": "Lusail",
+      "clue": "CAT"
+    },
+    {
+      "name": "Luxor",
+      "clue": "EGI"
+    },
+    {
+      "name": "M'Sila",
+      "clue": "ALG"
+    },
+    {
+      "name": "Madaba",
+      "clue": "JOR"
+    },
+    {
+      "name": "Manama",
+      "clue": "BAR"
+    },
+    {
+      "name": "Mansura",
+      "clue": "EGI"
+    },
+    {
+      "name": "Marraquexe",
+      "clue": "MAR"
+    },
+    {
+      "name": "Marsa Alam",
+      "clue": "EGI"
+    },
+    {
+      "name": "Mascara",
+      "clue": "ALG"
+    },
+    {
+      "name": "Mascate",
+      "clue": "OMA"
+    },
+    {
+      "name": "Meca",
+      "clue": "ASA"
+    },
+    {
+      "name": "Medina",
+      "clue": "ASA"
+    },
+    {
+      "name": "Meknes",
+      "clue": "MAR"
+    },
+    {
+      "name": "Minya",
+      "clue": "EGI"
+    },
+    {
+      "name": "Misrata",
+      "clue": "LBA"
+    },
+    {
+      "name": "Mogadíscio",
+      "clue": "SOM"
+    },
+    {
+      "name": "Mohammedia",
+      "clue": "MAR"
+    },
+    {
+      "name": "Monastir",
+      "clue": "TUN"
+    },
+    {
+      "name": "Moroni",
+      "clue": "COM"
+    },
+    {
+      "name": "Mostaganem",
+      "clue": "ALG"
+    },
+    {
+      "name": "Mosul",
+      "clue": "IRA"
+    },
+    {
+      "name": "Muharraq",
+      "clue": "BAR"
+    },
+    {
+      "name": "Nabeul",
+      "clue": "TUN"
+    },
+    {
+      "name": "Nablus",
+      "clue": "PAL"
+    },
+    {
+      "name": "Nador",
+      "clue": "MAR"
+    },
+    {
+      "name": "Najaf",
+      "clue": "IRA"
+    },
+    {
+      "name": "Najran",
+      "clue": "ASA"
+    },
+    {
+      "name": "Nasiriya",
+      "clue": "IRA"
+    },
+    {
+      "name": "Nizwa",
+      "clue": "OMA"
+    },
+    {
+      "name": "Nouadhibou",
+      "clue": "MAU"
+    },
+    {
+      "name": "Nouakchott",
+      "clue": "MAU"
+    },
+    {
+      "name": "Nyala",
+      "clue": "SUD"
+    },
+    {
+      "name": "Ondurmã",
+      "clue": "SUD"
+    },
+    {
+      "name": "Oran",
+      "clue": "ALG"
+    },
+    {
+      "name": "Ouargla",
+      "clue": "ALG"
+    },
+    {
+      "name": "Ouarzazate",
+      "clue": "MAR"
+    },
+    {
+      "name": "Oujda",
+      "clue": "MAR"
+    },
+    {
+      "name": "Palmira",
+      "clue": "SIR"
+    },
+    {
+      "name": "Petra",
+      "clue": "JOR"
+    },
+    {
+      "name": "Port Said",
+      "clue": "EGI"
+    },
+    {
+      "name": "Porto Sudão",
+      "clue": "SUD"
+    },
+    {
+      "name": "Qamishli",
+      "clue": "SIR"
+    },
+    {
+      "name": "Qatif",
+      "clue": "ASA"
+    },
+    {
+      "name": "Qena",
+      "clue": "EGI"
+    },
+    {
+      "name": "Rabat",
+      "clue": "MAR"
+    },
+    {
+      "name": "Rafah",
+      "clue": "PAL"
+    },
+    {
+      "name": "Ramadi",
+      "clue": "IRA"
+    },
+    {
+      "name": "Ramallah",
+      "clue": "PAL"
+    },
+    {
+      "name": "Ras al-Khaimah",
+      "clue": "EAU"
+    },
+    {
+      "name": "Riade",
+      "clue": "ASA"
+    },
+    {
+      "name": "Riffa",
+      "clue": "BAR"
+    },
+    {
+      "name": "Russeifa",
+      "clue": "JOR"
+    },
+    {
+      "name": "Sabha",
+      "clue": "LBA"
+    },
+    {
+      "name": "Safi",
+      "clue": "MAR"
+    },
+    {
+      "name": "Salalah",
+      "clue": "OMA"
+    },
+    {
+      "name": "Salé",
+      "clue": "MAR"
+    },
+    {
+      "name": "Salmiya",
+      "clue": "KWT"
+    },
+    {
+      "name": "Salt",
+      "clue": "JOR"
+    },
+    {
+      "name": "Samarra",
+      "clue": "IRA"
+    },
+    {
+      "name": "Sanaa",
+      "clue": "IEM"
+    },
+    {
+      "name": "Sétif",
+      "clue": "ALG"
+    },
+    {
+      "name": "Sfax",
+      "clue": "TUN"
+    },
+    {
+      "name": "Sharjah",
+      "clue": "EAU"
+    },
+    {
+      "name": "Sharm el-Sheikh",
+      "clue": "EGI"
+    },
+    {
+      "name": "Shubra El-Kheima",
+      "clue": "EGI"
+    },
+    {
+      "name": "Sidi Bel Abbès",
+      "clue": "ALG"
+    },
+    {
+      "name": "Sidon",
+      "clue": "LIB"
+    },
+    {
+      "name": "Sirte",
+      "clue": "LBA"
+    },
+    {
+      "name": "Skikda",
+      "clue": "ALG"
+    },
+    {
+      "name": "Sohag",
+      "clue": "EGI"
+    },
+    {
+      "name": "Sohar",
+      "clue": "OMA"
+    },
+    {
+      "name": "Sousse",
+      "clue": "TUN"
+    },
+    {
+      "name": "Suez",
+      "clue": "EGI"
+    },
+    {
+      "name": "Sulaymaniyah",
+      "clue": "IRA"
+    },
+    {
+      "name": "Sur",
+      "clue": "OMA"
+    },
+    {
+      "name": "Tabuk",
+      "clue": "ASA"
+    },
+    {
+      "name": "Taif",
+      "clue": "ASA"
+    },
+    {
+      "name": "Taiz",
+      "clue": "IEM"
+    },
+    {
+      "name": "Tamanrasset",
+      "clue": "ALG"
+    },
+    {
+      "name": "Tânger",
+      "clue": "MAR"
+    },
+    {
+      "name": "Tanta",
+      "clue": "EGI"
+    },
+    {
+      "name": "Tartus",
+      "clue": "SIR"
+    },
+    {
+      "name": "Taza",
+      "clue": "MAR"
+    },
+    {
+      "name": "Wad Madani",
+      "clue": "SUD"
+    },
+    {
+      "name": "Yanbu",
+      "clue": "ASA"
+    },
+    {
+      "name": "Zagazig",
+      "clue": "EGI"
+    },
+    {
+      "name": "Zahle",
+      "clue": "LIB"
+    },
+    {
+      "name": "Zarqa",
+      "clue": "JOR"
+    },
+    {
+      "name": "Zawiya",
+      "clue": "LBA"
+    },
+    {
+      "name": "Zliten",
+      "clue": "LBA"
+    }
+  ]
+}

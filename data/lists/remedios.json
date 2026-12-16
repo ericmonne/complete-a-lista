@@ -1,0 +1,1048 @@
+{
+  "slug": "remedios",
+  "title": "Remédios",
+  "category": "Medicina e Saúde",
+  "language": "pt",
+  "clueLabel": "Classe / Uso",
+  "description": "Medicamentos, princípios ativos e nomes comerciais populares no Brasil.",
+  "tags": [
+    "farmacia",
+    "medicamentos",
+    "medicina",
+    "remedios",
+    "saude"
+  ],
+  "items": [
+    {
+      "name": "Ácido Acetilsalicílico",
+      "aliases": [
+        "Aspirina",
+        "AAS"
+      ],
+      "clue": "Analgésico / Antiagregante"
+    },
+    {
+      "name": "Ácido Fólico",
+      "clue": "Vitamina / Suplemento"
+    },
+    {
+      "name": "Aciclovir",
+      "aliases": [
+        "Zovirax"
+      ],
+      "clue": "Antiviral"
+    },
+    {
+      "name": "Adrenalina",
+      "aliases": [
+        "Epinefrina"
+      ],
+      "clue": "Vasopressor / Emergência"
+    },
+    {
+      "name": "Água Oxigenada",
+      "clue": "Antisséptico"
+    },
+    {
+      "name": "Albendazol",
+      "aliases": [
+        "Zentel"
+      ],
+      "clue": "Antiparasitário"
+    },
+    {
+      "name": "Alendronato de Sódio",
+      "aliases": [
+        "Fosamax"
+      ],
+      "clue": "Osteoporose"
+    },
+    {
+      "name": "Alopurinol",
+      "aliases": [
+        "Zyloric"
+      ],
+      "clue": "Antigotoso"
+    },
+    {
+      "name": "Alprazolam",
+      "aliases": [
+        "Frontal"
+      ],
+      "clue": "Ansiolítico"
+    },
+    {
+      "name": "Ambroxol",
+      "aliases": [
+        "Mucosolvan"
+      ],
+      "clue": "Expectorante"
+    },
+    {
+      "name": "Amiodarona",
+      "aliases": [
+        "Ancoron"
+      ],
+      "clue": "Antiarrítmico"
+    },
+    {
+      "name": "Amitriptilina",
+      "aliases": [
+        "Amytril"
+      ],
+      "clue": "Antidepressivo"
+    },
+    {
+      "name": "Amoxicilina",
+      "aliases": [
+        "Amoxil"
+      ],
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Amoxicilina + Clavulanato",
+      "aliases": [
+        "Clavulin"
+      ],
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Anlodipino",
+      "aliases": [
+        "Norvasc"
+      ],
+      "clue": "Anti-hipertensivo"
+    },
+    {
+      "name": "Annita",
+      "aliases": [
+        "Nitazoxanida"
+      ],
+      "clue": "Antiparasitário"
+    },
+    {
+      "name": "Atenolol",
+      "clue": "Betabloqueador / Hipertensão"
+    },
+    {
+      "name": "Atorvastatina",
+      "aliases": [
+        "Lipitor"
+      ],
+      "clue": "Colesterol"
+    },
+    {
+      "name": "Atropina",
+      "clue": "Anticolinérgico"
+    },
+    {
+      "name": "Azitromicina",
+      "aliases": [
+        "Astro",
+        "Zitromax"
+      ],
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Baclofeno",
+      "aliases": [
+        "Lioresal"
+      ],
+      "clue": "Relaxante muscular"
+    },
+    {
+      "name": "Benegripe",
+      "clue": "Antigripal"
+    },
+    {
+      "name": "Benzetacil",
+      "aliases": [
+        "Penicilina Benzatina"
+      ],
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Betametasona",
+      "aliases": [
+        "Celestone"
+      ],
+      "clue": "Corticoide"
+    },
+    {
+      "name": "Bicarbonato de Sódio",
+      "clue": "Antiácido"
+    },
+    {
+      "name": "Bisacodil",
+      "aliases": [
+        "Dulcolax"
+      ],
+      "clue": "Laxante"
+    },
+    {
+      "name": "Bromazepam",
+      "aliases": [
+        "Lexotan"
+      ],
+      "clue": "Ansiolítico"
+    },
+    {
+      "name": "Bromoprida",
+      "aliases": [
+        "Digesan"
+      ],
+      "clue": "Antiemético / Digestivo"
+    },
+    {
+      "name": "Budesonida",
+      "aliases": [
+        "Busonid"
+      ],
+      "clue": "Corticoide inalatório"
+    },
+    {
+      "name": "Bupropiona",
+      "aliases": [
+        "Wellbutrin",
+        "Zetron"
+      ],
+      "clue": "Antidepressivo"
+    },
+    {
+      "name": "Buscopan",
+      "aliases": [
+        "Escopolamina",
+        "Butilbrometo de Escopolamina"
+      ],
+      "clue": "Antiespasmódico"
+    },
+    {
+      "name": "Captopril",
+      "aliases": [
+        "Capoten"
+      ],
+      "clue": "Anti-hipertensivo"
+    },
+    {
+      "name": "Carbamazepina",
+      "aliases": [
+        "Tegretol"
+      ],
+      "clue": "Anticonvulsivante"
+    },
+    {
+      "name": "Carbonato de Lítio",
+      "aliases": [
+        "Carbolitium"
+      ],
+      "clue": "Estabilizador de humor"
+    },
+    {
+      "name": "Carvedilol",
+      "aliases": [
+        "Coreg"
+      ],
+      "clue": "Betabloqueador"
+    },
+    {
+      "name": "Cefalexina",
+      "aliases": [
+        "Keflex"
+      ],
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Ceftriaxona",
+      "aliases": [
+        "Rocefin"
+      ],
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Cetoconazol",
+      "aliases": [
+        "Nizoral"
+      ],
+      "clue": "Antifúngico"
+    },
+    {
+      "name": "Cetoprofeno",
+      "aliases": [
+        "Profenid"
+      ],
+      "clue": "Anti-inflamatório"
+    },
+    {
+      "name": "Cimegripe",
+      "clue": "Antigripal"
+    },
+    {
+      "name": "Cinarizina",
+      "aliases": [
+        "Stugeron"
+      ],
+      "clue": "Labirintite / Vasodilatador"
+    },
+    {
+      "name": "Ciprofloxacino",
+      "aliases": [
+        "Cipro"
+      ],
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Citalopram",
+      "aliases": [
+        "Cipramil"
+      ],
+      "clue": "Antidepressivo"
+    },
+    {
+      "name": "Claritromicina",
+      "aliases": [
+        "Klaricid"
+      ],
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Clindamicina",
+      "aliases": [
+        "Dalacin"
+      ],
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Clonazepam",
+      "aliases": [
+        "Rivotril"
+      ],
+      "clue": "Ansiolítico / Anticonvulsivante"
+    },
+    {
+      "name": "Clopidogrel",
+      "aliases": [
+        "Plavix"
+      ],
+      "clue": "Antiagregante plaquetário"
+    },
+    {
+      "name": "Cloranfenicol",
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Cloreto de Potássio",
+      "clue": "Eletrólito"
+    },
+    {
+      "name": "Codeína",
+      "aliases": [
+        "Tylex"
+      ],
+      "clue": "Analgésico opioide"
+    },
+    {
+      "name": "Colchicina",
+      "clue": "Antigotoso"
+    },
+    {
+      "name": "Complexo B",
+      "clue": "Vitamina / Suplemento"
+    },
+    {
+      "name": "Coristina D",
+      "clue": "Antigripal"
+    },
+    {
+      "name": "Desloratadina",
+      "aliases": [
+        "Desalex"
+      ],
+      "clue": "Antialérgico"
+    },
+    {
+      "name": "Dexametasona",
+      "aliases": [
+        "Decadron"
+      ],
+      "clue": "Corticoide"
+    },
+    {
+      "name": "Diazepam",
+      "aliases": [
+        "Valium"
+      ],
+      "clue": "Ansiolítico"
+    },
+    {
+      "name": "Diclofenaco",
+      "aliases": [
+        "Voltaren",
+        "Cataflam"
+      ],
+      "clue": "Anti-inflamatório"
+    },
+    {
+      "name": "Digoxina",
+      "clue": "Cardiotônico"
+    },
+    {
+      "name": "Dimenidrinato",
+      "aliases": [
+        "Dramin"
+      ],
+      "clue": "Antiemético / Enjoo"
+    },
+    {
+      "name": "Dipirona",
+      "aliases": [
+        "Novalgina",
+        "Metamizol"
+      ],
+      "clue": "Analgésico / Antitérmico"
+    },
+    {
+      "name": "Domperidona",
+      "aliases": [
+        "Motilium"
+      ],
+      "clue": "Antiemético / Digestivo"
+    },
+    {
+      "name": "Dorflex",
+      "clue": "Relaxante muscular / Analgésico"
+    },
+    {
+      "name": "Doxiciclina",
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Duloxetina",
+      "aliases": [
+        "Cymbalta"
+      ],
+      "clue": "Antidepressivo"
+    },
+    {
+      "name": "Enalapril",
+      "aliases": [
+        "Renitec"
+      ],
+      "clue": "Anti-hipertensivo"
+    },
+    {
+      "name": "Engov",
+      "clue": "Analgésico / Ressaca"
+    },
+    {
+      "name": "Eno",
+      "aliases": [
+        "Sal de Fruta Eno"
+      ],
+      "clue": "Antiácido"
+    },
+    {
+      "name": "Epocler",
+      "clue": "Hepatoprotetor / Digestivo"
+    },
+    {
+      "name": "Escitalopram",
+      "aliases": [
+        "Lexapro"
+      ],
+      "clue": "Antidepressivo"
+    },
+    {
+      "name": "Esomeprazol",
+      "aliases": [
+        "Nexium"
+      ],
+      "clue": "Protetor gástrico"
+    },
+    {
+      "name": "Espironolactona",
+      "aliases": [
+        "Aldactone"
+      ],
+      "clue": "Diurético"
+    },
+    {
+      "name": "Estomazil",
+      "clue": "Antiácido"
+    },
+    {
+      "name": "Fenitoína",
+      "aliases": [
+        "Hidantal"
+      ],
+      "clue": "Anticonvulsivante"
+    },
+    {
+      "name": "Fenobarbital",
+      "aliases": [
+        "Gardenal"
+      ],
+      "clue": "Anticonvulsivante"
+    },
+    {
+      "name": "Fexofenadina",
+      "aliases": [
+        "Allegra"
+      ],
+      "clue": "Antialérgico"
+    },
+    {
+      "name": "Finasterida",
+      "aliases": [
+        "Propecia"
+      ],
+      "clue": "Alopecia / Próstata"
+    },
+    {
+      "name": "Fluconazol",
+      "aliases": [
+        "Zoltec"
+      ],
+      "clue": "Antifúngico"
+    },
+    {
+      "name": "Fluoxetina",
+      "aliases": [
+        "Prozac"
+      ],
+      "clue": "Antidepressivo"
+    },
+    {
+      "name": "Furosemida",
+      "aliases": [
+        "Lasix"
+      ],
+      "clue": "Diurético"
+    },
+    {
+      "name": "Gabapentina",
+      "aliases": [
+        "Neurontin"
+      ],
+      "clue": "Neuropatia / Anticonvulsivante"
+    },
+    {
+      "name": "Gentamicina",
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Glibenclamida",
+      "aliases": [
+        "Daonil"
+      ],
+      "clue": "Antidiabético"
+    },
+    {
+      "name": "Haloperidol",
+      "aliases": [
+        "Haldol"
+      ],
+      "clue": "Antipsicótico"
+    },
+    {
+      "name": "Heparina",
+      "clue": "Anticoagulante"
+    },
+    {
+      "name": "Hidrocortisona",
+      "aliases": [
+        "Solu-Cortef"
+      ],
+      "clue": "Corticoide"
+    },
+    {
+      "name": "Hidróxido de Alumínio",
+      "aliases": [
+        "Pepsamar"
+      ],
+      "clue": "Antiácido"
+    },
+    {
+      "name": "Hidroclorotiazida",
+      "clue": "Diurético / Hipertensão"
+    },
+    {
+      "name": "Ibuprofeno",
+      "aliases": [
+        "Advil",
+        "Alivium"
+      ],
+      "clue": "Anti-inflamatório / Analgésico"
+    },
+    {
+      "name": "Insulina",
+      "clue": "Diabetes"
+    },
+    {
+      "name": "Ivermectina",
+      "clue": "Antiparasitário"
+    },
+    {
+      "name": "Lactulose",
+      "aliases": [
+        "Lactulona"
+      ],
+      "clue": "Laxante"
+    },
+    {
+      "name": "Lamotrigina",
+      "aliases": [
+        "Lamictal"
+      ],
+      "clue": "Anticonvulsivante"
+    },
+    {
+      "name": "Lansoprazol",
+      "clue": "Protetor gástrico"
+    },
+    {
+      "name": "Levodopa",
+      "clue": "Antiparkinsoniano"
+    },
+    {
+      "name": "Levofloxacino",
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Levotiroxina",
+      "aliases": [
+        "Puran T4",
+        "Euthyrox"
+      ],
+      "clue": "Tireoide"
+    },
+    {
+      "name": "Lidocaína",
+      "aliases": [
+        "Xylocaína"
+      ],
+      "clue": "Anestésico local"
+    },
+    {
+      "name": "Loratadina",
+      "aliases": [
+        "Claritin"
+      ],
+      "clue": "Antialérgico"
+    },
+    {
+      "name": "Lorazepam",
+      "aliases": [
+        "Lorax"
+      ],
+      "clue": "Ansiolítico"
+    },
+    {
+      "name": "Losartana",
+      "aliases": [
+        "Cozaar"
+      ],
+      "clue": "Anti-hipertensivo"
+    },
+    {
+      "name": "Luftal",
+      "aliases": [
+        "Simeticona"
+      ],
+      "clue": "Antiflatulento"
+    },
+    {
+      "name": "Mebendazol",
+      "clue": "Antiparasitário"
+    },
+    {
+      "name": "Melatonina",
+      "clue": "Sono"
+    },
+    {
+      "name": "Meloxicam",
+      "clue": "Anti-inflamatório"
+    },
+    {
+      "name": "Merthiolate",
+      "clue": "Antisséptico"
+    },
+    {
+      "name": "Metformina",
+      "aliases": [
+        "Glifage"
+      ],
+      "clue": "Antidiabético"
+    },
+    {
+      "name": "Metildopa",
+      "aliases": [
+        "Aldomet"
+      ],
+      "clue": "Anti-hipertensivo"
+    },
+    {
+      "name": "Metoclopramida",
+      "aliases": [
+        "Plasil"
+      ],
+      "clue": "Antiemético"
+    },
+    {
+      "name": "Metronidazol",
+      "aliases": [
+        "Flagyl"
+      ],
+      "clue": "Antibiótico / Antiparasitário"
+    },
+    {
+      "name": "Miconazol",
+      "clue": "Antifúngico"
+    },
+    {
+      "name": "Morfina",
+      "aliases": [
+        "Dimorf"
+      ],
+      "clue": "Analgésico opioide"
+    },
+    {
+      "name": "Naproxeno",
+      "aliases": [
+        "Flanax"
+      ],
+      "clue": "Anti-inflamatório"
+    },
+    {
+      "name": "Nebacetin",
+      "clue": "Pomada antibiótica"
+    },
+    {
+      "name": "Neosaldina",
+      "clue": "Analgésico / Enxaqueca"
+    },
+    {
+      "name": "Neosoro",
+      "aliases": [
+        "Sorine"
+      ],
+      "clue": "Descongestionante nasal"
+    },
+    {
+      "name": "Nimesulida",
+      "aliases": [
+        "Scaflam"
+      ],
+      "clue": "Anti-inflamatório"
+    },
+    {
+      "name": "Nistatina",
+      "clue": "Antifúngico"
+    },
+    {
+      "name": "Nitrofurantoína",
+      "aliases": [
+        "Macrodantina"
+      ],
+      "clue": "Antibiótico urinário"
+    },
+    {
+      "name": "Norfloxacino",
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Olanzapina",
+      "aliases": [
+        "Zyprexa"
+      ],
+      "clue": "Antipsicótico"
+    },
+    {
+      "name": "Omeprazol",
+      "aliases": [
+        "Losec"
+      ],
+      "clue": "Protetor gástrico"
+    },
+    {
+      "name": "Ondansetrona",
+      "aliases": [
+        "Vonau",
+        "Zofran"
+      ],
+      "clue": "Antiemético"
+    },
+    {
+      "name": "Orlistate",
+      "aliases": [
+        "Xenical"
+      ],
+      "clue": "Controle de peso"
+    },
+    {
+      "name": "Ozempic",
+      "aliases": [
+        "Semaglutida"
+      ],
+      "clue": "Diabetes / Controle de peso"
+    },
+    {
+      "name": "Pantoprazol",
+      "aliases": [
+        "Pantozol"
+      ],
+      "clue": "Protetor gástrico"
+    },
+    {
+      "name": "Paracetamol",
+      "aliases": [
+        "Tylenol"
+      ],
+      "clue": "Analgésico / Antitérmico"
+    },
+    {
+      "name": "Paroxetina",
+      "aliases": [
+        "Pondera",
+        "Paxil"
+      ],
+      "clue": "Antidepressivo"
+    },
+    {
+      "name": "Penicilina",
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Polaramine",
+      "aliases": [
+        "Dexclorfeniramina"
+      ],
+      "clue": "Antialérgico"
+    },
+    {
+      "name": "Prednisolona",
+      "aliases": [
+        "Prelone"
+      ],
+      "clue": "Corticoide"
+    },
+    {
+      "name": "Prednisona",
+      "aliases": [
+        "Meticorten"
+      ],
+      "clue": "Corticoide"
+    },
+    {
+      "name": "Pregabalina",
+      "aliases": [
+        "Lyrica"
+      ],
+      "clue": "Dor neuropática / Ansiedade"
+    },
+    {
+      "name": "Prometazina",
+      "aliases": [
+        "Fenergan"
+      ],
+      "clue": "Antialérgico"
+    },
+    {
+      "name": "Propranolol",
+      "clue": "Betabloqueador"
+    },
+    {
+      "name": "Quetiapina",
+      "aliases": [
+        "Seroquel"
+      ],
+      "clue": "Antipsicótico"
+    },
+    {
+      "name": "Ranitidina",
+      "aliases": [
+        "Antak"
+      ],
+      "clue": "Protetor gástrico"
+    },
+    {
+      "name": "Resfenol",
+      "clue": "Antigripal"
+    },
+    {
+      "name": "Risperidona",
+      "aliases": [
+        "Risperdal"
+      ],
+      "clue": "Antipsicótico"
+    },
+    {
+      "name": "Ritalina",
+      "aliases": [
+        "Metilfenidato"
+      ],
+      "clue": "Estimulante / TDAH"
+    },
+    {
+      "name": "Rivaroxabana",
+      "aliases": [
+        "Xarelto"
+      ],
+      "clue": "Anticoagulante"
+    },
+    {
+      "name": "Rosuvastatina",
+      "aliases": [
+        "Crestor"
+      ],
+      "clue": "Colesterol"
+    },
+    {
+      "name": "Salbutamol",
+      "aliases": [
+        "Aerolin"
+      ],
+      "clue": "Broncodilatador"
+    },
+    {
+      "name": "Salonpas",
+      "clue": "Analgésico tópico"
+    },
+    {
+      "name": "Sertralina",
+      "aliases": [
+        "Zoloft"
+      ],
+      "clue": "Antidepressivo"
+    },
+    {
+      "name": "Sildenafila",
+      "aliases": [
+        "Viagra"
+      ],
+      "clue": "Vasodilatador"
+    },
+    {
+      "name": "Sinvastatina",
+      "aliases": [
+        "Zocor"
+      ],
+      "clue": "Colesterol"
+    },
+    {
+      "name": "Soro Fisiológico",
+      "clue": "Hidratação / Lavagem"
+    },
+    {
+      "name": "Sulfametoxazol + Trimetoprima",
+      "aliases": [
+        "Bactrim"
+      ],
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Sumatriptana",
+      "clue": "Enxaqueca"
+    },
+    {
+      "name": "Tadalafila",
+      "aliases": [
+        "Cialis"
+      ],
+      "clue": "Vasodilatador"
+    },
+    {
+      "name": "Tamiflu",
+      "aliases": [
+        "Oseltamivir"
+      ],
+      "clue": "Antiviral"
+    },
+    {
+      "name": "Torsilax",
+      "clue": "Relaxante muscular / Anti-inflamatório"
+    },
+    {
+      "name": "Tramadol",
+      "aliases": [
+        "Tramal"
+      ],
+      "clue": "Analgésico opioide"
+    },
+    {
+      "name": "Trazodona",
+      "aliases": [
+        "Donaren"
+      ],
+      "clue": "Antidepressivo"
+    },
+    {
+      "name": "Valproato de Sódio",
+      "aliases": [
+        "Depakene",
+        "Ácido Valproico"
+      ],
+      "clue": "Anticonvulsivante"
+    },
+    {
+      "name": "Valsartana",
+      "aliases": [
+        "Diovan"
+      ],
+      "clue": "Anti-hipertensivo"
+    },
+    {
+      "name": "Vancomicina",
+      "clue": "Antibiótico"
+    },
+    {
+      "name": "Venlafaxina",
+      "aliases": [
+        "Efexor"
+      ],
+      "clue": "Antidepressivo"
+    },
+    {
+      "name": "Vick Vaporub",
+      "clue": "Descongestionante tópico"
+    },
+    {
+      "name": "Vitamina C",
+      "aliases": [
+        "Ácido Ascórbico",
+        "Cewin",
+        "Redoxon"
+      ],
+      "clue": "Vitamina / Suplemento"
+    },
+    {
+      "name": "Vitamina D",
+      "aliases": [
+        "Colecalciferol",
+        "Addera D3"
+      ],
+      "clue": "Vitamina / Suplemento"
+    },
+    {
+      "name": "Venvanse",
+      "aliases": [
+        "Lisdexanfetamina"
+      ],
+      "clue": "Estimulante / TDAH"
+    },
+    {
+      "name": "Varfarina",
+      "aliases": [
+        "Marevan",
+        "Warfarina"
+      ],
+      "clue": "Anticoagulante"
+    },
+    {
+      "name": "Zolpidem",
+      "aliases": [
+        "Stilnox"
+      ],
+      "clue": "Indutor do sono"
+    }
+  ]
+}

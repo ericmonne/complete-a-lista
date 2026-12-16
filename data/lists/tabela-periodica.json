@@ -1,0 +1,652 @@
+{
+  "slug": "tabela-periodica",
+  "title": "Tabela periódica",
+  "category": "Ciência",
+  "language": "pt",
+  "clueLabel": "Símbolo",
+  "yearsLabel": "Nº Atômico",
+  "description": "Os 118 elementos químicos oficiais da tabela periódica em português.",
+  "tags": [
+    "ciencia",
+    "elementos",
+    "quimica",
+    "tabela periodica"
+  ],
+  "items": [
+    {
+      "name": "Hidrogênio",
+      "clue": "H",
+      "years": "1"
+    },
+    {
+      "name": "Hélio",
+      "clue": "He",
+      "years": "2"
+    },
+    {
+      "name": "Lítio",
+      "clue": "Li",
+      "years": "3"
+    },
+    {
+      "name": "Berílio",
+      "clue": "Be",
+      "years": "4"
+    },
+    {
+      "name": "Boro",
+      "clue": "B",
+      "years": "5"
+    },
+    {
+      "name": "Carbono",
+      "clue": "C",
+      "years": "6"
+    },
+    {
+      "name": "Nitrogênio",
+      "aliases": [
+        "Azoto"
+      ],
+      "clue": "N",
+      "years": "7"
+    },
+    {
+      "name": "Oxigênio",
+      "clue": "O",
+      "years": "8"
+    },
+    {
+      "name": "Flúor",
+      "clue": "F",
+      "years": "9"
+    },
+    {
+      "name": "Neônio",
+      "aliases": [
+        "Néon"
+      ],
+      "clue": "Ne",
+      "years": "10"
+    },
+    {
+      "name": "Sódio",
+      "clue": "Na",
+      "years": "11"
+    },
+    {
+      "name": "Magnésio",
+      "clue": "Mg",
+      "years": "12"
+    },
+    {
+      "name": "Alumínio",
+      "clue": "Al",
+      "years": "13"
+    },
+    {
+      "name": "Silício",
+      "clue": "Si",
+      "years": "14"
+    },
+    {
+      "name": "Fósforo",
+      "clue": "P",
+      "years": "15"
+    },
+    {
+      "name": "Enxofre",
+      "clue": "S",
+      "years": "16"
+    },
+    {
+      "name": "Cloro",
+      "clue": "Cl",
+      "years": "17"
+    },
+    {
+      "name": "Argônio",
+      "aliases": [
+        "Árgon"
+      ],
+      "clue": "Ar",
+      "years": "18"
+    },
+    {
+      "name": "Potássio",
+      "clue": "K",
+      "years": "19"
+    },
+    {
+      "name": "Cálcio",
+      "clue": "Ca",
+      "years": "20"
+    },
+    {
+      "name": "Escândio",
+      "clue": "Sc",
+      "years": "21"
+    },
+    {
+      "name": "Titânio",
+      "clue": "Ti",
+      "years": "22"
+    },
+    {
+      "name": "Vanádio",
+      "clue": "V",
+      "years": "23"
+    },
+    {
+      "name": "Cromo",
+      "aliases": [
+        "Crômio"
+      ],
+      "clue": "Cr",
+      "years": "24"
+    },
+    {
+      "name": "Manganês",
+      "clue": "Mn",
+      "years": "25"
+    },
+    {
+      "name": "Ferro",
+      "clue": "Fe",
+      "years": "26"
+    },
+    {
+      "name": "Cobalto",
+      "clue": "Co",
+      "years": "27"
+    },
+    {
+      "name": "Níquel",
+      "clue": "Ni",
+      "years": "28"
+    },
+    {
+      "name": "Cobre",
+      "clue": "Cu",
+      "years": "29"
+    },
+    {
+      "name": "Zinco",
+      "clue": "Zn",
+      "years": "30"
+    },
+    {
+      "name": "Gálio",
+      "clue": "Ga",
+      "years": "31"
+    },
+    {
+      "name": "Germânio",
+      "clue": "Ge",
+      "years": "32"
+    },
+    {
+      "name": "Arsênio",
+      "aliases": [
+        "Arsênico"
+      ],
+      "clue": "As",
+      "years": "33"
+    },
+    {
+      "name": "Selênio",
+      "clue": "Se",
+      "years": "34"
+    },
+    {
+      "name": "Bromo",
+      "clue": "Br",
+      "years": "35"
+    },
+    {
+      "name": "Criptônio",
+      "aliases": [
+        "Crípton"
+      ],
+      "clue": "Kr",
+      "years": "36"
+    },
+    {
+      "name": "Rubídio",
+      "clue": "Rb",
+      "years": "37"
+    },
+    {
+      "name": "Estrôncio",
+      "clue": "Sr",
+      "years": "38"
+    },
+    {
+      "name": "Ítrio",
+      "clue": "Y",
+      "years": "39"
+    },
+    {
+      "name": "Zircônio",
+      "clue": "Zr",
+      "years": "40"
+    },
+    {
+      "name": "Nióbio",
+      "clue": "Nb",
+      "years": "41"
+    },
+    {
+      "name": "Molibdênio",
+      "clue": "Mo",
+      "years": "42"
+    },
+    {
+      "name": "Tecnécio",
+      "clue": "Tc",
+      "years": "43"
+    },
+    {
+      "name": "Rutênio",
+      "clue": "Ru",
+      "years": "44"
+    },
+    {
+      "name": "Ródio",
+      "clue": "Rh",
+      "years": "45"
+    },
+    {
+      "name": "Paládio",
+      "clue": "Pd",
+      "years": "46"
+    },
+    {
+      "name": "Prata",
+      "clue": "Ag",
+      "years": "47"
+    },
+    {
+      "name": "Cádmio",
+      "clue": "Cd",
+      "years": "48"
+    },
+    {
+      "name": "Índio",
+      "clue": "In",
+      "years": "49"
+    },
+    {
+      "name": "Estanho",
+      "clue": "Sn",
+      "years": "50"
+    },
+    {
+      "name": "Antimônio",
+      "clue": "Sb",
+      "years": "51"
+    },
+    {
+      "name": "Telúrio",
+      "clue": "Te",
+      "years": "52"
+    },
+    {
+      "name": "Iodo",
+      "clue": "I",
+      "years": "53"
+    },
+    {
+      "name": "Xenônio",
+      "aliases": [
+        "Xénon"
+      ],
+      "clue": "Xe",
+      "years": "54"
+    },
+    {
+      "name": "Césio",
+      "clue": "Cs",
+      "years": "55"
+    },
+    {
+      "name": "Bário",
+      "clue": "Ba",
+      "years": "56"
+    },
+    {
+      "name": "Lantânio",
+      "clue": "La",
+      "years": "57"
+    },
+    {
+      "name": "Cério",
+      "clue": "Ce",
+      "years": "58"
+    },
+    {
+      "name": "Praseodímio",
+      "clue": "Pr",
+      "years": "59"
+    },
+    {
+      "name": "Neodímio",
+      "clue": "Nd",
+      "years": "60"
+    },
+    {
+      "name": "Promécio",
+      "clue": "Pm",
+      "years": "61"
+    },
+    {
+      "name": "Samário",
+      "clue": "Sm",
+      "years": "62"
+    },
+    {
+      "name": "Európio",
+      "clue": "Eu",
+      "years": "63"
+    },
+    {
+      "name": "Gadolínio",
+      "clue": "Gd",
+      "years": "64"
+    },
+    {
+      "name": "Térbio",
+      "clue": "Tb",
+      "years": "65"
+    },
+    {
+      "name": "Disprósio",
+      "clue": "Dy",
+      "years": "66"
+    },
+    {
+      "name": "Hólmio",
+      "clue": "Ho",
+      "years": "67"
+    },
+    {
+      "name": "Érbio",
+      "clue": "Er",
+      "years": "68"
+    },
+    {
+      "name": "Túlio",
+      "clue": "Tm",
+      "years": "69"
+    },
+    {
+      "name": "Itérbio",
+      "clue": "Yb",
+      "years": "70"
+    },
+    {
+      "name": "Lutécio",
+      "clue": "Lu",
+      "years": "71"
+    },
+    {
+      "name": "Háfnio",
+      "clue": "Hf",
+      "years": "72"
+    },
+    {
+      "name": "Tântalo",
+      "aliases": [
+        "Tantálio"
+      ],
+      "clue": "Ta",
+      "years": "73"
+    },
+    {
+      "name": "Tungstênio",
+      "aliases": [
+        "Volfrâmio"
+      ],
+      "clue": "W",
+      "years": "74"
+    },
+    {
+      "name": "Rênio",
+      "clue": "Re",
+      "years": "75"
+    },
+    {
+      "name": "Ósmio",
+      "clue": "Os",
+      "years": "76"
+    },
+    {
+      "name": "Irídio",
+      "clue": "Ir",
+      "years": "77"
+    },
+    {
+      "name": "Platina",
+      "clue": "Pt",
+      "years": "78"
+    },
+    {
+      "name": "Ouro",
+      "clue": "Au",
+      "years": "79"
+    },
+    {
+      "name": "Mercúrio",
+      "clue": "Hg",
+      "years": "80"
+    },
+    {
+      "name": "Tálio",
+      "clue": "Tl",
+      "years": "81"
+    },
+    {
+      "name": "Chumbo",
+      "clue": "Pb",
+      "years": "82"
+    },
+    {
+      "name": "Bismuto",
+      "clue": "Bi",
+      "years": "83"
+    },
+    {
+      "name": "Polônio",
+      "clue": "Po",
+      "years": "84"
+    },
+    {
+      "name": "Astato",
+      "clue": "At",
+      "years": "85"
+    },
+    {
+      "name": "Radônio",
+      "aliases": [
+        "Rádon"
+      ],
+      "clue": "Rn",
+      "years": "86"
+    },
+    {
+      "name": "Frâncio",
+      "clue": "Fr",
+      "years": "87"
+    },
+    {
+      "name": "Rádio",
+      "clue": "Ra",
+      "years": "88"
+    },
+    {
+      "name": "Actínio",
+      "clue": "Ac",
+      "years": "89"
+    },
+    {
+      "name": "Tório",
+      "clue": "Th",
+      "years": "90"
+    },
+    {
+      "name": "Protactínio",
+      "clue": "Pa",
+      "years": "91"
+    },
+    {
+      "name": "Urânio",
+      "clue": "U",
+      "years": "92"
+    },
+    {
+      "name": "Netúnio",
+      "aliases": [
+        "Neptúnio"
+      ],
+      "clue": "Np",
+      "years": "93"
+    },
+    {
+      "name": "Plutônio",
+      "clue": "Pu",
+      "years": "94"
+    },
+    {
+      "name": "Amerício",
+      "clue": "Am",
+      "years": "95"
+    },
+    {
+      "name": "Cúrio",
+      "clue": "Cm",
+      "years": "96"
+    },
+    {
+      "name": "Berquélio",
+      "clue": "Bk",
+      "years": "97"
+    },
+    {
+      "name": "Califórnio",
+      "clue": "Cf",
+      "years": "98"
+    },
+    {
+      "name": "Einstênio",
+      "aliases": [
+        "Einstêinio"
+      ],
+      "clue": "Es",
+      "years": "99"
+    },
+    {
+      "name": "Férmio",
+      "clue": "Fm",
+      "years": "100"
+    },
+    {
+      "name": "Mendelévio",
+      "clue": "Md",
+      "years": "101"
+    },
+    {
+      "name": "Nobélio",
+      "clue": "No",
+      "years": "102"
+    },
+    {
+      "name": "Laurêncio",
+      "clue": "Lr",
+      "years": "103"
+    },
+    {
+      "name": "Rutherfórdio",
+      "clue": "Rf",
+      "years": "104"
+    },
+    {
+      "name": "Dúbnio",
+      "clue": "Db",
+      "years": "105"
+    },
+    {
+      "name": "Seabórgio",
+      "clue": "Sg",
+      "years": "106"
+    },
+    {
+      "name": "Bóhrio",
+      "clue": "Bh",
+      "years": "107"
+    },
+    {
+      "name": "Hássio",
+      "clue": "Hs",
+      "years": "108"
+    },
+    {
+      "name": "Meitnério",
+      "clue": "Mt",
+      "years": "109"
+    },
+    {
+      "name": "Darmstádtio",
+      "clue": "Ds",
+      "years": "110"
+    },
+    {
+      "name": "Roentgênio",
+      "clue": "Rg",
+      "years": "111"
+    },
+    {
+      "name": "Copernício",
+      "clue": "Cn",
+      "years": "112"
+    },
+    {
+      "name": "Nihônio",
+      "aliases": [
+        "Niônio"
+      ],
+      "clue": "Nh",
+      "years": "113"
+    },
+    {
+      "name": "Fleróvio",
+      "clue": "Fl",
+      "years": "114"
+    },
+    {
+      "name": "Moscóvio",
+      "clue": "Mc",
+      "years": "115"
+    },
+    {
+      "name": "Livermório",
+      "clue": "Lv",
+      "years": "116"
+    },
+    {
+      "name": "Tenessino",
+      "aliases": [
+        "Tenesso"
+      ],
+      "clue": "Ts",
+      "years": "117"
+    },
+    {
+      "name": "Oganessônio",
+      "aliases": [
+        "Oganésson"
+      ],
+      "clue": "Og",
+      "years": "118"
+    }
+  ]
+}

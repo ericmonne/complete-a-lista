@@ -1,0 +1,817 @@
+{
+  "slug": "200-cidades-japonesas",
+  "title": "Cidades japonesas",
+  "category": "Geografia",
+  "subcategory": "Cidades por Região",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Principais metrópoles, capitais de províncias e cidades históricas do Japão.",
+  "tags": [
+    "asia",
+    "cidades",
+    "geografia",
+    "japao"
+  ],
+  "items": [
+    {
+      "name": "Abashiri",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ageo",
+      "clue": "JAP"
+    },
+    {
+      "name": "Akashi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Akita",
+      "clue": "JAP"
+    },
+    {
+      "name": "Amagasaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Anjo",
+      "clue": "JAP"
+    },
+    {
+      "name": "Aomori",
+      "clue": "JAP"
+    },
+    {
+      "name": "Asahikawa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ashikaga",
+      "clue": "JAP"
+    },
+    {
+      "name": "Atsugi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Beppu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Chiba",
+      "clue": "JAP"
+    },
+    {
+      "name": "Chigasaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Chofu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Daito",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ebetsu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ebina",
+      "clue": "JAP"
+    },
+    {
+      "name": "Fuchu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Fuji",
+      "clue": "JAP"
+    },
+    {
+      "name": "Fujieda",
+      "clue": "JAP"
+    },
+    {
+      "name": "Fujisawa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Fukui",
+      "clue": "JAP"
+    },
+    {
+      "name": "Fukuoka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Fukushima",
+      "clue": "JAP"
+    },
+    {
+      "name": "Fukuyama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Funabashi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Gifu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Hachinohe",
+      "clue": "JAP"
+    },
+    {
+      "name": "Hachioji",
+      "clue": "JAP"
+    },
+    {
+      "name": "Hakodate",
+      "clue": "JAP"
+    },
+    {
+      "name": "Hamamatsu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Handa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Higashiosaka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Himeji",
+      "clue": "JAP"
+    },
+    {
+      "name": "Hirakata",
+      "clue": "JAP"
+    },
+    {
+      "name": "Hiratsuka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Hirosaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Hiroshima",
+      "clue": "JAP"
+    },
+    {
+      "name": "Hitachi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Hofu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ibaraki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ichihara",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ichikawa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ichinomiya",
+      "clue": "JAP"
+    },
+    {
+      "name": "Iida",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ikoma",
+      "clue": "JAP"
+    },
+    {
+      "name": "Imabari",
+      "clue": "JAP"
+    },
+    {
+      "name": "Inazawa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Iruma",
+      "clue": "JAP"
+    },
+    {
+      "name": "Isahaya",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ise",
+      "clue": "JAP"
+    },
+    {
+      "name": "Isesaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ishinomaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Itami",
+      "clue": "JAP"
+    },
+    {
+      "name": "Iwaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Iwakuni",
+      "clue": "JAP"
+    },
+    {
+      "name": "Iwata",
+      "clue": "JAP"
+    },
+    {
+      "name": "Izumi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Izumo",
+      "clue": "JAP"
+    },
+    {
+      "name": "Joetsu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kadoma",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kagoshima",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kakamigahara",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kakogawa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kamagaya",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kamakura",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kanazawa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kanoya",
+      "clue": "JAP"
+    },
+    {
+      "name": "Karatsu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kariya",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kashiwa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kasugai",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kasukabe",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kawagoe",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kawaguchi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kawanishi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kawasaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kesennuma",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kiryu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kisarazu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kishiwada",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kitakyushu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kitami",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kobe",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kochi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kofu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Koga",
+      "clue": "JAP"
+    },
+    {
+      "name": "Koganei",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kokubunji",
+      "clue": "JAP"
+    },
+    {
+      "name": "Komaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Komatsu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Koriyama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Koshigaya",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kumagaya",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kumamoto",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kurashiki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kure",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kurume",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kusatsu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kushiro",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kuwana",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kyoto",
+      "clue": "JAP"
+    },
+    {
+      "name": "Machida",
+      "clue": "JAP"
+    },
+    {
+      "name": "Maebashi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Matsubara",
+      "clue": "JAP"
+    },
+    {
+      "name": "Matsudo",
+      "clue": "JAP"
+    },
+    {
+      "name": "Matsue",
+      "clue": "JAP"
+    },
+    {
+      "name": "Matsumoto",
+      "clue": "JAP"
+    },
+    {
+      "name": "Matsuyama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Minato",
+      "clue": "JAP"
+    },
+    {
+      "name": "Mito",
+      "clue": "JAP"
+    },
+    {
+      "name": "Miyakonojo",
+      "clue": "JAP"
+    },
+    {
+      "name": "Miyazaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Moriguchi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Morioka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Musashino",
+      "clue": "JAP"
+    },
+    {
+      "name": "Nagano",
+      "clue": "JAP"
+    },
+    {
+      "name": "Nagaoka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Nagasaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Nagoya",
+      "clue": "JAP"
+    },
+    {
+      "name": "Naha",
+      "clue": "JAP"
+    },
+    {
+      "name": "Nara",
+      "clue": "JAP"
+    },
+    {
+      "name": "Narashino",
+      "clue": "JAP"
+    },
+    {
+      "name": "Narita",
+      "clue": "JAP"
+    },
+    {
+      "name": "Neyagawa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Niigata",
+      "clue": "JAP"
+    },
+    {
+      "name": "Niihama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Nishinomiya",
+      "clue": "JAP"
+    },
+    {
+      "name": "Nobeoka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Numazu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Obihiro",
+      "clue": "JAP"
+    },
+    {
+      "name": "Odawara",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ogaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Oita",
+      "clue": "JAP"
+    },
+    {
+      "name": "Okayama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Okazaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Okinawa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ome",
+      "clue": "JAP"
+    },
+    {
+      "name": "Omuta",
+      "clue": "JAP"
+    },
+    {
+      "name": "Onomichi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Osaka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Oshu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ota",
+      "clue": "JAP"
+    },
+    {
+      "name": "Otaru",
+      "clue": "JAP"
+    },
+    {
+      "name": "Otsu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Oyama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Saga",
+      "clue": "JAP"
+    },
+    {
+      "name": "Sagamihara",
+      "clue": "JAP"
+    },
+    {
+      "name": "Saijo",
+      "clue": "JAP"
+    },
+    {
+      "name": "Sakai",
+      "clue": "JAP"
+    },
+    {
+      "name": "Sakata",
+      "clue": "JAP"
+    },
+    {
+      "name": "Sapporo",
+      "clue": "JAP"
+    },
+    {
+      "name": "Sasebo",
+      "clue": "JAP"
+    },
+    {
+      "name": "Sayama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Sendai",
+      "clue": "JAP"
+    },
+    {
+      "name": "Seto",
+      "clue": "JAP"
+    },
+    {
+      "name": "Shibuya",
+      "clue": "JAP"
+    },
+    {
+      "name": "Shimonoseki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Shinjuku",
+      "clue": "JAP"
+    },
+    {
+      "name": "Shizuoka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Soka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Suita",
+      "clue": "JAP"
+    },
+    {
+      "name": "Suzuka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tachikawa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tajimi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Takamatsu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Takaoka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Takarazuka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Takasaki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Takatsuki",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tochigi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Toda",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tokorozawa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tokushima",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tóquio",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tottori",
+      "clue": "JAP"
+    },
+    {
+      "name": "Toyama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Toyohashi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Toyokawa",
+      "clue": "JAP"
+    },
+    {
+      "name": "Toyonaka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Toyota",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tsu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tsuchiura",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tsukuba",
+      "clue": "JAP"
+    },
+    {
+      "name": "Tsuruoka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ube",
+      "clue": "JAP"
+    },
+    {
+      "name": "Ueda",
+      "clue": "JAP"
+    },
+    {
+      "name": "Uji",
+      "clue": "JAP"
+    },
+    {
+      "name": "Wakayama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Yamagata",
+      "clue": "JAP"
+    },
+    {
+      "name": "Yamaguchi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Yamato",
+      "clue": "JAP"
+    },
+    {
+      "name": "Yao",
+      "clue": "JAP"
+    },
+    {
+      "name": "Yokkaichi",
+      "clue": "JAP"
+    },
+    {
+      "name": "Yokohama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Yokosuka",
+      "clue": "JAP"
+    },
+    {
+      "name": "Yonago",
+      "clue": "JAP"
+    },
+    {
+      "name": "Zama",
+      "clue": "JAP"
+    },
+    {
+      "name": "Zushi",
+      "clue": "JAP"
+    }
+  ]
+}

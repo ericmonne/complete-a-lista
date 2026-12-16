@@ -1,0 +1,859 @@
+{
+  "slug": "200-personagens-tv-brasileira",
+  "title": "Personagens da TV brasileira",
+  "category": "TV e Séries",
+  "language": "pt",
+  "clueLabel": "Obra / Programa",
+  "description": "Personagens inesquecíveis de novelas, seriados, humorísticos e programas infantis da TV brasileira.",
+  "tags": [
+    "brasil",
+    "novelas",
+    "personagens",
+    "tv",
+    "tv brasileira"
+  ],
+  "items": [
+    {
+      "name": "Adele",
+      "clue": "O Cravo e a Rosa",
+      "aliases": [
+        "skip"
+      ]
+    },
+    {
+      "name": "Agostinho Carrara",
+      "clue": "A Grande Família"
+    },
+    {
+      "name": "Aline",
+      "clue": "Os Normais"
+    },
+    {
+      "name": "Ana Maria Braga",
+      "clue": "Mais Você"
+    },
+    {
+      "name": "Andréa",
+      "clue": "A Próxima Vítima"
+    },
+    {
+      "name": "Aninha",
+      "clue": "Chocolate com Pimenta"
+    },
+    {
+      "name": "Anjo",
+      "clue": "Malhação"
+    },
+    {
+      "name": "Armando Volta",
+      "clue": "Escolinha do Professor Raimundo"
+    },
+    {
+      "name": "Bebel",
+      "clue": "A Grande Família"
+    },
+    {
+      "name": "Beiçola",
+      "clue": "A Grande Família"
+    },
+    {
+      "name": "Bento Carneiro",
+      "clue": "Chico Anysio Show"
+    },
+    {
+      "name": "Berenice",
+      "clue": "A Favorita"
+    },
+    {
+      "name": "Bibi Perigosa",
+      "clue": "A Força do Querer"
+    },
+    {
+      "name": "Bina",
+      "clue": "A Viagem"
+    },
+    {
+      "name": "Bino",
+      "clue": "Carga Pesada"
+    },
+    {
+      "name": "Bozo",
+      "clue": "Programa do Bozo"
+    },
+    {
+      "name": "Branca Letícia de Barros Mota",
+      "clue": "Por Amor"
+    },
+    {
+      "name": "Cacilda",
+      "clue": "Escolinha do Professor Raimundo"
+    },
+    {
+      "name": "Caco Antibes",
+      "clue": "Sai de Baixo"
+    },
+    {
+      "name": "Cadinho",
+      "clue": "Avenida Brasil"
+    },
+    {
+      "name": "Capitão Gay",
+      "clue": "Viva o Gordo"
+    },
+    {
+      "name": "Carminha",
+      "clue": "Avenida Brasil"
+    },
+    {
+      "name": "Cassandra",
+      "clue": "Sai de Baixo"
+    },
+    {
+      "name": "Castor",
+      "clue": "Castelo Rá-Tim-Bum"
+    },
+    {
+      "name": "Catifunda",
+      "clue": "Escolinha do Professor Raimundo",
+      "aliases": [
+        "Dona Catifunda"
+      ]
+    },
+    {
+      "name": "Célia",
+      "clue": "A Grande Família"
+    },
+    {
+      "name": "Celeste",
+      "clue": "Castelo Rá-Tim-Bum"
+    },
+    {
+      "name": "Chaves",
+      "clue": "Chaves"
+    },
+    {
+      "name": "Chiquinha",
+      "clue": "Chaves"
+    },
+    {
+      "name": "Clara",
+      "clue": "Passione"
+    },
+    {
+      "name": "Clô",
+      "clue": "O Astro"
+    },
+    {
+      "name": "Compadre Washington",
+      "clue": "É o Tchan"
+    },
+    {
+      "name": "Crô",
+      "clue": "Fina Estampa",
+      "aliases": [
+        "Crodoaldo Valério"
+      ]
+    },
+    {
+      "name": "Cuca",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Dedé",
+      "clue": "Os Trapalhões"
+    },
+    {
+      "name": "Delegado Cavalcante",
+      "clue": "O Bem-Amado"
+    },
+    {
+      "name": "Didi Mocó",
+      "clue": "Os Trapalhões",
+      "aliases": [
+        "Didi"
+      ]
+    },
+    {
+      "name": "Dona Armênia",
+      "clue": "Rainha da Sucata"
+    },
+    {
+      "name": "Dona Bela",
+      "clue": "Escolinha do Professor Raimundo"
+    },
+    {
+      "name": "Dona Florinda",
+      "clue": "Chaves"
+    },
+    {
+      "name": "Dona Jura",
+      "clue": "O Clone"
+    },
+    {
+      "name": "Dona Máxima",
+      "clue": "Escolinha do Professor Raimundo"
+    },
+    {
+      "name": "Dona Nenê",
+      "clue": "A Grande Família",
+      "aliases": [
+        "Nenê"
+      ]
+    },
+    {
+      "name": "Dona Redonda",
+      "clue": "Saramandaia"
+    },
+    {
+      "name": "Dr. Abobrinha",
+      "clue": "Castelo Rá-Tim-Bum"
+    },
+    {
+      "name": "Dr. Castilho",
+      "clue": "O Bem-Amado"
+    },
+    {
+      "name": "Emília",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Ernesto",
+      "clue": "Castelo Rá-Tim-Bum"
+    },
+    {
+      "name": "Etevaldo",
+      "clue": "Castelo Rá-Tim-Bum"
+    },
+    {
+      "name": "Fátima",
+      "clue": "Tapas & Beijos"
+    },
+    {
+      "name": "Félix Khoury",
+      "clue": "Amor à Vida",
+      "aliases": [
+        "Félix"
+      ]
+    },
+    {
+      "name": "Flora",
+      "clue": "A Favorita"
+    },
+    {
+      "name": "Floriano",
+      "clue": "A Grande Família",
+      "aliases": [
+        "Seu Floriano"
+      ]
+    },
+    {
+      "name": "Frederico Evandro",
+      "clue": "O Rei do Gado"
+    },
+    {
+      "name": "Fofão",
+      "clue": "Balão Mágico / TV Fofão"
+    },
+    {
+      "name": "Galeão Cumbica",
+      "clue": "Escolinha do Professor Raimundo"
+    },
+    {
+      "name": "Garibaldo",
+      "clue": "Vila Sésamo"
+    },
+    {
+      "name": "Gato Pintado",
+      "clue": "Castelo Rá-Tim-Bum"
+    },
+    {
+      "name": "Giovanna",
+      "clue": "Verdades Secretas"
+    },
+    {
+      "name": "Giovanni Improtta",
+      "clue": "Senhora do Destino"
+    },
+    {
+      "name": "Helena",
+      "clue": "Laços de Família / Por Amor"
+    },
+    {
+      "name": "Isabela",
+      "clue": "A Próxima Vítima"
+    },
+    {
+      "name": "Jade",
+      "clue": "O Clone"
+    },
+    {
+      "name": "Jeca Tatu",
+      "clue": "Filmes / TV"
+    },
+    {
+      "name": "Jéssica",
+      "clue": "Salve Jorge"
+    },
+    {
+      "name": "João Grilo",
+      "clue": "O Auto da Compadecida"
+    },
+    {
+      "name": "José Leôncio",
+      "clue": "Pantanal"
+    },
+    {
+      "name": "José Inocêncio",
+      "clue": "Renascer"
+    },
+    {
+      "name": "Juma Marruá",
+      "clue": "Pantanal"
+    },
+    {
+      "name": "Justo Veríssimo",
+      "clue": "Chico Anysio Show"
+    },
+    {
+      "name": "Kiko",
+      "clue": "Chaves"
+    },
+    {
+      "name": "Lazarus",
+      "clue": "skip"
+    },
+    {
+      "name": "Lineu Silva",
+      "clue": "A Grande Família",
+      "aliases": [
+        "Lineu"
+      ]
+    },
+    {
+      "name": "Lívia",
+      "clue": "Salve Jorge"
+    },
+    {
+      "name": "Louro José",
+      "clue": "Mais Você"
+    },
+    {
+      "name": "Lurdes",
+      "clue": "Amor de Mãe"
+    },
+    {
+      "name": "Magda",
+      "clue": "Sai de Baixo"
+    },
+    {
+      "name": "Marilda",
+      "clue": "A Grande Família"
+    },
+    {
+      "name": "Maria Clara Diniz",
+      "clue": "Celebridade"
+    },
+    {
+      "name": "Maria do Carmo",
+      "clue": "Senhora do Destino"
+    },
+    {
+      "name": "Mariah",
+      "clue": "skip"
+    },
+    {
+      "name": "Marquês de Rabicó",
+      "clue": "Sítio do Picapau Amarelo",
+      "aliases": [
+        "Rabicó"
+      ]
+    },
+    {
+      "name": "Matilde",
+      "clue": "Escolinha"
+    },
+    {
+      "name": "Mendonça",
+      "clue": "A Grande Família"
+    },
+    {
+      "name": "Mestre Camelô",
+      "clue": "skip"
+    },
+    {
+      "name": "Milla",
+      "clue": "skip"
+    },
+    {
+      "name": "Morgana",
+      "clue": "Castelo Rá-Tim-Bum"
+    },
+    {
+      "name": "Mussum",
+      "clue": "Os Trapalhões"
+    },
+    {
+      "name": "Narizinho",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Nazaré Tedesco",
+      "clue": "Senhora do Destino"
+    },
+    {
+      "name": "Nino",
+      "clue": "Castelo Rá-Tim-Bum"
+    },
+    {
+      "name": "Nina",
+      "clue": "Avenida Brasil",
+      "aliases": [
+        "Rita"
+      ]
+    },
+    {
+      "name": "Odorico Paraguaçu",
+      "clue": "O Bem-Amado"
+    },
+    {
+      "name": "Ofélia",
+      "clue": "Zorra Total"
+    },
+    {
+      "name": "Odete Roitman",
+      "clue": "Vale Tudo"
+    },
+    {
+      "name": "Olga",
+      "clue": "Chocolate com Pimenta"
+    },
+    {
+      "name": "Orlando",
+      "clue": "skip"
+    },
+    {
+      "name": "Painho",
+      "clue": "Chico Anysio Show"
+    },
+    {
+      "name": "Paulinho Gogó",
+      "clue": "A Praça É Nossa"
+    },
+    {
+      "name": "Pedro",
+      "clue": "Sítio do Picapau Amarelo",
+      "aliases": [
+        "Pedrinho"
+      ]
+    },
+    {
+      "name": "Pedro Bial",
+      "clue": "Big Brother Brasil"
+    },
+    {
+      "name": "Pedro Paulo",
+      "clue": "A Grande Família"
+    },
+    {
+      "name": "Perpétua",
+      "clue": "Tieta"
+    },
+    {
+      "name": "Pirlimpimpim",
+      "clue": "skip"
+    },
+    {
+      "name": "Pit Bicha",
+      "clue": "Zorra Total"
+    },
+    {
+      "name": "Priscila",
+      "clue": "TV Colosso"
+    },
+    {
+      "name": "Professor Raimundo",
+      "clue": "Escolinha do Professor Raimundo"
+    },
+    {
+      "name": "Professor Tibúrcio",
+      "clue": "Rá-Tim-Bum"
+    },
+    {
+      "name": "Raimundo Nonato",
+      "clue": "Escolinha"
+    },
+    {
+      "name": "Raquel",
+      "clue": "Mulheres de Areia"
+    },
+    {
+      "name": "Ribamar",
+      "clue": "Sai de Baixo"
+    },
+    {
+      "name": "Roberta Close",
+      "clue": "skip"
+    },
+    {
+      "name": "Roque Santeiro",
+      "clue": "Roque Santeiro"
+    },
+    {
+      "name": "Rui",
+      "clue": "Os Normais"
+    },
+    {
+      "name": "Ruth",
+      "clue": "Mulheres de Areia"
+    },
+    {
+      "name": "Saci",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Salomé",
+      "clue": "Chico Anysio Show"
+    },
+    {
+      "name": "Seu Peru",
+      "clue": "Escolinha do Professor Raimundo"
+    },
+    {
+      "name": "Seu Boneco",
+      "clue": "Escolinha do Professor Raimundo"
+    },
+    {
+      "name": "Seu Lunga",
+      "clue": "A Praça"
+    },
+    {
+      "name": "Seu Madruga",
+      "clue": "Chaves"
+    },
+    {
+      "name": "Seu Saraiva",
+      "clue": "Zorra Total"
+    },
+    {
+      "name": "Sinhozinho Malta",
+      "clue": "Roque Santeiro"
+    },
+    {
+      "name": "Sueli",
+      "clue": "Tapas & Beijos"
+    },
+    {
+      "name": "Tatu",
+      "clue": "skip"
+    },
+    {
+      "name": "Tio Barnabé",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Tia Nastácia",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Tieta",
+      "clue": "Tieta"
+    },
+    {
+      "name": "Tufão",
+      "clue": "Avenida Brasil",
+      "aliases": [
+        "Jorge Tufão"
+      ]
+    },
+    {
+      "name": "Valéria",
+      "clue": "Zorra Total"
+    },
+    {
+      "name": "Vani",
+      "clue": "Os Normais"
+    },
+    {
+      "name": "Velho do Rio",
+      "clue": "Pantanal"
+    },
+    {
+      "name": "Vera Verão",
+      "clue": "A Praça É Nossa"
+    },
+    {
+      "name": "Viúva Porcina",
+      "clue": "Roque Santeiro"
+    },
+    {
+      "name": "Visconde de Sabugosa",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Zacarias",
+      "clue": "Os Trapalhões"
+    },
+    {
+      "name": "Zé Bonitinho",
+      "clue": "Escolinha / A Praça É Nossa"
+    },
+    {
+      "name": "Zé Carioca",
+      "clue": "skip"
+    },
+    {
+      "name": "Zé do Caixão",
+      "clue": "skip"
+    },
+    {
+      "name": "Zé Leôncio",
+      "clue": "skip"
+    },
+    {
+      "name": "Zé Maria",
+      "clue": "Lado a Lado"
+    },
+    {
+      "name": "Zeca Diabo",
+      "clue": "O Bem-Amado"
+    },
+    {
+      "name": "Zilda",
+      "clue": "A Grande Família"
+    },
+    {
+      "name": "Zizi",
+      "clue": "skip"
+    },
+    {
+      "name": "Zulmira",
+      "clue": "skip"
+    },
+    {
+      "name": "Alcides",
+      "clue": "Pantanal"
+    },
+    {
+      "name": "Alexandre",
+      "clue": "A Viagem"
+    },
+    {
+      "name": "Amália",
+      "clue": "Fina Estampa"
+    },
+    {
+      "name": "Angel",
+      "clue": "Verdades Secretas"
+    },
+    {
+      "name": "Arnaldo",
+      "clue": "skip"
+    },
+    {
+      "name": "Babalu",
+      "clue": "Quatro por Quatro"
+    },
+    {
+      "name": "Balthazar",
+      "clue": "Fina Estampa"
+    },
+    {
+      "name": "Bárbara",
+      "clue": "Da Cor do Pecado"
+    },
+    {
+      "name": "Bia Falcão",
+      "clue": "Belíssima"
+    },
+    {
+      "name": "Bruno Mezenga",
+      "clue": "O Rei do Gado"
+    },
+    {
+      "name": "Catarina",
+      "clue": "O Cravo e a Rosa"
+    },
+    {
+      "name": "Chicó",
+      "clue": "O Auto da Compadecida"
+    },
+    {
+      "name": "Cláudia",
+      "clue": "skip"
+    },
+    {
+      "name": "Comendador José Alfredo",
+      "clue": "Império",
+      "aliases": [
+        "José Alfredo"
+      ]
+    },
+    {
+      "name": "Cora",
+      "clue": "Império"
+    },
+    {
+      "name": "Dafne",
+      "clue": "Caras & Bocas"
+    },
+    {
+      "name": "Danilo",
+      "clue": "Chocolate com Pimenta"
+    },
+    {
+      "name": "Dara",
+      "clue": "Explode Coração"
+    },
+    {
+      "name": "Débora",
+      "clue": "Avenida Brasil"
+    },
+    {
+      "name": "Dona Benta",
+      "clue": "Sítio do Picapau Amarelo"
+    },
+    {
+      "name": "Dona Picucha",
+      "clue": "Doce de Mãe"
+    },
+    {
+      "name": "Dr. Fritz",
+      "clue": "skip"
+    },
+    {
+      "name": "Ednaldo",
+      "clue": "skip"
+    },
+    {
+      "name": "Eduardo",
+      "clue": "Por Amor"
+    },
+    {
+      "name": "Eliana",
+      "clue": "skip"
+    },
+    {
+      "name": "Estela",
+      "clue": "skip"
+    },
+    {
+      "name": "Fábio",
+      "clue": "skip"
+    },
+    {
+      "name": "Fernanda",
+      "clue": "skip"
+    },
+    {
+      "name": "Filó",
+      "clue": "Pantanal"
+    },
+    {
+      "name": "Francisca",
+      "clue": "skip"
+    },
+    {
+      "name": "Gaby",
+      "clue": "skip"
+    },
+    {
+      "name": "Gina",
+      "clue": "skip"
+    },
+    {
+      "name": "Griselda",
+      "clue": "Fina Estampa",
+      "aliases": [
+        "Pereirão"
+      ]
+    },
+    {
+      "name": "Guilherme",
+      "clue": "skip"
+    },
+    {
+      "name": "Gustavo",
+      "clue": "skip"
+    },
+    {
+      "name": "Heitor",
+      "clue": "skip"
+    },
+    {
+      "name": "Helô",
+      "clue": "Salve Jorge"
+    },
+    {
+      "name": "Herculano Quintanilha",
+      "clue": "O Astro"
+    },
+    {
+      "name": "Ilana",
+      "clue": "skip"
+    },
+    {
+      "name": "Inês",
+      "clue": "Babilônia"
+    },
+    {
+      "name": "Iracema",
+      "clue": "skip"
+    },
+    {
+      "name": "Isaura",
+      "clue": "Escrava Isaura"
+    },
+    {
+      "name": "Jacinto",
+      "clue": "skip"
+    },
+    {
+      "name": "Jamanta",
+      "clue": "Torre de Babel / Belíssima"
+    },
+    {
+      "name": "Jaque",
+      "clue": "skip"
+    },
+    {
+      "name": "Joana",
+      "clue": "skip"
+    },
+    {
+      "name": "Jô",
+      "clue": "skip"
+    },
+    {
+      "name": "Jorginho",
+      "clue": "Avenida Brasil"
+    },
+    {
+      "name": "Júlia",
+      "clue": "skip"
+    },
+    {
+      "name": "Juliana",
+      "clue": "Terra Nostra"
+    },
+    {
+      "name": "Kika",
+      "clue": "skip"
+    },
+    {
+      "name": "Laura",
+      "clue": "Celebridade"
+    },
+    {
+      "name": "Léo",
+      "clue": "O Clone"
+    },
+    {
+      "name": "Leôncio",
+      "clue": "Escrava Isaura"
+    },
+    {
+      "name": "Lúcia",
+      "clue": "skip"
+    }
+  ]
+}

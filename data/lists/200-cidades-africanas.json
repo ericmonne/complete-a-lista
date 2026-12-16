@@ -1,0 +1,816 @@
+{
+  "slug": "200-cidades-africanas",
+  "title": "Cidades africanas",
+  "category": "Geografia",
+  "subcategory": "Cidades por Região",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Principais capitais e metrópoles de todas as regiões do continente africano.",
+  "tags": [
+    "africa",
+    "cidades",
+    "geografia"
+  ],
+  "items": [
+    {
+      "name": "Aba",
+      "clue": "NGA"
+    },
+    {
+      "name": "Abeokuta",
+      "clue": "NGA"
+    },
+    {
+      "name": "Abidjan",
+      "clue": "CMF"
+    },
+    {
+      "name": "Abuja",
+      "clue": "NGA"
+    },
+    {
+      "name": "Acra",
+      "clue": "GAN"
+    },
+    {
+      "name": "Adama",
+      "clue": "ETI"
+    },
+    {
+      "name": "Adis Abeba",
+      "clue": "ETI"
+    },
+    {
+      "name": "Agadez",
+      "clue": "NIG"
+    },
+    {
+      "name": "Agadir",
+      "clue": "MAR"
+    },
+    {
+      "name": "Alexandria",
+      "clue": "EGI"
+    },
+    {
+      "name": "Annaba",
+      "clue": "ALG"
+    },
+    {
+      "name": "Antananarivo",
+      "clue": "MAD"
+    },
+    {
+      "name": "Antsirabe",
+      "clue": "MAD"
+    },
+    {
+      "name": "Argel",
+      "clue": "ALG"
+    },
+    {
+      "name": "Arusha",
+      "clue": "TAN"
+    },
+    {
+      "name": "Asmara",
+      "clue": "ERI"
+    },
+    {
+      "name": "Assiut",
+      "clue": "EGI"
+    },
+    {
+      "name": "Assuã",
+      "clue": "EGI"
+    },
+    {
+      "name": "Bafatá",
+      "clue": "GBI"
+    },
+    {
+      "name": "Bafoussam",
+      "clue": "CMR"
+    },
+    {
+      "name": "Bahir Dar",
+      "clue": "ETI"
+    },
+    {
+      "name": "Bamako",
+      "clue": "MAL"
+    },
+    {
+      "name": "Bamenda",
+      "clue": "CMR"
+    },
+    {
+      "name": "Bangui",
+      "clue": "RCA"
+    },
+    {
+      "name": "Banjul",
+      "clue": "GAM"
+    },
+    {
+      "name": "Bata",
+      "clue": "GEQ"
+    },
+    {
+      "name": "Batna",
+      "clue": "ALG"
+    },
+    {
+      "name": "Beira",
+      "clue": "MOC"
+    },
+    {
+      "name": "Béjaïa",
+      "clue": "ALG"
+    },
+    {
+      "name": "Benghazi",
+      "clue": "LBA"
+    },
+    {
+      "name": "Benguela",
+      "clue": "ANG"
+    },
+    {
+      "name": "Benin City",
+      "clue": "NGA"
+    },
+    {
+      "name": "Berbera",
+      "clue": "SOM"
+    },
+    {
+      "name": "Bissau",
+      "clue": "GBI"
+    },
+    {
+      "name": "Bizerte",
+      "clue": "TUN"
+    },
+    {
+      "name": "Blantyre",
+      "clue": "MWI"
+    },
+    {
+      "name": "Blida",
+      "clue": "ALG"
+    },
+    {
+      "name": "Bloemfontein",
+      "clue": "AFS"
+    },
+    {
+      "name": "Bo",
+      "clue": "SLE"
+    },
+    {
+      "name": "Bobo-Dioulasso",
+      "clue": "BFA"
+    },
+    {
+      "name": "Bouaké",
+      "clue": "CMF"
+    },
+    {
+      "name": "Brazzaville",
+      "clue": "CGO"
+    },
+    {
+      "name": "Bujumbura",
+      "clue": "BDI"
+    },
+    {
+      "name": "Bukavu",
+      "clue": "RDC"
+    },
+    {
+      "name": "Bulawayo",
+      "clue": "ZIM"
+    },
+    {
+      "name": "Butare",
+      "clue": "RUA"
+    },
+    {
+      "name": "Cabinda",
+      "clue": "ANG"
+    },
+    {
+      "name": "Cairo",
+      "clue": "EGI"
+    },
+    {
+      "name": "Calabar",
+      "clue": "NGA"
+    },
+    {
+      "name": "Cartum",
+      "clue": "SUD"
+    },
+    {
+      "name": "Casablanca",
+      "clue": "MAR"
+    },
+    {
+      "name": "Chimoio",
+      "clue": "MOC"
+    },
+    {
+      "name": "Cidade do Cabo",
+      "clue": "AFS"
+    },
+    {
+      "name": "Conacri",
+      "clue": "GUI"
+    },
+    {
+      "name": "Constantina",
+      "clue": "ALG"
+    },
+    {
+      "name": "Cotonou",
+      "clue": "BEN"
+    },
+    {
+      "name": "Dacar",
+      "clue": "SEN"
+    },
+    {
+      "name": "Daloa",
+      "clue": "CMF"
+    },
+    {
+      "name": "Dar es Salaam",
+      "clue": "TAN"
+    },
+    {
+      "name": "Dire Dawa",
+      "clue": "ETI"
+    },
+    {
+      "name": "Dodoma",
+      "clue": "TAN"
+    },
+    {
+      "name": "Douala",
+      "clue": "CMR"
+    },
+    {
+      "name": "Durban",
+      "clue": "AFS"
+    },
+    {
+      "name": "East London",
+      "clue": "AFS"
+    },
+    {
+      "name": "Eldoret",
+      "clue": "QUE"
+    },
+    {
+      "name": "Entebbe",
+      "clue": "UGA"
+    },
+    {
+      "name": "Enugu",
+      "clue": "NGA"
+    },
+    {
+      "name": "Fez",
+      "clue": "MAR"
+    },
+    {
+      "name": "Franceville",
+      "clue": "GAB"
+    },
+    {
+      "name": "Francistown",
+      "clue": "BOT"
+    },
+    {
+      "name": "Freetown",
+      "clue": "SLE"
+    },
+    {
+      "name": "Gabès",
+      "clue": "TUN"
+    },
+    {
+      "name": "Gaborone",
+      "clue": "BOT"
+    },
+    {
+      "name": "Gao",
+      "clue": "MAL"
+    },
+    {
+      "name": "Garoua",
+      "clue": "CMR"
+    },
+    {
+      "name": "Gisenyi",
+      "clue": "RUA"
+    },
+    {
+      "name": "Gitega",
+      "clue": "BDI"
+    },
+    {
+      "name": "Giza",
+      "clue": "EGI"
+    },
+    {
+      "name": "Goma",
+      "clue": "RDC"
+    },
+    {
+      "name": "Gondar",
+      "clue": "ETI"
+    },
+    {
+      "name": "Gulu",
+      "clue": "UGA"
+    },
+    {
+      "name": "Harare",
+      "clue": "ZIM"
+    },
+    {
+      "name": "Hargeisa",
+      "clue": "SOM"
+    },
+    {
+      "name": "Hawassa",
+      "clue": "ETI"
+    },
+    {
+      "name": "Huambo",
+      "clue": "ANG"
+    },
+    {
+      "name": "Hurghada",
+      "clue": "EGI"
+    },
+    {
+      "name": "Ibadan",
+      "clue": "NGA"
+    },
+    {
+      "name": "Ilorin",
+      "clue": "NGA"
+    },
+    {
+      "name": "Jinja",
+      "clue": "UGA"
+    },
+    {
+      "name": "Joanesburgo",
+      "clue": "AFS"
+    },
+    {
+      "name": "Jos",
+      "clue": "NGA"
+    },
+    {
+      "name": "Juba",
+      "clue": "SDS"
+    },
+    {
+      "name": "Kaduna",
+      "clue": "NGA"
+    },
+    {
+      "name": "Kairouan",
+      "clue": "TUN"
+    },
+    {
+      "name": "Kampala",
+      "clue": "UGA"
+    },
+    {
+      "name": "Kananga",
+      "clue": "RDC"
+    },
+    {
+      "name": "Kankan",
+      "clue": "GUI"
+    },
+    {
+      "name": "Kano",
+      "clue": "NGA"
+    },
+    {
+      "name": "Kaolack",
+      "clue": "SEN"
+    },
+    {
+      "name": "Kara",
+      "clue": "TOG"
+    },
+    {
+      "name": "Kenema",
+      "clue": "SLE"
+    },
+    {
+      "name": "Kigali",
+      "clue": "RUA"
+    },
+    {
+      "name": "Kimberley",
+      "clue": "AFS"
+    },
+    {
+      "name": "Kinshasa",
+      "clue": "RDC"
+    },
+    {
+      "name": "Kisangani",
+      "clue": "RDC"
+    },
+    {
+      "name": "Kismayo",
+      "clue": "SOM"
+    },
+    {
+      "name": "Kisumu",
+      "clue": "QUE"
+    },
+    {
+      "name": "Kitwe",
+      "clue": "ZAM"
+    },
+    {
+      "name": "Korhogo",
+      "clue": "CMF"
+    },
+    {
+      "name": "Kumasi",
+      "clue": "GAN"
+    },
+    {
+      "name": "Lagos",
+      "clue": "NGA"
+    },
+    {
+      "name": "Libreville",
+      "clue": "GAB"
+    },
+    {
+      "name": "Lilongwe",
+      "clue": "MWI"
+    },
+    {
+      "name": "Livingstone",
+      "clue": "ZAM"
+    },
+    {
+      "name": "Lobito",
+      "clue": "ANG"
+    },
+    {
+      "name": "Lomé",
+      "clue": "TOG"
+    },
+    {
+      "name": "Luanda",
+      "clue": "ANG"
+    },
+    {
+      "name": "Lubango",
+      "clue": "ANG"
+    },
+    {
+      "name": "Lubumbashi",
+      "clue": "RDC"
+    },
+    {
+      "name": "Lusaka",
+      "clue": "ZAM"
+    },
+    {
+      "name": "Luxor",
+      "clue": "EGI"
+    },
+    {
+      "name": "Mahajanga",
+      "clue": "MAD"
+    },
+    {
+      "name": "Maiduguri",
+      "clue": "NGA"
+    },
+    {
+      "name": "Malabo",
+      "clue": "GEQ"
+    },
+    {
+      "name": "Malanje",
+      "clue": "ANG"
+    },
+    {
+      "name": "Mansura",
+      "clue": "EGI"
+    },
+    {
+      "name": "Manzini",
+      "clue": "ESW"
+    },
+    {
+      "name": "Maputo",
+      "clue": "MOC"
+    },
+    {
+      "name": "Maradi",
+      "clue": "NIG"
+    },
+    {
+      "name": "Maroua",
+      "clue": "CMR"
+    },
+    {
+      "name": "Marraquexe",
+      "clue": "MAR"
+    },
+    {
+      "name": "Maseru",
+      "clue": "LES"
+    },
+    {
+      "name": "Massawa",
+      "clue": "ERI"
+    },
+    {
+      "name": "Matola",
+      "clue": "MOC"
+    },
+    {
+      "name": "Maun",
+      "clue": "BOT"
+    },
+    {
+      "name": "Mbabane",
+      "clue": "ESW"
+    },
+    {
+      "name": "Mbandaka",
+      "clue": "RDC"
+    },
+    {
+      "name": "Mbeya",
+      "clue": "TAN"
+    },
+    {
+      "name": "Mbuji-Mayi",
+      "clue": "RDC"
+    },
+    {
+      "name": "Mekelle",
+      "clue": "ETI"
+    },
+    {
+      "name": "Meknes",
+      "clue": "MAR"
+    },
+    {
+      "name": "Mindelo",
+      "clue": "CPV"
+    },
+    {
+      "name": "Misrata",
+      "clue": "LBA"
+    },
+    {
+      "name": "Mogadíscio",
+      "clue": "SOM"
+    },
+    {
+      "name": "Mombaça",
+      "clue": "QUE"
+    },
+    {
+      "name": "Monróvia",
+      "clue": "LBR"
+    },
+    {
+      "name": "Moundou",
+      "clue": "CHD"
+    },
+    {
+      "name": "Mutare",
+      "clue": "ZIM"
+    },
+    {
+      "name": "Mwanza",
+      "clue": "TAN"
+    },
+    {
+      "name": "Mzuzu",
+      "clue": "MWI"
+    },
+    {
+      "name": "N'Djamena",
+      "clue": "CHD"
+    },
+    {
+      "name": "Nairóbi",
+      "clue": "QUE"
+    },
+    {
+      "name": "Nakuru",
+      "clue": "QUE"
+    },
+    {
+      "name": "Namibe",
+      "clue": "ANG"
+    },
+    {
+      "name": "Nampula",
+      "clue": "MOC"
+    },
+    {
+      "name": "Ndola",
+      "clue": "ZAM"
+    },
+    {
+      "name": "Niamey",
+      "clue": "NIG"
+    },
+    {
+      "name": "Nouadhibou",
+      "clue": "MTN"
+    },
+    {
+      "name": "Nouakchott",
+      "clue": "MTN"
+    },
+    {
+      "name": "Nzérékoré",
+      "clue": "GUI"
+    },
+    {
+      "name": "Ondurmã",
+      "clue": "SUD"
+    },
+    {
+      "name": "Onitsha",
+      "clue": "NGA"
+    },
+    {
+      "name": "Oran",
+      "clue": "ALG"
+    },
+    {
+      "name": "Ouagadougou",
+      "clue": "BFA"
+    },
+    {
+      "name": "Oujda",
+      "clue": "MAR"
+    },
+    {
+      "name": "Parakou",
+      "clue": "BEN"
+    },
+    {
+      "name": "Pemba",
+      "clue": "MOC"
+    },
+    {
+      "name": "Pointe-Noire",
+      "clue": "CGO"
+    },
+    {
+      "name": "Polokwane",
+      "clue": "AFS"
+    },
+    {
+      "name": "Port Elizabeth",
+      "clue": "AFS"
+    },
+    {
+      "name": "Port Harcourt",
+      "clue": "NGA"
+    },
+    {
+      "name": "Port Louis",
+      "clue": "MAU"
+    },
+    {
+      "name": "Port Said",
+      "clue": "EGI"
+    },
+    {
+      "name": "Port-Gentil",
+      "clue": "GAB"
+    },
+    {
+      "name": "Porto Sudão",
+      "clue": "SUD"
+    },
+    {
+      "name": "Porto-Novo",
+      "clue": "BEN"
+    },
+    {
+      "name": "Praia",
+      "clue": "CPV"
+    },
+    {
+      "name": "Pretória",
+      "clue": "AFS"
+    },
+    {
+      "name": "Quelimane",
+      "clue": "MOC"
+    },
+    {
+      "name": "Rabat",
+      "clue": "MAR"
+    },
+    {
+      "name": "Saint-Louis",
+      "clue": "SEN"
+    },
+    {
+      "name": "San-Pédro",
+      "clue": "CMF"
+    },
+    {
+      "name": "São Tomé",
+      "clue": "STP"
+    },
+    {
+      "name": "Segou",
+      "clue": "MAL"
+    },
+    {
+      "name": "Sekondi-Takoradi",
+      "clue": "GAN"
+    },
+    {
+      "name": "Serekunda",
+      "clue": "GAM"
+    },
+    {
+      "name": "Sétif",
+      "clue": "ALG"
+    },
+    {
+      "name": "Victoria (Seychelles)",
+      "clue": "SEY"
+    },
+    {
+      "name": "Victoria Falls",
+      "clue": "ZIM"
+    },
+    {
+      "name": "Wad Madani",
+      "clue": "SUD"
+    },
+    {
+      "name": "Walvis Bay",
+      "clue": "NAM"
+    },
+    {
+      "name": "Warri",
+      "clue": "NGA"
+    },
+    {
+      "name": "Wau",
+      "clue": "SDS"
+    },
+    {
+      "name": "Windhoek",
+      "clue": "NAM"
+    },
+    {
+      "name": "Yamoussoukro",
+      "clue": "CMF"
+    },
+    {
+      "name": "Yaoundé",
+      "clue": "CMR"
+    },
+    {
+      "name": "Zanzibar",
+      "clue": "TAN"
+    },
+    {
+      "name": "Zaria",
+      "clue": "NGA"
+    },
+    {
+      "name": "Ziguinchor",
+      "clue": "SEN"
+    },
+    {
+      "name": "Zinder",
+      "clue": "NIG"
+    }
+  ]
+}

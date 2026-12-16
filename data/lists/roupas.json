@@ -1,0 +1,450 @@
+{
+  "slug": "roupas",
+  "title": "Roupas",
+  "category": "Moda e Beleza",
+  "language": "pt",
+  "description": "Peças de vestuário, calçados e acessórios do dia a dia e de ocasiões especiais.",
+  "tags": [
+    "moda",
+    "roupas",
+    "vestuario",
+    "calcados"
+  ],
+  "items": [
+    {
+      "name": "Agasalho"
+    },
+    {
+      "name": "Alpercata"
+    },
+    {
+      "name": "Anorak"
+    },
+    {
+      "name": "Avental"
+    },
+    {
+      "name": "Babydoll"
+    },
+    {
+      "name": "Bandana"
+    },
+    {
+      "name": "Bata"
+    },
+    {
+      "name": "Batinha"
+    },
+    {
+      "name": "Bermuda"
+    },
+    {
+      "name": "Biquíni"
+    },
+    {
+      "name": "Blazer"
+    },
+    {
+      "name": "Blusa"
+    },
+    {
+      "name": "Blusão"
+    },
+    {
+      "name": "Body"
+    },
+    {
+      "name": "Boina"
+    },
+    {
+      "name": "Bolero"
+    },
+    {
+      "name": "Boné"
+    },
+    {
+      "name": "Bota"
+    },
+    {
+      "name": "Cachecol"
+    },
+    {
+      "name": "Caftan"
+    },
+    {
+      "name": "Calça"
+    },
+    {
+      "name": "Calça cargo"
+    },
+    {
+      "name": "Calça jeans"
+    },
+    {
+      "name": "Calça legging"
+    },
+    {
+      "name": "Calça pantalona"
+    },
+    {
+      "name": "Calça social"
+    },
+    {
+      "name": "Calção"
+    },
+    {
+      "name": "Calcinha"
+    },
+    {
+      "name": "Camisa"
+    },
+    {
+      "name": "Camisa polo"
+    },
+    {
+      "name": "Camisa social"
+    },
+    {
+      "name": "Camiseta"
+    },
+    {
+      "name": "Camiseta regata"
+    },
+    {
+      "name": "Camisola"
+    },
+    {
+      "name": "Capa de chuva"
+    },
+    {
+      "name": "Capote"
+    },
+    {
+      "name": "Cardigã"
+    },
+    {
+      "name": "Casaco"
+    },
+    {
+      "name": "Ceroula"
+    },
+    {
+      "name": "Chapéu"
+    },
+    {
+      "name": "Chinelo"
+    },
+    {
+      "name": "Chuteira"
+    },
+    {
+      "name": "Cinto"
+    },
+    {
+      "name": "Colete"
+    },
+    {
+      "name": "Combinação"
+    },
+    {
+      "name": "Conjunto"
+    },
+    {
+      "name": "Corpete"
+    },
+    {
+      "name": "Corselet"
+    },
+    {
+      "name": "Cropped"
+    },
+    {
+      "name": "Cueca"
+    },
+    {
+      "name": "Cueca boxer"
+    },
+    {
+      "name": "Cueca samba-canção"
+    },
+    {
+      "name": "Dólmã"
+    },
+    {
+      "name": "Echarpe"
+    },
+    {
+      "name": "Espadrille"
+    },
+    {
+      "name": "Espartilho"
+    },
+    {
+      "name": "Estola"
+    },
+    {
+      "name": "Farda"
+    },
+    {
+      "name": "Fato"
+    },
+    {
+      "name": "Fio-dental"
+    },
+    {
+      "name": "Fraque"
+    },
+    {
+      "name": "Galocha"
+    },
+    {
+      "name": "Gorro"
+    },
+    {
+      "name": "Gravata"
+    },
+    {
+      "name": "Gravata borboleta"
+    },
+    {
+      "name": "Guarda-pó"
+    },
+    {
+      "name": "Hot pants"
+    },
+    {
+      "name": "Jaleco"
+    },
+    {
+      "name": "Jaqueta"
+    },
+    {
+      "name": "Jaqueta bomber"
+    },
+    {
+      "name": "Jaqueta de couro"
+    },
+    {
+      "name": "Jaqueta jeans"
+    },
+    {
+      "name": "Jardineira"
+    },
+    {
+      "name": "Jóquei"
+    },
+    {
+      "name": "Kimono"
+    },
+    {
+      "name": "Legging"
+    },
+    {
+      "name": "Lenço"
+    },
+    {
+      "name": "Lingerie"
+    },
+    {
+      "name": "Luva"
+    },
+    {
+      "name": "Macacão"
+    },
+    {
+      "name": "Macaquinho"
+    },
+    {
+      "name": "Maiô"
+    },
+    {
+      "name": "Malha"
+    },
+    {
+      "name": "Manta"
+    },
+    {
+      "name": "Meia"
+    },
+    {
+      "name": "Meia-calça"
+    },
+    {
+      "name": "Meião"
+    },
+    {
+      "name": "Minissaia"
+    },
+    {
+      "name": "Mocassim"
+    },
+    {
+      "name": "Moletom"
+    },
+    {
+      "name": "Mules"
+    },
+    {
+      "name": "Paletó"
+    },
+    {
+      "name": "Pantufa"
+    },
+    {
+      "name": "Pashmina"
+    },
+    {
+      "name": "Peep toe"
+    },
+    {
+      "name": "Peignoir"
+    },
+    {
+      "name": "Pijama"
+    },
+    {
+      "name": "Poncho"
+    },
+    {
+      "name": "Pullover"
+    },
+    {
+      "name": "Quimono"
+    },
+    {
+      "name": "Rasteirinha"
+    },
+    {
+      "name": "Rede"
+    },
+    {
+      "name": "Regata"
+    },
+    {
+      "name": "Robe"
+    },
+    {
+      "name": "Roupão"
+    },
+    {
+      "name": "Saia"
+    },
+    {
+      "name": "Saia lápis"
+    },
+    {
+      "name": "Saia longa"
+    },
+    {
+      "name": "Saia plissada"
+    },
+    {
+      "name": "Salopete"
+    },
+    {
+      "name": "Salto alto"
+    },
+    {
+      "name": "Sandália"
+    },
+    {
+      "name": "Sapatênis"
+    },
+    {
+      "name": "Sapatilha"
+    },
+    {
+      "name": "Sapato"
+    },
+    {
+      "name": "Sapato social"
+    },
+    {
+      "name": "Sari"
+    },
+    {
+      "name": "Scarpin"
+    },
+    {
+      "name": "Short"
+    },
+    {
+      "name": "Short-saia"
+    },
+    {
+      "name": "Smoking"
+    },
+    {
+      "name": "Sobretudo"
+    },
+    {
+      "name": "Sunga"
+    },
+    {
+      "name": "Suéter"
+    },
+    {
+      "name": "Sutiã"
+    },
+    {
+      "name": "Tamanco"
+    },
+    {
+      "name": "Tanga"
+    },
+    {
+      "name": "Tênis"
+    },
+    {
+      "name": "Terno"
+    },
+    {
+      "name": "Toca"
+    },
+    {
+      "name": "Top"
+    },
+    {
+      "name": "Touca"
+    },
+    {
+      "name": "Trench coat"
+    },
+    {
+      "name": "Tricô"
+    },
+    {
+      "name": "Túnica"
+    },
+    {
+      "name": "Turbante"
+    },
+    {
+      "name": "Uniforme"
+    },
+    {
+      "name": "Véu"
+    },
+    {
+      "name": "Vestido"
+    },
+    {
+      "name": "Vestido de noiva"
+    },
+    {
+      "name": "Vestido longo"
+    },
+    {
+      "name": "Vestido midi"
+    },
+    {
+      "name": "Vestido tubinho"
+    },
+    {
+      "name": "Viseira"
+    },
+    {
+      "name": "Xale"
+    }
+  ]
+}

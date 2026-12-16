@@ -1,0 +1,455 @@
+{
+  "slug": "duplas-sertanejas",
+  "title": "Duplas sertanejas",
+  "category": "Música",
+  "subcategory": "Música Brasileira",
+  "language": "pt",
+  "yearsLabel": "Início",
+  "description": "Grandes duplas da música sertaneja raiz, romântica e universitária do Brasil.",
+  "tags": [
+    "brasil",
+    "duplas",
+    "musica",
+    "sertanejo"
+  ],
+  "items": [
+    {
+      "name": "Alan e Aladim",
+      "years": "1986"
+    },
+    {
+      "name": "Althair e Alexandre",
+      "years": "1980"
+    },
+    {
+      "name": "André e Adriano",
+      "years": "1995"
+    },
+    {
+      "name": "Antony e Gabriel",
+      "years": "2014"
+    },
+    {
+      "name": "As Galvão",
+      "aliases": [
+        "Irmãs Galvão"
+      ],
+      "years": "1947"
+    },
+    {
+      "name": "As Marcianas",
+      "years": "1981"
+    },
+    {
+      "name": "Ataíde e Alexandre",
+      "years": "1983"
+    },
+    {
+      "name": "Breno e Caio César",
+      "years": "2011"
+    },
+    {
+      "name": "Bruno e Barretto",
+      "years": "2014"
+    },
+    {
+      "name": "Bruno e Marrone",
+      "years": "1986"
+    },
+    {
+      "name": "Cacique e Pajé",
+      "years": "1970"
+    },
+    {
+      "name": "Camargo e Luciano",
+      "years": "1993"
+    },
+    {
+      "name": "Cascatinha e Inhana",
+      "years": "1942"
+    },
+    {
+      "name": "César e Paulinho",
+      "aliases": [
+        "Cezar e Paulinho"
+      ],
+      "years": "1974"
+    },
+    {
+      "name": "César Menotti e Fabiano",
+      "years": "2001"
+    },
+    {
+      "name": "Chico Rey e Paraná",
+      "years": "1981"
+    },
+    {
+      "name": "Chitãozinho e Xororó",
+      "years": "1970"
+    },
+    {
+      "name": "Christian e Cristiano",
+      "years": "1994"
+    },
+    {
+      "name": "Chrystian e Ralf",
+      "years": "1983"
+    },
+    {
+      "name": "Clayton e Romário",
+      "years": "2009"
+    },
+    {
+      "name": "Cleber e Cauan",
+      "years": "2010"
+    },
+    {
+      "name": "Conrado e Aleksandro",
+      "years": "2003"
+    },
+    {
+      "name": "Craveiro e Cravinho",
+      "years": "1957"
+    },
+    {
+      "name": "Danilo e Davi",
+      "years": "2021"
+    },
+    {
+      "name": "Day e Lara",
+      "years": "2016"
+    },
+    {
+      "name": "Di Paullo e Paulino",
+      "years": "1975"
+    },
+    {
+      "name": "Diego e Arnaldo",
+      "years": "2015"
+    },
+    {
+      "name": "Diego e Victor Hugo",
+      "years": "2009"
+    },
+    {
+      "name": "Divino e Donizete",
+      "years": "1973"
+    },
+    {
+      "name": "Dom e Ravel",
+      "years": "1965"
+    },
+    {
+      "name": "Duduca e Dalvan",
+      "years": "1977"
+    },
+    {
+      "name": "Durval e Davi",
+      "years": "1976"
+    },
+    {
+      "name": "Edson e Hudson",
+      "years": "1991"
+    },
+    {
+      "name": "Emílio e Eduardo",
+      "years": "1996"
+    },
+    {
+      "name": "Felipe e Falcão",
+      "years": "1988"
+    },
+    {
+      "name": "Felipe e Ferrari",
+      "years": "2011"
+    },
+    {
+      "name": "Fernando e Sorocaba",
+      "years": "2007"
+    },
+    {
+      "name": "Fiduma e Jeca",
+      "years": "2013"
+    },
+    {
+      "name": "Fred e Fabrício",
+      "years": "2021"
+    },
+    {
+      "name": "Fred e Gustavo",
+      "years": "2008"
+    },
+    {
+      "name": "George Henrique e Rodrigo",
+      "years": "2011"
+    },
+    {
+      "name": "Gian e Giovani",
+      "years": "1988"
+    },
+    {
+      "name": "Gilberto e Gilmar",
+      "years": "1970"
+    },
+    {
+      "name": "Gino e Geno",
+      "years": "1970"
+    },
+    {
+      "name": "Goiano e Paranaense",
+      "years": "1974"
+    },
+    {
+      "name": "Guilherme e Benuto",
+      "years": "2019"
+    },
+    {
+      "name": "Guilherme e Santiago",
+      "years": "1994"
+    },
+    {
+      "name": "Henrique e Diego",
+      "years": "2005"
+    },
+    {
+      "name": "Henrique e Juliano",
+      "years": "2011"
+    },
+    {
+      "name": "Hugo e Guilherme",
+      "years": "2015"
+    },
+    {
+      "name": "Hugo e Tiago",
+      "years": "2004"
+    },
+    {
+      "name": "Ícaro e Gilmar",
+      "years": "2009"
+    },
+    {
+      "name": "Israel e Rodolffo",
+      "years": "1995"
+    },
+    {
+      "name": "Jads e Jadson",
+      "years": "2003"
+    },
+    {
+      "name": "Jean e Julio",
+      "years": "2006"
+    },
+    {
+      "name": "João Bosco e Vinícius",
+      "years": "1993"
+    },
+    {
+      "name": "João Carreiro e Capataz",
+      "years": "2003"
+    },
+    {
+      "name": "João Lucas e Marcelo",
+      "years": "2011"
+    },
+    {
+      "name": "João Mineiro e Marciano",
+      "years": "1970"
+    },
+    {
+      "name": "João Neto e Frederico",
+      "years": "1998"
+    },
+    {
+      "name": "João Paulo e Daniel",
+      "years": "1980"
+    },
+    {
+      "name": "João Pedro e Cristiano",
+      "years": "1993"
+    },
+    {
+      "name": "Jorge e Mateus",
+      "years": "2005"
+    },
+    {
+      "name": "Júlia e Rafaela",
+      "years": "2016"
+    },
+    {
+      "name": "Kleo Dibah e Rafael",
+      "years": "2011"
+    },
+    {
+      "name": "Leandro e Leonardo",
+      "years": "1983"
+    },
+    {
+      "name": "Léo Canhoto e Robertinho",
+      "years": "1969"
+    },
+    {
+      "name": "Léo e Raphael",
+      "years": "2014"
+    },
+    {
+      "name": "Liu e Léu",
+      "years": "1959"
+    },
+    {
+      "name": "Lourenço e Lourival",
+      "years": "1958"
+    },
+    {
+      "name": "Lucas e Luan",
+      "years": "1997"
+    },
+    {
+      "name": "Luíza e Maurílio",
+      "years": "2016"
+    },
+    {
+      "name": "Maiara e Maraisa",
+      "years": "2013"
+    },
+    {
+      "name": "Marcos e Belutti",
+      "years": "2007"
+    },
+    {
+      "name": "Marcos e Fernando",
+      "years": "2010"
+    },
+    {
+      "name": "Maria Cecília e Rodolfo",
+      "years": "2007"
+    },
+    {
+      "name": "Matheus e Kauan",
+      "years": "2010"
+    },
+    {
+      "name": "Matogrosso e Mathias",
+      "years": "1976"
+    },
+    {
+      "name": "Mayck e Lyan",
+      "years": "2004"
+    },
+    {
+      "name": "Milionário e José Rico",
+      "years": "1970"
+    },
+    {
+      "name": "Mococa e Paraíso",
+      "years": "1975"
+    },
+    {
+      "name": "Munhoz e Mariano",
+      "years": "2006"
+    },
+    {
+      "name": "Pedro Bento e Zé da Estrada",
+      "years": "1955"
+    },
+    {
+      "name": "Pedro Henrique e Fernando",
+      "years": "2008"
+    },
+    {
+      "name": "Pedro Paulo e Alex",
+      "years": "2011"
+    },
+    {
+      "name": "Pena Branca e Xavantinho",
+      "years": "1968"
+    },
+    {
+      "name": "Praense e Praiano",
+      "years": "1978"
+    },
+    {
+      "name": "Renan e Ray",
+      "years": "1994"
+    },
+    {
+      "name": "Rick e Renner",
+      "years": "1991"
+    },
+    {
+      "name": "Rionegro e Solimões",
+      "years": "1989"
+    },
+    {
+      "name": "Rômulo e Ronaldo",
+      "years": "1995"
+    },
+    {
+      "name": "Silveira e Silveirinha",
+      "years": "1952"
+    },
+    {
+      "name": "Simone e Simaria",
+      "years": "2012"
+    },
+    {
+      "name": "Sulino e Marrueiro",
+      "years": "1954"
+    },
+    {
+      "name": "Teodoro e Sampaio",
+      "years": "1980"
+    },
+    {
+      "name": "Thaeme e Thiago",
+      "years": "2011"
+    },
+    {
+      "name": "Tião Carreiro e Pardinho",
+      "years": "1954"
+    },
+    {
+      "name": "Tonico e Tinoco",
+      "years": "1942"
+    },
+    {
+      "name": "Victor e Leo",
+      "years": "1992"
+    },
+    {
+      "name": "Vieira e Vieirinha",
+      "years": "1956"
+    },
+    {
+      "name": "Zé Fortuna e Pitangueira",
+      "years": "1955"
+    },
+    {
+      "name": "Zé Henrique e Gabriel",
+      "years": "1996"
+    },
+    {
+      "name": "Zé Mulato e Cassiano",
+      "years": "1976"
+    },
+    {
+      "name": "Zé Neto e Cristiano",
+      "years": "2011"
+    },
+    {
+      "name": "Zé Tapera e Teodoro",
+      "years": "1965"
+    },
+    {
+      "name": "Zezé Di Camargo e Luciano",
+      "years": "1991"
+    },
+    {
+      "name": "Zico e Zeca",
+      "years": "1953"
+    },
+    {
+      "name": "Zilo e Zalo",
+      "years": "1956"
+    }
+  ]
+}
