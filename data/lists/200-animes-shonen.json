@@ -1,0 +1,1322 @@
+{
+  "slug": "200-animes-shonen",
+  "title": "Animes shonen",
+  "category": "Anime e Mangá",
+  "language": "pt",
+  "clueLabel": "Revista / Origem",
+  "yearsLabel": "Ano",
+  "description": "Adaptações em anime de obras shonen clássicas e modernas publicadas em revistas japonesas.",
+  "tags": [
+    "animes",
+    "manga",
+    "shonen",
+    "shonen jump",
+    "series"
+  ],
+  "items": [
+    {
+      "name": "Aharen-san wa Hakarenai",
+      "clue": "Shonen Jump+",
+      "years": "2022"
+    },
+    {
+      "name": "Air Gear",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2006"
+    },
+    {
+      "name": "Akame ga Kill!",
+      "clue": "Monthly Gangan Joker",
+      "years": "2014"
+    },
+    {
+      "name": "Ao no Exorcist",
+      "aliases": [
+        "Blue Exorcist"
+      ],
+      "clue": "Jump SQ.",
+      "years": "2011"
+    },
+    {
+      "name": "Arslan Senki",
+      "aliases": [
+        "The Heroic Legend of Arslan"
+      ],
+      "clue": "Bessatsu Shonen Magazine",
+      "years": "2015"
+    },
+    {
+      "name": "Assassination Classroom",
+      "aliases": [
+        "Ansatsu Kyoushitsu"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2015"
+    },
+    {
+      "name": "Astro Boy",
+      "aliases": [
+        "Tetsuwan Atom"
+      ],
+      "clue": "Shonen (Revista)",
+      "years": "1963"
+    },
+    {
+      "name": "Attack on Titan",
+      "aliases": [
+        "Shingeki no Kyojin",
+        "Ataque dos Titãs"
+      ],
+      "clue": "Bessatsu Shonen Magazine",
+      "years": "2013"
+    },
+    {
+      "name": "Azumanga Daioh",
+      "clue": "Dengeki Daioh (Shonen)",
+      "years": "2002"
+    },
+    {
+      "name": "Bakuman",
+      "clue": "Weekly Shonen Jump",
+      "years": "2010"
+    },
+    {
+      "name": "Baki",
+      "aliases": [
+        "Grappler Baki"
+      ],
+      "clue": "Weekly Shonen Champion",
+      "years": "2001"
+    },
+    {
+      "name": "Beelzebub",
+      "clue": "Weekly Shonen Jump",
+      "years": "2011"
+    },
+    {
+      "name": "Beastars",
+      "clue": "Weekly Shonen Champion",
+      "years": "2019"
+    },
+    {
+      "name": "Black Butler",
+      "aliases": [
+        "Kuroshitsuji"
+      ],
+      "clue": "Monthly GFantasy",
+      "years": "2008"
+    },
+    {
+      "name": "Black Cat",
+      "clue": "Weekly Shonen Jump",
+      "years": "2005"
+    },
+    {
+      "name": "Black Clover",
+      "clue": "Weekly Shonen Jump",
+      "years": "2017"
+    },
+    {
+      "name": "Bleach",
+      "clue": "Weekly Shonen Jump",
+      "years": "2004"
+    },
+    {
+      "name": "Bleach: Thousand-Year Blood War",
+      "aliases": [
+        "Bleach Sennen Kessen-hen"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2022"
+    },
+    {
+      "name": "Blue Box",
+      "aliases": [
+        "Ao no Hako"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2024"
+    },
+    {
+      "name": "Blue Lock",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2022"
+    },
+    {
+      "name": "Bobobo-bo Bo-bobo",
+      "clue": "Weekly Shonen Jump",
+      "years": "2003"
+    },
+    {
+      "name": "Boku no Hero Academia",
+      "aliases": [
+        "My Hero Academia"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2016"
+    },
+    {
+      "name": "Boruto: Naruto Next Generations",
+      "aliases": [
+        "Boruto"
+      ],
+      "clue": "Weekly Shonen Jump / V Jump",
+      "years": "2017"
+    },
+    {
+      "name": "Busou Renkin",
+      "clue": "Weekly Shonen Jump",
+      "years": "2006"
+    },
+    {
+      "name": "Call of the Night",
+      "aliases": [
+        "Yofukashi no Uta"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2022"
+    },
+    {
+      "name": "Captain Tsubasa",
+      "aliases": [
+        "Super Campeões"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "1983"
+    },
+    {
+      "name": "Chainsaw Man",
+      "clue": "Weekly Shonen Jump / Jump+",
+      "years": "2022"
+    },
+    {
+      "name": "City Hunter",
+      "clue": "Weekly Shonen Jump",
+      "years": "1987"
+    },
+    {
+      "name": "Claymore",
+      "clue": "Monthly Shonen Jump / Jump SQ.",
+      "years": "2007"
+    },
+    {
+      "name": "Cobra",
+      "aliases": [
+        "Space Adventure Cobra"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "1982"
+    },
+    {
+      "name": "Cross Game",
+      "clue": "Weekly Shonen Sunday",
+      "years": "2009"
+    },
+    {
+      "name": "D.Gray-man",
+      "clue": "Weekly Shonen Jump / Jump SQ.",
+      "years": "2006"
+    },
+    {
+      "name": "Daily Lives of High School Boys",
+      "aliases": [
+        "Danshi Koukousei no Nichijou"
+      ],
+      "clue": "Gangan Online",
+      "years": "2012"
+    },
+    {
+      "name": "Dandadan",
+      "aliases": [
+        "Dan Da Dan"
+      ],
+      "clue": "Shonen Jump+",
+      "years": "2024"
+    },
+    {
+      "name": "Dark Gathering",
+      "clue": "Jump SQ.",
+      "years": "2023"
+    },
+    {
+      "name": "Days",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2016"
+    },
+    {
+      "name": "Deadman Wonderland",
+      "clue": "Monthly Shonen Ace",
+      "years": "2011"
+    },
+    {
+      "name": "Death Note",
+      "clue": "Weekly Shonen Jump",
+      "years": "2006"
+    },
+    {
+      "name": "Demon Slayer",
+      "aliases": [
+        "Kimetsu no Yaiba"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2019"
+    },
+    {
+      "name": "Detective Conan",
+      "aliases": [
+        "Case Closed",
+        "Meitantei Conan"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "1996"
+    },
+    {
+      "name": "Devilman",
+      "clue": "Weekly Shonen Magazine",
+      "years": "1972"
+    },
+    {
+      "name": "Diamond no Ace",
+      "aliases": [
+        "Ace of Diamond"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2013"
+    },
+    {
+      "name": "Don't Toy with Me, Miss Nagatoro",
+      "aliases": [
+        "Ijiranaide, Nagatoro-san"
+      ],
+      "clue": "Magazine Pocket",
+      "years": "2021"
+    },
+    {
+      "name": "Dororo",
+      "clue": "Weekly Shonen Sunday",
+      "years": "1969"
+    },
+    {
+      "name": "Dr. Slump",
+      "clue": "Weekly Shonen Jump",
+      "years": "1981"
+    },
+    {
+      "name": "Dr. Stone",
+      "clue": "Weekly Shonen Jump",
+      "years": "2019"
+    },
+    {
+      "name": "Dragon Ball",
+      "clue": "Weekly Shonen Jump",
+      "years": "1986"
+    },
+    {
+      "name": "Dragon Ball Super",
+      "clue": "V Jump",
+      "years": "2015"
+    },
+    {
+      "name": "Dragon Ball Z",
+      "aliases": [
+        "DBZ"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "1989"
+    },
+    {
+      "name": "Dragon Quest: The Adventure of Dai",
+      "aliases": [
+        "Fly, o Pequeno Guerreiro",
+        "Dragon Quest: Dai no Daibouken"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "1991"
+    },
+    {
+      "name": "Edens Zero",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2021"
+    },
+    {
+      "name": "Eyeshield 21",
+      "clue": "Weekly Shonen Jump",
+      "years": "2005"
+    },
+    {
+      "name": "Fairy Tail",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2009"
+    },
+    {
+      "name": "Fire Force",
+      "aliases": [
+        "Enen no Shouboutai"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2019"
+    },
+    {
+      "name": "Flying Witch",
+      "clue": "Bessatsu Shonen Magazine",
+      "years": "2016"
+    },
+    {
+      "name": "Food Wars!",
+      "aliases": [
+        "Shokugeki no Soma"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2015"
+    },
+    {
+      "name": "Frieren e a Jornada para o Além",
+      "aliases": [
+        "Sousou no Frieren",
+        "Frieren: Beyond Journey's End"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2023"
+    },
+    {
+      "name": "Fullmetal Alchemist",
+      "aliases": [
+        "FMA"
+      ],
+      "clue": "Monthly Shonen Gangan",
+      "years": "2003"
+    },
+    {
+      "name": "Fullmetal Alchemist: Brotherhood",
+      "aliases": [
+        "FMAB"
+      ],
+      "clue": "Monthly Shonen Gangan",
+      "years": "2009"
+    },
+    {
+      "name": "Gabriel DropOut",
+      "clue": "Comic Rex",
+      "years": "2017"
+    },
+    {
+      "name": "GeGeGe no Kitaro",
+      "clue": "Weekly Shonen Magazine",
+      "years": "1968"
+    },
+    {
+      "name": "GetBackers",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2002"
+    },
+    {
+      "name": "Gintama",
+      "clue": "Weekly Shonen Jump",
+      "years": "2006"
+    },
+    {
+      "name": "Great Teacher Onizuka",
+      "aliases": [
+        "GTO"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "1999"
+    },
+    {
+      "name": "H2",
+      "clue": "Weekly Shonen Sunday",
+      "years": "1995"
+    },
+    {
+      "name": "Haikyuu!!",
+      "aliases": [
+        "Haikyu!!"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2014"
+    },
+    {
+      "name": "Hajime no Ippo",
+      "aliases": [
+        "Espírito de Luta"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2000"
+    },
+    {
+      "name": "Handa-kun",
+      "clue": "Monthly Shonen Gangan",
+      "years": "2016"
+    },
+    {
+      "name": "Hayate the Combat Butler",
+      "aliases": [
+        "Hayate no Gotoku!"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2007"
+    },
+    {
+      "name": "Hell's Paradise",
+      "aliases": [
+        "Jigokuraku"
+      ],
+      "clue": "Shonen Jump+",
+      "years": "2023"
+    },
+    {
+      "name": "Highschool of the Dead",
+      "clue": "Monthly Dragon Age",
+      "years": "2010"
+    },
+    {
+      "name": "Hikaru no Go",
+      "clue": "Weekly Shonen Jump",
+      "years": "2001"
+    },
+    {
+      "name": "Hinomaru Sumo",
+      "clue": "Weekly Shonen Jump",
+      "years": "2018"
+    },
+    {
+      "name": "Hokuto no Ken",
+      "aliases": [
+        "Fist of the North Star"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "1984"
+    },
+    {
+      "name": "Horimiya",
+      "aliases": [
+        "Hori-san to Miyamura-kun"
+      ],
+      "clue": "Monthly GFantasy",
+      "years": "2021"
+    },
+    {
+      "name": "Hunter x Hunter",
+      "clue": "Weekly Shonen Jump",
+      "years": "1999"
+    },
+    {
+      "name": "InuYasha",
+      "clue": "Weekly Shonen Sunday",
+      "years": "2000"
+    },
+    {
+      "name": "Iruma-kun",
+      "aliases": [
+        "Mairimashita! Iruma-kun",
+        "Welcome to Demon School! Iruma-kun"
+      ],
+      "clue": "Weekly Shonen Champion",
+      "years": "2019"
+    },
+    {
+      "name": "Jibaku Shounen Hanako-kun",
+      "aliases": [
+        "Toilet-Bound Hanako-kun"
+      ],
+      "clue": "Monthly GFantasy",
+      "years": "2020"
+    },
+    {
+      "name": "Jigoku Sensei Nube",
+      "clue": "Weekly Shonen Jump",
+      "years": "1996"
+    },
+    {
+      "name": "JoJo's Bizarre Adventure",
+      "aliases": [
+        "JoJo no Kimyou na Bouken"
+      ],
+      "clue": "Weekly Shonen Jump (Partes 1-6)",
+      "years": "2012"
+    },
+    {
+      "name": "Jujutsu Kaisen",
+      "clue": "Weekly Shonen Jump",
+      "years": "2020"
+    },
+    {
+      "name": "Kaiju No. 8",
+      "aliases": [
+        "Kaijuu 8-gou"
+      ],
+      "clue": "Shonen Jump+",
+      "years": "2024"
+    },
+    {
+      "name": "Kakegurui",
+      "clue": "Monthly Gangan Joker",
+      "years": "2017"
+    },
+    {
+      "name": "Kanojo, Okarishimasu",
+      "aliases": [
+        "Rent-a-Girlfriend"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2020"
+    },
+    {
+      "name": "Karakai Jouzu no Takagi-san",
+      "aliases": [
+        "Teasing Master Takagi-san"
+      ],
+      "clue": "Monthly Shonen Sunday",
+      "years": "2018"
+    },
+    {
+      "name": "Katekyo Hitman Reborn!",
+      "aliases": [
+        "Reborn!"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2006"
+    },
+    {
+      "name": "Kekkaishi",
+      "clue": "Weekly Shonen Sunday",
+      "years": "2006"
+    },
+    {
+      "name": "Kemono Jihen",
+      "clue": "Jump SQ.",
+      "years": "2021"
+    },
+    {
+      "name": "Kenichi",
+      "aliases": [
+        "Shijou Saikyou no Deshi Kenichi"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2006"
+    },
+    {
+      "name": "Kinnikuman",
+      "clue": "Weekly Shonen Jump",
+      "years": "1983"
+    },
+    {
+      "name": "Komi Can't Communicate",
+      "aliases": [
+        "Komi-san wa, Comyushou desu"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2021"
+    },
+    {
+      "name": "Kuroko no Basket",
+      "aliases": [
+        "Kuroko's Basketball"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2012"
+    },
+    {
+      "name": "Kyou Kara Ore Wa!!",
+      "clue": "Weekly Shonen Sunday",
+      "years": "1992"
+    },
+    {
+      "name": "Love Hina",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2000"
+    },
+    {
+      "name": "Magi: The Labyrinth of Magic",
+      "aliases": [
+        "Magi"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2012"
+    },
+    {
+      "name": "Major",
+      "clue": "Weekly Shonen Sunday",
+      "years": "2004"
+    },
+    {
+      "name": "Mashle",
+      "aliases": [
+        "Mashle: Magic and Muscles"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2023"
+    },
+    {
+      "name": "Mazinger Z",
+      "clue": "Weekly Shonen Jump",
+      "years": "1972"
+    },
+    {
+      "name": "Medaka Box",
+      "clue": "Weekly Shonen Jump",
+      "years": "2012"
+    },
+    {
+      "name": "Mirai Nikki",
+      "aliases": [
+        "Future Diary",
+        "Diário do Futuro"
+      ],
+      "clue": "Monthly Shonen Ace",
+      "years": "2011"
+    },
+    {
+      "name": "Mission: Yozakura Family",
+      "aliases": [
+        "Yozakura-san Chi no Daisakusen"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2024"
+    },
+    {
+      "name": "Mob Psycho 100",
+      "clue": "Ura Sunday",
+      "years": "2016"
+    },
+    {
+      "name": "Moriarty the Patriot",
+      "aliases": [
+        "Yuukoku no Moriarty"
+      ],
+      "clue": "Jump SQ.",
+      "years": "2020"
+    },
+    {
+      "name": "Nanatsu no Taizai",
+      "aliases": [
+        "The Seven Deadly Sins",
+        "Os Sete Pecados Capitais"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2014"
+    },
+    {
+      "name": "Naruto",
+      "clue": "Weekly Shonen Jump",
+      "years": "2002"
+    },
+    {
+      "name": "Naruto Shippuden",
+      "aliases": [
+        "Naruto Shippuuden"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2007"
+    },
+    {
+      "name": "Negima!",
+      "aliases": [
+        "Mahou Sensei Negima!"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2005"
+    },
+    {
+      "name": "Nichijou",
+      "clue": "Monthly Shonen Ace",
+      "years": "2011"
+    },
+    {
+      "name": "Nisekoi",
+      "clue": "Weekly Shonen Jump",
+      "years": "2014"
+    },
+    {
+      "name": "Noragami",
+      "clue": "Monthly Shonen Magazine",
+      "years": "2014"
+    },
+    {
+      "name": "Nurarihyon no Mago",
+      "aliases": [
+        "Nura: Rise of the Yokai Clan"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2010"
+    },
+    {
+      "name": "One Piece",
+      "clue": "Weekly Shonen Jump",
+      "years": "1999"
+    },
+    {
+      "name": "Os Cavaleiros do Zodíaco",
+      "aliases": [
+        "Saint Seiya",
+        "Cavaleiros do Zodíaco"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "1986"
+    },
+    {
+      "name": "Os Cavaleiros do Zodíaco: The Lost Canvas",
+      "aliases": [
+        "Saint Seiya: The Lost Canvas"
+      ],
+      "clue": "Weekly Shonen Champion",
+      "years": "2009"
+    },
+    {
+      "name": "Owari no Seraph",
+      "aliases": [
+        "Seraph of the End"
+      ],
+      "clue": "Jump SQ.",
+      "years": "2015"
+    },
+    {
+      "name": "Pandora Hearts",
+      "clue": "Monthly GFantasy",
+      "years": "2009"
+    },
+    {
+      "name": "Platinum End",
+      "clue": "Jump SQ.",
+      "years": "2021"
+    },
+    {
+      "name": "Prince of Tennis",
+      "aliases": [
+        "Tennis no Ouji-sama"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2001"
+    },
+    {
+      "name": "Ranma ½",
+      "aliases": [
+        "Ranma 1/2",
+        "Ranma Meio"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "1989"
+    },
+    {
+      "name": "Rave Master",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2001"
+    },
+    {
+      "name": "Rosario + Vampire",
+      "clue": "Monthly Shonen Jump / Jump SQ.",
+      "years": "2008"
+    },
+    {
+      "name": "Rurouni Kenshin",
+      "aliases": [
+        "Samurai X"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "1996"
+    },
+    {
+      "name": "Saiki Kusuo no Psi-nan",
+      "aliases": [
+        "The Disastrous Life of Saiki K."
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2016"
+    },
+    {
+      "name": "Sakamoto Days",
+      "clue": "Weekly Shonen Jump",
+      "years": "2025"
+    },
+    {
+      "name": "School Rumble",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2004"
+    },
+    {
+      "name": "Seitokai Yakuindomo",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2010"
+    },
+    {
+      "name": "Sengoku Youko",
+      "clue": "Monthly Comic Blade",
+      "years": "2024"
+    },
+    {
+      "name": "Shaman King",
+      "clue": "Weekly Shonen Jump",
+      "years": "2001"
+    },
+    {
+      "name": "Shangri-La Frontier",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2023"
+    },
+    {
+      "name": "Shigatsu wa Kimi no Uso",
+      "aliases": [
+        "Your Lie in April"
+      ],
+      "clue": "Monthly Shonen Magazine",
+      "years": "2014"
+    },
+    {
+      "name": "Silver Spoon",
+      "aliases": [
+        "Gin no Saji"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2013"
+    },
+    {
+      "name": "Sket Dance",
+      "clue": "Weekly Shonen Jump",
+      "years": "2011"
+    },
+    {
+      "name": "Slam Dunk",
+      "clue": "Weekly Shonen Jump",
+      "years": "1993"
+    },
+    {
+      "name": "Soul Eater",
+      "clue": "Monthly Shonen Gangan",
+      "years": "2008"
+    },
+    {
+      "name": "Sousei no Onmyouji",
+      "aliases": [
+        "Twin Star Exorcists"
+      ],
+      "clue": "Jump SQ.",
+      "years": "2016"
+    },
+    {
+      "name": "Spy x Family",
+      "clue": "Shonen Jump+",
+      "years": "2022"
+    },
+    {
+      "name": "Summertime Render",
+      "aliases": [
+        "Summer Time Rendering"
+      ],
+      "clue": "Shonen Jump+",
+      "years": "2022"
+    },
+    {
+      "name": "Tanaka-kun wa Itsumo Kedaruge",
+      "aliases": [
+        "Tanaka-kun is Always Listless"
+      ],
+      "clue": "Gangan Online",
+      "years": "2016"
+    },
+    {
+      "name": "Tegami Bachi",
+      "aliases": [
+        "Letter Bee"
+      ],
+      "clue": "Jump SQ.",
+      "years": "2009"
+    },
+    {
+      "name": "Tensei Shitara Slime Datta Ken",
+      "aliases": [
+        "That Time I Got Reincarnated as a Slime"
+      ],
+      "clue": "Monthly Shonen Sirius",
+      "years": "2018"
+    },
+    {
+      "name": "The Dangers in My Heart",
+      "aliases": [
+        "Boku no Kokoro no Yabai Yatsu"
+      ],
+      "clue": "Manga Cross (Shonen)",
+      "years": "2023"
+    },
+    {
+      "name": "The Law of Ueki",
+      "aliases": [
+        "Ueki no Housoku"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2005"
+    },
+    {
+      "name": "The Promised Neverland",
+      "aliases": [
+        "Yakusoku no Neverland"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2019"
+    },
+    {
+      "name": "The Quintessential Quintuplets",
+      "aliases": [
+        "Gotoubun no Hanayome"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2019"
+    },
+    {
+      "name": "The World God Only Knows",
+      "aliases": [
+        "Kami nomi zo Shiru Sekai"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2010"
+    },
+    {
+      "name": "To Love-Ru",
+      "clue": "Weekly Shonen Jump",
+      "years": "2008"
+    },
+    {
+      "name": "To Your Eternity",
+      "aliases": [
+        "Fumetsu no Anata e"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2021"
+    },
+    {
+      "name": "Tokyo Revengers",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2021"
+    },
+    {
+      "name": "Toriko",
+      "clue": "Weekly Shonen Jump",
+      "years": "2011"
+    },
+    {
+      "name": "Touch",
+      "clue": "Weekly Shonen Sunday",
+      "years": "1985"
+    },
+    {
+      "name": "Trigun",
+      "clue": "Shonen Captain",
+      "years": "1998"
+    },
+    {
+      "name": "Trinity Seven",
+      "clue": "Monthly Dragon Age",
+      "years": "2014"
+    },
+    {
+      "name": "Tsubasa: Reservoir Chronicle",
+      "clue": "Weekly Shonen Magazine",
+      "years": "2005"
+    },
+    {
+      "name": "Undead Unluck",
+      "clue": "Weekly Shonen Jump",
+      "years": "2023"
+    },
+    {
+      "name": "Urusei Yatsura",
+      "aliases": [
+        "Turma do Barulho"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "1981"
+    },
+    {
+      "name": "Ushio and Tora",
+      "aliases": [
+        "Ushio to Tora"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2015"
+    },
+    {
+      "name": "Vanitas no Carte",
+      "aliases": [
+        "The Case Study of Vanitas"
+      ],
+      "clue": "Monthly Gangan Joker",
+      "years": "2021"
+    },
+    {
+      "name": "Video Girl Ai",
+      "clue": "Weekly Shonen Jump",
+      "years": "1992"
+    },
+    {
+      "name": "We Never Learn",
+      "aliases": [
+        "Bokutachi wa Benkyou ga Dekinai",
+        "BokuBen"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2019"
+    },
+    {
+      "name": "Welcome to the Ballroom",
+      "aliases": [
+        "Ballroom e Youkoso"
+      ],
+      "clue": "Monthly Shonen Magazine",
+      "years": "2017"
+    },
+    {
+      "name": "Witch Watch",
+      "clue": "Weekly Shonen Jump",
+      "years": "2025"
+    },
+    {
+      "name": "Wind Breaker",
+      "clue": "Magazine Pocket",
+      "years": "2024"
+    },
+    {
+      "name": "World Trigger",
+      "clue": "Weekly Shonen Jump / Jump SQ.",
+      "years": "2014"
+    },
+    {
+      "name": "Yowamushi Pedal",
+      "clue": "Weekly Shonen Champion",
+      "years": "2013"
+    },
+    {
+      "name": "Yu Yu Hakusho",
+      "clue": "Weekly Shonen Jump",
+      "years": "1992"
+    },
+    {
+      "name": "Yu-Gi-Oh!",
+      "aliases": [
+        "Yu-Gi-Oh! Duel Monsters"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2000"
+    },
+    {
+      "name": "Yu-Gi-Oh! GX",
+      "clue": "V Jump",
+      "years": "2004"
+    },
+    {
+      "name": "Yu-Gi-Oh! 5D's",
+      "aliases": [
+        "Yu-Gi-Oh! 5Ds"
+      ],
+      "clue": "V Jump",
+      "years": "2008"
+    },
+    {
+      "name": "Zatch Bell!",
+      "aliases": [
+        "Konjiki no Gash Bell!!"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2003"
+    },
+    {
+      "name": "Zetsuen no Tempest",
+      "aliases": [
+        "Blast of Tempest"
+      ],
+      "clue": "Monthly Shonen Gangan",
+      "years": "2012"
+    },
+    {
+      "name": "Angel Densetsu",
+      "clue": "Monthly Shonen Jump",
+      "years": "1996"
+    },
+    {
+      "name": "Ashita no Joe",
+      "aliases": [
+        "Tomorrow's Joe"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "1970"
+    },
+    {
+      "name": "Ayakashi Triangle",
+      "clue": "Weekly Shonen Jump / Jump+",
+      "years": "2023"
+    },
+    {
+      "name": "Bastard!!",
+      "clue": "Weekly Shonen Jump",
+      "years": "1992"
+    },
+    {
+      "name": "Beck",
+      "aliases": [
+        "Beck: Mongolian Chop Squad"
+      ],
+      "clue": "Monthly Shonen Magazine",
+      "years": "2004"
+    },
+    {
+      "name": "Blood Blockade Battlefront",
+      "aliases": [
+        "Kekkai Sensen"
+      ],
+      "clue": "Jump SQ.19",
+      "years": "2015"
+    },
+    {
+      "name": "Burn the Witch",
+      "clue": "Weekly Shonen Jump",
+      "years": "2020"
+    },
+    {
+      "name": "Cat's Eye",
+      "clue": "Weekly Shonen Jump",
+      "years": "1983"
+    },
+    {
+      "name": "Chrono Crusade",
+      "clue": "Monthly Dragon Age",
+      "years": "2003"
+    },
+    {
+      "name": "Cromartie High School",
+      "aliases": [
+        "Sakigake!! Cromartie Koukou"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2003"
+    },
+    {
+      "name": "Cutie Honey",
+      "clue": "Weekly Shonen Champion",
+      "years": "1973"
+    },
+    {
+      "name": "Cyborg 009",
+      "clue": "Weekly Shonen King / Magazine",
+      "years": "1968"
+    },
+    {
+      "name": "Dagashi Kashi",
+      "clue": "Weekly Shonen Sunday",
+      "years": "2016"
+    },
+    {
+      "name": "Darwin's Game",
+      "clue": "Bessatsu Shonen Champion",
+      "years": "2020"
+    },
+    {
+      "name": "Flame of Recca",
+      "aliases": [
+        "Rekka no Honoo"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "1997"
+    },
+    {
+      "name": "Full Metal Panic!",
+      "aliases": [
+        "Full Metal Panic"
+      ],
+      "clue": "Monthly Dragon Magazine / Age",
+      "years": "2002"
+    },
+    {
+      "name": "Ghost Sweeper Mikami",
+      "aliases": [
+        "GS Mikami"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "1993"
+    },
+    {
+      "name": "Go! Go! Loser Ranger!",
+      "aliases": [
+        "Sentai Daishikkaku"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2024"
+    },
+    {
+      "name": "Ichigo 100%",
+      "aliases": [
+        "Strawberry 100%"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "2005"
+    },
+    {
+      "name": "Joshiraku",
+      "clue": "Bessatsu Shonen Magazine",
+      "years": "2012"
+    },
+    {
+      "name": "Kakkou no Iinazuke",
+      "aliases": [
+        "A Couple of Cuckoos"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2022"
+    },
+    {
+      "name": "Kanojo mo Kanojo",
+      "aliases": [
+        "Girlfriend, Girlfriend"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2021"
+    },
+    {
+      "name": "Keijo!!!!!!!!",
+      "clue": "Weekly Shonen Sunday",
+      "years": "2016"
+    },
+    {
+      "name": "Kindaichi Case Files",
+      "aliases": [
+        "Kindaichi Shounen no Jikenbo"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "1997"
+    },
+    {
+      "name": "Kishuku Gakkou no Juliet",
+      "aliases": [
+        "Boarding School Juliet"
+      ],
+      "clue": "Weekly Shonen Magazine",
+      "years": "2018"
+    },
+    {
+      "name": "KochiKame",
+      "aliases": [
+        "Kochira Katsushika-ku Kameari Kouen-mae Hashutsujo"
+      ],
+      "clue": "Weekly Shonen Jump",
+      "years": "1996"
+    },
+    {
+      "name": "Kyoukai no Rinne",
+      "aliases": [
+        "Rin-ne"
+      ],
+      "clue": "Weekly Shonen Sunday",
+      "years": "2015"
+    },
+    {
+      "name": "Magi: Adventure of Sinbad",
+      "aliases": [
+        "Sinbad no Bouken"
+      ],
+      "clue": "Weekly Shonen Sunday / Ura Sunday",
+      "years": "2016"
+    },
+    {
+      "name": "Maken-Ki!",
+      "clue": "Monthly Dragon Age",
+      "years": "2011"
+    }
+  ]
+}

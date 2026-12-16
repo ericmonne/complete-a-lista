@@ -1,0 +1,1173 @@
+{
+  "slug": "grandes-sagas-dos-quadrinhos-dc",
+  "title": "Grandes sagas dos quadrinhos DC",
+  "category": "Quadrinhos",
+  "subcategory": "DC Comics",
+  "language": "pt",
+  "clueLabel": "Núcleo",
+  "yearsLabel": "Ano",
+  "description": "Grandes eventos, crises, crossovers e arcos clássicos das histórias em quadrinhos da DC.",
+  "tags": [
+    "dc comics",
+    "quadrinhos",
+    "sagas",
+    "hqs",
+    "super-herois"
+  ],
+  "items": [
+    {
+      "name": "A Morte da Família",
+      "aliases": [
+        "Death of the Family"
+      ],
+      "clue": "Batman",
+      "years": "2012"
+    },
+    {
+      "name": "A Morte de Jason Todd",
+      "aliases": [
+        "A Death in the Family",
+        "Morte em Família"
+      ],
+      "clue": "Batman",
+      "years": "1988"
+    },
+    {
+      "name": "A Morte do Superman",
+      "aliases": [
+        "The Death of Superman"
+      ],
+      "clue": "Superman",
+      "years": "1992"
+    },
+    {
+      "name": "A Noite Mais Densa",
+      "aliases": [
+        "Blackest Night"
+      ],
+      "clue": "Lanterna Verde / Universo DC",
+      "years": "2009"
+    },
+    {
+      "name": "A Noite das Corujas",
+      "aliases": [
+        "Night of the Owls"
+      ],
+      "clue": "Batman",
+      "years": "2012"
+    },
+    {
+      "name": "A Noite Final",
+      "aliases": [
+        "The Final Night"
+      ],
+      "clue": "Universo DC",
+      "years": "1996"
+    },
+    {
+      "name": "A Piada Mortal",
+      "aliases": [
+        "The Killing Joke"
+      ],
+      "clue": "Batman",
+      "years": "1988"
+    },
+    {
+      "name": "A Queda do Morcego",
+      "aliases": [
+        "Knightfall"
+      ],
+      "clue": "Batman",
+      "years": "1993"
+    },
+    {
+      "name": "A Corte das Corujas",
+      "aliases": [
+        "The Court of Owls"
+      ],
+      "clue": "Batman",
+      "years": "2011"
+    },
+    {
+      "name": "A Guerra de Darkseid",
+      "aliases": [
+        "Darkseid War"
+      ],
+      "clue": "Liga da Justiça",
+      "years": "2015"
+    },
+    {
+      "name": "A Guerra dos Deuses",
+      "aliases": [
+        "War of the Gods"
+      ],
+      "clue": "Mulher-Maravilha / Universo DC",
+      "years": "1991"
+    },
+    {
+      "name": "A Guerra dos Lanternas Verdes",
+      "aliases": [
+        "War of the Green Lanterns"
+      ],
+      "clue": "Lanterna Verde",
+      "years": "2011"
+    },
+    {
+      "name": "A Guerra da Tropa Sinestro",
+      "aliases": [
+        "Sinestro Corps War"
+      ],
+      "clue": "Lanterna Verde",
+      "years": "2007"
+    },
+    {
+      "name": "A Guerra das Piadas e Charadas",
+      "aliases": [
+        "The War of Jokes and Riddles"
+      ],
+      "clue": "Batman",
+      "years": "2017"
+    },
+    {
+      "name": "A Guerra do Coringa",
+      "aliases": [
+        "The Joker War"
+      ],
+      "clue": "Batman",
+      "years": "2020"
+    },
+    {
+      "name": "A Ira do Primeiro Lanterna",
+      "aliases": [
+        "Wrath of the First Lantern"
+      ],
+      "clue": "Lanterna Verde",
+      "years": "2013"
+    },
+    {
+      "name": "A Nova Fronteira",
+      "aliases": [
+        "DC: The New Frontier"
+      ],
+      "clue": "Elseworlds / Liga da Justiça",
+      "years": "2004"
+    },
+    {
+      "name": "A Revolta dos Vilões",
+      "aliases": [
+        "Rogues' Rebellion",
+        "Forever Evil: Rogues Rebellion"
+      ],
+      "clue": "Flash",
+      "years": "2013"
+    },
+    {
+      "name": "A Última Risada do Coringa",
+      "aliases": [
+        "Joker: Last Laugh"
+      ],
+      "clue": "Batman / Universo DC",
+      "years": "2001"
+    },
+    {
+      "name": "All-Star Superman",
+      "aliases": [
+        "Grandes Astros: Superman"
+      ],
+      "clue": "Superman",
+      "years": "2005"
+    },
+    {
+      "name": "Ano Zero",
+      "aliases": [
+        "Zero Year",
+        "Batman: Ano Zero"
+      ],
+      "clue": "Batman",
+      "years": "2013"
+    },
+    {
+      "name": "Armagedom 2001",
+      "aliases": [
+        "Armageddon 2001"
+      ],
+      "clue": "Universo DC",
+      "years": "1991"
+    },
+    {
+      "name": "As Dez Noites da Besta",
+      "aliases": [
+        "Ten Nights of the Beast"
+      ],
+      "clue": "Batman",
+      "years": "1988"
+    },
+    {
+      "name": "Asilo Arkham: Uma Séria Casa em um Sério Mundo",
+      "aliases": [
+        "Arkham Asylum: A Serious House on Serious Earth",
+        "Asilo Arkham"
+      ],
+      "clue": "Batman",
+      "years": "1989"
+    },
+    {
+      "name": "Batman: Ano Um",
+      "aliases": [
+        "Batman: Year One"
+      ],
+      "clue": "Batman",
+      "years": "1987"
+    },
+    {
+      "name": "Batman: Cidade de Bane",
+      "aliases": [
+        "City of Bane"
+      ],
+      "clue": "Batman",
+      "years": "2019"
+    },
+    {
+      "name": "Batman: Dia das Bruxas",
+      "aliases": [
+        "Haunted Knight"
+      ],
+      "clue": "Batman",
+      "years": "1996"
+    },
+    {
+      "name": "Batman: Eu Sou Gotham",
+      "aliases": [
+        "I Am Gotham"
+      ],
+      "clue": "Batman",
+      "years": "2016"
+    },
+    {
+      "name": "Batman: Fim de Jogo",
+      "aliases": [
+        "Batman: Endgame"
+      ],
+      "clue": "Batman",
+      "years": "2014"
+    },
+    {
+      "name": "Batman: Gótico",
+      "aliases": [
+        "Batman: Gothic"
+      ],
+      "clue": "Batman",
+      "years": "1990"
+    },
+    {
+      "name": "Batman: O Culto",
+      "aliases": [
+        "Batman: The Cult"
+      ],
+      "clue": "Batman",
+      "years": "1988"
+    },
+    {
+      "name": "Batman: O Longo Dia das Bruxas",
+      "aliases": [
+        "The Long Halloween"
+      ],
+      "clue": "Batman",
+      "years": "1996"
+    },
+    {
+      "name": "Batman: O Cavaleiro Branco",
+      "aliases": [
+        "Batman: White Knight"
+      ],
+      "clue": "Batman / Black Label",
+      "years": "2017"
+    },
+    {
+      "name": "Batman: Silêncio",
+      "aliases": [
+        "Batman: Hush",
+        "Silêncio"
+      ],
+      "clue": "Batman",
+      "years": "2002"
+    },
+    {
+      "name": "Batman: Terra Um",
+      "aliases": [
+        "Batman: Earth One"
+      ],
+      "clue": "Batman",
+      "years": "2012"
+    },
+    {
+      "name": "Batman: Veneno",
+      "aliases": [
+        "Batman: Venom"
+      ],
+      "clue": "Batman",
+      "years": "1991"
+    },
+    {
+      "name": "Batman: Vitória Sombria",
+      "aliases": [
+        "Dark Victory"
+      ],
+      "clue": "Batman",
+      "years": "1999"
+    },
+    {
+      "name": "Batman Que Ri",
+      "aliases": [
+        "The Batman Who Laughs"
+      ],
+      "clue": "Batman / Multiverso",
+      "years": "2018"
+    },
+    {
+      "name": "Batman & Filho",
+      "aliases": [
+        "Batman and Son"
+      ],
+      "clue": "Batman",
+      "years": "2006"
+    },
+    {
+      "name": "Batman R.I.P.",
+      "aliases": [
+        "Batman RIP"
+      ],
+      "clue": "Batman",
+      "years": "2008"
+    },
+    {
+      "name": "Batgirl: Ano Um",
+      "aliases": [
+        "Batgirl: Year One"
+      ],
+      "clue": "Bat-Família",
+      "years": "2003"
+    },
+    {
+      "name": "Botões",
+      "aliases": [
+        "The Button",
+        "O Botão"
+      ],
+      "clue": "Batman / Flash / Watchmen",
+      "years": "2017"
+    },
+    {
+      "name": "Camelot 3000",
+      "clue": "Elseworlds / Sci-Fi",
+      "years": "1982"
+    },
+    {
+      "name": "Contagem Regressiva para a Crise Final",
+      "aliases": [
+        "Countdown to Final Crisis"
+      ],
+      "clue": "Universo DC",
+      "years": "2007"
+    },
+    {
+      "name": "Convergência",
+      "aliases": [
+        "Convergence"
+      ],
+      "clue": "Universo DC",
+      "years": "2015"
+    },
+    {
+      "name": "Coringa",
+      "aliases": [
+        "Joker (Azzarello/Bermejo)"
+      ],
+      "clue": "Batman",
+      "years": "2008"
+    },
+    {
+      "name": "Crise de Identidade",
+      "aliases": [
+        "Identity Crisis"
+      ],
+      "clue": "Universo DC",
+      "years": "2004"
+    },
+    {
+      "name": "Crise Final",
+      "aliases": [
+        "Final Crisis"
+      ],
+      "clue": "Universo DC",
+      "years": "2008"
+    },
+    {
+      "name": "Crise Infinita",
+      "aliases": [
+        "Infinite Crisis"
+      ],
+      "clue": "Universo DC",
+      "years": "2005"
+    },
+    {
+      "name": "Crise nas Infinitas Terras",
+      "aliases": [
+        "Crisis on Infinite Earths"
+      ],
+      "clue": "Universo DC",
+      "years": "1985"
+    },
+    {
+      "name": "Crise no Tempo: Hora Zero",
+      "aliases": [
+        "Zero Hour: Crisis in Time",
+        "Hora Zero"
+      ],
+      "clue": "Universo DC",
+      "years": "1994"
+    },
+    {
+      "name": "Crise Sombria nas Infinitas Terras",
+      "aliases": [
+        "Dark Crisis on Infinite Earths",
+        "Crise Sombria"
+      ],
+      "clue": "Universo DC",
+      "years": "2022"
+    },
+    {
+      "name": "DC vs. Vampiros",
+      "aliases": [
+        "DC vs. Vampires"
+      ],
+      "clue": "Elseworlds",
+      "years": "2021"
+    },
+    {
+      "name": "DCeased",
+      "aliases": [
+        "Dceased: A Praga",
+        "Dceased"
+      ],
+      "clue": "Elseworlds",
+      "years": "2019"
+    },
+    {
+      "name": "Dia do Julgamento",
+      "aliases": [
+        "Day of Judgment"
+      ],
+      "clue": "Universo DC / Magia",
+      "years": "1999"
+    },
+    {
+      "name": "Dia de Vingança",
+      "aliases": [
+        "Day of Vengeance"
+      ],
+      "clue": "Universo DC / Magia",
+      "years": "2005"
+    },
+    {
+      "name": "Eclipso: A Escuridão Interior",
+      "aliases": [
+        "Eclipso: The Darkness Within"
+      ],
+      "clue": "Universo DC",
+      "years": "1992"
+    },
+    {
+      "name": "Flash: Nascido para Correr",
+      "aliases": [
+        "Born to Run"
+      ],
+      "clue": "Flash",
+      "years": "1992"
+    },
+    {
+      "name": "Flash: Renascimento",
+      "aliases": [
+        "The Flash: Rebirth"
+      ],
+      "clue": "Flash",
+      "years": "2009"
+    },
+    {
+      "name": "Flash: Retorno de Barry Allen",
+      "aliases": [
+        "The Return of Barry Allen"
+      ],
+      "clue": "Flash",
+      "years": "1993"
+    },
+    {
+      "name": "Flashpoint",
+      "aliases": [
+        "Ponto de Ignição"
+      ],
+      "clue": "Flash / Universo DC",
+      "years": "2011"
+    },
+    {
+      "name": "Funeral para um Amigo",
+      "aliases": [
+        "Funeral for a Friend"
+      ],
+      "clue": "Superman",
+      "years": "1992"
+    },
+    {
+      "name": "Gênese",
+      "aliases": [
+        "Genesis"
+      ],
+      "clue": "Universo DC",
+      "years": "1997"
+    },
+    {
+      "name": "Gotham Central",
+      "aliases": [
+        "Gotham City Contra o Crime"
+      ],
+      "clue": "Gotham",
+      "years": "2002"
+    },
+    {
+      "name": "Guerra de Rann-Thanagar",
+      "aliases": [
+        "Rann-Thanagar War"
+      ],
+      "clue": "Cósmico",
+      "years": "2005"
+    },
+    {
+      "name": "Heróis em Crise",
+      "aliases": [
+        "Heroes in Crisis"
+      ],
+      "clue": "Universo DC",
+      "years": "2018"
+    },
+    {
+      "name": "Injustiça: Deuses Entre Nós",
+      "aliases": [
+        "Injustice: Gods Among Us"
+      ],
+      "clue": "Elseworlds",
+      "years": "2013"
+    },
+    {
+      "name": "Invasão!",
+      "aliases": [
+        "Invasion!"
+      ],
+      "clue": "Universo DC",
+      "years": "1988"
+    },
+    {
+      "name": "Jogos de Guerra",
+      "aliases": [
+        "War Games"
+      ],
+      "clue": "Batman",
+      "years": "2004"
+    },
+    {
+      "name": "JLA: Torre de Babel",
+      "aliases": [
+        "Tower of Babel",
+        "Liga da Justiça: Torre de Babel"
+      ],
+      "clue": "Liga da Justiça",
+      "years": "2000"
+    },
+    {
+      "name": "JLA: Terra 2",
+      "aliases": [
+        "JLA: Earth 2"
+      ],
+      "clue": "Liga da Justiça",
+      "years": "2000"
+    },
+    {
+      "name": "Justiça",
+      "aliases": [
+        "Justice"
+      ],
+      "clue": "Liga da Justiça / Elseworlds",
+      "years": "2005"
+    },
+    {
+      "name": "Lanterna Verde: Crepúsculo Esmeralda",
+      "aliases": [
+        "Emerald Twilight"
+      ],
+      "clue": "Lanterna Verde",
+      "years": "1994"
+    },
+    {
+      "name": "Lanterna Verde: Origem Secreta",
+      "aliases": [
+        "Green Lantern: Secret Origin"
+      ],
+      "clue": "Lanterna Verde",
+      "years": "2008"
+    },
+    {
+      "name": "Lanterna Verde: Renascimento",
+      "aliases": [
+        "Green Lantern: Rebirth"
+      ],
+      "clue": "Lanterna Verde",
+      "years": "2004"
+    },
+    {
+      "name": "Lendas",
+      "aliases": [
+        "Legends"
+      ],
+      "clue": "Universo DC",
+      "years": "1986"
+    },
+    {
+      "name": "Liga da Justiça: Ano Um",
+      "aliases": [
+        "JLA: Year One"
+      ],
+      "clue": "Liga da Justiça",
+      "years": "1998"
+    },
+    {
+      "name": "Liga da Justiça: Origem",
+      "aliases": [
+        "Justice League: Origin"
+      ],
+      "clue": "Liga da Justiça",
+      "years": "2011"
+    },
+    {
+      "name": "Liga da Justiça: Prego",
+      "aliases": [
+        "JLA: The Nail"
+      ],
+      "clue": "Elseworlds",
+      "years": "1998"
+    },
+    {
+      "name": "Liga da Justiça: Trono de Atlântida",
+      "aliases": [
+        "Throne of Atlantis"
+      ],
+      "clue": "Liga da Justiça / Aquaman",
+      "years": "2012"
+    },
+    {
+      "name": "Milênio",
+      "aliases": [
+        "Millennium"
+      ],
+      "clue": "Universo DC",
+      "years": "1988"
+    },
+    {
+      "name": "Monstro do Pântano: Lição de Anatomia",
+      "aliases": [
+        "The Anatomy Lesson"
+      ],
+      "clue": "Monstro do Pântano / Vertigo",
+      "years": "1984"
+    },
+    {
+      "name": "Mulher-Maravilha: Deuses e Mortais",
+      "aliases": [
+        "Gods and Mortals"
+      ],
+      "clue": "Mulher-Maravilha",
+      "years": "1987"
+    },
+    {
+      "name": "Mulher-Maravilha: Hiketeia",
+      "aliases": [
+        "The Hiketeia"
+      ],
+      "clue": "Mulher-Maravilha",
+      "years": "2002"
+    },
+    {
+      "name": "Mulher-Maravilha: Sangue",
+      "aliases": [
+        "Wonder Woman: Blood"
+      ],
+      "clue": "Mulher-Maravilha",
+      "years": "2011"
+    },
+    {
+      "name": "Multiverso",
+      "aliases": [
+        "The Multiversity"
+      ],
+      "clue": "Multiverso DC",
+      "years": "2014"
+    },
+    {
+      "name": "Noite de Trevas: Metal",
+      "aliases": [
+        "Dark Nights: Metal",
+        "Batman: Metal"
+      ],
+      "clue": "Universo DC / Batman",
+      "years": "2017"
+    },
+    {
+      "name": "Noite de Trevas: Death Metal",
+      "aliases": [
+        "Dark Nights: Death Metal"
+      ],
+      "clue": "Universo DC / Batman",
+      "years": "2020"
+    },
+    {
+      "name": "O Contrato de Judas",
+      "aliases": [
+        "The Judas Contract"
+      ],
+      "clue": "Novos Titãs",
+      "years": "1984"
+    },
+    {
+      "name": "O Cavaleiro das Trevas",
+      "aliases": [
+        "The Dark Knight Returns",
+        "Batman: O Cavaleiro das Trevas"
+      ],
+      "clue": "Batman",
+      "years": "1986"
+    },
+    {
+      "name": "O Cavaleiro das Trevas II",
+      "aliases": [
+        "The Dark Knight Strikes Again"
+      ],
+      "clue": "Batman",
+      "years": "2001"
+    },
+    {
+      "name": "O Dia Mais Claro",
+      "aliases": [
+        "Brightest Day"
+      ],
+      "clue": "Universo DC / Lanterna Verde",
+      "years": "2010"
+    },
+    {
+      "name": "O Homem de Aço",
+      "aliases": [
+        "The Man of Steel"
+      ],
+      "clue": "Superman",
+      "years": "1986"
+    },
+    {
+      "name": "O Projeto OMAC",
+      "aliases": [
+        "The OMAC Project"
+      ],
+      "clue": "Universo DC",
+      "years": "2005"
+    },
+    {
+      "name": "O Reino dos Supermen",
+      "aliases": [
+        "Reign of the Supermen"
+      ],
+      "clue": "Superman",
+      "years": "1993"
+    },
+    {
+      "name": "O Relógio do Juízo Final",
+      "aliases": [
+        "Doomsday Clock"
+      ],
+      "clue": "Universo DC / Watchmen",
+      "years": "2017"
+    },
+    {
+      "name": "O Retorno do Superman",
+      "aliases": [
+        "The Return of Superman"
+      ],
+      "clue": "Superman",
+      "years": "1993"
+    },
+    {
+      "name": "O Terceiro Exército",
+      "aliases": [
+        "Rise of the Third Army"
+      ],
+      "clue": "Lanterna Verde",
+      "years": "2012"
+    },
+    {
+      "name": "Os Três Coringas",
+      "aliases": [
+        "Batman: Three Jokers",
+        "Three Jokers"
+      ],
+      "clue": "Batman",
+      "years": "2020"
+    },
+    {
+      "name": "Pecados da Juventude",
+      "aliases": [
+        "Sins of Youth"
+      ],
+      "clue": "Justiça Jovem",
+      "years": "2000"
+    },
+    {
+      "name": "Poder Absoluto",
+      "aliases": [
+        "Absolute Power"
+      ],
+      "clue": "Universo DC",
+      "years": "2024"
+    },
+    {
+      "name": "Reino do Amanhã",
+      "aliases": [
+        "Kingdom Come"
+      ],
+      "clue": "Elseworlds / Universo DC",
+      "years": "1996"
+    },
+    {
+      "name": "Renascimento DC",
+      "aliases": [
+        "DC Universe: Rebirth",
+        "DC Rebirth"
+      ],
+      "clue": "Universo DC",
+      "years": "2016"
+    },
+    {
+      "name": "Robin: Ano Um",
+      "aliases": [
+        "Robin: Year One"
+      ],
+      "clue": "Bat-Família",
+      "years": "2000"
+    },
+    {
+      "name": "Sandman: Estação das Brumas",
+      "aliases": [
+        "Season of Mists"
+      ],
+      "clue": "Sandman / Vertigo",
+      "years": "1990"
+    },
+    {
+      "name": "Sandman: Prelúdios e Noturnos",
+      "aliases": [
+        "Preludes & Nocturnes"
+      ],
+      "clue": "Sandman / Vertigo",
+      "years": "1989"
+    },
+    {
+      "name": "Sandman: Vidas Breves",
+      "aliases": [
+        "Brief Lives"
+      ],
+      "clue": "Sandman / Vertigo",
+      "years": "1992"
+    },
+    {
+      "name": "Sete Soldados da Vitória",
+      "aliases": [
+        "Seven Soldiers of Victory"
+      ],
+      "clue": "Universo DC",
+      "years": "2005"
+    },
+    {
+      "name": "Supergirl: Mulher do Amanhã",
+      "aliases": [
+        "Supergirl: Woman of Tomorrow"
+      ],
+      "clue": "Supergirl",
+      "years": "2021"
+    },
+    {
+      "name": "Superman: A Era Espacial",
+      "aliases": [
+        "Superman: Space Age"
+      ],
+      "clue": "Superman / Elseworlds",
+      "years": "2022"
+    },
+    {
+      "name": "Superman: As Quatro Estações",
+      "aliases": [
+        "Superman for All Seasons"
+      ],
+      "clue": "Superman",
+      "years": "1998"
+    },
+    {
+      "name": "Superman: Brainiac",
+      "aliases": [
+        "Brainiac"
+      ],
+      "clue": "Superman",
+      "years": "2008"
+    },
+    {
+      "name": "Superman: Entre a Foice e o Martelo",
+      "aliases": [
+        "Superman: Red Son",
+        "Entre a Foice e o Martelo"
+      ],
+      "clue": "Superman / Elseworlds",
+      "years": "2003"
+    },
+    {
+      "name": "Superman: Legado das Estrelas",
+      "aliases": [
+        "Superman: Birthright"
+      ],
+      "clue": "Superman",
+      "years": "2003"
+    },
+    {
+      "name": "Superman: O Que Aconteceu ao Homem de Aço?",
+      "aliases": [
+        "Whatever Happened to the Man of Tomorrow?"
+      ],
+      "clue": "Superman",
+      "years": "1986"
+    },
+    {
+      "name": "Superman: Paz na Terra",
+      "aliases": [
+        "Superman: Peace on Earth"
+      ],
+      "clue": "Superman",
+      "years": "1998"
+    },
+    {
+      "name": "Superman/Batman: Inimigos Públicos",
+      "aliases": [
+        "Public Enemies"
+      ],
+      "clue": "Superman / Batman",
+      "years": "2003"
+    },
+    {
+      "name": "Terra de Ninguém",
+      "aliases": [
+        "No Man's Land"
+      ],
+      "clue": "Batman",
+      "years": "1999"
+    },
+    {
+      "name": "Terror de Trigon",
+      "aliases": [
+        "The Terror of Trigon"
+      ],
+      "clue": "Novos Titãs",
+      "years": "1984"
+    },
+    {
+      "name": "Trindade",
+      "aliases": [
+        "Trinity"
+      ],
+      "clue": "Superman / Batman / Mulher-Maravilha",
+      "years": "2008"
+    },
+    {
+      "name": "Um Conto de Batman: Xamã",
+      "aliases": [
+        "Batman: Shaman"
+      ],
+      "clue": "Batman",
+      "years": "1989"
+    },
+    {
+      "name": "Um Lugar Solitário para Morrer",
+      "aliases": [
+        "A Lonely Place of Dying"
+      ],
+      "clue": "Batman",
+      "years": "1989"
+    },
+    {
+      "name": "Um Milhão",
+      "aliases": [
+        "DC One Million"
+      ],
+      "clue": "Universo DC",
+      "years": "1998"
+    },
+    {
+      "name": "Vilania Eterna",
+      "aliases": [
+        "Forever Evil"
+      ],
+      "clue": "Universo DC",
+      "years": "2013"
+    },
+    {
+      "name": "Vilões Unidos",
+      "aliases": [
+        "Villains United"
+      ],
+      "clue": "Universo DC",
+      "years": "2005"
+    },
+    {
+      "name": "Watchmen",
+      "clue": "Watchmen / DC",
+      "years": "1986"
+    },
+    {
+      "name": "52",
+      "clue": "Universo DC",
+      "years": "2006"
+    },
+    {
+      "name": "Batman: O Filho do Demônio",
+      "aliases": [
+        "Son of the Demon"
+      ],
+      "clue": "Batman",
+      "years": "1987"
+    },
+    {
+      "name": "Contágio",
+      "aliases": [
+        "Batman: Contagion",
+        "Contagion"
+      ],
+      "clue": "Batman",
+      "years": "1996"
+    },
+    {
+      "name": "Terremoto",
+      "aliases": [
+        "Batman: Cataclysm",
+        "Cataclysm"
+      ],
+      "clue": "Batman",
+      "years": "1998"
+    },
+    {
+      "name": "Legado",
+      "aliases": [
+        "Batman: Legacy"
+      ],
+      "clue": "Batman",
+      "years": "1996"
+    },
+    {
+      "name": "O Que Aconteceu ao Cruzado de Capa?",
+      "aliases": [
+        "Whatever Happened to the Caped Crusader?"
+      ],
+      "clue": "Batman",
+      "years": "2009"
+    },
+    {
+      "name": "Liga da Justiça: Guerra da Trindade",
+      "aliases": [
+        "Trinity War"
+      ],
+      "clue": "Liga da Justiça",
+      "years": "2013"
+    },
+    {
+      "name": "Batman: Gotham em Chamas",
+      "aliases": [
+        "Gotham by Gaslight",
+        "Um Conto de Batman: Gotham 1889"
+      ],
+      "clue": "Batman / Elseworlds",
+      "years": "1989"
+    },
+    {
+      "name": "Arqueiro Verde: Os Caçadores",
+      "aliases": [
+        "The Longbow Hunters"
+      ],
+      "clue": "Arqueiro Verde",
+      "years": "1987"
+    },
+    {
+      "name": "Arqueiro Verde: Ano Um",
+      "aliases": [
+        "Green Arrow: Year One"
+      ],
+      "clue": "Arqueiro Verde",
+      "years": "2007"
+    },
+    {
+      "name": "Aquaman: O Abismo",
+      "aliases": [
+        "Aquaman: The Trench"
+      ],
+      "clue": "Aquaman",
+      "years": "2011"
+    },
+    {
+      "name": "Superman: Identidade Secreta",
+      "aliases": [
+        "Superman: Secret Identity"
+      ],
+      "clue": "Superman / Elseworlds",
+      "years": "2004"
+    },
+    {
+      "name": "Superman: O Homem que Tinha Tudo",
+      "aliases": [
+        "For the Man Who Has Everything"
+      ],
+      "clue": "Superman",
+      "years": "1985"
+    },
+    {
+      "name": "Mulher-Maravilha: Terra Morta",
+      "aliases": [
+        "Wonder Woman: Dead Earth"
+      ],
+      "clue": "Mulher-Maravilha / Black Label",
+      "years": "2019"
+    },
+    {
+      "name": "Senhor Milagre",
+      "aliases": [
+        "Mister Miracle"
+      ],
+      "clue": "Quarto Mundo",
+      "years": "2017"
+    },
+    {
+      "name": "Os Novos Titãs: Quem é Donna Troy?",
+      "aliases": [
+        "Who Is Donna Troy?"
+      ],
+      "clue": "Novos Titãs",
+      "years": "1984"
+    },
+    {
+      "name": "A Guerra de Imperiex",
+      "aliases": [
+        "Our Worlds at War",
+        "Nossos Mundos em Guerra"
+      ],
+      "clue": "Universo DC / Superman",
+      "years": "2001"
+    }
+  ]
+}

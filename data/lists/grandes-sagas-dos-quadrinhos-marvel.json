@@ -1,0 +1,1253 @@
+{
+  "slug": "grandes-sagas-dos-quadrinhos-marvel",
+  "title": "Grandes sagas dos quadrinhos Marvel",
+  "category": "Quadrinhos",
+  "subcategory": "Marvel Comics",
+  "language": "pt",
+  "clueLabel": "Núcleo",
+  "yearsLabel": "Ano",
+  "description": "Grandes eventos, crossovers e arcos clássicos das histórias em quadrinhos da Marvel.",
+  "tags": [
+    "marvel",
+    "quadrinhos",
+    "sagas",
+    "hqs",
+    "super-herois"
+  ],
+  "items": [
+    {
+      "name": "A Caçada ao Professor X",
+      "aliases": [
+        "The Hunt for Professor X"
+      ],
+      "clue": "X-Men",
+      "years": "1999"
+    },
+    {
+      "name": "A Canção do Carrasco",
+      "aliases": [
+        "X-Cutioner's Song"
+      ],
+      "clue": "X-Men",
+      "years": "1992"
+    },
+    {
+      "name": "A Conspiração do Clone",
+      "aliases": [
+        "The Clone Conspiracy",
+        "Dead No More"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2016"
+    },
+    {
+      "name": "A Cruzada do Infinito",
+      "aliases": [
+        "The Infinity Crusade"
+      ],
+      "clue": "Universo Marvel",
+      "years": "1993"
+    },
+    {
+      "name": "A Era de Apocalipse",
+      "aliases": [
+        "Age of Apocalypse"
+      ],
+      "clue": "X-Men",
+      "years": "1995"
+    },
+    {
+      "name": "A Era de Ultron",
+      "aliases": [
+        "Age of Ultron"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2013"
+    },
+    {
+      "name": "A Essência do Medo",
+      "aliases": [
+        "Fear Itself"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2011"
+    },
+    {
+      "name": "A Guerra Kree-Skrull",
+      "aliases": [
+        "The Kree-Skrull War"
+      ],
+      "clue": "Vingadores",
+      "years": "1971"
+    },
+    {
+      "name": "A Ilha das Aranhas",
+      "aliases": [
+        "Spider-Island"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2011"
+    },
+    {
+      "name": "A Morte da Capitã Marvel",
+      "aliases": [
+        "The Death of Captain Marvel"
+      ],
+      "clue": "Cósmico",
+      "years": "1982"
+    },
+    {
+      "name": "A Morte de Jean DeWolff",
+      "aliases": [
+        "The Death of Jean DeWolff"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "1985"
+    },
+    {
+      "name": "A Morte do Capitão América",
+      "aliases": [
+        "The Death of Captain America"
+      ],
+      "clue": "Capitão América",
+      "years": "2007"
+    },
+    {
+      "name": "A Morte dos Stacy",
+      "aliases": [
+        "The Night Gwen Stacy Died"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "1973"
+    },
+    {
+      "name": "A Queda de Murdock",
+      "aliases": [
+        "Born Again"
+      ],
+      "clue": "Demolidor",
+      "years": "1986"
+    },
+    {
+      "name": "A Queda dos Mutantes",
+      "aliases": [
+        "The Fall of the Mutants"
+      ],
+      "clue": "X-Men",
+      "years": "1988"
+    },
+    {
+      "name": "A Saga da Fênix",
+      "aliases": [
+        "The Phoenix Saga"
+      ],
+      "clue": "X-Men",
+      "years": "1977"
+    },
+    {
+      "name": "A Saga da Fênix Negra",
+      "aliases": [
+        "The Dark Phoenix Saga"
+      ],
+      "clue": "X-Men",
+      "years": "1980"
+    },
+    {
+      "name": "A Saga da Ninhada",
+      "aliases": [
+        "The Brood Saga"
+      ],
+      "clue": "X-Men",
+      "years": "1982"
+    },
+    {
+      "name": "A Saga de Korvac",
+      "aliases": [
+        "The Korvac Saga"
+      ],
+      "clue": "Vingadores",
+      "years": "1978"
+    },
+    {
+      "name": "A Saga do Clone",
+      "aliases": [
+        "The Clone Saga"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "1994"
+    },
+    {
+      "name": "A Saga do Traje Negro",
+      "aliases": [
+        "Alien Costume Saga",
+        "The Symbiote Saga"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "1984"
+    },
+    {
+      "name": "A Última Caçada de Kraven",
+      "aliases": [
+        "Kraven's Last Hunt"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "1987"
+    },
+    {
+      "name": "Aniquilação",
+      "aliases": [
+        "Annihilation"
+      ],
+      "clue": "Cósmico",
+      "years": "2006"
+    },
+    {
+      "name": "Aniquilação: A Conquista",
+      "aliases": [
+        "Annihilation: Conquest"
+      ],
+      "clue": "Cósmico",
+      "years": "2007"
+    },
+    {
+      "name": "Apocalipse: Os Doze",
+      "aliases": [
+        "Apocalypse: The Twelve"
+      ],
+      "clue": "X-Men",
+      "years": "1999"
+    },
+    {
+      "name": "Aranhagedom",
+      "aliases": [
+        "Spider-Geddon"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2018"
+    },
+    {
+      "name": "Aranhaverso",
+      "aliases": [
+        "Spider-Verse"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2014"
+    },
+    {
+      "name": "Arma X",
+      "aliases": [
+        "Weapon X"
+      ],
+      "clue": "Wolverine",
+      "years": "1991"
+    },
+    {
+      "name": "Atos de Vingança",
+      "aliases": [
+        "Acts of Vengeance"
+      ],
+      "clue": "Universo Marvel",
+      "years": "1989"
+    },
+    {
+      "name": "Atrações Fatais",
+      "aliases": [
+        "Fatal Attractions"
+      ],
+      "clue": "X-Men",
+      "years": "1993"
+    },
+    {
+      "name": "A.X.E.: Dia do Julgamento",
+      "aliases": [
+        "A.X.E.: Judgment Day",
+        "Judgment Day"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2022"
+    },
+    {
+      "name": "Batalha do Átomo",
+      "aliases": [
+        "Battle of the Atom"
+      ],
+      "clue": "X-Men",
+      "years": "2013"
+    },
+    {
+      "name": "Carniça Total",
+      "aliases": [
+        "Absolute Carnage"
+      ],
+      "clue": "Venom / Homem-Aranha",
+      "years": "2019"
+    },
+    {
+      "name": "Carnificina Máxima",
+      "aliases": [
+        "Maximum Carnage"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "1993"
+    },
+    {
+      "name": "Cerco",
+      "aliases": [
+        "Siege"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2010"
+    },
+    {
+      "name": "Cisma",
+      "aliases": [
+        "X-Men: Schism",
+        "Schism"
+      ],
+      "clue": "X-Men",
+      "years": "2011"
+    },
+    {
+      "name": "Complexo de Messias",
+      "aliases": [
+        "Messiah Complex"
+      ],
+      "clue": "X-Men",
+      "years": "2007"
+    },
+    {
+      "name": "Contagem Regressiva para o Infinito",
+      "aliases": [
+        "Infinity Countdown"
+      ],
+      "clue": "Cósmico",
+      "years": "2018"
+    },
+    {
+      "name": "Cruzada das Crianças",
+      "aliases": [
+        "Avengers: The Children's Crusade"
+      ],
+      "clue": "Jovens Vingadores",
+      "years": "2010"
+    },
+    {
+      "name": "Demolidor: Amarelo",
+      "aliases": [
+        "Daredevil: Yellow"
+      ],
+      "clue": "Demolidor",
+      "years": "2001"
+    },
+    {
+      "name": "Demolidor: Diabo da Guarda",
+      "aliases": [
+        "Daredevil: Guardian Devil",
+        "Diabo da Guarda"
+      ],
+      "clue": "Demolidor",
+      "years": "1998"
+    },
+    {
+      "name": "Demolidor: Fim dos Dias",
+      "aliases": [
+        "Daredevil: End of Days"
+      ],
+      "clue": "Demolidor",
+      "years": "2012"
+    },
+    {
+      "name": "Demolidor: O Homem Sem Medo",
+      "aliases": [
+        "Daredevil: The Man Without Fear"
+      ],
+      "clue": "Demolidor",
+      "years": "1993"
+    },
+    {
+      "name": "Desafio Infinito",
+      "aliases": [
+        "The Infinity Gauntlet",
+        "Infinity Gauntlet"
+      ],
+      "clue": "Universo Marvel",
+      "years": "1991"
+    },
+    {
+      "name": "Deus Ama, o Homem Mata",
+      "aliases": [
+        "God Loves, Man Kills"
+      ],
+      "clue": "X-Men",
+      "years": "1982"
+    },
+    {
+      "name": "Dias de um Futuro Esquecido",
+      "aliases": [
+        "Days of Future Past"
+      ],
+      "clue": "X-Men",
+      "years": "1981"
+    },
+    {
+      "name": "Dinastia M",
+      "aliases": [
+        "House of M"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2005"
+    },
+    {
+      "name": "Dinastia X / Potências de X",
+      "aliases": [
+        "House of X",
+        "Powers of X",
+        "HoX/PoX"
+      ],
+      "clue": "X-Men",
+      "years": "2019"
+    },
+    {
+      "name": "Dizimação",
+      "aliases": [
+        "Decimation"
+      ],
+      "clue": "X-Men",
+      "years": "2005"
+    },
+    {
+      "name": "E de Extinção",
+      "aliases": [
+        "E Is for Extinction"
+      ],
+      "clue": "X-Men",
+      "years": "2001"
+    },
+    {
+      "name": "Empyre",
+      "clue": "Universo Marvel",
+      "years": "2020"
+    },
+    {
+      "name": "Era Heroica",
+      "aliases": [
+        "Heroic Age"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2010"
+    },
+    {
+      "name": "Eu, Wolverine",
+      "aliases": [
+        "Wolverine (Claremont/Miller)"
+      ],
+      "clue": "Wolverine",
+      "years": "1982"
+    },
+    {
+      "name": "Futuro Imperfeito",
+      "aliases": [
+        "Future Imperfect"
+      ],
+      "clue": "Hulk",
+      "years": "1992"
+    },
+    {
+      "name": "Guerra Civil",
+      "aliases": [
+        "Civil War"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2006"
+    },
+    {
+      "name": "Guerra Civil II",
+      "aliases": [
+        "Civil War II"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2016"
+    },
+    {
+      "name": "Guerra das Armaduras",
+      "aliases": [
+        "Armor Wars"
+      ],
+      "clue": "Homem de Ferro",
+      "years": "1987"
+    },
+    {
+      "name": "Guerra de Gangues",
+      "aliases": [
+        "Gang War"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2023"
+    },
+    {
+      "name": "Guerra de Reis",
+      "aliases": [
+        "War of Kings"
+      ],
+      "clue": "Cósmico",
+      "years": "2009"
+    },
+    {
+      "name": "Guerra do Infinito",
+      "aliases": [
+        "The Infinity War",
+        "Infinity War"
+      ],
+      "clue": "Universo Marvel",
+      "years": "1992"
+    },
+    {
+      "name": "Guerra dos Reinos",
+      "aliases": [
+        "War of the Realms"
+      ],
+      "clue": "Thor / Universo Marvel",
+      "years": "2019"
+    },
+    {
+      "name": "Guerra Evolutiva",
+      "aliases": [
+        "The Evolutionary War"
+      ],
+      "clue": "Universo Marvel",
+      "years": "1988"
+    },
+    {
+      "name": "Guerra Messias",
+      "aliases": [
+        "Messiah War"
+      ],
+      "clue": "X-Men / X-Force",
+      "years": "2009"
+    },
+    {
+      "name": "Guerra Mundial Hulk",
+      "aliases": [
+        "World War Hulk",
+        "Hulk Contra o Mundo"
+      ],
+      "clue": "Hulk / Universo Marvel",
+      "years": "2007"
+    },
+    {
+      "name": "Guerra Secreta",
+      "aliases": [
+        "Secret War"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2004"
+    },
+    {
+      "name": "Guerras do Infinito",
+      "aliases": [
+        "Infinity Wars"
+      ],
+      "clue": "Cósmico",
+      "years": "2018"
+    },
+    {
+      "name": "Guerras Secretas",
+      "aliases": [
+        "Secret Wars"
+      ],
+      "clue": "Universo Marvel",
+      "years": "1984"
+    },
+    {
+      "name": "Guerras Secretas (2015)",
+      "aliases": [
+        "Secret Wars (2015)"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2015"
+    },
+    {
+      "name": "Guerras Secretas II",
+      "aliases": [
+        "Secret Wars II"
+      ],
+      "clue": "Universo Marvel",
+      "years": "1985"
+    },
+    {
+      "name": "Homem-Aranha: Azul",
+      "aliases": [
+        "Spider-Man: Blue"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2002"
+    },
+    {
+      "name": "Homem-Aranha: De Volta ao Preto",
+      "aliases": [
+        "Back in Black"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2007"
+    },
+    {
+      "name": "Homem-Aranha: História de Vida",
+      "aliases": [
+        "Spider-Man: Life Story"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2019"
+    },
+    {
+      "name": "Homem-Aranha: O Outro",
+      "aliases": [
+        "The Other"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2005"
+    },
+    {
+      "name": "Homem-Aranha: Reign",
+      "aliases": [
+        "Spider-Man: Reign"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2006"
+    },
+    {
+      "name": "Homem-Aranha Superior",
+      "aliases": [
+        "Superior Spider-Man"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2013"
+    },
+    {
+      "name": "Homem de Ferro: Extremis",
+      "aliases": [
+        "Extremis"
+      ],
+      "clue": "Homem de Ferro",
+      "years": "2005"
+    },
+    {
+      "name": "Homem de Ferro: O Demônio na Garrafa",
+      "aliases": [
+        "Demon in a Bottle"
+      ],
+      "clue": "Homem de Ferro",
+      "years": "1979"
+    },
+    {
+      "name": "Hulk: Cinza",
+      "aliases": [
+        "Hulk: Gray"
+      ],
+      "clue": "Hulk",
+      "years": "2003"
+    },
+    {
+      "name": "Hulk Imortal",
+      "aliases": [
+        "The Immortal Hulk"
+      ],
+      "clue": "Hulk",
+      "years": "2018"
+    },
+    {
+      "name": "Império Secreto",
+      "aliases": [
+        "Secret Empire"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2017"
+    },
+    {
+      "name": "Infinito",
+      "aliases": [
+        "Infinity"
+      ],
+      "clue": "Vingadores / Universo Marvel",
+      "years": "2013"
+    },
+    {
+      "name": "Inferno",
+      "aliases": [
+        "X-Men: Inferno"
+      ],
+      "clue": "X-Men",
+      "years": "1989"
+    },
+    {
+      "name": "Inferno (2021)",
+      "aliases": [
+        "Inferno (Hickman)"
+      ],
+      "clue": "X-Men",
+      "years": "2021"
+    },
+    {
+      "name": "Inumanos vs. X-Men",
+      "aliases": [
+        "IvX",
+        "Inhumans vs. X-Men"
+      ],
+      "clue": "X-Men / Inumanos",
+      "years": "2016"
+    },
+    {
+      "name": "Invasão Secreta",
+      "aliases": [
+        "Secret Invasion"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2008"
+    },
+    {
+      "name": "Justiceiro: Bem-Vindo de Volta, Frank",
+      "aliases": [
+        "Welcome Back, Frank"
+      ],
+      "clue": "Justiceiro",
+      "years": "2000"
+    },
+    {
+      "name": "Marvel 1602",
+      "aliases": [
+        "1602"
+      ],
+      "clue": "Universo Alternativo",
+      "years": "2003"
+    },
+    {
+      "name": "Marvels",
+      "clue": "Universo Marvel",
+      "years": "1994"
+    },
+    {
+      "name": "Massacre",
+      "aliases": [
+        "Onslaught"
+      ],
+      "clue": "Universo Marvel / X-Men",
+      "years": "1996"
+    },
+    {
+      "name": "Massacre de Mutantes",
+      "aliases": [
+        "Mutant Massacre"
+      ],
+      "clue": "X-Men",
+      "years": "1986"
+    },
+    {
+      "name": "O Carniceiro dos Deuses",
+      "aliases": [
+        "The God Butcher",
+        "Thor: God of Thunder"
+      ],
+      "clue": "Thor",
+      "years": "2012"
+    },
+    {
+      "name": "O Julgamento do Sr. Fantástico",
+      "aliases": [
+        "The Trial of Reed Richards"
+      ],
+      "clue": "Quarteto Fantástico",
+      "years": "1984"
+    },
+    {
+      "name": "O Nascimento de Venom",
+      "aliases": [
+        "Birth of Venom"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "1988"
+    },
+    {
+      "name": "O Rei de Preto",
+      "aliases": [
+        "King in Black"
+      ],
+      "clue": "Venom / Universo Marvel",
+      "years": "2020"
+    },
+    {
+      "name": "O Soldado Invernal",
+      "aliases": [
+        "Winter Soldier",
+        "Capitão América: O Soldado Invernal"
+      ],
+      "clue": "Capitão América",
+      "years": "2005"
+    },
+    {
+      "name": "O Tempo se Esgota",
+      "aliases": [
+        "Time Runs Out"
+      ],
+      "clue": "Vingadores",
+      "years": "2014"
+    },
+    {
+      "name": "O Velho Logan",
+      "aliases": [
+        "Old Man Logan"
+      ],
+      "clue": "Wolverine",
+      "years": "2008"
+    },
+    {
+      "name": "Operação: Tolerância Zero",
+      "aliases": [
+        "Operation: Zero Tolerance"
+      ],
+      "clue": "X-Men",
+      "years": "1997"
+    },
+    {
+      "name": "Pecado Original",
+      "aliases": [
+        "Original Sin"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2014"
+    },
+    {
+      "name": "Planeta Hulk",
+      "aliases": [
+        "Planet Hulk"
+      ],
+      "clue": "Hulk",
+      "years": "2006"
+    },
+    {
+      "name": "Programa de Extermínio",
+      "aliases": [
+        "X-Tinction Agenda"
+      ],
+      "clue": "X-Men",
+      "years": "1990"
+    },
+    {
+      "name": "Queda de X",
+      "aliases": [
+        "Fall of X"
+      ],
+      "clue": "X-Men",
+      "years": "2023"
+    },
+    {
+      "name": "Quarteto Fantástico: A Trilogia de Galactus",
+      "aliases": [
+        "The Galactus Trilogy",
+        "A Chegada de Galactus"
+      ],
+      "clue": "Quarteto Fantástico",
+      "years": "1966"
+    },
+    {
+      "name": "Quarteto Fantástico: Resolva Tudo",
+      "aliases": [
+        "Solve Everything"
+      ],
+      "clue": "Quarteto Fantástico",
+      "years": "2009"
+    },
+    {
+      "name": "Reinado do Demônio",
+      "aliases": [
+        "Devil's Reign"
+      ],
+      "clue": "Demolidor / Universo Marvel",
+      "years": "2021"
+    },
+    {
+      "name": "Reinado Sombrio",
+      "aliases": [
+        "Dark Reign"
+      ],
+      "clue": "Universo Marvel",
+      "years": "2008"
+    },
+    {
+      "name": "Reino dos Reis",
+      "aliases": [
+        "Realm of Kings"
+      ],
+      "clue": "Cósmico",
+      "years": "2009"
+    },
+    {
+      "name": "Segundo Advento",
+      "aliases": [
+        "Second Coming"
+      ],
+      "clue": "X-Men",
+      "years": "2010"
+    },
+    {
+      "name": "Terra X",
+      "aliases": [
+        "Earth X"
+      ],
+      "clue": "Universo Alternativo",
+      "years": "1999"
+    },
+    {
+      "name": "Thor: A Saga de Surtur",
+      "aliases": [
+        "The Surtur Saga"
+      ],
+      "clue": "Thor",
+      "years": "1984"
+    },
+    {
+      "name": "Thor: A Balada de Bill Raio Beta",
+      "aliases": [
+        "The Ballad of Beta Ray Bill"
+      ],
+      "clue": "Thor",
+      "years": "1983"
+    },
+    {
+      "name": "Thor: Ragnarok (Os Vingadores: A Queda)",
+      "aliases": [
+        "Thor: Disassembled"
+      ],
+      "clue": "Thor",
+      "years": "2004"
+    },
+    {
+      "name": "Tormento",
+      "aliases": [
+        "Torment"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "1990"
+    },
+    {
+      "name": "Triunfo e Tormento",
+      "aliases": [
+        "Doctor Strange & Doctor Doom: Triumph and Torment"
+      ],
+      "clue": "Doutor Estranho / Destino",
+      "years": "1989"
+    },
+    {
+      "name": "Ultimato",
+      "aliases": [
+        "Ultimatum"
+      ],
+      "clue": "Universo Ultimate",
+      "years": "2008"
+    },
+    {
+      "name": "Um Dia a Mais",
+      "aliases": [
+        "One More Day"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2007"
+    },
+    {
+      "name": "Um Novo Dia",
+      "aliases": [
+        "Brand New Day"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2008"
+    },
+    {
+      "name": "Vingadores: A Queda",
+      "aliases": [
+        "Avengers Disassembled"
+      ],
+      "clue": "Vingadores",
+      "years": "2004"
+    },
+    {
+      "name": "Vingadores: A Saga de Kang",
+      "aliases": [
+        "The Kang Dynasty"
+      ],
+      "clue": "Vingadores",
+      "years": "2001"
+    },
+    {
+      "name": "Vingadores Eternamente",
+      "aliases": [
+        "Avengers Forever"
+      ],
+      "clue": "Vingadores",
+      "years": "1998"
+    },
+    {
+      "name": "Vingadores vs. X-Men",
+      "aliases": [
+        "Avengers vs. X-Men",
+        "AvX"
+      ],
+      "clue": "Vingadores / X-Men",
+      "years": "2012"
+    },
+    {
+      "name": "X de Espadas",
+      "aliases": [
+        "X of Swords"
+      ],
+      "clue": "X-Men",
+      "years": "2020"
+    },
+    {
+      "name": "X-Men: Aliança Falange",
+      "aliases": [
+        "Phalanx Covenant"
+      ],
+      "clue": "X-Men",
+      "years": "1994"
+    },
+    {
+      "name": "X-Men: Gênese Mortal",
+      "aliases": [
+        "X-Men: Deadly Genesis"
+      ],
+      "clue": "X-Men",
+      "years": "2005"
+    },
+    {
+      "name": "X-Men: Legião",
+      "aliases": [
+        "Legion Quest"
+      ],
+      "clue": "X-Men",
+      "years": "1995"
+    },
+    {
+      "name": "X-Men: Revolta no Instituto Xavier",
+      "aliases": [
+        "Riot at Xavier's"
+      ],
+      "clue": "X-Men",
+      "years": "2003"
+    },
+    {
+      "name": "X-Men: Segunda Gênese",
+      "aliases": [
+        "Giant-Size X-Men",
+        "Second Genesis"
+      ],
+      "clue": "X-Men",
+      "years": "1975"
+    },
+    {
+      "name": "Zumbis Marvel",
+      "aliases": [
+        "Marvel Zombies"
+      ],
+      "clue": "Universo Alternativo",
+      "years": "2005"
+    },
+    {
+      "name": "Homem-Aranha: Se Este For o Meu Destino",
+      "aliases": [
+        "If This Be My Destiny...!"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "1965"
+    },
+    {
+      "name": "Homem-Aranha: Nada Pode Deter o Fanático",
+      "aliases": [
+        "Nothing Can Stop the Juggernaut!"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "1982"
+    },
+    {
+      "name": "Demolidor: Decálogo",
+      "aliases": [
+        "Decalogue"
+      ],
+      "clue": "Demolidor",
+      "years": "2005"
+    },
+    {
+      "name": "Demolidor: O Diabo no Bloco D",
+      "aliases": [
+        "The Devil in Cell-Block D"
+      ],
+      "clue": "Demolidor",
+      "years": "2006"
+    },
+    {
+      "name": "Vingadores: Sob Cerco",
+      "aliases": [
+        "Under Siege"
+      ],
+      "clue": "Vingadores",
+      "years": "1986"
+    },
+    {
+      "name": "Vingadores: Operação Tempestade Galáctica",
+      "aliases": [
+        "Operation: Galactic Storm"
+      ],
+      "clue": "Vingadores / Cósmico",
+      "years": "1992"
+    },
+    {
+      "name": "Vingadores: A Guerra de Ultron",
+      "aliases": [
+        "Ultron Unlimited"
+      ],
+      "clue": "Vingadores",
+      "years": "1999"
+    },
+    {
+      "name": "Novos Vingadores: Motim",
+      "aliases": [
+        "Breakout"
+      ],
+      "clue": "Vingadores",
+      "years": "2004"
+    },
+    {
+      "name": "Wolverine: Inimigo do Estado",
+      "aliases": [
+        "Enemy of the State"
+      ],
+      "clue": "Wolverine",
+      "years": "2004"
+    },
+    {
+      "name": "X-Men: Nação X",
+      "aliases": [
+        "Nation X"
+      ],
+      "clue": "X-Men",
+      "years": "2009"
+    },
+    {
+      "name": "X-Men: O Julgamento de Magneto",
+      "aliases": [
+        "The Trial of Magneto"
+      ],
+      "clue": "X-Men",
+      "years": "1985"
+    },
+    {
+      "name": "X-Men: Véspera de Destruição",
+      "aliases": [
+        "Eve of Destruction"
+      ],
+      "clue": "X-Men",
+      "years": "2001"
+    },
+    {
+      "name": "Guardiões da Galáxia: A Imperativa Thanos",
+      "aliases": [
+        "The Thanos Imperative"
+      ],
+      "clue": "Cósmico",
+      "years": "2010"
+    },
+    {
+      "name": "Thanos Vence",
+      "aliases": [
+        "Thanos Wins"
+      ],
+      "clue": "Cósmico",
+      "years": "2017"
+    },
+    {
+      "name": "Surfista Prateado: Parábola",
+      "aliases": [
+        "Silver Surfer: Parable"
+      ],
+      "clue": "Cósmico",
+      "years": "1988"
+    },
+    {
+      "name": "Surfista Prateado: Réquiem",
+      "aliases": [
+        "Silver Surfer: Requiem"
+      ],
+      "clue": "Cósmico",
+      "years": "2007"
+    },
+    {
+      "name": "Doutor Estranho: O Juramento",
+      "aliases": [
+        "Doctor Strange: The Oath"
+      ],
+      "clue": "Doutor Estranho",
+      "years": "2006"
+    },
+    {
+      "name": "Pantera Negra: Uma Nação Sob Nossos Pés",
+      "aliases": [
+        "A Nation Under Our Feet"
+      ],
+      "clue": "Pantera Negra",
+      "years": "2016"
+    },
+    {
+      "name": "Pantera Negra: A Ira do Pantera",
+      "aliases": [
+        "Panther's Rage"
+      ],
+      "clue": "Pantera Negra",
+      "years": "1973"
+    },
+    {
+      "name": "Gavião Arqueiro: Minha Vida Como Uma Arma",
+      "aliases": [
+        "My Life as a Weapon"
+      ],
+      "clue": "Gavião Arqueiro",
+      "years": "2012"
+    },
+    {
+      "name": "Visão: Pouco Pior que um Homem",
+      "aliases": [
+        "Little Worse Than a Man"
+      ],
+      "clue": "Visão",
+      "years": "2015"
+    },
+    {
+      "name": "A Morte do Doutor Estranho",
+      "aliases": [
+        "The Death of Doctor Strange"
+      ],
+      "clue": "Doutor Estranho",
+      "years": "2021"
+    },
+    {
+      "name": "X-Force: Anjo Negro",
+      "aliases": [
+        "The Dark Angel Saga"
+      ],
+      "clue": "X-Force",
+      "years": "2011"
+    },
+    {
+      "name": "Quarteto Fantástico: Três",
+      "aliases": [
+        "Fantastic Four: Three"
+      ],
+      "clue": "Quarteto Fantástico",
+      "years": "2010"
+    },
+    {
+      "name": "Homem-Aranha: O Último Desejo",
+      "aliases": [
+        "Dying Wish"
+      ],
+      "clue": "Homem-Aranha",
+      "years": "2012"
+    }
+  ]
+}

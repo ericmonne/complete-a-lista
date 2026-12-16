@@ -1,0 +1,1343 @@
+{
+  "slug": "200-animes",
+  "title": "Animes",
+  "category": "Anime e Mangá",
+  "language": "pt",
+  "clueLabel": "Demografia / Formato",
+  "yearsLabel": "Ano",
+  "description": "Séries, fases marcantes e filmes clássicos da história da animação japonesa.",
+  "tags": [
+    "animes",
+    "animacao",
+    "cultura pop",
+    "japao",
+    "series"
+  ],
+  "items": [
+    {
+      "name": "A Viagem de Chihiro",
+      "aliases": [
+        "Spirited Away",
+        "Sen to Chihiro no Kamikakushi"
+      ],
+      "clue": "Filme",
+      "years": "2001"
+    },
+    {
+      "name": "A Voz do Silêncio",
+      "aliases": [
+        "Koe no Katachi",
+        "A Silent Voice"
+      ],
+      "clue": "Filme",
+      "years": "2016"
+    },
+    {
+      "name": "Aggretsuko",
+      "aliases": [
+        "Aggressive Retsuko"
+      ],
+      "clue": "Original / ONA",
+      "years": "2018"
+    },
+    {
+      "name": "Akame ga Kill!",
+      "clue": "Shonen",
+      "years": "2014"
+    },
+    {
+      "name": "Akira",
+      "clue": "Filme",
+      "years": "1988"
+    },
+    {
+      "name": "Angel Beats!",
+      "clue": "Original / Drama",
+      "years": "2010"
+    },
+    {
+      "name": "Anohana",
+      "aliases": [
+        "Ano Hi Mita Hana no Namae o Bokutachi wa Mada Shiranai"
+      ],
+      "clue": "Original / Drama",
+      "years": "2011"
+    },
+    {
+      "name": "Ao no Exorcist",
+      "aliases": [
+        "Blue Exorcist"
+      ],
+      "clue": "Shonen",
+      "years": "2011"
+    },
+    {
+      "name": "Assassination Classroom",
+      "aliases": [
+        "Ansatsu Kyoushitsu"
+      ],
+      "clue": "Shonen",
+      "years": "2015"
+    },
+    {
+      "name": "Astro Boy",
+      "aliases": [
+        "Tetsuwan Atom"
+      ],
+      "clue": "Shonen / Clássico",
+      "years": "1963"
+    },
+    {
+      "name": "Attack on Titan",
+      "aliases": [
+        "Shingeki no Kyojin",
+        "Ataque dos Titãs"
+      ],
+      "clue": "Shonen",
+      "years": "2013"
+    },
+    {
+      "name": "Baki",
+      "aliases": [
+        "Grappler Baki"
+      ],
+      "clue": "Shonen",
+      "years": "2001"
+    },
+    {
+      "name": "Bakuman",
+      "clue": "Shonen",
+      "years": "2010"
+    },
+    {
+      "name": "Banana Fish",
+      "clue": "Shojo",
+      "years": "2018"
+    },
+    {
+      "name": "Beastars",
+      "clue": "Shonen",
+      "years": "2019"
+    },
+    {
+      "name": "Berserk",
+      "aliases": [
+        "Kenpuu Denki Berserk"
+      ],
+      "clue": "Seinen",
+      "years": "1997"
+    },
+    {
+      "name": "Black Butler",
+      "aliases": [
+        "Kuroshitsuji"
+      ],
+      "clue": "Shonen",
+      "years": "2008"
+    },
+    {
+      "name": "Black Clover",
+      "clue": "Shonen",
+      "years": "2017"
+    },
+    {
+      "name": "Black Lagoon",
+      "clue": "Seinen",
+      "years": "2006"
+    },
+    {
+      "name": "Bleach",
+      "clue": "Shonen",
+      "years": "2004"
+    },
+    {
+      "name": "Bleach: Thousand-Year Blood War",
+      "aliases": [
+        "Bleach Sennen Kessen-hen"
+      ],
+      "clue": "Shonen",
+      "years": "2022"
+    },
+    {
+      "name": "Blue Lock",
+      "clue": "Shonen",
+      "years": "2022"
+    },
+    {
+      "name": "Bocchi the Rock!",
+      "clue": "Seinen",
+      "years": "2022"
+    },
+    {
+      "name": "Boku no Hero Academia",
+      "aliases": [
+        "My Hero Academia"
+      ],
+      "clue": "Shonen",
+      "years": "2016"
+    },
+    {
+      "name": "Boruto: Naruto Next Generations",
+      "aliases": [
+        "Boruto"
+      ],
+      "clue": "Shonen",
+      "years": "2017"
+    },
+    {
+      "name": "Bungou Stray Dogs",
+      "aliases": [
+        "Bungo Stray Dogs"
+      ],
+      "clue": "Seinen",
+      "years": "2016"
+    },
+    {
+      "name": "Captain Tsubasa",
+      "aliases": [
+        "Super Campeões"
+      ],
+      "clue": "Shonen",
+      "years": "1983"
+    },
+    {
+      "name": "Castelo Animado",
+      "aliases": [
+        "O Castelo Animado",
+        "Howl's Moving Castle",
+        "Hauru no Ugoku Shiro"
+      ],
+      "clue": "Filme",
+      "years": "2004"
+    },
+    {
+      "name": "Chainsaw Man",
+      "clue": "Shonen",
+      "years": "2022"
+    },
+    {
+      "name": "Charlotte",
+      "clue": "Original / Drama",
+      "years": "2015"
+    },
+    {
+      "name": "Chobits",
+      "clue": "Seinen",
+      "years": "2002"
+    },
+    {
+      "name": "Clannad",
+      "clue": "Drama / Visual Novel",
+      "years": "2007"
+    },
+    {
+      "name": "Code Geass",
+      "aliases": [
+        "Code Geass: Lelouch of the Rebellion"
+      ],
+      "clue": "Original / Mecha",
+      "years": "2006"
+    },
+    {
+      "name": "Cowboy Bebop",
+      "clue": "Original / Ficção Científica",
+      "years": "1998"
+    },
+    {
+      "name": "Cyberpunk: Edgerunners",
+      "aliases": [
+        "Cyberpunk Mercenários"
+      ],
+      "clue": "Original / ONA",
+      "years": "2022"
+    },
+    {
+      "name": "Dandadan",
+      "aliases": [
+        "Dan Da Dan"
+      ],
+      "clue": "Shonen",
+      "years": "2024"
+    },
+    {
+      "name": "Darling in the Franxx",
+      "clue": "Original / Mecha",
+      "years": "2018"
+    },
+    {
+      "name": "Death Note",
+      "clue": "Shonen",
+      "years": "2006"
+    },
+    {
+      "name": "Death Parade",
+      "clue": "Original / Suspense",
+      "years": "2015"
+    },
+    {
+      "name": "Demon Slayer",
+      "aliases": [
+        "Kimetsu no Yaiba"
+      ],
+      "clue": "Shonen",
+      "years": "2019"
+    },
+    {
+      "name": "Detective Conan",
+      "aliases": [
+        "Case Closed",
+        "Meitantei Conan"
+      ],
+      "clue": "Shonen",
+      "years": "1996"
+    },
+    {
+      "name": "Devilman Crybaby",
+      "clue": "ONA / Seinen",
+      "years": "2018"
+    },
+    {
+      "name": "Digimon Adventure",
+      "aliases": [
+        "Digimon"
+      ],
+      "clue": "Kodomo / Aventura",
+      "years": "1999"
+    },
+    {
+      "name": "Digimon Adventure 02",
+      "clue": "Kodomo / Aventura",
+      "years": "2000"
+    },
+    {
+      "name": "Digimon Tamers",
+      "clue": "Kodomo / Aventura",
+      "years": "2001"
+    },
+    {
+      "name": "Doraemon",
+      "clue": "Kodomo",
+      "years": "1979"
+    },
+    {
+      "name": "Dororo",
+      "clue": "Shonen",
+      "years": "2019"
+    },
+    {
+      "name": "Dr. Stone",
+      "clue": "Shonen",
+      "years": "2019"
+    },
+    {
+      "name": "Dragon Ball",
+      "clue": "Shonen",
+      "years": "1986"
+    },
+    {
+      "name": "Dragon Ball GT",
+      "clue": "Shonen / Original",
+      "years": "1996"
+    },
+    {
+      "name": "Dragon Ball Super",
+      "clue": "Shonen",
+      "years": "2015"
+    },
+    {
+      "name": "Dragon Ball Z",
+      "aliases": [
+        "DBZ"
+      ],
+      "clue": "Shonen",
+      "years": "1989"
+    },
+    {
+      "name": "Dungeon Meshi",
+      "aliases": [
+        "Delicious in Dungeon"
+      ],
+      "clue": "Seinen",
+      "years": "2024"
+    },
+    {
+      "name": "Durarara!!",
+      "clue": "Light Novel",
+      "years": "2010"
+    },
+    {
+      "name": "Elfen Lied",
+      "clue": "Seinen",
+      "years": "2004"
+    },
+    {
+      "name": "Erased",
+      "aliases": [
+        "Boku dake ga Inai Machi"
+      ],
+      "clue": "Seinen",
+      "years": "2016"
+    },
+    {
+      "name": "Ergo Proxy",
+      "clue": "Original / Ficção Científica",
+      "years": "2006"
+    },
+    {
+      "name": "Eureka Seven",
+      "clue": "Original / Mecha",
+      "years": "2005"
+    },
+    {
+      "name": "Fairy Tail",
+      "clue": "Shonen",
+      "years": "2009"
+    },
+    {
+      "name": "Fate/stay night",
+      "clue": "Visual Novel / Ação",
+      "years": "2006"
+    },
+    {
+      "name": "Fate/Zero",
+      "clue": "Light Novel / Ação",
+      "years": "2011"
+    },
+    {
+      "name": "Fire Force",
+      "aliases": [
+        "Enen no Shouboutai"
+      ],
+      "clue": "Shonen",
+      "years": "2019"
+    },
+    {
+      "name": "FLCL",
+      "aliases": [
+        "Fooly Cooly"
+      ],
+      "clue": "Original / OVA",
+      "years": "2000"
+    },
+    {
+      "name": "Food Wars!",
+      "aliases": [
+        "Shokugeki no Soma"
+      ],
+      "clue": "Shonen",
+      "years": "2015"
+    },
+    {
+      "name": "Frieren e a Jornada para o Além",
+      "aliases": [
+        "Sousou no Frieren",
+        "Frieren: Beyond Journey's End"
+      ],
+      "clue": "Shonen",
+      "years": "2023"
+    },
+    {
+      "name": "Fruits Basket",
+      "clue": "Shojo",
+      "years": "2001"
+    },
+    {
+      "name": "Fullmetal Alchemist",
+      "aliases": [
+        "FMA"
+      ],
+      "clue": "Shonen",
+      "years": "2003"
+    },
+    {
+      "name": "Fullmetal Alchemist: Brotherhood",
+      "aliases": [
+        "FMAB"
+      ],
+      "clue": "Shonen",
+      "years": "2009"
+    },
+    {
+      "name": "Gantz",
+      "clue": "Seinen",
+      "years": "2004"
+    },
+    {
+      "name": "Ghost in the Shell",
+      "aliases": [
+        "O Fantasma do Futuro",
+        "Koukaku Kidoutai"
+      ],
+      "clue": "Filme",
+      "years": "1995"
+    },
+    {
+      "name": "Gintama",
+      "clue": "Shonen",
+      "years": "2006"
+    },
+    {
+      "name": "Goblin Slayer",
+      "clue": "Light Novel / Fantasia",
+      "years": "2018"
+    },
+    {
+      "name": "Great Teacher Onizuka",
+      "aliases": [
+        "GTO"
+      ],
+      "clue": "Shonen",
+      "years": "1999"
+    },
+    {
+      "name": "Guilty Crown",
+      "clue": "Original / Ação",
+      "years": "2011"
+    },
+    {
+      "name": "Gurren Lagann",
+      "aliases": [
+        "Tengen Toppa Gurren Lagann"
+      ],
+      "clue": "Original / Mecha",
+      "years": "2007"
+    },
+    {
+      "name": "Haikyuu!!",
+      "aliases": [
+        "Haikyu!!"
+      ],
+      "clue": "Shonen",
+      "years": "2014"
+    },
+    {
+      "name": "Hajime no Ippo",
+      "aliases": [
+        "Espírito de Luta"
+      ],
+      "clue": "Shonen",
+      "years": "2000"
+    },
+    {
+      "name": "Hamtaro",
+      "aliases": [
+        "Tottoko Hamtaro"
+      ],
+      "clue": "Kodomo",
+      "years": "2000"
+    },
+    {
+      "name": "Hellsing",
+      "clue": "Seinen",
+      "years": "2001"
+    },
+    {
+      "name": "Hellsing Ultimate",
+      "clue": "Seinen / OVA",
+      "years": "2006"
+    },
+    {
+      "name": "Highschool of the Dead",
+      "clue": "Shonen",
+      "years": "2010"
+    },
+    {
+      "name": "Hokuto no Ken",
+      "aliases": [
+        "Fist of the North Star"
+      ],
+      "clue": "Shonen",
+      "years": "1984"
+    },
+    {
+      "name": "Horimiya",
+      "aliases": [
+        "Hori-san to Miyamura-kun"
+      ],
+      "clue": "Shonen",
+      "years": "2021"
+    },
+    {
+      "name": "Hunter x Hunter",
+      "clue": "Shonen",
+      "years": "1999"
+    },
+    {
+      "name": "Hyouka",
+      "clue": "Light Novel / Mistério",
+      "years": "2012"
+    },
+    {
+      "name": "Inazuma Eleven",
+      "aliases": [
+        "Super Onze"
+      ],
+      "clue": "Kodomo / Esporte",
+      "years": "2008"
+    },
+    {
+      "name": "Initial D",
+      "clue": "Seinen",
+      "years": "1998"
+    },
+    {
+      "name": "InuYasha",
+      "clue": "Shonen",
+      "years": "2000"
+    },
+    {
+      "name": "JoJo's Bizarre Adventure",
+      "aliases": [
+        "JoJo no Kimyou na Bouken"
+      ],
+      "clue": "Shonen / Seinen",
+      "years": "2012"
+    },
+    {
+      "name": "Jujutsu Kaisen",
+      "clue": "Shonen",
+      "years": "2020"
+    },
+    {
+      "name": "K-On!",
+      "clue": "Seinen",
+      "years": "2009"
+    },
+    {
+      "name": "Kaguya-sama: Love is War",
+      "aliases": [
+        "Kaguya-sama wa Kokurasetai"
+      ],
+      "clue": "Seinen",
+      "years": "2019"
+    },
+    {
+      "name": "Kaiju No. 8",
+      "aliases": [
+        "Kaijuu 8-gou"
+      ],
+      "clue": "Shonen",
+      "years": "2024"
+    },
+    {
+      "name": "Kakegurui",
+      "clue": "Shonen",
+      "years": "2017"
+    },
+    {
+      "name": "Katekyo Hitman Reborn!",
+      "aliases": [
+        "Reborn!"
+      ],
+      "clue": "Shonen",
+      "years": "2006"
+    },
+    {
+      "name": "Kill la Kill",
+      "clue": "Original / Ação",
+      "years": "2013"
+    },
+    {
+      "name": "Kimi ni Todoke",
+      "aliases": [
+        "From Me to You"
+      ],
+      "clue": "Shojo",
+      "years": "2009"
+    },
+    {
+      "name": "Kingdom",
+      "clue": "Seinen",
+      "years": "2012"
+    },
+    {
+      "name": "Komi Can't Communicate",
+      "aliases": [
+        "Komi-san wa, Comyushou desu"
+      ],
+      "clue": "Shonen",
+      "years": "2021"
+    },
+    {
+      "name": "KonoSuba",
+      "aliases": [
+        "Kono Subarashii Sekai ni Shukufuku wo!"
+      ],
+      "clue": "Light Novel / Comédia",
+      "years": "2016"
+    },
+    {
+      "name": "Kuroko no Basket",
+      "aliases": [
+        "Kuroko's Basketball"
+      ],
+      "clue": "Shonen",
+      "years": "2012"
+    },
+    {
+      "name": "Lain",
+      "aliases": [
+        "Serial Experiments Lain"
+      ],
+      "clue": "Original / Ficção Científica",
+      "years": "1998"
+    },
+    {
+      "name": "Little Witch Academia",
+      "clue": "Original / Fantasia",
+      "years": "2017"
+    },
+    {
+      "name": "Love Live!",
+      "aliases": [
+        "Love Live! School Idol Project"
+      ],
+      "clue": "Original / Musical",
+      "years": "2013"
+    },
+    {
+      "name": "Lupin III",
+      "aliases": [
+        "Lupin the Third"
+      ],
+      "clue": "Seinen / Clássico",
+      "years": "1971"
+    },
+    {
+      "name": "Made in Abyss",
+      "clue": "Seinen",
+      "years": "2017"
+    },
+    {
+      "name": "Magi: The Labyrinth of Magic",
+      "aliases": [
+        "Magi"
+      ],
+      "clue": "Shonen",
+      "years": "2012"
+    },
+    {
+      "name": "Medabots",
+      "clue": "Kodomo / Aventura",
+      "years": "1999"
+    },
+    {
+      "name": "Meu Amigo Totoro",
+      "aliases": [
+        "Tonari no Totoro",
+        "My Neighbor Totoro"
+      ],
+      "clue": "Filme",
+      "years": "1988"
+    },
+    {
+      "name": "Mirai Nikki",
+      "aliases": [
+        "Future Diary",
+        "Diário do Futuro"
+      ],
+      "clue": "Shonen",
+      "years": "2011"
+    },
+    {
+      "name": "Mob Psycho 100",
+      "clue": "Shonen",
+      "years": "2016"
+    },
+    {
+      "name": "Mobile Suit Gundam",
+      "aliases": [
+        "Kidou Senshi Gundam",
+        "Gundam"
+      ],
+      "clue": "Original / Mecha",
+      "years": "1979"
+    },
+    {
+      "name": "Monogatari Series",
+      "aliases": [
+        "Bakemonogatari"
+      ],
+      "clue": "Light Novel",
+      "years": "2009"
+    },
+    {
+      "name": "Monster",
+      "clue": "Seinen",
+      "years": "2004"
+    },
+    {
+      "name": "Mushishi",
+      "clue": "Seinen",
+      "years": "2005"
+    },
+    {
+      "name": "Mushoku Tensei",
+      "aliases": [
+        "Jobless Reincarnation"
+      ],
+      "clue": "Light Novel / Isekai",
+      "years": "2021"
+    },
+    {
+      "name": "Nana",
+      "clue": "Shojo",
+      "years": "2006"
+    },
+    {
+      "name": "Nanatsu no Taizai",
+      "aliases": [
+        "The Seven Deadly Sins",
+        "Os Sete Pecados Capitais"
+      ],
+      "clue": "Shonen",
+      "years": "2014"
+    },
+    {
+      "name": "Naruto",
+      "clue": "Shonen",
+      "years": "2002"
+    },
+    {
+      "name": "Naruto Shippuden",
+      "aliases": [
+        "Naruto Shippuuden"
+      ],
+      "clue": "Shonen",
+      "years": "2007"
+    },
+    {
+      "name": "Nausicaä do Vale do Vento",
+      "aliases": [
+        "Kaze no Tani no Nausicaa"
+      ],
+      "clue": "Filme",
+      "years": "1984"
+    },
+    {
+      "name": "Neon Genesis Evangelion",
+      "aliases": [
+        "Evangelion",
+        "Shin Seiki Evangelion"
+      ],
+      "clue": "Original / Mecha",
+      "years": "1995"
+    },
+    {
+      "name": "Nichijou",
+      "clue": "Shonen",
+      "years": "2011"
+    },
+    {
+      "name": "Nisekoi",
+      "clue": "Shonen",
+      "years": "2014"
+    },
+    {
+      "name": "No Game No Life",
+      "clue": "Light Novel / Isekai",
+      "years": "2014"
+    },
+    {
+      "name": "Noragami",
+      "clue": "Shonen",
+      "years": "2014"
+    },
+    {
+      "name": "O Menino e a Garça",
+      "aliases": [
+        "Kimitachi wa Dou Ikiru ka",
+        "The Boy and the Heron"
+      ],
+      "clue": "Filme",
+      "years": "2023"
+    },
+    {
+      "name": "O Serviço de Entregas da Kiki",
+      "aliases": [
+        "Majo no Takkyuubin",
+        "Kiki's Delivery Service"
+      ],
+      "clue": "Filme",
+      "years": "1989"
+    },
+    {
+      "name": "O Túmulo dos Vagalumes",
+      "aliases": [
+        "Hotaru no Haka",
+        "Grave of the Fireflies"
+      ],
+      "clue": "Filme",
+      "years": "1988"
+    },
+    {
+      "name": "Odd Taxi",
+      "clue": "Original / Mistério",
+      "years": "2021"
+    },
+    {
+      "name": "One Outs",
+      "clue": "Seinen",
+      "years": "2008"
+    },
+    {
+      "name": "One Piece",
+      "clue": "Shonen",
+      "years": "1999"
+    },
+    {
+      "name": "One-Punch Man",
+      "aliases": [
+        "One Punch Man"
+      ],
+      "clue": "Seinen",
+      "years": "2015"
+    },
+    {
+      "name": "Orange",
+      "clue": "Shojo / Seinen",
+      "years": "2016"
+    },
+    {
+      "name": "Os Cavaleiros do Zodíaco",
+      "aliases": [
+        "Saint Seiya",
+        "Cavaleiros do Zodíaco"
+      ],
+      "clue": "Shonen",
+      "years": "1986"
+    },
+    {
+      "name": "Os Cavaleiros do Zodíaco: The Lost Canvas",
+      "aliases": [
+        "Saint Seiya: The Lost Canvas"
+      ],
+      "clue": "Shonen / OVA",
+      "years": "2009"
+    },
+    {
+      "name": "Oshi no Ko",
+      "clue": "Seinen",
+      "years": "2023"
+    },
+    {
+      "name": "Ouran High School Host Club",
+      "aliases": [
+        "Ouran Koukou Host Club"
+      ],
+      "clue": "Shojo",
+      "years": "2006"
+    },
+    {
+      "name": "Overlord",
+      "clue": "Light Novel / Isekai",
+      "years": "2015"
+    },
+    {
+      "name": "Paprika",
+      "clue": "Filme",
+      "years": "2006"
+    },
+    {
+      "name": "Parasyte",
+      "aliases": [
+        "Kiseijuu: Sei no Kakuritsu"
+      ],
+      "clue": "Seinen",
+      "years": "2014"
+    },
+    {
+      "name": "Perfect Blue",
+      "clue": "Filme",
+      "years": "1997"
+    },
+    {
+      "name": "Persona 4: The Animation",
+      "clue": "Game / Mistério",
+      "years": "2011"
+    },
+    {
+      "name": "Pokémon",
+      "aliases": [
+        "Pocket Monsters"
+      ],
+      "clue": "Kodomo / Aventura",
+      "years": "1997"
+    },
+    {
+      "name": "Ponyo",
+      "aliases": [
+        "Gake no Ue no Ponyo"
+      ],
+      "clue": "Filme",
+      "years": "2008"
+    },
+    {
+      "name": "Princesa Mononoke",
+      "aliases": [
+        "Mononoke Hime",
+        "Princess Mononoke"
+      ],
+      "clue": "Filme",
+      "years": "1997"
+    },
+    {
+      "name": "Psycho-Pass",
+      "clue": "Original / Ficção Científica",
+      "years": "2012"
+    },
+    {
+      "name": "Puella Magi Madoka Magica",
+      "aliases": [
+        "Mahou Shoujo Madoka Magica",
+        "Madoka Magica"
+      ],
+      "clue": "Original / Garota Mágica",
+      "years": "2011"
+    },
+    {
+      "name": "Ranma ½",
+      "aliases": [
+        "Ranma 1/2",
+        "Ranma Meio"
+      ],
+      "clue": "Shonen",
+      "years": "1989"
+    },
+    {
+      "name": "Ranking of Kings",
+      "aliases": [
+        "Ousama Ranking"
+      ],
+      "clue": "Aventura / Fantasia",
+      "years": "2021"
+    },
+    {
+      "name": "Re:Zero",
+      "aliases": [
+        "Re:Zero kara Hajimeru Isekai Seikatsu"
+      ],
+      "clue": "Light Novel / Isekai",
+      "years": "2016"
+    },
+    {
+      "name": "Record of Ragnarok",
+      "aliases": [
+        "Shuumatsu no Walkure"
+      ],
+      "clue": "Seinen / ONA",
+      "years": "2021"
+    },
+    {
+      "name": "Rurouni Kenshin",
+      "aliases": [
+        "Samurai X"
+      ],
+      "clue": "Shonen",
+      "years": "1996"
+    },
+    {
+      "name": "Saiki Kusuo no Psi-nan",
+      "aliases": [
+        "The Disastrous Life of Saiki K."
+      ],
+      "clue": "Shonen",
+      "years": "2016"
+    },
+    {
+      "name": "Sailor Moon",
+      "aliases": [
+        "Bishoujo Senshi Sailor Moon"
+      ],
+      "clue": "Shojo",
+      "years": "1992"
+    },
+    {
+      "name": "Sailor Moon Crystal",
+      "clue": "Shojo / ONA",
+      "years": "2014"
+    },
+    {
+      "name": "Sakura Card Captors",
+      "aliases": [
+        "Cardcaptor Sakura"
+      ],
+      "clue": "Shojo",
+      "years": "1998"
+    },
+    {
+      "name": "Samurai Champloo",
+      "clue": "Original / Ação",
+      "years": "2004"
+    },
+    {
+      "name": "Shaman King",
+      "clue": "Shonen",
+      "years": "2001"
+    },
+    {
+      "name": "Shangri-La Frontier",
+      "clue": "Shonen",
+      "years": "2023"
+    },
+    {
+      "name": "Shigatsu wa Kimi no Uso",
+      "aliases": [
+        "Your Lie in April"
+      ],
+      "clue": "Shonen",
+      "years": "2014"
+    },
+    {
+      "name": "Slam Dunk",
+      "clue": "Shonen",
+      "years": "1993"
+    },
+    {
+      "name": "Solo Leveling",
+      "aliases": [
+        "Ore dake Level Up na Ken"
+      ],
+      "clue": "Ação / Fantasia",
+      "years": "2024"
+    },
+    {
+      "name": "Sonic X",
+      "clue": "Kodomo / Ação",
+      "years": "2003"
+    },
+    {
+      "name": "Soul Eater",
+      "clue": "Shonen",
+      "years": "2008"
+    },
+    {
+      "name": "Speed Racer",
+      "aliases": [
+        "Mach GoGoGo"
+      ],
+      "clue": "Shonen / Clássico",
+      "years": "1967"
+    },
+    {
+      "name": "Spy x Family",
+      "clue": "Shonen",
+      "years": "2022"
+    },
+    {
+      "name": "Steins;Gate",
+      "clue": "Visual Novel / Ficção Científica",
+      "years": "2011"
+    },
+    {
+      "name": "Summer Wars",
+      "clue": "Filme",
+      "years": "2009"
+    },
+    {
+      "name": "Suzume",
+      "aliases": [
+        "Suzume no Tojimari"
+      ],
+      "clue": "Filme",
+      "years": "2022"
+    },
+    {
+      "name": "Sword Art Online",
+      "aliases": [
+        "SAO"
+      ],
+      "clue": "Light Novel / Isekai",
+      "years": "2012"
+    },
+    {
+      "name": "Tenchi Muyo!",
+      "clue": "OVA / Comédia",
+      "years": "1992"
+    },
+    {
+      "name": "Tensei Shitara Slime Datta Ken",
+      "aliases": [
+        "That Time I Got Reincarnated as a Slime"
+      ],
+      "clue": "Shonen / Light Novel",
+      "years": "2018"
+    },
+    {
+      "name": "Terror in Resonance",
+      "aliases": [
+        "Zankyou no Terror"
+      ],
+      "clue": "Original / Suspense",
+      "years": "2014"
+    },
+    {
+      "name": "The Eminence in Shadow",
+      "aliases": [
+        "Kage no Jitsuryokusha ni Naritakute!"
+      ],
+      "clue": "Light Novel / Isekai",
+      "years": "2022"
+    },
+    {
+      "name": "The God of High School",
+      "clue": "ONA / Ação",
+      "years": "2020"
+    },
+    {
+      "name": "The Melancholy of Haruhi Suzumiya",
+      "aliases": [
+        "Suzumiya Haruhi no Yuuutsu"
+      ],
+      "clue": "Light Novel",
+      "years": "2006"
+    },
+    {
+      "name": "The Promised Neverland",
+      "aliases": [
+        "Yakusoku no Neverland"
+      ],
+      "clue": "Shonen",
+      "years": "2019"
+    },
+    {
+      "name": "The Rising of the Shield Hero",
+      "aliases": [
+        "Tate no Yuusha no Nariagari"
+      ],
+      "clue": "Light Novel / Isekai",
+      "years": "2019"
+    },
+    {
+      "name": "Tokyo Ghoul",
+      "clue": "Seinen",
+      "years": "2014"
+    },
+    {
+      "name": "Tokyo Revengers",
+      "clue": "Shonen",
+      "years": "2021"
+    },
+    {
+      "name": "Toradora!",
+      "clue": "Light Novel / Romance",
+      "years": "2008"
+    },
+    {
+      "name": "Tower of God",
+      "aliases": [
+        "Kami no Tou"
+      ],
+      "clue": "ONA / Fantasia",
+      "years": "2020"
+    },
+    {
+      "name": "Trigun",
+      "clue": "Shonen",
+      "years": "1998"
+    },
+    {
+      "name": "Trigun Stampede",
+      "clue": "Shonen / CG",
+      "years": "2023"
+    },
+    {
+      "name": "Undead Unluck",
+      "clue": "Shonen",
+      "years": "2023"
+    },
+    {
+      "name": "Urusei Yatsura",
+      "aliases": [
+        "Turma do Barulho"
+      ],
+      "clue": "Shonen",
+      "years": "1981"
+    },
+    {
+      "name": "Vinland Saga",
+      "clue": "Shonen / Seinen",
+      "years": "2019"
+    },
+    {
+      "name": "Violet Evergarden",
+      "clue": "Light Novel / Drama",
+      "years": "2018"
+    },
+    {
+      "name": "Vivy: Fluorite Eye's Song",
+      "clue": "Original / Ficção Científica",
+      "years": "2021"
+    },
+    {
+      "name": "Weathering With You",
+      "aliases": [
+        "Tenki no Ko",
+        "O Tempo com Você"
+      ],
+      "clue": "Filme",
+      "years": "2019"
+    },
+    {
+      "name": "Wind Breaker",
+      "clue": "Shonen",
+      "years": "2024"
+    },
+    {
+      "name": "Wolf Children",
+      "aliases": [
+        "Ookami Kodomo no Ame to Yuki",
+        "Crianças Lobo"
+      ],
+      "clue": "Filme",
+      "years": "2012"
+    },
+    {
+      "name": "Wonder Egg Priority",
+      "clue": "Original / Drama",
+      "years": "2021"
+    },
+    {
+      "name": "Your Name",
+      "aliases": [
+        "Kimi no Na wa"
+      ],
+      "clue": "Filme",
+      "years": "2016"
+    },
+    {
+      "name": "Yu Yu Hakusho",
+      "clue": "Shonen",
+      "years": "1992"
+    },
+    {
+      "name": "Yu-Gi-Oh!",
+      "aliases": [
+        "Yu-Gi-Oh! Duel Monsters"
+      ],
+      "clue": "Shonen",
+      "years": "2000"
+    },
+    {
+      "name": "Yu-Gi-Oh! 5D's",
+      "aliases": [
+        "Yu-Gi-Oh! 5Ds"
+      ],
+      "clue": "Shonen / Jogo de Cartas",
+      "years": "2008"
+    },
+    {
+      "name": "Yu-Gi-Oh! GX",
+      "clue": "Shonen / Jogo de Cartas",
+      "years": "2004"
+    },
+    {
+      "name": "Zatch Bell!",
+      "aliases": [
+        "Konjiki no Gash Bell!!"
+      ],
+      "clue": "Shonen",
+      "years": "2003"
+    }
+  ]
+}
