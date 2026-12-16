@@ -2,7 +2,7 @@
   "slug": "200-personagens-quadrinhos-super-heroi-eua",
   "title": "Personagens dos quadrinhos de super-herói dos EUA",
   "category": "Quadrinhos",
-  "description": "Heróis, anti-heróis e vilões clássicos da Marvel, DC, Image e outras editoras norte-americanas.",
+  "description": "Heróis, anti-heróis, vilões e personagens marcantes da Marvel, DC, Image e outras editoras norte-americanas.",
   "tags": [
     "quadrinhos",
     "super-heróis",
@@ -98,6 +98,12 @@
       ]
     },
     "Atômica",
+    {
+      "name": "Avalanche",
+      "aliases": [
+        "Dominikos Petrakis"
+      ]
+    },
     "Azrael",
     "Bane",
     "Banshee",
@@ -138,9 +144,22 @@
         "Bill Raio Beta"
       ]
     },
+    {
+      "name": "Big Barda",
+      "aliases": [
+        "Grande Barda",
+        "Barda Free"
+      ]
+    },
     "Bishop",
     "Bizarro",
     "Blade",
+    {
+      "name": "Blob",
+      "aliases": [
+        "Fred Dukes"
+      ]
+    },
     {
       "name": "Bomba-Relógio",
       "aliases": [
@@ -239,6 +258,13 @@
       ]
     },
     "Colossus",
+    {
+      "name": "Comissário Gordon",
+      "aliases": [
+        "James Gordon",
+        "Jim Gordon"
+      ]
+    },
     {
       "name": "Conan, o Bárbaro",
       "aliases": [
@@ -469,9 +495,24 @@
     "Gorila Grodd",
     "Groot",
     {
+      "name": "Groxo",
+      "aliases": [
+        "Grouxo",
+        "Toad",
+        "Mortimer Toynbee"
+      ]
+    },
+    {
       "name": "Guardião",
       "aliases": [
         "Guardian"
+      ]
+    },
+    {
+      "name": "Gwen Stacy",
+      "aliases": [
+        "Ghost-Spider",
+        "Spider-Gwen"
       ]
     },
     {
@@ -611,6 +652,13 @@
       ]
     },
     {
+      "name": "Mary Jane Watson",
+      "aliases": [
+        "Mary Jane",
+        "MJ"
+      ]
+    },
+    {
       "name": "Mercúrio",
       "aliases": [
         "Quicksilver",
@@ -644,6 +692,13 @@
       ]
     },
     "Morfeo",
+    {
+      "name": "Motoqueiro Fantasma",
+      "aliases": [
+        "Ghost Rider",
+        "Johnny Blaze"
+      ]
+    },
     "Ms. Marvel",
     {
       "name": "Mulher Invisível",
@@ -745,6 +800,12 @@
       ]
     },
     {
+      "name": "Pyro",
+      "aliases": [
+        "St. John Allerdyce"
+      ]
+    },
+    {
       "name": "Ra's al Ghul",
       "aliases": [
         "Ras al Ghul"
@@ -808,7 +869,9 @@
     {
       "name": "Senhor Frio",
       "aliases": [
-        "Mr. Freeze"
+        "Mr. Freeze",
+        "Mister Freeze",
+        "Victor Fries"
       ]
     },
     {
@@ -866,6 +929,20 @@
     "Tempestade",
     "Thanos",
     "Thor",
+    {
+      "name": "Tia May",
+      "aliases": [
+        "Aunt May",
+        "May Parker"
+      ]
+    },
+    {
+      "name": "Tio Ben",
+      "aliases": [
+        "Uncle Ben",
+        "Ben Parker"
+      ]
+    },
     {
       "name": "Tocha Humana",
       "aliases": [

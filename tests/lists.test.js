@@ -246,8 +246,8 @@ test('loadAllLists loads all 287 lists sorted alphabetically and validates item 
       `${list.slug} title should not contain "mais famosos/famosas": ${list.title}`
     );
     assert.ok(list.items.length > 0, `${list.slug} should have items`);
-    if (list.slug === '200-clubes-de-futebol-do-mundo') {
-      assert.ok(list.items.length > 200, `${list.slug} should allow more than 200 clubs`);
+    if (list.slug === '200-clubes-de-futebol-do-mundo' || list.slug === '200-personagens-quadrinhos-super-heroi-eua') {
+      assert.ok(list.items.length > 200, `${list.slug} should allow more than 200 items`);
     } else if (list.slug.startsWith('200-')) {
       assert.equal(list.items.length, 200, `${list.slug} should have exactly 200 items`);
       const lastItem = list.items[list.items.length - 1];
@@ -1221,6 +1221,27 @@ test('anime, shonen anime, Marvel sagas, and DC sagas lists validate', () => {
     assert.ok(item.clue.length > 0);
     assert.match(item.years, /^\d{4}$/);
   }
+
+  const hqUsa = bySlug.get('200-personagens-quadrinhos-super-heroi-eua');
+  assert.equal(hqUsa?.itemCount, 211);
+  for (const requiredName of [
+    'Avalanche',
+    'Big Barda',
+    'Blob',
+    'Comissário Gordon',
+    'Groxo',
+    'Gwen Stacy',
+    'Mary Jane Watson',
+    'Motoqueiro Fantasma',
+    'Pyro',
+    'Senhor Frio',
+    'Tia May',
+    'Tio Ben'
+  ]) {
+    assert.ok(hqUsa.items.some((i) => i.name === requiredName), `Missing "${requiredName}" in hqUsa`);
+  }
+  const groxo = hqUsa.items.find((i) => i.name === 'Groxo');
+  assert.ok(groxo && groxo.aliases.includes('Grouxo'), 'Groxo must accept Grouxo alias');
 });
 
 test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
