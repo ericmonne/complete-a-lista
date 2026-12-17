@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 316 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 317 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 316, 'Should load all 316 lists (248 PT + 34 EN + 34 ES)');
+  assert.equal(lists.length, 317, 'Should load all 317 lists (249 PT + 34 EN + 34 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -216,6 +216,7 @@ test('loadAllLists loads all 316 lists sorted alphabetically and validates item 
     'divas-pop',
     '200-programas-da-tv-brasileira',
     '200-animes',
+    'filmes-de-anime',
     '200-animes-shonen',
     'grandes-sagas-dos-quadrinhos-marvel',
     'grandes-sagas-dos-quadrinhos-dc',
@@ -1006,7 +1007,7 @@ test('movie eras, landmarks, history, mythology, anime, disney, pixar, pokemon, 
   const categories = groupByCategory(lists.filter((l) => l.language === 'pt'));
   const catByName = new Map(categories.map((c) => [c.name, c]));
 
-  assert.equal(catByName.get('Anime e Mangá')?.count, 9);
+  assert.equal(catByName.get('Anime e Mangá')?.count, 10);
   assert.equal(catByName.get('História e Mitologia')?.count, 4);
 
   const quadrinhos = catByName.get('Quadrinhos');
@@ -1213,7 +1214,18 @@ test('anime, shonen anime, Marvel sagas, and DC sagas lists validate', () => {
   assert.equal(animes?.yearsLabel, 'Ano');
   assert.ok(animes.items.some((i) => i.name === 'Dragon Ball'));
   assert.ok(animes.items.some((i) => i.name === 'Dragon Ball Z'));
+  assert.equal(animes.items.some((i) => i.clue === 'Filme'), false, '200-animes must contain only series');
   for (const item of animes.items) {
+    assert.ok(item.clue.length > 0);
+    assert.match(item.years, /^\d{4}$/);
+  }
+
+  const animeFilms = bySlug.get('filmes-de-anime');
+  assert.equal(animeFilms?.category, 'Anime e Mangá');
+  assert.ok(animeFilms && animeFilms.itemCount >= 100 && animeFilms.itemCount <= 200);
+  assert.equal(animeFilms.clueLabel, 'Diretor / Estúdio');
+  assert.equal(animeFilms.yearsLabel, 'Ano');
+  for (const item of animeFilms.items) {
     assert.ok(item.clue.length > 0);
     assert.match(item.years, /^\d{4}$/);
   }
@@ -1336,7 +1348,7 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 316);
+    assert.equal(result.totalLists, 317);
     assert.ok(result.totalCategories >= 23);
     assert.equal(result.totalLanguages, 2);
 
@@ -1355,8 +1367,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 316);
-    assert.equal(listsJson.lists.length, 316);
+    assert.equal(listsJson.total, 317);
+    assert.equal(listsJson.lists.length, 317);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);

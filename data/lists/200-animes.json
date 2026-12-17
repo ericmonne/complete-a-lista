@@ -5,7 +5,7 @@
   "language": "pt",
   "clueLabel": "Demografia / Formato",
   "yearsLabel": "Ano",
-  "description": "Séries, fases marcantes e filmes clássicos da história da animação japonesa.",
+  "description": "Séries e fases marcantes da história da animação japonesa.",
   "tags": [
     "animes",
     "animacao",
@@ -14,24 +14,6 @@
     "series"
   ],
   "items": [
-    {
-      "name": "A Viagem de Chihiro",
-      "aliases": [
-        "Spirited Away",
-        "Sen to Chihiro no Kamikakushi"
-      ],
-      "clue": "Filme",
-      "years": "2001"
-    },
-    {
-      "name": "A Voz do Silêncio",
-      "aliases": [
-        "Koe no Katachi",
-        "A Silent Voice"
-      ],
-      "clue": "Filme",
-      "years": "2016"
-    },
     {
       "name": "Aggretsuko",
       "aliases": [
@@ -44,11 +26,6 @@
       "name": "Akame ga Kill!",
       "clue": "Shonen",
       "years": "2014"
-    },
-    {
-      "name": "Akira",
-      "clue": "Filme",
-      "years": "1988"
     },
     {
       "name": "Angel Beats!",
@@ -199,16 +176,6 @@
       ],
       "clue": "Shonen",
       "years": "1983"
-    },
-    {
-      "name": "Castelo Animado",
-      "aliases": [
-        "O Castelo Animado",
-        "Howl's Moving Castle",
-        "Hauru no Ugoku Shiro"
-      ],
-      "clue": "Filme",
-      "years": "2004"
     },
     {
       "name": "Chainsaw Man",
@@ -463,15 +430,6 @@
       "years": "2004"
     },
     {
-      "name": "Ghost in the Shell",
-      "aliases": [
-        "O Fantasma do Futuro",
-        "Koukaku Kidoutai"
-      ],
-      "clue": "Filme",
-      "years": "1995"
-    },
-    {
       "name": "Gintama",
       "clue": "Shonen",
       "years": "2006"
@@ -722,15 +680,6 @@
       "years": "1999"
     },
     {
-      "name": "Meu Amigo Totoro",
-      "aliases": [
-        "Tonari no Totoro",
-        "My Neighbor Totoro"
-      ],
-      "clue": "Filme",
-      "years": "1988"
-    },
-    {
       "name": "Mirai Nikki",
       "aliases": [
         "Future Diary",
@@ -807,14 +756,6 @@
       "years": "2007"
     },
     {
-      "name": "Nausicaä do Vale do Vento",
-      "aliases": [
-        "Kaze no Tani no Nausicaa"
-      ],
-      "clue": "Filme",
-      "years": "1984"
-    },
-    {
       "name": "Neon Genesis Evangelion",
       "aliases": [
         "Evangelion",
@@ -844,33 +785,6 @@
       "years": "2014"
     },
     {
-      "name": "O Menino e a Garça",
-      "aliases": [
-        "Kimitachi wa Dou Ikiru ka",
-        "The Boy and the Heron"
-      ],
-      "clue": "Filme",
-      "years": "2023"
-    },
-    {
-      "name": "O Serviço de Entregas da Kiki",
-      "aliases": [
-        "Majo no Takkyuubin",
-        "Kiki's Delivery Service"
-      ],
-      "clue": "Filme",
-      "years": "1989"
-    },
-    {
-      "name": "O Túmulo dos Vagalumes",
-      "aliases": [
-        "Hotaru no Haka",
-        "Grave of the Fireflies"
-      ],
-      "clue": "Filme",
-      "years": "1988"
-    },
-    {
       "name": "Odd Taxi",
       "clue": "Original / Mistério",
       "years": "2021"
@@ -887,9 +801,6 @@
     },
     {
       "name": "One-Punch Man",
-      "aliases": [
-        "One Punch Man"
-      ],
       "clue": "Seinen",
       "years": "2015"
     },
@@ -934,22 +845,12 @@
       "years": "2015"
     },
     {
-      "name": "Paprika",
-      "clue": "Filme",
-      "years": "2006"
-    },
-    {
       "name": "Parasyte",
       "aliases": [
         "Kiseijuu: Sei no Kakuritsu"
       ],
       "clue": "Seinen",
       "years": "2014"
-    },
-    {
-      "name": "Perfect Blue",
-      "clue": "Filme",
-      "years": "1997"
     },
     {
       "name": "Persona 4: The Animation",
@@ -962,23 +863,6 @@
         "Pocket Monsters"
       ],
       "clue": "Kodomo / Aventura",
-      "years": "1997"
-    },
-    {
-      "name": "Ponyo",
-      "aliases": [
-        "Gake no Ue no Ponyo"
-      ],
-      "clue": "Filme",
-      "years": "2008"
-    },
-    {
-      "name": "Princesa Mononoke",
-      "aliases": [
-        "Mononoke Hime",
-        "Princess Mononoke"
-      ],
-      "clue": "Filme",
       "years": "1997"
     },
     {
@@ -1130,19 +1014,6 @@
       "years": "2011"
     },
     {
-      "name": "Summer Wars",
-      "clue": "Filme",
-      "years": "2009"
-    },
-    {
-      "name": "Suzume",
-      "aliases": [
-        "Suzume no Tojimari"
-      ],
-      "clue": "Filme",
-      "years": "2022"
-    },
-    {
       "name": "Sword Art Online",
       "aliases": [
         "SAO"
@@ -1270,40 +1141,14 @@
       "years": "2021"
     },
     {
-      "name": "Weathering With You",
-      "aliases": [
-        "Tenki no Ko",
-        "O Tempo com Você"
-      ],
-      "clue": "Filme",
-      "years": "2019"
-    },
-    {
       "name": "Wind Breaker",
       "clue": "Shonen",
       "years": "2024"
     },
     {
-      "name": "Wolf Children",
-      "aliases": [
-        "Ookami Kodomo no Ame to Yuki",
-        "Crianças Lobo"
-      ],
-      "clue": "Filme",
-      "years": "2012"
-    },
-    {
       "name": "Wonder Egg Priority",
       "clue": "Original / Drama",
       "years": "2021"
-    },
-    {
-      "name": "Your Name",
-      "aliases": [
-        "Kimi no Na wa"
-      ],
-      "clue": "Filme",
-      "years": "2016"
     },
     {
       "name": "Yu Yu Hakusho",
@@ -1338,6 +1183,120 @@
       ],
       "clue": "Shonen",
       "years": "2003"
+    },
+    {
+      "name": "86",
+      "aliases": [
+        "86: Eighty-Six",
+        "Eighty-Six"
+      ],
+      "clue": "Light Novel / Mecha",
+      "years": "2021"
+    },
+    {
+      "name": "A Certain Magical Index",
+      "aliases": [
+        "Toaru Majutsu no Index"
+      ],
+      "clue": "Light Novel / Ação",
+      "years": "2008"
+    },
+    {
+      "name": "Another",
+      "clue": "Mistério / Terror",
+      "years": "2012"
+    },
+    {
+      "name": "Barakamon",
+      "clue": "Slice of Life",
+      "years": "2014"
+    },
+    {
+      "name": "Blue Box",
+      "aliases": [
+        "Ao no Hako"
+      ],
+      "clue": "Shonen",
+      "years": "2024"
+    },
+    {
+      "name": "Chihayafuru",
+      "clue": "Josei / Esporte",
+      "years": "2011"
+    },
+    {
+      "name": "Claymore",
+      "clue": "Shonen",
+      "years": "2007"
+    },
+    {
+      "name": "D.Gray-man",
+      "clue": "Shonen",
+      "years": "2006"
+    },
+    {
+      "name": "Darker than Black",
+      "clue": "Original / Ação",
+      "years": "2007"
+    },
+    {
+      "name": "Dr. Slump",
+      "clue": "Shonen",
+      "years": "1981"
+    },
+    {
+      "name": "Golden Kamuy",
+      "clue": "Seinen",
+      "years": "2018"
+    },
+    {
+      "name": "Great Pretender",
+      "clue": "Original / ONA",
+      "years": "2020"
+    },
+    {
+      "name": "Higurashi no Naku Koro ni",
+      "aliases": [
+        "When They Cry"
+      ],
+      "clue": "Visual Novel / Terror",
+      "years": "2006"
+    },
+    {
+      "name": "Log Horizon",
+      "clue": "Light Novel / Isekai",
+      "years": "2013"
+    },
+    {
+      "name": "March Comes in Like a Lion",
+      "aliases": [
+        "3-gatsu no Lion"
+      ],
+      "clue": "Seinen",
+      "years": "2016"
+    },
+    {
+      "name": "Natsume Yuujinchou",
+      "aliases": [
+        "Natsume's Book of Friends"
+      ],
+      "clue": "Shojo",
+      "years": "2008"
+    },
+    {
+      "name": "Ping Pong the Animation",
+      "clue": "Seinen",
+      "years": "2014"
+    },
+    {
+      "name": "Pluto",
+      "clue": "Seinen / ONA",
+      "years": "2023"
+    },
+    {
+      "name": "Shirobako",
+      "clue": "Original / Drama",
+      "years": "2014"
     }
   ]
 }

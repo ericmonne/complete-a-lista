@@ -1,0 +1,905 @@
+{
+  "slug": "filmes-de-anime",
+  "title": "Filmes de anime",
+  "category": "Anime e Mangá",
+  "language": "pt",
+  "clueLabel": "Diretor / Estúdio",
+  "yearsLabel": "Ano",
+  "description": "Longas-metragens de anime originais ou adaptados diretamente, sem spin-offs, recapitulações ou filmes baseados em séries.",
+  "tags": [
+    "animes",
+    "animacao",
+    "cinema",
+    "filmes",
+    "japao"
+  ],
+  "items": [
+    {
+      "name": "5 Centímetros por Segundo",
+      "aliases": [
+        "Byousoku 5 Centimeter",
+        "5 Centimeters per Second"
+      ],
+      "clue": "Makoto Shinkai",
+      "years": "2007"
+    },
+    {
+      "name": "A Garota que Conquistou o Tempo",
+      "aliases": [
+        "Toki wo Kakeru Shoujo",
+        "The Girl Who Leapt Through Time"
+      ],
+      "clue": "Mamoru Hosoda",
+      "years": "2006"
+    },
+    {
+      "name": "A Ilha de Giovanni",
+      "aliases": [
+        "Giovanni no Shima",
+        "Giovanni's Island"
+      ],
+      "clue": "Mizuho Nishikubo / Production I.G",
+      "years": "2014"
+    },
+    {
+      "name": "A Lenda da Princesa Kaguya",
+      "aliases": [
+        "O Conto da Princesa Kaguya",
+        "Kaguya-hime no Monogatari",
+        "The Tale of the Princess Kaguya"
+      ],
+      "clue": "Isao Takahata / Studio Ghibli",
+      "years": "2013"
+    },
+    {
+      "name": "A Viagem de Chihiro",
+      "aliases": [
+        "Sen to Chihiro no Kamikakushi",
+        "Spirited Away"
+      ],
+      "clue": "Hayao Miyazaki / Studio Ghibli",
+      "years": "2001"
+    },
+    {
+      "name": "A Voz do Silêncio",
+      "aliases": [
+        "Koe no Katachi",
+        "A Silent Voice"
+      ],
+      "clue": "Naoko Yamada / Kyoto Animation",
+      "years": "2016"
+    },
+    {
+      "name": "A Whisker Away",
+      "aliases": [
+        "Nakitai Watashi wa Neko wo Kaburu",
+        "Olhos de Gato"
+      ],
+      "clue": "Studio Colorido",
+      "years": "2020"
+    },
+    {
+      "name": "Akira",
+      "clue": "Katsuhiro Otomo",
+      "years": "1988"
+    },
+    {
+      "name": "As Memórias de Marnie",
+      "aliases": [
+        "Omoide no Marnie",
+        "When Marnie Was There"
+      ],
+      "clue": "Hiromasa Yonebayashi / Studio Ghibli",
+      "years": "2014"
+    },
+    {
+      "name": "Barefoot Gen",
+      "aliases": [
+        "Hadashi no Gen",
+        "Gen Pés Descalços"
+      ],
+      "clue": "Mori Masaki / Madhouse",
+      "years": "1983"
+    },
+    {
+      "name": "Belle",
+      "aliases": [
+        "Ryuu to Sobakasu no Hime"
+      ],
+      "clue": "Mamoru Hosoda",
+      "years": "2021"
+    },
+    {
+      "name": "Belladonna of Sadness",
+      "aliases": [
+        "Kanashimi no Belladonna"
+      ],
+      "clue": "Eiichi Yamamoto / Mushi Production",
+      "years": "1973"
+    },
+    {
+      "name": "BLAME!",
+      "clue": "Hiroyuki Seshita / Polygon Pictures",
+      "years": "2017"
+    },
+    {
+      "name": "Blue Giant",
+      "clue": "Yuzuru Tachikawa / NUT",
+      "years": "2023"
+    },
+    {
+      "name": "Brave Story",
+      "clue": "Koichi Chigira / Gonzo",
+      "years": "2006"
+    },
+    {
+      "name": "Bubble",
+      "clue": "Tetsuro Araki / Wit Studio",
+      "years": "2022"
+    },
+    {
+      "name": "Carta para Momo",
+      "aliases": [
+        "Momo e no Tegami",
+        "A Letter to Momo"
+      ],
+      "clue": "Hiroyuki Okiura / Production I.G",
+      "years": "2011"
+    },
+    {
+      "name": "Castelo Animado",
+      "aliases": [
+        "O Castelo Animado",
+        "Hauru no Ugoku Shiro",
+        "Howl's Moving Castle"
+      ],
+      "clue": "Hayao Miyazaki / Studio Ghibli",
+      "years": "2004"
+    },
+    {
+      "name": "Children of the Sea",
+      "aliases": [
+        "Kaijuu no Kodomo"
+      ],
+      "clue": "Ayumu Watanabe / Studio 4°C",
+      "years": "2019"
+    },
+    {
+      "name": "Colorful",
+      "clue": "Keiichi Hara / Sunrise",
+      "years": "2010"
+    },
+    {
+      "name": "Contos de Terramar",
+      "aliases": [
+        "Gedo Senki",
+        "Tales from Earthsea"
+      ],
+      "clue": "Goro Miyazaki / Studio Ghibli",
+      "years": "2006"
+    },
+    {
+      "name": "Da Colina Kokuriko",
+      "aliases": [
+        "Kokuriko-zaka kara",
+        "From Up on Poppy Hill"
+      ],
+      "clue": "Goro Miyazaki / Studio Ghibli",
+      "years": "2011"
+    },
+    {
+      "name": "Dead Leaves",
+      "clue": "Hiroyuki Imaishi / Production I.G",
+      "years": "2004"
+    },
+    {
+      "name": "Drifting Home",
+      "aliases": [
+        "Ame wo Tsugeru Hyouryuu Danchi"
+      ],
+      "clue": "Hiroyasu Ishida / Studio Colorido",
+      "years": "2022"
+    },
+    {
+      "name": "Eu Quero Comer Seu Pâncreas",
+      "aliases": [
+        "Kimi no Suizou wo Tabetai",
+        "I Want to Eat Your Pancreas"
+      ],
+      "clue": "Shinichiro Ushijima / Studio VOLN",
+      "years": "2018"
+    },
+    {
+      "name": "Eu Posso Ouvir o Oceano",
+      "aliases": [
+        "Umi ga Kikoeru",
+        "Ocean Waves"
+      ],
+      "clue": "Tomomi Mochizuki / Studio Ghibli",
+      "years": "1993"
+    },
+    {
+      "name": "Filhos das Estrelas",
+      "aliases": [
+        "Hoshi wo Ou Kodomo",
+        "Children Who Chase Lost Voices"
+      ],
+      "clue": "Makoto Shinkai",
+      "years": "2011"
+    },
+    {
+      "name": "Fireworks",
+      "aliases": [
+        "Uchiage Hanabi, Shita kara Miru ka? Yoko kara Miru ka?"
+      ],
+      "clue": "Akiyuki Shinbo / Shaft",
+      "years": "2017"
+    },
+    {
+      "name": "Flavors of Youth",
+      "aliases": [
+        "Shikioriori"
+      ],
+      "clue": "CoMix Wave Films",
+      "years": "2018"
+    },
+    {
+      "name": "Fortune Favors Lady Nikuko",
+      "aliases": [
+        "Gyokou no Nikuko-chan"
+      ],
+      "clue": "Ayumu Watanabe / Studio 4°C",
+      "years": "2021"
+    },
+    {
+      "name": "Genocidal Organ",
+      "aliases": [
+        "Gyakusatsu Kikan"
+      ],
+      "clue": "Shukou Murase / Geno Studio",
+      "years": "2017"
+    },
+    {
+      "name": "Ghost in the Shell",
+      "aliases": [
+        "Koukaku Kidoutai",
+        "O Fantasma do Futuro"
+      ],
+      "clue": "Mamoru Oshii / Production I.G",
+      "years": "1995"
+    },
+    {
+      "name": "Ghost in the Shell 2: Innocence",
+      "aliases": [
+        "Innocence"
+      ],
+      "clue": "Mamoru Oshii / Production I.G",
+      "years": "2004"
+    },
+    {
+      "name": "Goodbye, Don Glees!",
+      "clue": "Atsuko Ishizuka / Madhouse",
+      "years": "2021"
+    },
+    {
+      "name": "Hal",
+      "clue": "Ryotaro Makihara / Wit Studio",
+      "years": "2013"
+    },
+    {
+      "name": "Harmony",
+      "clue": "Michael Arias / Studio 4°C",
+      "years": "2015"
+    },
+    {
+      "name": "Her Blue Sky",
+      "aliases": [
+        "Sora no Aosa wo Shiru Hito yo"
+      ],
+      "clue": "Tatsuyuki Nagai / CloverWorks",
+      "years": "2019"
+    },
+    {
+      "name": "Inu-Oh",
+      "clue": "Masaaki Yuasa / Science SARU",
+      "years": "2021"
+    },
+    {
+      "name": "Jin-Roh: The Wolf Brigade",
+      "aliases": [
+        "Jin-Roh"
+      ],
+      "clue": "Hiroyuki Okiura / Production I.G",
+      "years": "1999"
+    },
+    {
+      "name": "Josee, o Tigre e os Peixes",
+      "aliases": [
+        "Josee to Tora to Sakana-tachi",
+        "Josee, the Tiger and the Fish"
+      ],
+      "clue": "Kotaro Tamura / Bones",
+      "years": "2020"
+    },
+    {
+      "name": "King of Thorn",
+      "aliases": [
+        "Ibara no Ou"
+      ],
+      "clue": "Kazuyoshi Katayama / Sunrise",
+      "years": "2009"
+    },
+    {
+      "name": "Lonely Castle in the Mirror",
+      "aliases": [
+        "Kagami no Kojou"
+      ],
+      "clue": "Keiichi Hara / A-1 Pictures",
+      "years": "2022"
+    },
+    {
+      "name": "Look Back",
+      "clue": "Kiyotaka Oshiyama / Studio Durian",
+      "years": "2024"
+    },
+    {
+      "name": "Lu Over the Wall",
+      "aliases": [
+        "Yoake Tsugeru Lu no Uta"
+      ],
+      "clue": "Masaaki Yuasa / Science SARU",
+      "years": "2017"
+    },
+    {
+      "name": "Mai Mai Miracle",
+      "aliases": [
+        "Maimai Shinko to Sennen no Mahou"
+      ],
+      "clue": "Sunao Katabuchi / Madhouse",
+      "years": "2009"
+    },
+    {
+      "name": "Maquia: When the Promised Flower Blooms",
+      "aliases": [
+        "Sayonara no Asa ni Yakusoku no Hana wo Kazarou",
+        "Maquia"
+      ],
+      "clue": "Mari Okada / P.A. Works",
+      "years": "2018"
+    },
+    {
+      "name": "Mary e a Flor da Feiticeira",
+      "aliases": [
+        "Mary to Majo no Hana",
+        "Mary and the Witch's Flower"
+      ],
+      "clue": "Hiromasa Yonebayashi / Studio Ponoc",
+      "years": "2017"
+    },
+    {
+      "name": "Memories",
+      "clue": "Katsuhiro Otomo / Studio 4°C",
+      "years": "1995"
+    },
+    {
+      "name": "Memórias de Ontem",
+      "aliases": [
+        "Omoide Poro Poro",
+        "Only Yesterday"
+      ],
+      "clue": "Isao Takahata / Studio Ghibli",
+      "years": "1991"
+    },
+    {
+      "name": "Metropolis",
+      "clue": "Rintaro / Madhouse",
+      "years": "2001"
+    },
+    {
+      "name": "Meu Amigo Totoro",
+      "aliases": [
+        "Tonari no Totoro",
+        "My Neighbor Totoro"
+      ],
+      "clue": "Hayao Miyazaki / Studio Ghibli",
+      "years": "1988"
+    },
+    {
+      "name": "Meus Vizinhos os Yamadas",
+      "aliases": [
+        "Houhokekyo Tonari no Yamada-kun",
+        "My Neighbors the Yamadas"
+      ],
+      "clue": "Isao Takahata / Studio Ghibli",
+      "years": "1999"
+    },
+    {
+      "name": "Millennium Actress",
+      "aliases": [
+        "Sennen Joyuu"
+      ],
+      "clue": "Satoshi Kon / Madhouse",
+      "years": "2001"
+    },
+    {
+      "name": "Mind Game",
+      "clue": "Masaaki Yuasa / Studio 4°C",
+      "years": "2004"
+    },
+    {
+      "name": "Mirai",
+      "aliases": [
+        "Mirai no Mirai"
+      ],
+      "clue": "Mamoru Hosoda",
+      "years": "2018"
+    },
+    {
+      "name": "Miss Hokusai",
+      "aliases": [
+        "Sarusuberi: Miss Hokusai"
+      ],
+      "clue": "Keiichi Hara / Production I.G",
+      "years": "2015"
+    },
+    {
+      "name": "Nausicaä do Vale do Vento",
+      "aliases": [
+        "Kaze no Tani no Nausicaa",
+        "Nausicaä of the Valley of the Wind"
+      ],
+      "clue": "Hayao Miyazaki / Topcraft",
+      "years": "1984"
+    },
+    {
+      "name": "Neo Tokyo",
+      "aliases": [
+        "Manie-Manie: Meikyuu Monogatari"
+      ],
+      "clue": "Rintaro / Katsuhiro Otomo / Yoshiaki Kawajiri",
+      "years": "1987"
+    },
+    {
+      "name": "Neste Canto do Mundo",
+      "aliases": [
+        "Kono Sekai no Katasumi ni",
+        "In This Corner of the World"
+      ],
+      "clue": "Sunao Katabuchi / MAPPA",
+      "years": "2016"
+    },
+    {
+      "name": "Night Is Short, Walk On Girl",
+      "aliases": [
+        "Yoru wa Mijikashi Aruke yo Otome"
+      ],
+      "clue": "Masaaki Yuasa / Science SARU",
+      "years": "2017"
+    },
+    {
+      "name": "Night on the Galactic Railroad",
+      "aliases": [
+        "Ginga Tetsudou no Yoru"
+      ],
+      "clue": "Gisaburo Sugii",
+      "years": "1985"
+    },
+    {
+      "name": "Ninja Scroll",
+      "aliases": [
+        "Juubee Ninpuuchou"
+      ],
+      "clue": "Yoshiaki Kawajiri / Madhouse",
+      "years": "1993"
+    },
+    {
+      "name": "O Castelo no Céu",
+      "aliases": [
+        "Tenkuu no Shiro Laputa",
+        "Castle in the Sky"
+      ],
+      "clue": "Hayao Miyazaki / Studio Ghibli",
+      "years": "1986"
+    },
+    {
+      "name": "O Jardim das Palavras",
+      "aliases": [
+        "Kotonoha no Niwa",
+        "The Garden of Words"
+      ],
+      "clue": "Makoto Shinkai",
+      "years": "2013"
+    },
+    {
+      "name": "O Lugar Prometido na Nossa Juventude",
+      "aliases": [
+        "Kumo no Mukou, Yakusoku no Basho",
+        "The Place Promised in Our Early Days"
+      ],
+      "clue": "Makoto Shinkai",
+      "years": "2004"
+    },
+    {
+      "name": "O Menino e a Garça",
+      "aliases": [
+        "Kimitachi wa Dou Ikiru ka",
+        "The Boy and the Heron"
+      ],
+      "clue": "Hayao Miyazaki / Studio Ghibli",
+      "years": "2023"
+    },
+    {
+      "name": "O Mundo dos Pequeninos",
+      "aliases": [
+        "Karigurashi no Arrietty",
+        "The Secret World of Arrietty",
+        "Arrietty"
+      ],
+      "clue": "Hiromasa Yonebayashi / Studio Ghibli",
+      "years": "2010"
+    },
+    {
+      "name": "O Ovo do Anjo",
+      "aliases": [
+        "Tenshi no Tamago",
+        "Angel's Egg"
+      ],
+      "clue": "Mamoru Oshii / Studio Deen",
+      "years": "1985"
+    },
+    {
+      "name": "O Rapaz e a Fera",
+      "aliases": [
+        "Bakemono no Ko",
+        "The Boy and the Beast"
+      ],
+      "clue": "Mamoru Hosoda",
+      "years": "2015"
+    },
+    {
+      "name": "O Reino dos Gatos",
+      "aliases": [
+        "Neko no Ongaeshi",
+        "The Cat Returns"
+      ],
+      "clue": "Hiroyuki Morita / Studio Ghibli",
+      "years": "2002"
+    },
+    {
+      "name": "O Serviço de Entregas da Kiki",
+      "aliases": [
+        "Majo no Takkyuubin",
+        "Kiki's Delivery Service"
+      ],
+      "clue": "Hayao Miyazaki / Studio Ghibli",
+      "years": "1989"
+    },
+    {
+      "name": "O Túmulo dos Vagalumes",
+      "aliases": [
+        "Hotaru no Haka",
+        "Grave of the Fireflies"
+      ],
+      "clue": "Isao Takahata / Studio Ghibli",
+      "years": "1988"
+    },
+    {
+      "name": "Okko's Inn",
+      "aliases": [
+        "Wakaokami wa Shougakusei!"
+      ],
+      "clue": "Kitaro Kosaka / Madhouse",
+      "years": "2018"
+    },
+    {
+      "name": "On-Gaku: Our Sound",
+      "aliases": [
+        "Ongaku"
+      ],
+      "clue": "Kenji Iwaisawa",
+      "years": "2019"
+    },
+    {
+      "name": "Origin: Spirits of the Past",
+      "aliases": [
+        "Giniro no Kami no Agito"
+      ],
+      "clue": "Keiichi Sugiyama / Gonzo",
+      "years": "2006"
+    },
+    {
+      "name": "Paprika",
+      "clue": "Satoshi Kon / Madhouse",
+      "years": "2006"
+    },
+    {
+      "name": "Patema Inverted",
+      "aliases": [
+        "Sakasama no Patema"
+      ],
+      "clue": "Yasuhiro Yoshiura",
+      "years": "2013"
+    },
+    {
+      "name": "Penguin Highway",
+      "clue": "Hiroyasu Ishida / Studio Colorido",
+      "years": "2018"
+    },
+    {
+      "name": "Perfect Blue",
+      "clue": "Satoshi Kon / Madhouse",
+      "years": "1997"
+    },
+    {
+      "name": "Pom Poko",
+      "aliases": [
+        "Heisei Tanuki Gassen Ponpoko"
+      ],
+      "clue": "Isao Takahata / Studio Ghibli",
+      "years": "1994"
+    },
+    {
+      "name": "Pompo: The Cinéphile",
+      "aliases": [
+        "Eiga Daisuki Pompo-san"
+      ],
+      "clue": "Takayuki Hirao / CLAP",
+      "years": "2021"
+    },
+    {
+      "name": "Ponyo",
+      "aliases": [
+        "Gake no Ue no Ponyo"
+      ],
+      "clue": "Hayao Miyazaki / Studio Ghibli",
+      "years": "2008"
+    },
+    {
+      "name": "Porco Rosso",
+      "aliases": [
+        "Kurenai no Buta"
+      ],
+      "clue": "Hayao Miyazaki / Studio Ghibli",
+      "years": "1992"
+    },
+    {
+      "name": "Princesa Mononoke",
+      "aliases": [
+        "Mononoke Hime",
+        "Princess Mononoke"
+      ],
+      "clue": "Hayao Miyazaki / Studio Ghibli",
+      "years": "1997"
+    },
+    {
+      "name": "Promare",
+      "clue": "Hiroyuki Imaishi / Trigger",
+      "years": "2019"
+    },
+    {
+      "name": "Redline",
+      "clue": "Takeshi Koike / Madhouse",
+      "years": "2009"
+    },
+    {
+      "name": "Ride Your Wave",
+      "aliases": [
+        "Kimi to, Nami ni Noretara"
+      ],
+      "clue": "Masaaki Yuasa / Science SARU",
+      "years": "2019"
+    },
+    {
+      "name": "Robot Carnival",
+      "clue": "Katsuhiro Otomo / APPP",
+      "years": "1987"
+    },
+    {
+      "name": "Roujin Z",
+      "clue": "Hiroyuki Kitakubo / APPP",
+      "years": "1991"
+    },
+    {
+      "name": "Royal Space Force: The Wings of Honnêamise",
+      "aliases": [
+        "Ouritsu Uchuugun: Honneamise no Tsubasa"
+      ],
+      "clue": "Hiroyuki Yamaga / Gainax",
+      "years": "1987"
+    },
+    {
+      "name": "Sing a Bit of Harmony",
+      "aliases": [
+        "Ai no Utagoe wo Kikasete"
+      ],
+      "clue": "Yasuhiro Yoshiura / J.C.Staff",
+      "years": "2021"
+    },
+    {
+      "name": "Spriggan",
+      "clue": "Hirotsugu Kawasaki / Studio 4°C",
+      "years": "1998"
+    },
+    {
+      "name": "Steamboy",
+      "clue": "Katsuhiro Otomo / Sunrise",
+      "years": "2004"
+    },
+    {
+      "name": "Summer Wars",
+      "clue": "Mamoru Hosoda / Madhouse",
+      "years": "2009"
+    },
+    {
+      "name": "Sussurros do Coração",
+      "aliases": [
+        "Mimi wo Sumaseba",
+        "Whisper of the Heart"
+      ],
+      "clue": "Yoshifumi Kondo / Studio Ghibli",
+      "years": "1995"
+    },
+    {
+      "name": "Suzume",
+      "aliases": [
+        "Suzume no Tojimari"
+      ],
+      "clue": "Makoto Shinkai",
+      "years": "2022"
+    },
+    {
+      "name": "Sword of the Stranger",
+      "aliases": [
+        "Stranger: Mukou Hadan"
+      ],
+      "clue": "Masahiro Ando / Bones",
+      "years": "2007"
+    },
+    {
+      "name": "Tekkonkinkreet",
+      "aliases": [
+        "Tekkon Kinkreet"
+      ],
+      "clue": "Michael Arias / Studio 4°C",
+      "years": "2006"
+    },
+    {
+      "name": "The Anthem of the Heart",
+      "aliases": [
+        "Kokoro ga Sakebitagatterunda"
+      ],
+      "clue": "Tatsuyuki Nagai / A-1 Pictures",
+      "years": "2015"
+    },
+    {
+      "name": "The Colors Within",
+      "aliases": [
+        "Kimi no Iro"
+      ],
+      "clue": "Naoko Yamada / Science SARU",
+      "years": "2024"
+    },
+    {
+      "name": "The Concierge",
+      "aliases": [
+        "Hokkyoku Hyakkaten no Concierge-san"
+      ],
+      "clue": "Yoshimi Itazu / Production I.G",
+      "years": "2023"
+    },
+    {
+      "name": "The Deer King",
+      "aliases": [
+        "Shika no Ou"
+      ],
+      "clue": "Masashi Ando / Production I.G",
+      "years": "2021"
+    },
+    {
+      "name": "The Empire of Corpses",
+      "aliases": [
+        "Shisha no Teikoku"
+      ],
+      "clue": "Ryotaro Makihara / Wit Studio",
+      "years": "2015"
+    },
+    {
+      "name": "The Imaginary",
+      "aliases": [
+        "Yaneura no Rudger"
+      ],
+      "clue": "Yoshiyuki Momose / Studio Ponoc",
+      "years": "2023"
+    },
+    {
+      "name": "The Tunnel to Summer, the Exit of Goodbyes",
+      "aliases": [
+        "Natsu e no Tunnel, Sayonara no Deguchi"
+      ],
+      "clue": "Tomohisa Taguchi / CLAP",
+      "years": "2022"
+    },
+    {
+      "name": "Tokyo Godfathers",
+      "clue": "Satoshi Kon / Madhouse",
+      "years": "2003"
+    },
+    {
+      "name": "Totto-Chan: The Little Girl at the Window",
+      "aliases": [
+        "Madogiwa no Totto-chan"
+      ],
+      "clue": "Shinnosuke Yakuwa / Shin-Ei Animation",
+      "years": "2023"
+    },
+    {
+      "name": "Vampire Hunter D",
+      "clue": "Toyoo Ashida / Ashi Productions",
+      "years": "1985"
+    },
+    {
+      "name": "Vampire Hunter D: Bloodlust",
+      "clue": "Yoshiaki Kawajiri / Madhouse",
+      "years": "2000"
+    },
+    {
+      "name": "Vidas ao Vento",
+      "aliases": [
+        "Kaze Tachinu",
+        "The Wind Rises"
+      ],
+      "clue": "Hayao Miyazaki / Studio Ghibli",
+      "years": "2013"
+    },
+    {
+      "name": "Weathering With You",
+      "aliases": [
+        "Tenki no Ko",
+        "O Tempo com Você"
+      ],
+      "clue": "Makoto Shinkai",
+      "years": "2019"
+    },
+    {
+      "name": "Welcome to the Space Show",
+      "aliases": [
+        "Uchuu Show e Youkoso"
+      ],
+      "clue": "Koji Masunari / A-1 Pictures",
+      "years": "2010"
+    },
+    {
+      "name": "Wicked City",
+      "aliases": [
+        "Youjuu Toshi"
+      ],
+      "clue": "Yoshiaki Kawajiri / Madhouse",
+      "years": "1987"
+    },
+    {
+      "name": "Wolf Children",
+      "aliases": [
+        "Ookami Kodomo no Ame to Yuki",
+        "Crianças Lobo"
+      ],
+      "clue": "Mamoru Hosoda",
+      "years": "2012"
+    },
+    {
+      "name": "Words Bubble Up Like Soda Pop",
+      "aliases": [
+        "Cider no You ni Kotoba ga Wakiagaru"
+      ],
+      "clue": "Kyohei Ishiguro / Signal.MD",
+      "years": "2021"
+    },
+    {
+      "name": "Your Name",
+      "aliases": [
+        "Kimi no Na wa"
+      ],
+      "clue": "Makoto Shinkai",
+      "years": "2016"
+    }
+  ]
+}
