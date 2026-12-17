@@ -35,6 +35,7 @@
     {
       "name": "Anohana",
       "aliases": [
+        "Ano Hana",
         "Ano Hi Mita Hana no Namae o Bokutachi wa Mada Shiranai"
       ],
       "clue": "Original / Drama",
@@ -209,6 +210,14 @@
       "name": "Cowboy Bebop",
       "clue": "Original / Ficção Científica",
       "years": "1998"
+    },
+    {
+      "name": "Crayon Shin-chan",
+      "aliases": [
+        "Shin-chan"
+      ],
+      "clue": "Kodomo / Seinen",
+      "years": "1992"
     },
     {
       "name": "Cyberpunk: Edgerunners",
@@ -851,11 +860,6 @@
       ],
       "clue": "Seinen",
       "years": "2014"
-    },
-    {
-      "name": "Persona 4: The Animation",
-      "clue": "Game / Mistério",
-      "years": "2011"
     },
     {
       "name": "Pokémon",
