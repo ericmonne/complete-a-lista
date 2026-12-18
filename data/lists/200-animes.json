@@ -15,12 +15,21 @@
   ],
   "items": [
     {
-      "name": "Aggretsuko",
+      "name": "86",
       "aliases": [
-        "Aggressive Retsuko"
+        "86: Eighty-Six",
+        "Eighty-Six"
       ],
-      "clue": "Original / ONA",
-      "years": "2018"
+      "clue": "Light Novel / Mecha",
+      "years": "2021"
+    },
+    {
+      "name": "A Certain Magical Index",
+      "aliases": [
+        "Toaru Majutsu no Index"
+      ],
+      "clue": "Light Novel / Ação",
+      "years": "2008"
     },
     {
       "name": "Akame ga Kill!",
@@ -40,6 +49,11 @@
       ],
       "clue": "Original / Drama",
       "years": "2011"
+    },
+    {
+      "name": "Another",
+      "clue": "Mistério / Terror",
+      "years": "2012"
     },
     {
       "name": "Ao no Exorcist",
@@ -93,6 +107,11 @@
       "years": "2018"
     },
     {
+      "name": "Barakamon",
+      "clue": "Slice of Life",
+      "years": "2014"
+    },
+    {
       "name": "Beastars",
       "clue": "Shonen",
       "years": "2019"
@@ -135,6 +154,14 @@
       ],
       "clue": "Shonen",
       "years": "2022"
+    },
+    {
+      "name": "Blue Box",
+      "aliases": [
+        "Ao no Hako"
+      ],
+      "clue": "Shonen",
+      "years": "2024"
     },
     {
       "name": "Blue Lock",
@@ -189,6 +216,11 @@
       "years": "2015"
     },
     {
+      "name": "Chihayafuru",
+      "clue": "Josei / Esporte",
+      "years": "2011"
+    },
+    {
       "name": "Chobits",
       "clue": "Seinen",
       "years": "2002"
@@ -196,6 +228,11 @@
     {
       "name": "Clannad",
       "clue": "Drama / Visual Novel",
+      "years": "2007"
+    },
+    {
+      "name": "Claymore",
+      "clue": "Shonen",
       "years": "2007"
     },
     {
@@ -228,12 +265,27 @@
       "years": "2022"
     },
     {
+      "name": "Cyborg 009",
+      "clue": "Shonen / Clássico",
+      "years": "1968"
+    },
+    {
+      "name": "D.Gray-man",
+      "clue": "Shonen",
+      "years": "2006"
+    },
+    {
       "name": "Dandadan",
       "aliases": [
         "Dan Da Dan"
       ],
       "clue": "Shonen",
       "years": "2024"
+    },
+    {
+      "name": "Darker than Black",
+      "clue": "Original / Ação",
+      "years": "2007"
     },
     {
       "name": "Darling in the Franxx",
@@ -273,6 +325,15 @@
       "years": "2018"
     },
     {
+      "name": "Diários de uma Apotecária",
+      "aliases": [
+        "The Apothecary Diaries",
+        "Kusuriya no Hitorigoto"
+      ],
+      "clue": "Light Novel / Mistério",
+      "years": "2023"
+    },
+    {
       "name": "Digimon Adventure",
       "aliases": [
         "Digimon"
@@ -299,6 +360,11 @@
       "name": "Dororo",
       "clue": "Shonen",
       "years": "2019"
+    },
+    {
+      "name": "Dr. Slump",
+      "clue": "Shonen",
+      "years": "1981"
     },
     {
       "name": "Dr. Stone",
@@ -449,17 +515,22 @@
       "years": "2018"
     },
     {
+      "name": "Golden Kamuy",
+      "clue": "Seinen",
+      "years": "2018"
+    },
+    {
+      "name": "Great Pretender",
+      "clue": "Original / ONA",
+      "years": "2020"
+    },
+    {
       "name": "Great Teacher Onizuka",
       "aliases": [
         "GTO"
       ],
       "clue": "Shonen",
       "years": "1999"
-    },
-    {
-      "name": "Guilty Crown",
-      "clue": "Original / Ação",
-      "years": "2011"
     },
     {
       "name": "Gurren Lagann",
@@ -507,6 +578,14 @@
       "name": "Highschool of the Dead",
       "clue": "Shonen",
       "years": "2010"
+    },
+    {
+      "name": "Higurashi no Naku Koro ni",
+      "aliases": [
+        "When They Cry"
+      ],
+      "clue": "Visual Novel / Terror",
+      "years": "2006"
     },
     {
       "name": "Hokuto no Ken",
@@ -655,6 +734,11 @@
       "years": "2017"
     },
     {
+      "name": "Log Horizon",
+      "clue": "Light Novel / Isekai",
+      "years": "2013"
+    },
+    {
       "name": "Love Live!",
       "aliases": [
         "Love Live! School Idol Project"
@@ -682,6 +766,14 @@
       ],
       "clue": "Shonen",
       "years": "2012"
+    },
+    {
+      "name": "March Comes in Like a Lion",
+      "aliases": [
+        "3-gatsu no Lion"
+      ],
+      "clue": "Seinen",
+      "years": "2016"
     },
     {
       "name": "Medabots",
@@ -725,6 +817,14 @@
       "years": "2004"
     },
     {
+      "name": "Monster Rancher",
+      "aliases": [
+        "Monster Farm"
+      ],
+      "clue": "Kodomo / Aventura",
+      "years": "1999"
+    },
+    {
       "name": "Mushishi",
       "clue": "Seinen",
       "years": "2005"
@@ -765,6 +865,14 @@
       "years": "2007"
     },
     {
+      "name": "Natsume Yuujinchou",
+      "aliases": [
+        "Natsume's Book of Friends"
+      ],
+      "clue": "Shojo",
+      "years": "2008"
+    },
+    {
       "name": "Neon Genesis Evangelion",
       "aliases": [
         "Evangelion",
@@ -777,11 +885,6 @@
       "name": "Nichijou",
       "clue": "Shonen",
       "years": "2011"
-    },
-    {
-      "name": "Nisekoi",
-      "clue": "Shonen",
-      "years": "2014"
     },
     {
       "name": "No Game No Life",
@@ -862,6 +965,16 @@
       "years": "2014"
     },
     {
+      "name": "Ping Pong the Animation",
+      "clue": "Seinen",
+      "years": "2014"
+    },
+    {
+      "name": "Pluto",
+      "clue": "Seinen / ONA",
+      "years": "2023"
+    },
+    {
       "name": "Pokémon",
       "aliases": [
         "Pocket Monsters"
@@ -884,6 +997,14 @@
       "years": "2011"
     },
     {
+      "name": "Ranking of Kings",
+      "aliases": [
+        "Ousama Ranking"
+      ],
+      "clue": "Aventura / Fantasia",
+      "years": "2021"
+    },
+    {
       "name": "Ranma ½",
       "aliases": [
         "Ranma 1/2",
@@ -891,14 +1012,6 @@
       ],
       "clue": "Shonen",
       "years": "1989"
-    },
-    {
-      "name": "Ranking of Kings",
-      "aliases": [
-        "Ousama Ranking"
-      ],
-      "clue": "Aventura / Fantasia",
-      "years": "2021"
     },
     {
       "name": "Re:Zero",
@@ -959,6 +1072,15 @@
       "years": "2004"
     },
     {
+      "name": "Samurai Troopers",
+      "aliases": [
+        "Yoroiden Samurai Troopers",
+        "Ronin Warriors"
+      ],
+      "clue": "Shonen / Ação",
+      "years": "1988"
+    },
+    {
       "name": "Shaman King",
       "clue": "Shonen",
       "years": "2001"
@@ -975,6 +1097,20 @@
       ],
       "clue": "Shonen",
       "years": "2014"
+    },
+    {
+      "name": "Shirobako",
+      "clue": "Original / Drama",
+      "years": "2014"
+    },
+    {
+      "name": "Shurato",
+      "aliases": [
+        "Tenkuu Senki Shurato",
+        "Shurato: O Guerreiro da Luz"
+      ],
+      "clue": "Shonen / Ação",
+      "years": "1989"
     },
     {
       "name": "Slam Dunk",
@@ -1018,6 +1154,14 @@
       "years": "2011"
     },
     {
+      "name": "Summer Time Rendering",
+      "aliases": [
+        "Summertime Render"
+      ],
+      "clue": "Shonen",
+      "years": "2022"
+    },
+    {
       "name": "Sword Art Online",
       "aliases": [
         "SAO"
@@ -1053,11 +1197,6 @@
       ],
       "clue": "Light Novel / Isekai",
       "years": "2022"
-    },
-    {
-      "name": "The God of High School",
-      "clue": "ONA / Ação",
-      "years": "2020"
     },
     {
       "name": "The Melancholy of Haruhi Suzumiya",
@@ -1117,11 +1256,6 @@
       "years": "2023"
     },
     {
-      "name": "Undead Unluck",
-      "clue": "Shonen",
-      "years": "2023"
-    },
-    {
       "name": "Urusei Yatsura",
       "aliases": [
         "Turma do Barulho"
@@ -1148,11 +1282,6 @@
       "name": "Wind Breaker",
       "clue": "Shonen",
       "years": "2024"
-    },
-    {
-      "name": "Wonder Egg Priority",
-      "clue": "Original / Drama",
-      "years": "2021"
     },
     {
       "name": "Yu Yu Hakusho",
@@ -1187,120 +1316,6 @@
       ],
       "clue": "Shonen",
       "years": "2003"
-    },
-    {
-      "name": "86",
-      "aliases": [
-        "86: Eighty-Six",
-        "Eighty-Six"
-      ],
-      "clue": "Light Novel / Mecha",
-      "years": "2021"
-    },
-    {
-      "name": "A Certain Magical Index",
-      "aliases": [
-        "Toaru Majutsu no Index"
-      ],
-      "clue": "Light Novel / Ação",
-      "years": "2008"
-    },
-    {
-      "name": "Another",
-      "clue": "Mistério / Terror",
-      "years": "2012"
-    },
-    {
-      "name": "Barakamon",
-      "clue": "Slice of Life",
-      "years": "2014"
-    },
-    {
-      "name": "Blue Box",
-      "aliases": [
-        "Ao no Hako"
-      ],
-      "clue": "Shonen",
-      "years": "2024"
-    },
-    {
-      "name": "Chihayafuru",
-      "clue": "Josei / Esporte",
-      "years": "2011"
-    },
-    {
-      "name": "Claymore",
-      "clue": "Shonen",
-      "years": "2007"
-    },
-    {
-      "name": "D.Gray-man",
-      "clue": "Shonen",
-      "years": "2006"
-    },
-    {
-      "name": "Darker than Black",
-      "clue": "Original / Ação",
-      "years": "2007"
-    },
-    {
-      "name": "Dr. Slump",
-      "clue": "Shonen",
-      "years": "1981"
-    },
-    {
-      "name": "Golden Kamuy",
-      "clue": "Seinen",
-      "years": "2018"
-    },
-    {
-      "name": "Great Pretender",
-      "clue": "Original / ONA",
-      "years": "2020"
-    },
-    {
-      "name": "Higurashi no Naku Koro ni",
-      "aliases": [
-        "When They Cry"
-      ],
-      "clue": "Visual Novel / Terror",
-      "years": "2006"
-    },
-    {
-      "name": "Log Horizon",
-      "clue": "Light Novel / Isekai",
-      "years": "2013"
-    },
-    {
-      "name": "March Comes in Like a Lion",
-      "aliases": [
-        "3-gatsu no Lion"
-      ],
-      "clue": "Seinen",
-      "years": "2016"
-    },
-    {
-      "name": "Natsume Yuujinchou",
-      "aliases": [
-        "Natsume's Book of Friends"
-      ],
-      "clue": "Shojo",
-      "years": "2008"
-    },
-    {
-      "name": "Ping Pong the Animation",
-      "clue": "Seinen",
-      "years": "2014"
-    },
-    {
-      "name": "Pluto",
-      "clue": "Seinen / ONA",
-      "years": "2023"
-    },
-    {
-      "name": "Shirobako",
-      "clue": "Original / Drama",
-      "years": "2014"
     }
   ]
 }
