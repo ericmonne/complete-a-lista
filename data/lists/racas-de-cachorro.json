@@ -1,0 +1,850 @@
+{
+  "slug": "racas-de-cachorro",
+  "title": "Raças de cachorro",
+  "category": "Natureza",
+  "language": "pt",
+  "clueLabel": "País / Origem",
+  "description": "Raças de cães populares e reconhecidas do Brasil e do mundo.",
+  "tags": [
+    "animais",
+    "cachorros",
+    "caes",
+    "natureza",
+    "racas"
+  ],
+  "items": [
+    {
+      "name": "Affenpinscher",
+      "clue": "ALE"
+    },
+    {
+      "name": "Afghan Hound",
+      "clue": "AFG",
+      "aliases": [
+        "Galgo Afegão"
+      ]
+    },
+    {
+      "name": "Airedale Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Akita Inu",
+      "clue": "JAP",
+      "aliases": [
+        "Akita"
+      ]
+    },
+    {
+      "name": "American Bully",
+      "clue": "EUA"
+    },
+    {
+      "name": "American Staffordshire Terrier",
+      "clue": "EUA",
+      "aliases": [
+        "Amstaff"
+      ]
+    },
+    {
+      "name": "Basenji",
+      "clue": "RDC"
+    },
+    {
+      "name": "Basset Hound",
+      "clue": "FRA"
+    },
+    {
+      "name": "Beagle",
+      "clue": "GBR"
+    },
+    {
+      "name": "Bernese Mountain Dog",
+      "clue": "SUI",
+      "aliases": [
+        "Boiadeiro Bernês"
+      ]
+    },
+    {
+      "name": "Bichon Frisé",
+      "clue": "FRA"
+    },
+    {
+      "name": "Bloodhound",
+      "clue": "BEL"
+    },
+    {
+      "name": "Border Collie",
+      "clue": "GBR"
+    },
+    {
+      "name": "Borzoi",
+      "clue": "RUS"
+    },
+    {
+      "name": "Boston Terrier",
+      "clue": "EUA"
+    },
+    {
+      "name": "Boxer",
+      "clue": "ALE"
+    },
+    {
+      "name": "Braco Alemão",
+      "clue": "ALE",
+      "aliases": [
+        "Pointer Alemão"
+      ]
+    },
+    {
+      "name": "Bull Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Bulldog Francês",
+      "clue": "FRA",
+      "aliases": [
+        "Buldogue Francês"
+      ]
+    },
+    {
+      "name": "Bulldog Inglês",
+      "clue": "GBR",
+      "aliases": [
+        "Buldogue Inglês"
+      ]
+    },
+    {
+      "name": "Bullmastiff",
+      "clue": "GBR"
+    },
+    {
+      "name": "Cairn Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Cane Corso",
+      "clue": "ITA"
+    },
+    {
+      "name": "Cão de Água Português",
+      "clue": "POR"
+    },
+    {
+      "name": "Cão de Crista Chinês",
+      "clue": "CHN"
+    },
+    {
+      "name": "Cavalier King Charles Spaniel",
+      "clue": "GBR"
+    },
+    {
+      "name": "Chihuahua",
+      "clue": "MEX"
+    },
+    {
+      "name": "Chow Chow",
+      "clue": "CHN"
+    },
+    {
+      "name": "Cocker Spaniel Americano",
+      "clue": "EUA"
+    },
+    {
+      "name": "Cocker Spaniel Inglês",
+      "clue": "GBR"
+    },
+    {
+      "name": "Collie",
+      "clue": "GBR",
+      "aliases": [
+        "Rough Collie"
+      ]
+    },
+    {
+      "name": "Corgi",
+      "clue": "GBR",
+      "aliases": [
+        "Welsh Corgi Pembroke"
+      ]
+    },
+    {
+      "name": "Dachshund",
+      "clue": "ALE",
+      "aliases": [
+        "Teckel",
+        "Salsicha"
+      ]
+    },
+    {
+      "name": "Dálmata",
+      "clue": "CRO"
+    },
+    {
+      "name": "Doberman",
+      "clue": "ALE"
+    },
+    {
+      "name": "Dogo Argentino",
+      "clue": "ARG"
+    },
+    {
+      "name": "Dogue Alemão",
+      "clue": "ALE",
+      "aliases": [
+        "Dinamarquês"
+      ]
+    },
+    {
+      "name": "Dogue de Bordeaux",
+      "clue": "FRA"
+    },
+    {
+      "name": "Fila Brasileiro",
+      "clue": "BRA"
+    },
+    {
+      "name": "Fox Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Foxhound Americano",
+      "clue": "EUA"
+    },
+    {
+      "name": "Galgo Inglês",
+      "clue": "GBR",
+      "aliases": [
+        "Greyhound"
+      ]
+    },
+    {
+      "name": "Golden Retriever",
+      "clue": "GBR"
+    },
+    {
+      "name": "Griffon de Bruxelas",
+      "clue": "BEL"
+    },
+    {
+      "name": "Husky Siberiano",
+      "clue": "RUS"
+    },
+    {
+      "name": "Irish Setter",
+      "clue": "IRL",
+      "aliases": [
+        "Setter Irlandês"
+      ]
+    },
+    {
+      "name": "Jack Russell Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Keeshond",
+      "clue": "HOL"
+    },
+    {
+      "name": "Komondor",
+      "clue": "HUN"
+    },
+    {
+      "name": "Kuvasz",
+      "clue": "HUN"
+    },
+    {
+      "name": "Labrador Retriever",
+      "clue": "CAN",
+      "aliases": [
+        "Labrador"
+      ]
+    },
+    {
+      "name": "Lhasa Apso",
+      "clue": "TIB"
+    },
+    {
+      "name": "Lulu da Pomerânia",
+      "clue": "ALE",
+      "aliases": [
+        "Spitz Alemão Anão"
+      ]
+    },
+    {
+      "name": "Maltês",
+      "clue": "ITA"
+    },
+    {
+      "name": "Mastiff Inglês",
+      "clue": "GBR"
+    },
+    {
+      "name": "Mastim Napolitano",
+      "clue": "ITA"
+    },
+    {
+      "name": "Mastim Tibetano",
+      "clue": "CHN"
+    },
+    {
+      "name": "Old English Sheepdog",
+      "clue": "GBR",
+      "aliases": [
+        "Sheepdog"
+      ]
+    },
+    {
+      "name": "Papillon",
+      "clue": "FRA"
+    },
+    {
+      "name": "Pastor Alemão",
+      "clue": "ALE"
+    },
+    {
+      "name": "Pastor Australiano",
+      "clue": "EUA"
+    },
+    {
+      "name": "Pastor Belga",
+      "clue": "BEL",
+      "aliases": [
+        "Malinois"
+      ]
+    },
+    {
+      "name": "Pastor Branco Suíço",
+      "clue": "SUI"
+    },
+    {
+      "name": "Pastor de Shetland",
+      "clue": "GBR",
+      "aliases": [
+        "Sheltie"
+      ]
+    },
+    {
+      "name": "Pequinês",
+      "clue": "CHN"
+    },
+    {
+      "name": "Pinscher",
+      "clue": "ALE",
+      "aliases": [
+        "Pinscher Miniatura"
+      ]
+    },
+    {
+      "name": "Pit Bull",
+      "clue": "EUA",
+      "aliases": [
+        "American Pit Bull Terrier"
+      ]
+    },
+    {
+      "name": "Pointer Inglês",
+      "clue": "GBR"
+    },
+    {
+      "name": "Poodle",
+      "clue": "FRA"
+    },
+    {
+      "name": "Pug",
+      "clue": "CHN"
+    },
+    {
+      "name": "Rottweiler",
+      "clue": "ALE"
+    },
+    {
+      "name": "Samoieda",
+      "clue": "RUS"
+    },
+    {
+      "name": "São Bernardo",
+      "clue": "SUI"
+    },
+    {
+      "name": "Schnauzer",
+      "clue": "ALE"
+    },
+    {
+      "name": "Scottish Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Shar-Pei",
+      "clue": "CHN"
+    },
+    {
+      "name": "Shiba Inu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Shih-Tzu",
+      "clue": "CHN"
+    },
+    {
+      "name": "Spitz Japonês",
+      "clue": "JAP"
+    },
+    {
+      "name": "Staffordshire Bull Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Terra Nova",
+      "clue": "CAN"
+    },
+    {
+      "name": "Terrier Brasileiro",
+      "clue": "BRA",
+      "aliases": [
+        "Fox Paulistinha"
+      ]
+    },
+    {
+      "name": "Vira-lata Caramelo",
+      "clue": "BRA",
+      "aliases": [
+        "SRD",
+        "Vira-lata"
+      ]
+    },
+    {
+      "name": "Vizsla",
+      "clue": "HUN"
+    },
+    {
+      "name": "Weimaraner",
+      "clue": "ALE"
+    },
+    {
+      "name": "West Highland White Terrier",
+      "clue": "GBR",
+      "aliases": [
+        "Westie"
+      ]
+    },
+    {
+      "name": "Whippet",
+      "clue": "GBR"
+    },
+    {
+      "name": "Yorkshire Terrier",
+      "clue": "GBR",
+      "aliases": [
+        "Yorkshire"
+      ]
+    },
+    {
+      "name": "Akbash",
+      "clue": "TUR"
+    },
+    {
+      "name": "Alaskan Malamute",
+      "clue": "EUA",
+      "aliases": [
+        "Malamute-do-alasca"
+      ]
+    },
+    {
+      "name": "American Eskimo Dog",
+      "clue": "EUA"
+    },
+    {
+      "name": "Anatolian Shepherd",
+      "clue": "TUR",
+      "aliases": [
+        "Pastor-da-anatólia"
+      ]
+    },
+    {
+      "name": "Australian Cattle Dog",
+      "clue": "AUS",
+      "aliases": [
+        "Boiadeiro Australiano",
+        "Blue Heeler"
+      ]
+    },
+    {
+      "name": "Australian Kelpie",
+      "clue": "AUS"
+    },
+    {
+      "name": "Azawakh",
+      "clue": "MAL"
+    },
+    {
+      "name": "Barbet",
+      "clue": "FRA"
+    },
+    {
+      "name": "Bearded Collie",
+      "clue": "GBR"
+    },
+    {
+      "name": "Bedlington Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Bergamasco",
+      "clue": "ITA"
+    },
+    {
+      "name": "Bichon Havanês",
+      "clue": "CUB",
+      "aliases": [
+        "Havanese"
+      ]
+    },
+    {
+      "name": "Black Russian Terrier",
+      "clue": "RUS"
+    },
+    {
+      "name": "Boerboel",
+      "clue": "AFS"
+    },
+    {
+      "name": "Boiadeiro de Flandres",
+      "clue": "BEL",
+      "aliases": [
+        "Bouvier des Flandres"
+      ]
+    },
+    {
+      "name": "Briard",
+      "clue": "FRA"
+    },
+    {
+      "name": "Brittany",
+      "clue": "FRA",
+      "aliases": [
+        "Epagneul Breton"
+      ]
+    },
+    {
+      "name": "Cão da Serra da Estrela",
+      "clue": "POR"
+    },
+    {
+      "name": "Cão da Groenlândia",
+      "clue": "GRO"
+    },
+    {
+      "name": "Cão de Montanha dos Pireneus",
+      "clue": "FRA"
+    },
+    {
+      "name": "Cão Lobo Tchecoslovaco",
+      "clue": "CHE"
+    },
+    {
+      "name": "Chesapeake Bay Retriever",
+      "clue": "EUA"
+    },
+    {
+      "name": "Clumber Spaniel",
+      "clue": "GBR"
+    },
+    {
+      "name": "Coonhound",
+      "clue": "EUA"
+    },
+    {
+      "name": "Coton de Tulear",
+      "clue": "MAD"
+    },
+    {
+      "name": "Dandie Dinmont Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Deerhound",
+      "clue": "GBR"
+    },
+    {
+      "name": "Elkhound Norueguês",
+      "clue": "NOR"
+    },
+    {
+      "name": "English Setter",
+      "clue": "GBR"
+    },
+    {
+      "name": "English Springer Spaniel",
+      "clue": "GBR"
+    },
+    {
+      "name": "Eurasier",
+      "clue": "ALE"
+    },
+    {
+      "name": "Field Spaniel",
+      "clue": "GBR"
+    },
+    {
+      "name": "Flat-Coated Retriever",
+      "clue": "GBR"
+    },
+    {
+      "name": "Foxhound Inglês",
+      "clue": "GBR"
+    },
+    {
+      "name": "Galgo Espanhol",
+      "clue": "ESP"
+    },
+    {
+      "name": "Gordon Setter",
+      "clue": "GBR"
+    },
+    {
+      "name": "Grand Basset Griffon Vendéen",
+      "clue": "FRA"
+    },
+    {
+      "name": "Harrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Hovawart",
+      "clue": "ALE"
+    },
+    {
+      "name": "Irish Wolfhound",
+      "clue": "IRL",
+      "aliases": [
+        "Lébrel Irlandês"
+      ]
+    },
+    {
+      "name": "Italian Greyhound",
+      "clue": "ITA",
+      "aliases": [
+        "Galgo Italiano"
+      ]
+    },
+    {
+      "name": "Japanese Chin",
+      "clue": "JAP"
+    },
+    {
+      "name": "Kangal",
+      "clue": "TUR"
+    },
+    {
+      "name": "Kerry Blue Terrier",
+      "clue": "IRL"
+    },
+    {
+      "name": "King Charles Spaniel",
+      "clue": "GBR"
+    },
+    {
+      "name": "Kooikerhondje",
+      "clue": "HOL"
+    },
+    {
+      "name": "Lagotto Romagnolo",
+      "clue": "ITA"
+    },
+    {
+      "name": "Lakeland Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Lancashire Heeler",
+      "clue": "GBR"
+    },
+    {
+      "name": "Leonberger",
+      "clue": "ALE"
+    },
+    {
+      "name": "Lurcher",
+      "clue": "GBR"
+    },
+    {
+      "name": "Manchester Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Maremmano",
+      "clue": "ITA",
+      "aliases": [
+        "Pastor Maremano Abruzês"
+      ]
+    },
+    {
+      "name": "Mexican Hairless Dog",
+      "clue": "MEX",
+      "aliases": [
+        "Xoloitzcuintli"
+      ]
+    },
+    {
+      "name": "Miniature Bull Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Mudi",
+      "clue": "HUN"
+    },
+    {
+      "name": "Norfolk Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Norwich Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Nova Scotia Duck Tolling Retriever",
+      "clue": "CAN"
+    },
+    {
+      "name": "Otterhound",
+      "clue": "GBR"
+    },
+    {
+      "name": "Parson Russell Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Patterdale Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Perdigueiro Português",
+      "clue": "POR"
+    },
+    {
+      "name": "Petit Basset Griffon Vendéen",
+      "clue": "FRA"
+    },
+    {
+      "name": "Pharaoh Hound",
+      "clue": "MLT"
+    },
+    {
+      "name": "Plott Hound",
+      "clue": "EUA"
+    },
+    {
+      "name": "Podengo Português",
+      "clue": "POR"
+    },
+    {
+      "name": "Polish Lowland Sheepdog",
+      "clue": "POL"
+    },
+    {
+      "name": "Puli",
+      "clue": "HUN"
+    },
+    {
+      "name": "Pumi",
+      "clue": "HUN"
+    },
+    {
+      "name": "Rat Terrier",
+      "clue": "EUA"
+    },
+    {
+      "name": "Redbone Coonhound",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rhodesian Ridgeback",
+      "clue": "ZIM"
+    },
+    {
+      "name": "Saluki",
+      "clue": "ORI"
+    },
+    {
+      "name": "Schipperke",
+      "clue": "BEL"
+    },
+    {
+      "name": "Sealyham Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Shiloh Shepherd",
+      "clue": "EUA"
+    },
+    {
+      "name": "Silky Terrier",
+      "clue": "AUS"
+    },
+    {
+      "name": "Skye Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Sloughi",
+      "clue": "MAR"
+    },
+    {
+      "name": "Soft Coated Wheaten Terrier",
+      "clue": "IRL"
+    },
+    {
+      "name": "Spanish Water Dog",
+      "clue": "ESP"
+    },
+    {
+      "name": "Spinone Italiano",
+      "clue": "ITA"
+    },
+    {
+      "name": "Stabyhoun",
+      "clue": "HOL"
+    },
+    {
+      "name": "Sussex Spaniel",
+      "clue": "GBR"
+    },
+    {
+      "name": "Swedish Vallhund",
+      "clue": "SUE"
+    },
+    {
+      "name": "Tibetan Spaniel",
+      "clue": "TIB"
+    },
+    {
+      "name": "Tibetan Terrier",
+      "clue": "TIB"
+    },
+    {
+      "name": "Tosa Inu",
+      "clue": "JAP"
+    },
+    {
+      "name": "Toy Fox Terrier",
+      "clue": "EUA"
+    },
+    {
+      "name": "Treeing Walker Coonhound",
+      "clue": "EUA"
+    },
+    {
+      "name": "Welsh Springer Spaniel",
+      "clue": "GBR"
+    },
+    {
+      "name": "Welsh Terrier",
+      "clue": "GBR"
+    },
+    {
+      "name": "Wirehaired Pointing Griffon",
+      "clue": "FRA"
+    }
+  ]
+}

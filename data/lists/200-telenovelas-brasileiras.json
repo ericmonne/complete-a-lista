@@ -1,0 +1,1024 @@
+{
+  "slug": "200-telenovelas-brasileiras",
+  "title": "Telenovelas brasileiras",
+  "category": "TV e Séries",
+  "language": "pt",
+  "clueLabel": "Emissora",
+  "yearsLabel": "Ano",
+  "description": "As grandes telenovelas clássicas e contemporâneas da televisão brasileira.",
+  "tags": [
+    "brasil",
+    "novelas",
+    "telenovelas",
+    "tv",
+    "tv brasileira"
+  ],
+  "items": [
+    {
+      "name": "A Casa das Sete Mulheres",
+      "clue": "TV Globo",
+      "years": "2003"
+    },
+    {
+      "name": "A Dona do Pedaço",
+      "clue": "TV Globo",
+      "years": "2019"
+    },
+    {
+      "name": "A Escrava Isaura",
+      "clue": "TV Globo",
+      "years": "1976"
+    },
+    {
+      "name": "A Favorita",
+      "clue": "TV Globo",
+      "years": "2008"
+    },
+    {
+      "name": "A Força do Querer",
+      "clue": "TV Globo",
+      "years": "2017"
+    },
+    {
+      "name": "A Gata Comeu",
+      "clue": "TV Globo",
+      "years": "1985"
+    },
+    {
+      "name": "A Indomada",
+      "clue": "TV Globo",
+      "years": "1997"
+    },
+    {
+      "name": "A Lei do Amor",
+      "clue": "TV Globo",
+      "years": "2016"
+    },
+    {
+      "name": "A Muralha",
+      "clue": "TV Globo",
+      "years": "2000"
+    },
+    {
+      "name": "A Padroeira",
+      "clue": "TV Globo",
+      "years": "2001"
+    },
+    {
+      "name": "A Próxima Vítima",
+      "clue": "TV Globo",
+      "years": "1995"
+    },
+    {
+      "name": "A Rainha da Sucata",
+      "clue": "TV Globo",
+      "years": "1990",
+      "aliases": [
+        "Rainha da Sucata"
+      ]
+    },
+    {
+      "name": "A Regra do Jogo",
+      "clue": "TV Globo",
+      "years": "2015"
+    },
+    {
+      "name": "A Sucessora",
+      "clue": "TV Globo",
+      "years": "1978"
+    },
+    {
+      "name": "A Terra Prometida",
+      "clue": "Record",
+      "years": "2016"
+    },
+    {
+      "name": "A Vida da Gente",
+      "clue": "TV Globo",
+      "years": "2011"
+    },
+    {
+      "name": "A Viagem",
+      "clue": "TV Globo",
+      "years": "1994"
+    },
+    {
+      "name": "Água Viva",
+      "clue": "TV Globo",
+      "years": "1980"
+    },
+    {
+      "name": "Além do Horizonte",
+      "clue": "TV Globo",
+      "years": "2013"
+    },
+    {
+      "name": "Além do Tempo",
+      "clue": "TV Globo",
+      "years": "2015"
+    },
+    {
+      "name": "Alma Gêmea",
+      "clue": "TV Globo",
+      "years": "2005"
+    },
+    {
+      "name": "Alto Astral",
+      "clue": "TV Globo",
+      "years": "2014"
+    },
+    {
+      "name": "América",
+      "clue": "TV Globo",
+      "years": "2005"
+    },
+    {
+      "name": "Amor à Vida",
+      "clue": "TV Globo",
+      "years": "2013"
+    },
+    {
+      "name": "Amor de Mãe",
+      "clue": "TV Globo",
+      "years": "2019"
+    },
+    {
+      "name": "Amor e Revolução",
+      "clue": "SBT",
+      "years": "2011"
+    },
+    {
+      "name": "Amor Perfeito",
+      "clue": "TV Globo",
+      "years": "2023"
+    },
+    {
+      "name": "Anjo Mau",
+      "clue": "TV Globo",
+      "years": "1976"
+    },
+    {
+      "name": "Antônio Maria",
+      "clue": "TV Tupi",
+      "years": "1968"
+    },
+    {
+      "name": "As Aventuras de Poliana",
+      "clue": "SBT",
+      "years": "2018"
+    },
+    {
+      "name": "As Pupilas do Senhor Reitor",
+      "clue": "SBT",
+      "years": "1994"
+    },
+    {
+      "name": "Avenida Brasil",
+      "clue": "TV Globo",
+      "years": "2012"
+    },
+    {
+      "name": "Babilônia",
+      "clue": "TV Globo",
+      "years": "2015"
+    },
+    {
+      "name": "Baila Comigo",
+      "clue": "TV Globo",
+      "years": "1981"
+    },
+    {
+      "name": "Bang Bang",
+      "clue": "TV Globo",
+      "years": "2005"
+    },
+    {
+      "name": "Barriga de Aluguel",
+      "clue": "TV Globo",
+      "years": "1990"
+    },
+    {
+      "name": "Bebê a Bordo",
+      "clue": "TV Globo",
+      "years": "1988"
+    },
+    {
+      "name": "Beleza Pura",
+      "clue": "TV Globo",
+      "years": "2008"
+    },
+    {
+      "name": "Belíssima",
+      "clue": "TV Globo",
+      "years": "2005"
+    },
+    {
+      "name": "Beto Rockfeller",
+      "clue": "TV Tupi",
+      "years": "1968"
+    },
+    {
+      "name": "Bicho do Mato",
+      "clue": "Record",
+      "years": "2006"
+    },
+    {
+      "name": "Bom Sucesso",
+      "clue": "TV Globo",
+      "years": "2019"
+    },
+    {
+      "name": "Boogie Oogie",
+      "clue": "TV Globo",
+      "years": "2014"
+    },
+    {
+      "name": "Brilhante",
+      "clue": "TV Globo",
+      "years": "1981"
+    },
+    {
+      "name": "Cabocla",
+      "clue": "TV Globo",
+      "years": "2004"
+    },
+    {
+      "name": "Cambalacho",
+      "clue": "TV Globo",
+      "years": "1986"
+    },
+    {
+      "name": "Caminho das Índias",
+      "clue": "TV Globo",
+      "years": "2009"
+    },
+    {
+      "name": "Caminhos do Coração",
+      "clue": "Record",
+      "years": "2007",
+      "aliases": [
+        "Os Mutantes"
+      ]
+    },
+    {
+      "name": "Caras & Bocas",
+      "clue": "TV Globo",
+      "years": "2009"
+    },
+    {
+      "name": "Carinhoso",
+      "clue": "TV Globo",
+      "years": "1973"
+    },
+    {
+      "name": "Carrossel",
+      "clue": "SBT",
+      "years": "2012"
+    },
+    {
+      "name": "Chamas da Vida",
+      "clue": "Record",
+      "years": "2008"
+    },
+    {
+      "name": "Cheias de Charme",
+      "clue": "TV Globo",
+      "years": "2012"
+    },
+    {
+      "name": "Chiquititas",
+      "clue": "SBT",
+      "years": "1997"
+    },
+    {
+      "name": "Chocolate com Pimenta",
+      "clue": "TV Globo",
+      "years": "2003"
+    },
+    {
+      "name": "Cidadão Brasileiro",
+      "clue": "Record",
+      "years": "2006"
+    },
+    {
+      "name": "Cobras & Lagartos",
+      "clue": "TV Globo",
+      "years": "2006"
+    },
+    {
+      "name": "Como Uma Onda",
+      "clue": "TV Globo",
+      "years": "2004"
+    },
+    {
+      "name": "Coração de Estudante",
+      "clue": "TV Globo",
+      "years": "2002"
+    },
+    {
+      "name": "Cordel Encantado",
+      "clue": "TV Globo",
+      "years": "2011"
+    },
+    {
+      "name": "Corpo a Corpo",
+      "clue": "TV Globo",
+      "years": "1984"
+    },
+    {
+      "name": "Corpo Dourado",
+      "clue": "TV Globo",
+      "years": "1998"
+    },
+    {
+      "name": "Cúmplices de um Resgate",
+      "clue": "SBT",
+      "years": "2015"
+    },
+    {
+      "name": "Da Cor do Pecado",
+      "clue": "TV Globo",
+      "years": "2004"
+    },
+    {
+      "name": "Dancin' Days",
+      "clue": "TV Globo",
+      "years": "1978"
+    },
+    {
+      "name": "De Corpo e Alma",
+      "clue": "TV Globo",
+      "years": "1992"
+    },
+    {
+      "name": "Despedida de Solteiro",
+      "clue": "TV Globo",
+      "years": "1992"
+    },
+    {
+      "name": "Direito de Amar",
+      "clue": "TV Globo",
+      "years": "1987"
+    },
+    {
+      "name": "Dona Beija",
+      "clue": "TV Manchete",
+      "years": "1986"
+    },
+    {
+      "name": "Dona Xepa",
+      "clue": "TV Globo",
+      "years": "1977"
+    },
+    {
+      "name": "Duas Caras",
+      "clue": "TV Globo",
+      "years": "2007"
+    },
+    {
+      "name": "Éramos Seis",
+      "clue": "SBT",
+      "years": "1994"
+    },
+    {
+      "name": "Escrito nas Estrelas",
+      "clue": "TV Globo",
+      "years": "2010"
+    },
+    {
+      "name": "Esperança",
+      "clue": "TV Globo",
+      "years": "2002"
+    },
+    {
+      "name": "Esplendor",
+      "clue": "TV Globo",
+      "years": "2000"
+    },
+    {
+      "name": "Estrela-Guia",
+      "clue": "TV Globo",
+      "years": "2001"
+    },
+    {
+      "name": "Êta Mundo Bom!",
+      "clue": "TV Globo",
+      "years": "2016"
+    },
+    {
+      "name": "Explode Coração",
+      "clue": "TV Globo",
+      "years": "1995"
+    },
+    {
+      "name": "Fascinação",
+      "clue": "SBT",
+      "years": "1998"
+    },
+    {
+      "name": "Felicidade",
+      "clue": "TV Globo",
+      "years": "1991"
+    },
+    {
+      "name": "Fera Ferida",
+      "clue": "TV Globo",
+      "years": "1993"
+    },
+    {
+      "name": "Fera Radical",
+      "clue": "TV Globo",
+      "years": "1988"
+    },
+    {
+      "name": "Fina Estampa",
+      "clue": "TV Globo",
+      "years": "2011"
+    },
+    {
+      "name": "Flor do Caribe",
+      "clue": "TV Globo",
+      "years": "2013"
+    },
+    {
+      "name": "Força de um Desejo",
+      "clue": "TV Globo",
+      "years": "1999"
+    },
+    {
+      "name": "Gabriela",
+      "clue": "TV Globo",
+      "years": "1975"
+    },
+    {
+      "name": "Gênesis",
+      "clue": "Record",
+      "years": "2021"
+    },
+    {
+      "name": "Guerra dos Sexos",
+      "clue": "TV Globo",
+      "years": "1983"
+    },
+    {
+      "name": "Haja Coração",
+      "clue": "TV Globo",
+      "years": "2016"
+    },
+    {
+      "name": "História de Amor",
+      "clue": "TV Globo",
+      "years": "1995"
+    },
+    {
+      "name": "I Love Paraisópolis",
+      "clue": "TV Globo",
+      "years": "2015"
+    },
+    {
+      "name": "Império",
+      "clue": "TV Globo",
+      "years": "2014"
+    },
+    {
+      "name": "Insensato Coração",
+      "clue": "TV Globo",
+      "years": "2011"
+    },
+    {
+      "name": "Irmãos Coragem",
+      "clue": "TV Globo",
+      "years": "1970"
+    },
+    {
+      "name": "Joia Rara",
+      "clue": "TV Globo",
+      "years": "2013"
+    },
+    {
+      "name": "Kananga do Japão",
+      "clue": "TV Manchete",
+      "years": "1989"
+    },
+    {
+      "name": "Kubanacan",
+      "clue": "TV Globo",
+      "years": "2003"
+    },
+    {
+      "name": "Laços de Família",
+      "clue": "TV Globo",
+      "years": "2000"
+    },
+    {
+      "name": "Lado a Lado",
+      "clue": "TV Globo",
+      "years": "2012"
+    },
+    {
+      "name": "Locomotivas",
+      "clue": "TV Globo",
+      "years": "1977"
+    },
+    {
+      "name": "Lua Cheia de Amor",
+      "clue": "TV Globo",
+      "years": "1990"
+    },
+    {
+      "name": "Mandala",
+      "clue": "TV Globo",
+      "years": "1987"
+    },
+    {
+      "name": "Mar do Sertão",
+      "clue": "TV Globo",
+      "years": "2022"
+    },
+    {
+      "name": "Marisol",
+      "clue": "SBT",
+      "years": "2002"
+    },
+    {
+      "name": "Meu Bem, Meu Mal",
+      "clue": "TV Globo",
+      "years": "1990"
+    },
+    {
+      "name": "Meu Pedacinho de Chão",
+      "clue": "TV Globo",
+      "years": "2014"
+    },
+    {
+      "name": "Morde & Assopra",
+      "clue": "TV Globo",
+      "years": "2011"
+    },
+    {
+      "name": "Mulheres Apaixonadas",
+      "clue": "TV Globo",
+      "years": "2003"
+    },
+    {
+      "name": "Mulheres de Areia",
+      "clue": "TV Globo",
+      "years": "1993"
+    },
+    {
+      "name": "Novo Mundo",
+      "clue": "TV Globo",
+      "years": "2017"
+    },
+    {
+      "name": "O Astro",
+      "clue": "TV Globo",
+      "years": "1977"
+    },
+    {
+      "name": "O Bem-Amado",
+      "clue": "TV Globo",
+      "years": "1973"
+    },
+    {
+      "name": "O Beijo do Vampiro",
+      "clue": "TV Globo",
+      "years": "2002"
+    },
+    {
+      "name": "O Clone",
+      "clue": "TV Globo",
+      "years": "2001"
+    },
+    {
+      "name": "O Cravo e a Rosa",
+      "clue": "TV Globo",
+      "years": "2000"
+    },
+    {
+      "name": "O Direito de Nascer",
+      "clue": "TV Tupi",
+      "years": "1964"
+    },
+    {
+      "name": "O Dono do Mundo",
+      "clue": "TV Globo",
+      "years": "1991"
+    },
+    {
+      "name": "O Fim do Mundo",
+      "clue": "TV Globo",
+      "years": "1996"
+    },
+    {
+      "name": "O Outro Lado do Paraíso",
+      "clue": "TV Globo",
+      "years": "2017"
+    },
+    {
+      "name": "O Profeta",
+      "clue": "TV Globo",
+      "years": "2006"
+    },
+    {
+      "name": "O Rei do Gado",
+      "clue": "TV Globo",
+      "years": "1996"
+    },
+    {
+      "name": "O Salvador da Pátria",
+      "clue": "TV Globo",
+      "years": "1989"
+    },
+    {
+      "name": "O Sétimo Guardião",
+      "clue": "TV Globo",
+      "years": "2018"
+    },
+    {
+      "name": "O Tempo Não Para",
+      "clue": "TV Globo",
+      "years": "2018"
+    },
+    {
+      "name": "Orgulho e Paixão",
+      "clue": "TV Globo",
+      "years": "2018"
+    },
+    {
+      "name": "Os Dez Mandamentos",
+      "clue": "Record",
+      "years": "2015"
+    },
+    {
+      "name": "Os Imigrantes",
+      "clue": "Band",
+      "years": "1981"
+    },
+    {
+      "name": "Órfãos da Terra",
+      "clue": "TV Globo",
+      "years": "2019"
+    },
+    {
+      "name": "Páginas da Vida",
+      "clue": "TV Globo",
+      "years": "2006"
+    },
+    {
+      "name": "Pai Herói",
+      "clue": "TV Globo",
+      "years": "1979"
+    },
+    {
+      "name": "Pantanal",
+      "clue": "TV Manchete",
+      "years": "1990"
+    },
+    {
+      "name": "Paraíso",
+      "clue": "TV Globo",
+      "years": "2009"
+    },
+    {
+      "name": "Paraíso Tropical",
+      "clue": "TV Globo",
+      "years": "2007"
+    },
+    {
+      "name": "Passione",
+      "clue": "TV Globo",
+      "years": "2010"
+    },
+    {
+      "name": "Pecado Capital",
+      "clue": "TV Globo",
+      "years": "1975"
+    },
+    {
+      "name": "Pecado Mortal",
+      "clue": "Record",
+      "years": "2013"
+    },
+    {
+      "name": "Pedra sobre Pedra",
+      "clue": "TV Globo",
+      "years": "1992"
+    },
+    {
+      "name": "Pega Pega",
+      "clue": "TV Globo",
+      "years": "2017"
+    },
+    {
+      "name": "Pérola Negra",
+      "clue": "SBT",
+      "years": "1998"
+    },
+    {
+      "name": "Picara Sonhadora",
+      "clue": "SBT",
+      "years": "2001"
+    },
+    {
+      "name": "Poder Paralelo",
+      "clue": "Record",
+      "years": "2009"
+    },
+    {
+      "name": "Por Amor",
+      "clue": "TV Globo",
+      "years": "1997"
+    },
+    {
+      "name": "Porto dos Milagres",
+      "clue": "TV Globo",
+      "years": "2001"
+    },
+    {
+      "name": "Prova de Amor",
+      "clue": "Record",
+      "years": "2005"
+    },
+    {
+      "name": "Quatro por Quatro",
+      "clue": "TV Globo",
+      "years": "1994"
+    },
+    {
+      "name": "Que Rei Sou Eu?",
+      "clue": "TV Globo",
+      "years": "1989"
+    },
+    {
+      "name": "Rebelde",
+      "clue": "Record",
+      "years": "2011"
+    },
+    {
+      "name": "Renascer",
+      "clue": "TV Globo",
+      "years": "1993"
+    },
+    {
+      "name": "Ribeirão do Tempo",
+      "clue": "Record",
+      "years": "2010"
+    },
+    {
+      "name": "Rock Story",
+      "clue": "TV Globo",
+      "years": "2016"
+    },
+    {
+      "name": "Roda de Fogo",
+      "clue": "TV Globo",
+      "years": "1986"
+    },
+    {
+      "name": "Roque Santeiro",
+      "clue": "TV Globo",
+      "years": "1985"
+    },
+    {
+      "name": "Salve Jorge",
+      "clue": "TV Globo",
+      "years": "2012"
+    },
+    {
+      "name": "Sangue Bom",
+      "clue": "TV Globo",
+      "years": "2013"
+    },
+    {
+      "name": "Saramandaia",
+      "clue": "TV Globo",
+      "years": "1976"
+    },
+    {
+      "name": "Sassaricando",
+      "clue": "TV Globo",
+      "years": "1987"
+    },
+    {
+      "name": "Segundo Sol",
+      "clue": "TV Globo",
+      "years": "2018"
+    },
+    {
+      "name": "Selva de Pedra",
+      "clue": "TV Globo",
+      "years": "1972"
+    },
+    {
+      "name": "Senhora do Destino",
+      "clue": "TV Globo",
+      "years": "2004"
+    },
+    {
+      "name": "Sete Vidas",
+      "clue": "TV Globo",
+      "years": "2015"
+    },
+    {
+      "name": "Sinhá Moça",
+      "clue": "TV Globo",
+      "years": "1986"
+    },
+    {
+      "name": "Sol de Verão",
+      "clue": "TV Globo",
+      "years": "1982"
+    },
+    {
+      "name": "Sonho Meu",
+      "clue": "TV Globo",
+      "years": "1993"
+    },
+    {
+      "name": "Sua Vida Me Pertence",
+      "clue": "TV Tupi",
+      "years": "1951"
+    },
+    {
+      "name": "Suave Veneno",
+      "clue": "TV Globo",
+      "years": "1999"
+    },
+    {
+      "name": "Terra Nostra",
+      "clue": "TV Globo",
+      "years": "1999"
+    },
+    {
+      "name": "Terra e Paixão",
+      "clue": "TV Globo",
+      "years": "2023"
+    },
+    {
+      "name": "Ti Ti Ti",
+      "clue": "TV Globo",
+      "years": "1985"
+    },
+    {
+      "name": "Tieta",
+      "clue": "TV Globo",
+      "years": "1989"
+    },
+    {
+      "name": "Top Model",
+      "clue": "TV Globo",
+      "years": "1989"
+    },
+    {
+      "name": "Torre de Babel",
+      "clue": "TV Globo",
+      "years": "1998"
+    },
+    {
+      "name": "Totalmente Demais",
+      "clue": "TV Globo",
+      "years": "2015"
+    },
+    {
+      "name": "Travessia",
+      "clue": "TV Globo",
+      "years": "2022"
+    },
+    {
+      "name": "Três Irmãs",
+      "clue": "TV Globo",
+      "years": "2008"
+    },
+    {
+      "name": "Tropicaliente",
+      "clue": "TV Globo",
+      "years": "1994"
+    },
+    {
+      "name": "Uga Uga",
+      "clue": "TV Globo",
+      "years": "2000"
+    },
+    {
+      "name": "Um Anjo Caiu do Céu",
+      "clue": "TV Globo",
+      "years": "2001"
+    },
+    {
+      "name": "Um Lugar ao Sol",
+      "clue": "TV Globo",
+      "years": "2021"
+    },
+    {
+      "name": "Vai na Fé",
+      "clue": "TV Globo",
+      "years": "2023"
+    },
+    {
+      "name": "Vale Tudo",
+      "clue": "TV Globo",
+      "years": "1988"
+    },
+    {
+      "name": "Vamp",
+      "clue": "TV Globo",
+      "years": "1991"
+    },
+    {
+      "name": "Velho Chico",
+      "clue": "TV Globo",
+      "years": "2016"
+    },
+    {
+      "name": "Verão 90",
+      "clue": "TV Globo",
+      "years": "2019"
+    },
+    {
+      "name": "Verdades Secretas",
+      "clue": "TV Globo",
+      "years": "2015"
+    },
+    {
+      "name": "Vidas em Jogo",
+      "clue": "Record",
+      "years": "2011"
+    },
+    {
+      "name": "Vidas Opostas",
+      "clue": "Record",
+      "years": "2006"
+    },
+    {
+      "name": "Vila Madalena",
+      "clue": "TV Globo",
+      "years": "1999"
+    },
+    {
+      "name": "Viver a Vida",
+      "clue": "TV Globo",
+      "years": "2009"
+    },
+    {
+      "name": "Xica da Silva",
+      "clue": "TV Manchete",
+      "years": "1996"
+    },
+    {
+      "name": "Zazá",
+      "clue": "TV Globo",
+      "years": "1997"
+    },
+    {
+      "name": "Amigas & Rivais",
+      "clue": "SBT",
+      "years": "2007"
+    },
+    {
+      "name": "Anjo de Mim",
+      "clue": "TV Globo",
+      "years": "1996"
+    },
+    {
+      "name": "Aquele Beijo",
+      "clue": "TV Globo",
+      "years": "2011"
+    },
+    {
+      "name": "Araponga",
+      "clue": "TV Globo",
+      "years": "1990"
+    },
+    {
+      "name": "Cara & Coroa",
+      "clue": "TV Globo",
+      "years": "1995"
+    },
+    {
+      "name": "Ciranda de Pedra",
+      "clue": "TV Globo",
+      "years": "1981"
+    },
+    {
+      "name": "Deus Nos Acuda",
+      "clue": "TV Globo",
+      "years": "1992"
+    },
+    {
+      "name": "Espelho Mágico",
+      "clue": "TV Globo",
+      "years": "1977"
+    },
+    {
+      "name": "Gente Fina",
+      "clue": "TV Globo",
+      "years": "1990"
+    },
+    {
+      "name": "Helena",
+      "clue": "TV Manchete",
+      "years": "1987"
+    }
+  ]
+}

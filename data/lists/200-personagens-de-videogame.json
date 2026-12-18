@@ -1,0 +1,938 @@
+{
+  "slug": "200-personagens-de-videogame",
+  "title": "Personagens de videogame",
+  "category": "Games",
+  "language": "pt",
+  "clueLabel": "Jogo / Franquia",
+  "description": "Protagonistas, vilões e personagens icônicos da história dos videogames.",
+  "tags": [
+    "games",
+    "jogos",
+    "personagens",
+    "videogame"
+  ],
+  "items": [
+    {
+      "name": "2B",
+      "clue": "NieR: Automata"
+    },
+    {
+      "name": "Ada Wong",
+      "clue": "Resident Evil"
+    },
+    {
+      "name": "Aerith Gainsborough",
+      "clue": "Final Fantasy VII",
+      "aliases": [
+        "Aerith"
+      ]
+    },
+    {
+      "name": "Agent 47",
+      "clue": "Hitman"
+    },
+    {
+      "name": "Akuma",
+      "clue": "Street Fighter"
+    },
+    {
+      "name": "Aloy",
+      "clue": "Horizon"
+    },
+    {
+      "name": "Altair",
+      "clue": "Assassin's Creed",
+      "aliases": [
+        "Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "name": "Amaterasu",
+      "clue": "Okami"
+    },
+    {
+      "name": "Anduin Wrynn",
+      "clue": "World of Warcraft"
+    },
+    {
+      "name": "Arthas Menethil",
+      "clue": "World of Warcraft",
+      "aliases": [
+        "Lich King",
+        "Arthas"
+      ]
+    },
+    {
+      "name": "Arthur Morgan",
+      "clue": "Red Dead Redemption 2"
+    },
+    {
+      "name": "Astro Bot",
+      "clue": "Astro Bot"
+    },
+    {
+      "name": "Atreus",
+      "clue": "God of War"
+    },
+    {
+      "name": "Banjo",
+      "clue": "Banjo-Kazooie"
+    },
+    {
+      "name": "Barret Wallace",
+      "clue": "Final Fantasy VII"
+    },
+    {
+      "name": "Bayonetta",
+      "clue": "Bayonetta"
+    },
+    {
+      "name": "Big Boss",
+      "clue": "Metal Gear",
+      "aliases": [
+        "Naked Snake"
+      ]
+    },
+    {
+      "name": "Bison",
+      "clue": "Street Fighter",
+      "aliases": [
+        "M. Bison"
+      ]
+    },
+    {
+      "name": "Blanka",
+      "clue": "Street Fighter"
+    },
+    {
+      "name": "Bowser",
+      "clue": "Super Mario"
+    },
+    {
+      "name": "Cammy",
+      "clue": "Street Fighter",
+      "aliases": [
+        "Cammy White"
+      ]
+    },
+    {
+      "name": "Captain Falcon",
+      "clue": "F-Zero"
+    },
+    {
+      "name": "Captain Price",
+      "clue": "Call of Duty",
+      "aliases": [
+        "John Price"
+      ]
+    },
+    {
+      "name": "Carl Johnson",
+      "clue": "GTA San Andreas",
+      "aliases": [
+        "CJ"
+      ]
+    },
+    {
+      "name": "Celes Chere",
+      "clue": "Final Fantasy VI"
+    },
+    {
+      "name": "Chun-Li",
+      "clue": "Street Fighter"
+    },
+    {
+      "name": "Claire Redfield",
+      "clue": "Resident Evil"
+    },
+    {
+      "name": "Claptrap",
+      "clue": "Borderlands"
+    },
+    {
+      "name": "Cloud Strife",
+      "clue": "Final Fantasy VII",
+      "aliases": [
+        "Cloud"
+      ]
+    },
+    {
+      "name": "Commander Shepard",
+      "clue": "Mass Effect",
+      "aliases": [
+        "Shepard"
+      ]
+    },
+    {
+      "name": "Conker",
+      "clue": "Conker's Bad Fur Day"
+    },
+    {
+      "name": "Cortana",
+      "clue": "Halo"
+    },
+    {
+      "name": "Crash Bandicoot",
+      "clue": "Crash Bandicoot",
+      "aliases": [
+        "Crash"
+      ]
+    },
+    {
+      "name": "Dante",
+      "clue": "Devil May Cry"
+    },
+    {
+      "name": "Deacon St. John",
+      "clue": "Days Gone"
+    },
+    {
+      "name": "Diddy Kong",
+      "clue": "Donkey Kong"
+    },
+    {
+      "name": "Donkey Kong",
+      "clue": "Donkey Kong"
+    },
+    {
+      "name": "Doom Slayer",
+      "clue": "DOOM",
+      "aliases": [
+        "Doomguy"
+      ]
+    },
+    {
+      "name": "Dr. Eggman",
+      "clue": "Sonic",
+      "aliases": [
+        "Dr. Robotnik",
+        "Eggman"
+      ]
+    },
+    {
+      "name": "Dr. Neo Cortex",
+      "clue": "Crash Bandicoot",
+      "aliases": [
+        "Neo Cortex"
+      ]
+    },
+    {
+      "name": "Duke Nukem",
+      "clue": "Duke Nukem"
+    },
+    {
+      "name": "Dutch van der Linde",
+      "clue": "Red Dead Redemption"
+    },
+    {
+      "name": "Elena Fisher",
+      "clue": "Uncharted"
+    },
+    {
+      "name": "Ellie",
+      "clue": "The Last of Us",
+      "aliases": [
+        "Ellie Williams"
+      ]
+    },
+    {
+      "name": "Ezio Auditore",
+      "clue": "Assassin's Creed"
+    },
+    {
+      "name": "Fox McCloud",
+      "clue": "Star Fox"
+    },
+    {
+      "name": "Frank West",
+      "clue": "Dead Rising"
+    },
+    {
+      "name": "Franklin Clinton",
+      "clue": "GTA V"
+    },
+    {
+      "name": "Ganondorf",
+      "clue": "The Legend of Zelda",
+      "aliases": [
+        "Ganon"
+      ]
+    },
+    {
+      "name": "Garrus Vakarian",
+      "clue": "Mass Effect"
+    },
+    {
+      "name": "Geralt de Rívia",
+      "clue": "The Witcher",
+      "aliases": [
+        "Geralt of Rivia"
+      ]
+    },
+    {
+      "name": "Ghost",
+      "clue": "Call of Duty",
+      "aliases": [
+        "Simon Riley"
+      ]
+    },
+    {
+      "name": "GLaDOS",
+      "clue": "Portal"
+    },
+    {
+      "name": "Gordon Freeman",
+      "clue": "Half-Life"
+    },
+    {
+      "name": "Guile",
+      "clue": "Street Fighter"
+    },
+    {
+      "name": "Handsome Jack",
+      "clue": "Borderlands"
+    },
+    {
+      "name": "Heihachi Mishima",
+      "clue": "Tekken"
+    },
+    {
+      "name": "Illidan Stormrage",
+      "clue": "World of Warcraft"
+    },
+    {
+      "name": "Isaac Clarke",
+      "clue": "Dead Space"
+    },
+    {
+      "name": "Isabelle",
+      "clue": "Animal Crossing"
+    },
+    {
+      "name": "Jaina Proudmoore",
+      "clue": "World of Warcraft"
+    },
+    {
+      "name": "Jak",
+      "clue": "Jak and Daxter"
+    },
+    {
+      "name": "Jill Valentine",
+      "clue": "Resident Evil"
+    },
+    {
+      "name": "Jin Kazama",
+      "clue": "Tekken"
+    },
+    {
+      "name": "Jin Sakai",
+      "clue": "Ghost of Tsushima"
+    },
+    {
+      "name": "Jinx",
+      "clue": "League of Legends"
+    },
+    {
+      "name": "Joel Miller",
+      "clue": "The Last of Us",
+      "aliases": [
+        "Joel"
+      ]
+    },
+    {
+      "name": "John Marston",
+      "clue": "Red Dead Redemption"
+    },
+    {
+      "name": "Johnny Cage",
+      "clue": "Mortal Kombat"
+    },
+    {
+      "name": "Johnny Silverhand",
+      "clue": "Cyberpunk 2077"
+    },
+    {
+      "name": "Joker (Persona 5)",
+      "clue": "Persona 5",
+      "aliases": [
+        "Ren Amamiya"
+      ]
+    },
+    {
+      "name": "Kazuma Kiryu",
+      "clue": "Yakuza / Like a Dragon"
+    },
+    {
+      "name": "Kazuya Mishima",
+      "clue": "Tekken"
+    },
+    {
+      "name": "Kefka Palazzo",
+      "clue": "Final Fantasy VI"
+    },
+    {
+      "name": "Ken Masters",
+      "clue": "Street Fighter",
+      "aliases": [
+        "Ken"
+      ]
+    },
+    {
+      "name": "Kerrigan",
+      "clue": "StarCraft",
+      "aliases": [
+        "Sarah Kerrigan"
+      ]
+    },
+    {
+      "name": "Kirby",
+      "clue": "Kirby"
+    },
+    {
+      "name": "Kitana",
+      "clue": "Mortal Kombat"
+    },
+    {
+      "name": "Knuckles",
+      "clue": "Sonic",
+      "aliases": [
+        "Knuckles the Echidna"
+      ]
+    },
+    {
+      "name": "Kratos",
+      "clue": "God of War"
+    },
+    {
+      "name": "Lara Croft",
+      "clue": "Tomb Raider"
+    },
+    {
+      "name": "Leon S. Kennedy",
+      "clue": "Resident Evil",
+      "aliases": [
+        "Leon Kennedy"
+      ]
+    },
+    {
+      "name": "Lightning",
+      "clue": "Final Fantasy XIII"
+    },
+    {
+      "name": "Link",
+      "clue": "The Legend of Zelda"
+    },
+    {
+      "name": "Liu Kang",
+      "clue": "Mortal Kombat"
+    },
+    {
+      "name": "Lucario",
+      "clue": "Pokémon"
+    },
+    {
+      "name": "Luigi",
+      "clue": "Super Mario"
+    },
+    {
+      "name": "Malenia",
+      "clue": "Elden Ring"
+    },
+    {
+      "name": "Marcus Fenix",
+      "clue": "Gears of War"
+    },
+    {
+      "name": "Mario",
+      "clue": "Super Mario",
+      "aliases": [
+        "Super Mario"
+      ]
+    },
+    {
+      "name": "Master Chief",
+      "clue": "Halo",
+      "aliases": [
+        "John-117"
+      ]
+    },
+    {
+      "name": "Max Payne",
+      "clue": "Max Payne"
+    },
+    {
+      "name": "Mega Man",
+      "clue": "Mega Man",
+      "aliases": [
+        "Rockman"
+      ]
+    },
+    {
+      "name": "Meta Knight",
+      "clue": "Kirby"
+    },
+    {
+      "name": "Michael De Santa",
+      "clue": "GTA V"
+    },
+    {
+      "name": "Mileena",
+      "clue": "Mortal Kombat"
+    },
+    {
+      "name": "Morrigan Aensland",
+      "clue": "Darkstalkers"
+    },
+    {
+      "name": "Nathan Drake",
+      "clue": "Uncharted"
+    },
+    {
+      "name": "Nero",
+      "clue": "Devil May Cry"
+    },
+    {
+      "name": "Niko Bellic",
+      "clue": "GTA IV"
+    },
+    {
+      "name": "Noctis Lucis Caelum",
+      "clue": "Final Fantasy XV",
+      "aliases": [
+        "Noctis"
+      ]
+    },
+    {
+      "name": "Olimar",
+      "clue": "Pikmin",
+      "aliases": [
+        "Captain Olimar"
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "clue": "Pac-Man"
+    },
+    {
+      "name": "PaRappa the Rapper",
+      "clue": "PaRappa the Rapper"
+    },
+    {
+      "name": "Peach",
+      "clue": "Super Mario",
+      "aliases": [
+        "Princesa Peach"
+      ]
+    },
+    {
+      "name": "Pikachu",
+      "clue": "Pokémon"
+    },
+    {
+      "name": "Pit",
+      "clue": "Kid Icarus"
+    },
+    {
+      "name": "Princess Daisy",
+      "clue": "Super Mario",
+      "aliases": [
+        "Daisy"
+      ]
+    },
+    {
+      "name": "Princesa Zelda",
+      "clue": "The Legend of Zelda",
+      "aliases": [
+        "Zelda"
+      ]
+    },
+    {
+      "name": "Professor Layton",
+      "clue": "Professor Layton"
+    },
+    {
+      "name": "Pyramid Head",
+      "clue": "Silent Hill"
+    },
+    {
+      "name": "Raiden",
+      "clue": "Mortal Kombat / Metal Gear"
+    },
+    {
+      "name": "Ratchet",
+      "clue": "Ratchet & Clank"
+    },
+    {
+      "name": "Rayman",
+      "clue": "Rayman"
+    },
+    {
+      "name": "Riku",
+      "clue": "Kingdom Hearts"
+    },
+    {
+      "name": "Ryu",
+      "clue": "Street Fighter"
+    },
+    {
+      "name": "Ryu Hayabusa",
+      "clue": "Ninja Gaiden"
+    },
+    {
+      "name": "Sackboy",
+      "clue": "LittleBigPlanet"
+    },
+    {
+      "name": "Sam Fisher",
+      "clue": "Splinter Cell"
+    },
+    {
+      "name": "Samus Aran",
+      "clue": "Metroid",
+      "aliases": [
+        "Samus"
+      ]
+    },
+    {
+      "name": "Scorpion",
+      "clue": "Mortal Kombat"
+    },
+    {
+      "name": "Sephiroth",
+      "clue": "Final Fantasy VII"
+    },
+    {
+      "name": "Shadow the Hedgehog",
+      "clue": "Sonic",
+      "aliases": [
+        "Shadow"
+      ]
+    },
+    {
+      "name": "Shao Kahn",
+      "clue": "Mortal Kombat"
+    },
+    {
+      "name": "Shulk",
+      "clue": "Xenoblade Chronicles"
+    },
+    {
+      "name": "Solid Snake",
+      "clue": "Metal Gear",
+      "aliases": [
+        "Snake"
+      ]
+    },
+    {
+      "name": "Sonic",
+      "clue": "Sonic the Hedgehog",
+      "aliases": [
+        "Sonic the Hedgehog"
+      ]
+    },
+    {
+      "name": "Sonya Blade",
+      "clue": "Mortal Kombat"
+    },
+    {
+      "name": "Sora",
+      "clue": "Kingdom Hearts"
+    },
+    {
+      "name": "Spyro",
+      "clue": "Spyro the Dragon"
+    },
+    {
+      "name": "Steve",
+      "clue": "Minecraft"
+    },
+    {
+      "name": "Sub-Zero",
+      "clue": "Mortal Kombat"
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "clue": "World of Warcraft"
+    },
+    {
+      "name": "Tails",
+      "clue": "Sonic",
+      "aliases": [
+        "Miles Prower"
+      ]
+    },
+    {
+      "name": "Terry Bogard",
+      "clue": "Fatal Fury / King of Fighters"
+    },
+    {
+      "name": "Thrall",
+      "clue": "World of Warcraft"
+    },
+    {
+      "name": "Tifa Lockhart",
+      "clue": "Final Fantasy VII",
+      "aliases": [
+        "Tifa"
+      ]
+    },
+    {
+      "name": "Toad",
+      "clue": "Super Mario"
+    },
+    {
+      "name": "Tommy Vercetti",
+      "clue": "GTA Vice City"
+    },
+    {
+      "name": "Tracer",
+      "clue": "Overwatch"
+    },
+    {
+      "name": "Trevor Philips",
+      "clue": "GTA V"
+    },
+    {
+      "name": "Triss Merigold",
+      "clue": "The Witcher"
+    },
+    {
+      "name": "V",
+      "clue": "Cyberpunk 2077"
+    },
+    {
+      "name": "Vivi Ornitier",
+      "clue": "Final Fantasy IX"
+    },
+    {
+      "name": "Wario",
+      "clue": "Super Mario / WarioWare"
+    },
+    {
+      "name": "Waluigi",
+      "clue": "Super Mario"
+    },
+    {
+      "name": "Yennefer",
+      "clue": "The Witcher",
+      "aliases": [
+        "Yennefer de Vengerberg"
+      ]
+    },
+    {
+      "name": "Yoshi",
+      "clue": "Super Mario"
+    },
+    {
+      "name": "Zagreus",
+      "clue": "Hades"
+    },
+    {
+      "name": "Zangief",
+      "clue": "Street Fighter"
+    },
+    {
+      "name": "Zero",
+      "clue": "Mega Man X"
+    },
+    {
+      "name": "Alucard",
+      "clue": "Castlevania"
+    },
+    {
+      "name": "Andrew Ryan",
+      "clue": "BioShock"
+    },
+    {
+      "name": "Booker DeWitt",
+      "clue": "BioShock Infinite"
+    },
+    {
+      "name": "Elizabeth",
+      "clue": "BioShock Infinite"
+    },
+    {
+      "name": "Big Daddy",
+      "clue": "BioShock"
+    },
+    {
+      "name": "Vaas Montenegro",
+      "clue": "Far Cry 3"
+    },
+    {
+      "name": "Pagan Min",
+      "clue": "Far Cry 4"
+    },
+    {
+      "name": "Jason Brody",
+      "clue": "Far Cry 3"
+    },
+    {
+      "name": "Sam Porter Bridges",
+      "clue": "Death Stranding"
+    },
+    {
+      "name": "Fragile",
+      "clue": "Death Stranding"
+    },
+    {
+      "name": "Bayek",
+      "clue": "Assassin's Creed Origins"
+    },
+    {
+      "name": "Kassandra",
+      "clue": "Assassin's Creed Odyssey"
+    },
+    {
+      "name": "Connor Kenway",
+      "clue": "Assassin's Creed III"
+    },
+    {
+      "name": "Edward Kenway",
+      "clue": "Assassin's Creed IV"
+    },
+    {
+      "name": "Desmond Miles",
+      "clue": "Assassin's Creed"
+    },
+    {
+      "name": "Alan Wake",
+      "clue": "Alan Wake"
+    },
+    {
+      "name": "Jesse Faden",
+      "clue": "Control"
+    },
+    {
+      "name": "Cal Kestis",
+      "clue": "Star Wars Jedi"
+    },
+    {
+      "name": "Starkiller",
+      "clue": "Star Wars: The Force Unleashed"
+    },
+    {
+      "name": "Senua",
+      "clue": "Hellblade"
+    },
+    {
+      "name": "Ori",
+      "clue": "Ori and the Blind Forest"
+    },
+    {
+      "name": "The Knight",
+      "clue": "Hollow Knight"
+    },
+    {
+      "name": "Hornet",
+      "clue": "Hollow Knight"
+    },
+    {
+      "name": "Cuphead",
+      "clue": "Cuphead"
+    },
+    {
+      "name": "Mugman",
+      "clue": "Cuphead"
+    },
+    {
+      "name": "Sans",
+      "clue": "Undertale"
+    },
+    {
+      "name": "Papyrus",
+      "clue": "Undertale"
+    },
+    {
+      "name": "Frisk",
+      "clue": "Undertale"
+    },
+    {
+      "name": "Freddy Fazbear",
+      "clue": "Five Nights at Freddy's"
+    },
+    {
+      "name": "Springtrap",
+      "clue": "Five Nights at Freddy's"
+    },
+    {
+      "name": "Monika",
+      "clue": "Doki Doki Literature Club!"
+    },
+    {
+      "name": "Phoenix Wright",
+      "clue": "Ace Attorney"
+    },
+    {
+      "name": "Miles Edgeworth",
+      "clue": "Ace Attorney"
+    },
+    {
+      "name": "Albert Wesker",
+      "clue": "Resident Evil"
+    },
+    {
+      "name": "Nemesis",
+      "clue": "Resident Evil"
+    },
+    {
+      "name": "Mr. X",
+      "clue": "Resident Evil"
+    },
+    {
+      "name": "Lady Dimitrescu",
+      "clue": "Resident Evil Village"
+    },
+    {
+      "name": "Ethan Winters",
+      "clue": "Resident Evil"
+    },
+    {
+      "name": "Chris Redfield",
+      "clue": "Resident Evil"
+    },
+    {
+      "name": "Solaire of Astora",
+      "clue": "Dark Souls"
+    },
+    {
+      "name": "Artorias",
+      "clue": "Dark Souls"
+    },
+    {
+      "name": "Sekiro",
+      "clue": "Sekiro: Shadows Die Twice",
+      "aliases": [
+        "Lobo"
+      ]
+    },
+    {
+      "name": "Ranni",
+      "clue": "Elden Ring"
+    },
+    {
+      "name": "Radahn",
+      "clue": "Elden Ring"
+    },
+    {
+      "name": "Astarion",
+      "clue": "Baldur's Gate 3"
+    },
+    {
+      "name": "Shadowheart",
+      "clue": "Baldur's Gate 3"
+    },
+    {
+      "name": "Karlach",
+      "clue": "Baldur's Gate 3"
+    },
+    {
+      "name": "Vergil",
+      "clue": "Devil May Cry"
+    },
+    {
+      "name": "Kyo Kusanagi",
+      "clue": "The King of Fighters"
+    }
+  ]
+}

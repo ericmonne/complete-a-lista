@@ -1,0 +1,187 @@
+{
+  "slug": "canideos",
+  "title": "Canídeos",
+  "category": "Natureza",
+  "language": "pt",
+  "clueLabel": "Região / Habitat",
+  "description": "Espécies da família Canidae: lobos, raposas, chacais, coiotes e cães selvagens.",
+  "tags": [
+    "animais",
+    "canideos",
+    "lobos",
+    "natureza",
+    "raposas"
+  ],
+  "items": [
+    {
+      "name": "Cachorro-do-mato",
+      "clue": "América do Sul",
+      "aliases": [
+        "Graxaim-do-mato"
+      ]
+    },
+    {
+      "name": "Cachorro-do-mato-de-orelha-curta",
+      "clue": "América do Sul (Amazônia)"
+    },
+    {
+      "name": "Cachorro-guaxinim",
+      "clue": "Ásia Oriental / Europa",
+      "aliases": [
+        "Tanuki"
+      ]
+    },
+    {
+      "name": "Cachorro-vinagre",
+      "clue": "América do Sul e Central"
+    },
+    {
+      "name": "Cão-doméstico",
+      "clue": "Doméstico (Mundial)",
+      "aliases": [
+        "Cachorro",
+        "Cão"
+      ]
+    },
+    {
+      "name": "Cão-selvagem-asiático",
+      "clue": "Ásia",
+      "aliases": [
+        "Dhole"
+      ]
+    },
+    {
+      "name": "Cão-selvagem-africano",
+      "clue": "África",
+      "aliases": [
+        "Mabeco"
+      ]
+    },
+    {
+      "name": "Chacal-dourado",
+      "clue": "Eurásia / Norte da África"
+    },
+    {
+      "name": "Chacal-listrado",
+      "clue": "África"
+    },
+    {
+      "name": "Chacal-negro",
+      "clue": "África Oriental e Austral",
+      "aliases": [
+        "Chacal-de-dorso-negro"
+      ]
+    },
+    {
+      "name": "Coiote",
+      "clue": "América do Norte e Central"
+    },
+    {
+      "name": "Dingo",
+      "clue": "Austrália"
+    },
+    {
+      "name": "Feneco",
+      "clue": "Deserto do Saara",
+      "aliases": [
+        "Raposa-do-deserto"
+      ]
+    },
+    {
+      "name": "Graxaim-do-campo",
+      "clue": "América do Sul"
+    },
+    {
+      "name": "Lobo-cinzento",
+      "clue": "América do Norte / Eurásia",
+      "aliases": [
+        "Lobo"
+      ]
+    },
+    {
+      "name": "Lobo-da-etiópia",
+      "clue": "Etiópia"
+    },
+    {
+      "name": "Lobo-vermelho",
+      "clue": "América do Norte (EUA)"
+    },
+    {
+      "name": "Lobo-guará",
+      "clue": "América do Sul (Cerrado)"
+    },
+    {
+      "name": "Raposa-bengala",
+      "clue": "Índia / Subcontinente Indiano"
+    },
+    {
+      "name": "Raposa-cinzenta",
+      "clue": "Américas"
+    },
+    {
+      "name": "Raposa-colorada",
+      "clue": "Andes / Patagônia",
+      "aliases": [
+        "Culpeo"
+      ]
+    },
+    {
+      "name": "Raposa-corsac",
+      "clue": "Ásia Central"
+    },
+    {
+      "name": "Raposa-da-ilha",
+      "clue": "Califórnia (EUA)"
+    },
+    {
+      "name": "Raposa-de-blanford",
+      "clue": "Oriente Médio / Ásia Central"
+    },
+    {
+      "name": "Raposa-de-orelhas-de-morcego",
+      "clue": "África"
+    },
+    {
+      "name": "Raposa-de-rüppell",
+      "clue": "Norte da África / Oriente Médio"
+    },
+    {
+      "name": "Raposa-do-ártico",
+      "clue": "Ártico",
+      "aliases": [
+        "Raposa-polar"
+      ]
+    },
+    {
+      "name": "Raposa-do-cabo",
+      "clue": "África Austral"
+    },
+    {
+      "name": "Raposa-do-campo",
+      "clue": "América do Sul (Brasil)"
+    },
+    {
+      "name": "Raposa-kit",
+      "clue": "América do Norte (EUA / México)"
+    },
+    {
+      "name": "Raposa-pálida",
+      "clue": "Sahel (África)"
+    },
+    {
+      "name": "Raposa-tibetana",
+      "clue": "Planalto do Tibete"
+    },
+    {
+      "name": "Raposa-veloz",
+      "clue": "América do Norte"
+    },
+    {
+      "name": "Raposa-vermelha",
+      "clue": "Hemisfério Norte / Austrália",
+      "aliases": [
+        "Raposa-comum"
+      ]
+    }
+  ]
+}

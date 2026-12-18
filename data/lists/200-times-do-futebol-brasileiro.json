@@ -1,0 +1,890 @@
+{
+  "slug": "200-times-do-futebol-brasileiro",
+  "title": "Times do futebol brasileiro",
+  "category": "Esportes",
+  "language": "pt",
+  "clueLabel": "Estado",
+  "description": "Clubes tradicionais e atuais das séries nacionais e estaduais do futebol brasileiro.",
+  "tags": [
+    "brasil",
+    "clubes",
+    "esportes",
+    "futebol",
+    "times"
+  ],
+  "items": [
+    {
+      "name": "ABC",
+      "clue": "RN"
+    },
+    {
+      "name": "Afogados",
+      "clue": "PE"
+    },
+    {
+      "name": "Água Santa",
+      "clue": "SP"
+    },
+    {
+      "name": "Águia de Marabá",
+      "clue": "PA"
+    },
+    {
+      "name": "Aimoré",
+      "clue": "RS"
+    },
+    {
+      "name": "Alagoinhas Atlético Clube",
+      "clue": "BA",
+      "aliases": [
+        "Atlético de Alagoinhas"
+      ]
+    },
+    {
+      "name": "Alecrim",
+      "clue": "RN"
+    },
+    {
+      "name": "Altos",
+      "clue": "PI"
+    },
+    {
+      "name": "Amazonas",
+      "clue": "AM"
+    },
+    {
+      "name": "América-MG",
+      "clue": "MG",
+      "aliases": [
+        "América Mineiro"
+      ]
+    },
+    {
+      "name": "América-RJ",
+      "clue": "RJ",
+      "aliases": [
+        "America Football Club"
+      ]
+    },
+    {
+      "name": "América-RN",
+      "clue": "RN",
+      "aliases": [
+        "América de Natal"
+      ]
+    },
+    {
+      "name": "Anapolina",
+      "clue": "GO"
+    },
+    {
+      "name": "Anápolis",
+      "clue": "GO"
+    },
+    {
+      "name": "Aparecidense",
+      "clue": "GO"
+    },
+    {
+      "name": "ASA",
+      "clue": "AL",
+      "aliases": [
+        "ASA de Arapiraca"
+      ]
+    },
+    {
+      "name": "Athletic Club",
+      "clue": "MG",
+      "aliases": [
+        "Athletic-MG"
+      ]
+    },
+    {
+      "name": "Athletico Paranaense",
+      "clue": "PR",
+      "aliases": [
+        "Atlético-PR",
+        "Furacão"
+      ]
+    },
+    {
+      "name": "Atlético Acreano",
+      "clue": "AC"
+    },
+    {
+      "name": "Atlético Goianiense",
+      "clue": "GO",
+      "aliases": [
+        "Atlético-GO"
+      ]
+    },
+    {
+      "name": "Atlético Mineiro",
+      "clue": "MG",
+      "aliases": [
+        "Atlético-MG",
+        "Galo"
+      ]
+    },
+    {
+      "name": "Audax Rio",
+      "clue": "RJ"
+    },
+    {
+      "name": "Audax-SP",
+      "clue": "SP",
+      "aliases": [
+        "Osasco Audax"
+      ]
+    },
+    {
+      "name": "Avaí",
+      "clue": "SC"
+    },
+    {
+      "name": "Avenida",
+      "clue": "RS"
+    },
+    {
+      "name": "Azuriz",
+      "clue": "PR"
+    },
+    {
+      "name": "Bahia",
+      "clue": "BA"
+    },
+    {
+      "name": "Bahia de Feira",
+      "clue": "BA"
+    },
+    {
+      "name": "Bandeirante",
+      "clue": "SP"
+    },
+    {
+      "name": "Bangu",
+      "clue": "RJ"
+    },
+    {
+      "name": "Barra-SC",
+      "clue": "SC"
+    },
+    {
+      "name": "Barretos",
+      "clue": "SP"
+    },
+    {
+      "name": "Betim",
+      "clue": "MG"
+    },
+    {
+      "name": "Boa Esporte",
+      "clue": "MG"
+    },
+    {
+      "name": "Boavista-RJ",
+      "clue": "RJ"
+    },
+    {
+      "name": "Botafogo",
+      "clue": "RJ",
+      "aliases": [
+        "Botafogo-RJ"
+      ]
+    },
+    {
+      "name": "Botafogo-PB",
+      "clue": "PB"
+    },
+    {
+      "name": "Botafogo-SP",
+      "clue": "SP"
+    },
+    {
+      "name": "Bragantino",
+      "clue": "SP",
+      "aliases": [
+        "Red Bull Bragantino",
+        "Massa Bruta"
+      ]
+    },
+    {
+      "name": "Brasil de Pelotas",
+      "clue": "RS"
+    },
+    {
+      "name": "Brasiliense",
+      "clue": "DF"
+    },
+    {
+      "name": "Brusque",
+      "clue": "SC"
+    },
+    {
+      "name": "Caldense",
+      "clue": "MG"
+    },
+    {
+      "name": "Camboriú",
+      "clue": "SC"
+    },
+    {
+      "name": "Campinense",
+      "clue": "PB"
+    },
+    {
+      "name": "Capivariano",
+      "clue": "SP"
+    },
+    {
+      "name": "Cascavel",
+      "clue": "PR",
+      "aliases": [
+        "FC Cascavel"
+      ]
+    },
+    {
+      "name": "Castanhal",
+      "clue": "PA"
+    },
+    {
+      "name": "Caxias",
+      "clue": "RS"
+    },
+    {
+      "name": "Ceará",
+      "clue": "CE"
+    },
+    {
+      "name": "Ceilândia",
+      "clue": "DF"
+    },
+    {
+      "name": "Central",
+      "clue": "PE"
+    },
+    {
+      "name": "Chapecoense",
+      "clue": "SC"
+    },
+    {
+      "name": "Cianorte",
+      "clue": "PR"
+    },
+    {
+      "name": "Comercial-SP",
+      "clue": "SP"
+    },
+    {
+      "name": "Concórdia",
+      "clue": "SC"
+    },
+    {
+      "name": "Confiança",
+      "clue": "SE"
+    },
+    {
+      "name": "Corinthians",
+      "clue": "SP"
+    },
+    {
+      "name": "Coritiba",
+      "clue": "PR"
+    },
+    {
+      "name": "Costa Rica-MS",
+      "clue": "MS"
+    },
+    {
+      "name": "CRAC",
+      "clue": "GO"
+    },
+    {
+      "name": "CRB",
+      "clue": "AL"
+    },
+    {
+      "name": "Criciúma",
+      "clue": "SC"
+    },
+    {
+      "name": "Cruzeiro",
+      "clue": "MG"
+    },
+    {
+      "name": "CSA",
+      "clue": "AL"
+    },
+    {
+      "name": "CSE",
+      "clue": "AL"
+    },
+    {
+      "name": "Cuiabá",
+      "clue": "MT"
+    },
+    {
+      "name": "Democrata-GV",
+      "clue": "MG"
+    },
+    {
+      "name": "Desportiva Ferroviária",
+      "clue": "ES"
+    },
+    {
+      "name": "Duque de Caxias",
+      "clue": "RJ"
+    },
+    {
+      "name": "EC São Bernardo",
+      "clue": "SP"
+    },
+    {
+      "name": "Fast Clube",
+      "clue": "AM"
+    },
+    {
+      "name": "Ferroviária",
+      "clue": "SP"
+    },
+    {
+      "name": "Ferroviário",
+      "clue": "CE"
+    },
+    {
+      "name": "Figueirense",
+      "clue": "SC"
+    },
+    {
+      "name": "Flamengo",
+      "clue": "RJ"
+    },
+    {
+      "name": "Floresta",
+      "clue": "CE"
+    },
+    {
+      "name": "Fluminense",
+      "clue": "RJ"
+    },
+    {
+      "name": "Fluminense de Feira",
+      "clue": "BA"
+    },
+    {
+      "name": "Fortaleza",
+      "clue": "CE"
+    },
+    {
+      "name": "Friburguense",
+      "clue": "RJ"
+    },
+    {
+      "name": "Gama",
+      "clue": "DF"
+    },
+    {
+      "name": "Globo FC",
+      "clue": "RN"
+    },
+    {
+      "name": "Goiânia",
+      "clue": "GO"
+    },
+    {
+      "name": "Goiás",
+      "clue": "GO"
+    },
+    {
+      "name": "Goytacaz",
+      "clue": "RJ"
+    },
+    {
+      "name": "Grêmio",
+      "clue": "RS"
+    },
+    {
+      "name": "Grêmio Barueri",
+      "clue": "SP"
+    },
+    {
+      "name": "Grêmio Novorizontino",
+      "clue": "SP",
+      "aliases": [
+        "Novorizontino"
+      ]
+    },
+    {
+      "name": "Grêmio Prudente",
+      "clue": "SP"
+    },
+    {
+      "name": "Guarani",
+      "clue": "SP"
+    },
+    {
+      "name": "Guarany de Sobral",
+      "clue": "CE"
+    },
+    {
+      "name": "Hercílio Luz",
+      "clue": "SC"
+    },
+    {
+      "name": "Humaitá",
+      "clue": "AC"
+    },
+    {
+      "name": "Icasa",
+      "clue": "CE"
+    },
+    {
+      "name": "Iguatu",
+      "clue": "CE"
+    },
+    {
+      "name": "Imperatriz",
+      "clue": "MA"
+    },
+    {
+      "name": "Inter de Limeira",
+      "clue": "SP"
+    },
+    {
+      "name": "Inter de Santa Maria",
+      "clue": "RS"
+    },
+    {
+      "name": "Internacional",
+      "clue": "RS"
+    },
+    {
+      "name": "Ipatinga",
+      "clue": "MG"
+    },
+    {
+      "name": "Ipiranga-AP",
+      "clue": "AP",
+      "aliases": [
+        "Ypiranga-AP"
+      ]
+    },
+    {
+      "name": "Itabaiana",
+      "clue": "SE"
+    },
+    {
+      "name": "Itabuna",
+      "clue": "BA"
+    },
+    {
+      "name": "Itapirense",
+      "clue": "SP"
+    },
+    {
+      "name": "Ituano",
+      "clue": "SP"
+    },
+    {
+      "name": "Jabaquara",
+      "clue": "SP"
+    },
+    {
+      "name": "Jacuipense",
+      "clue": "BA"
+    },
+    {
+      "name": "Joinville",
+      "clue": "SC"
+    },
+    {
+      "name": "Juazeirense",
+      "clue": "BA"
+    },
+    {
+      "name": "Juventude",
+      "clue": "RS"
+    },
+    {
+      "name": "Juventus-SP",
+      "clue": "SP",
+      "aliases": [
+        "Juventus da Mooca"
+      ]
+    },
+    {
+      "name": "Lagarto",
+      "clue": "SE"
+    },
+    {
+      "name": "Lajeadense",
+      "clue": "RS"
+    },
+    {
+      "name": "Linense",
+      "clue": "SP"
+    },
+    {
+      "name": "Londrina",
+      "clue": "PR"
+    },
+    {
+      "name": "Luverdense",
+      "clue": "MT"
+    },
+    {
+      "name": "Macaé",
+      "clue": "RJ"
+    },
+    {
+      "name": "Madureira",
+      "clue": "RJ"
+    },
+    {
+      "name": "Manaus",
+      "clue": "AM"
+    },
+    {
+      "name": "Maranhão",
+      "clue": "MA"
+    },
+    {
+      "name": "Marcílio Dias",
+      "clue": "SC"
+    },
+    {
+      "name": "Marília",
+      "clue": "SP"
+    },
+    {
+      "name": "Maringá",
+      "clue": "PR"
+    },
+    {
+      "name": "Mirassol",
+      "clue": "SP"
+    },
+    {
+      "name": "Mixto",
+      "clue": "MT"
+    },
+    {
+      "name": "Mogi Mirim",
+      "clue": "SP"
+    },
+    {
+      "name": "Monte Azul",
+      "clue": "SP"
+    },
+    {
+      "name": "Moto Club",
+      "clue": "MA"
+    },
+    {
+      "name": "Nacional-AM",
+      "clue": "AM"
+    },
+    {
+      "name": "Nacional-SP",
+      "clue": "SP"
+    },
+    {
+      "name": "Náutico",
+      "clue": "PE"
+    },
+    {
+      "name": "Noroeste",
+      "clue": "SP"
+    },
+    {
+      "name": "Nova Iguaçu",
+      "clue": "RJ"
+    },
+    {
+      "name": "Nova Venécia",
+      "clue": "ES"
+    },
+    {
+      "name": "Novo Hamburgo",
+      "clue": "RS"
+    },
+    {
+      "name": "Oeste",
+      "clue": "SP"
+    },
+    {
+      "name": "Olaria",
+      "clue": "RJ"
+    },
+    {
+      "name": "Operário-MS",
+      "clue": "MS"
+    },
+    {
+      "name": "Operário-PR",
+      "clue": "PR",
+      "aliases": [
+        "Operário Ferroviário"
+      ]
+    },
+    {
+      "name": "Palmeiras",
+      "clue": "SP"
+    },
+    {
+      "name": "Paraná",
+      "clue": "PR",
+      "aliases": [
+        "Paraná Clube"
+      ]
+    },
+    {
+      "name": "Paulista",
+      "clue": "SP",
+      "aliases": [
+        "Paulista de Jundiaí"
+      ]
+    },
+    {
+      "name": "Paysandu",
+      "clue": "PA"
+    },
+    {
+      "name": "Pelotas",
+      "clue": "RS"
+    },
+    {
+      "name": "Ponte Preta",
+      "clue": "SP"
+    },
+    {
+      "name": "Portuguesa",
+      "clue": "SP",
+      "aliases": [
+        "Portuguesa de Desportos",
+        "Lusa"
+      ]
+    },
+    {
+      "name": "Portuguesa-RJ",
+      "clue": "RJ"
+    },
+    {
+      "name": "Portuguesa Santista",
+      "clue": "SP"
+    },
+    {
+      "name": "Potiguar de Mossoró",
+      "clue": "RN"
+    },
+    {
+      "name": "Pouso Alegre",
+      "clue": "MG"
+    },
+    {
+      "name": "Princesa do Solimões",
+      "clue": "AM"
+    },
+    {
+      "name": "Real Brasília",
+      "clue": "DF"
+    },
+    {
+      "name": "Real Noroeste",
+      "clue": "ES"
+    },
+    {
+      "name": "Remo",
+      "clue": "PA"
+    },
+    {
+      "name": "Retrô",
+      "clue": "PE"
+    },
+    {
+      "name": "Rio Branco-AC",
+      "clue": "AC"
+    },
+    {
+      "name": "Rio Branco-ES",
+      "clue": "ES"
+    },
+    {
+      "name": "Rio Claro",
+      "clue": "SP"
+    },
+    {
+      "name": "Rio Negro-AM",
+      "clue": "AM"
+    },
+    {
+      "name": "River-PI",
+      "clue": "PI"
+    },
+    {
+      "name": "Salgueiro",
+      "clue": "PE"
+    },
+    {
+      "name": "Sampaio Corrêa",
+      "clue": "MA"
+    },
+    {
+      "name": "Sampaio Corrêa-RJ",
+      "clue": "RJ"
+    },
+    {
+      "name": "Santa Cruz",
+      "clue": "PE"
+    },
+    {
+      "name": "Santo André",
+      "clue": "SP"
+    },
+    {
+      "name": "Santos",
+      "clue": "SP"
+    },
+    {
+      "name": "São Bento",
+      "clue": "SP"
+    },
+    {
+      "name": "São Bernardo",
+      "clue": "SP",
+      "aliases": [
+        "São Bernardo FC"
+      ]
+    },
+    {
+      "name": "São Caetano",
+      "clue": "SP"
+    },
+    {
+      "name": "São José-RS",
+      "clue": "RS"
+    },
+    {
+      "name": "São Joseense",
+      "clue": "PR"
+    },
+    {
+      "name": "São Luiz",
+      "clue": "RS"
+    },
+    {
+      "name": "São Paulo",
+      "clue": "SP"
+    },
+    {
+      "name": "São Raimundo-AM",
+      "clue": "AM"
+    },
+    {
+      "name": "São Raimundo-RR",
+      "clue": "RR"
+    },
+    {
+      "name": "Sergipe",
+      "clue": "SE"
+    },
+    {
+      "name": "Serrano",
+      "clue": "RJ"
+    },
+    {
+      "name": "Sport",
+      "clue": "PE",
+      "aliases": [
+        "Sport Recife"
+      ]
+    },
+    {
+      "name": "Taubaté",
+      "clue": "SP"
+    },
+    {
+      "name": "Tombense",
+      "clue": "MG"
+    },
+    {
+      "name": "Trem",
+      "clue": "AP"
+    },
+    {
+      "name": "Treze",
+      "clue": "PB"
+    },
+    {
+      "name": "Tuna Luso",
+      "clue": "PA"
+    },
+    {
+      "name": "Tupi",
+      "clue": "MG"
+    },
+    {
+      "name": "Uberaba",
+      "clue": "MG"
+    },
+    {
+      "name": "Uberlândia",
+      "clue": "MG"
+    },
+    {
+      "name": "União Barbarense",
+      "clue": "SP"
+    },
+    {
+      "name": "União Rondonópolis",
+      "clue": "MT"
+    },
+    {
+      "name": "União São João",
+      "clue": "SP"
+    },
+    {
+      "name": "URT",
+      "clue": "MG"
+    },
+    {
+      "name": "Vasco da Gama",
+      "clue": "RJ",
+      "aliases": [
+        "Vasco"
+      ]
+    },
+    {
+      "name": "Velo Clube",
+      "clue": "SP"
+    },
+    {
+      "name": "Vila Nova",
+      "clue": "GO"
+    },
+    {
+      "name": "Villa Nova",
+      "clue": "MG"
+    },
+    {
+      "name": "Vitória",
+      "clue": "BA"
+    },
+    {
+      "name": "Vitória-ES",
+      "clue": "ES"
+    },
+    {
+      "name": "Volta Redonda",
+      "clue": "RJ"
+    },
+    {
+      "name": "XV de Jaú",
+      "clue": "SP"
+    },
+    {
+      "name": "XV de Piracicaba",
+      "clue": "SP"
+    }
+  ]
+}

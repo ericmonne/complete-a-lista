@@ -1,0 +1,820 @@
+{
+  "slug": "fobias",
+  "title": "Fobias",
+  "category": "Medicina e Saúde",
+  "language": "pt",
+  "clueLabel": "Medo de...",
+  "description": "Fobias conhecidas e curiosas da psicologia e medicina com opção de dica do significado.",
+  "tags": [
+    "fobias",
+    "medicina",
+    "medos",
+    "psicologia",
+    "saude"
+  ],
+  "items": [
+    {
+      "name": "Ablutofobia",
+      "clue": "Tomar banho / Água"
+    },
+    {
+      "name": "Acarofobia",
+      "clue": "Ácaros / Coceira"
+    },
+    {
+      "name": "Acerofobia",
+      "clue": "Sabores azedos"
+    },
+    {
+      "name": "Acrofobia",
+      "clue": "Alturas"
+    },
+    {
+      "name": "Aerofobia",
+      "clue": "Voar / Aviões / Ar"
+    },
+    {
+      "name": "Agorafobia",
+      "clue": "Lugares abertos / Multidões"
+    },
+    {
+      "name": "Aicmofobia",
+      "clue": "Objetos pontiagudos / Agulhas"
+    },
+    {
+      "name": "Ailurofobia",
+      "clue": "Gatos"
+    },
+    {
+      "name": "Algofobia",
+      "clue": "Dor"
+    },
+    {
+      "name": "Amaxofobia",
+      "clue": "Dirigir veículos"
+    },
+    {
+      "name": "Androfobia",
+      "clue": "Homens"
+    },
+    {
+      "name": "Anemofobia",
+      "clue": "Vento"
+    },
+    {
+      "name": "Anginofobia",
+      "clue": "Engasgar / Sufocar"
+    },
+    {
+      "name": "Antofobia",
+      "clue": "Flores"
+    },
+    {
+      "name": "Antropofobia",
+      "clue": "Pessoas / Sociedade"
+    },
+    {
+      "name": "Apifobia",
+      "clue": "Abelhas"
+    },
+    {
+      "name": "Aracnofobia",
+      "clue": "Aranhas"
+    },
+    {
+      "name": "Arithmofobia",
+      "clue": "Números"
+    },
+    {
+      "name": "Astrafobia",
+      "clue": "Trovões e relâmpagos"
+    },
+    {
+      "name": "Ataxofobia",
+      "clue": "Desordem / Bagunça"
+    },
+    {
+      "name": "Atelofobia",
+      "clue": "Imperfeição"
+    },
+    {
+      "name": "Aurofobia",
+      "clue": "Ouro"
+    },
+    {
+      "name": "Autofobia",
+      "clue": "Ficar sozinho / Solidão"
+    },
+    {
+      "name": "Automatonofobia",
+      "clue": "Bonecos / Estátuas que imitam humanos"
+    },
+    {
+      "name": "Bacteriofobia",
+      "clue": "Bactérias"
+    },
+    {
+      "name": "Balistofobia",
+      "clue": "Projéteis / Armas de fogo"
+    },
+    {
+      "name": "Barofobia",
+      "clue": "Gravidade / Pressão"
+    },
+    {
+      "name": "Basofobia",
+      "clue": "Andar / Cair"
+    },
+    {
+      "name": "Batofobia",
+      "clue": "Profundezas / Abismos"
+    },
+    {
+      "name": "Batracofobia",
+      "clue": "Sapos e anfíbios"
+    },
+    {
+      "name": "Belonefobia",
+      "clue": "Agulhas e alfinetes"
+    },
+    {
+      "name": "Bibliofobia",
+      "clue": "Livros"
+    },
+    {
+      "name": "Biofobia",
+      "clue": "Vida / Natureza"
+    },
+    {
+      "name": "Blenofobia",
+      "clue": "Lodo / Coisas viscosas"
+    },
+    {
+      "name": "Botanofobia",
+      "clue": "Plantas"
+    },
+    {
+      "name": "Brontofobia",
+      "clue": "Trovões"
+    },
+    {
+      "name": "Cacofobia",
+      "clue": "Feiura"
+    },
+    {
+      "name": "Cancerofobia",
+      "clue": "Câncer"
+    },
+    {
+      "name": "Cardiofobia",
+      "clue": "Doenças do coração"
+    },
+    {
+      "name": "Catoptrofobia",
+      "clue": "Espelhos"
+    },
+    {
+      "name": "Cenofobia",
+      "clue": "Espaços vazios"
+    },
+    {
+      "name": "Ceraunofobia",
+      "clue": "Raios e trovões"
+    },
+    {
+      "name": "Cibofobia",
+      "clue": "Comida / Alimentos"
+    },
+    {
+      "name": "Cinofobia",
+      "clue": "Cães / Cachorros"
+    },
+    {
+      "name": "Claustrofobia",
+      "clue": "Lugares fechados"
+    },
+    {
+      "name": "Cleptofobia",
+      "clue": "Roubar / Ser roubado"
+    },
+    {
+      "name": "Clinofobia",
+      "clue": "Ir para a cama"
+    },
+    {
+      "name": "Coimetrofobia",
+      "clue": "Cemitérios"
+    },
+    {
+      "name": "Coprofobia",
+      "clue": "Fezes"
+    },
+    {
+      "name": "Coulrofobia",
+      "clue": "Palhaços"
+    },
+    {
+      "name": "Cremnofobia",
+      "clue": "Precipícios"
+    },
+    {
+      "name": "Criofobia",
+      "clue": "Frio extremo / Gelo"
+    },
+    {
+      "name": "Cristalofobia",
+      "clue": "Vidro / Cristais"
+    },
+    {
+      "name": "Cromofobia",
+      "clue": "Cores"
+    },
+    {
+      "name": "Cronofobia",
+      "clue": "Tempo / Passagem do tempo"
+    },
+    {
+      "name": "Demonofobia",
+      "clue": "Demônios"
+    },
+    {
+      "name": "Dendrofobia",
+      "clue": "Árvores"
+    },
+    {
+      "name": "Dentofobia",
+      "clue": "Dentistas"
+    },
+    {
+      "name": "Dermatofobia",
+      "clue": "Doenças de pele"
+    },
+    {
+      "name": "Dextrofobia",
+      "clue": "Objetos do lado direito"
+    },
+    {
+      "name": "Disabiliofobia",
+      "clue": "Despir-se diante de outros"
+    },
+    {
+      "name": "Dromofobia",
+      "clue": "Atravessar ruas"
+    },
+    {
+      "name": "Eisoptrofobia",
+      "clue": "Espelhos e reflexos"
+    },
+    {
+      "name": "Emetofobia",
+      "clue": "Vomitar / Vômito"
+    },
+    {
+      "name": "Enoclofobia",
+      "clue": "Multidões"
+    },
+    {
+      "name": "Entomofobia",
+      "clue": "Insetos"
+    },
+    {
+      "name": "Eosofobia",
+      "clue": "Amanhecer / Luz do dia"
+    },
+    {
+      "name": "Epistaxiofobia",
+      "clue": "Sangramento nasal"
+    },
+    {
+      "name": "Equinofobia",
+      "clue": "Cavalos"
+    },
+    {
+      "name": "Eremofobia",
+      "clue": "Solidão / Lugares desertos"
+    },
+    {
+      "name": "Ergofobia",
+      "clue": "Trabalho"
+    },
+    {
+      "name": "Eritrofobia",
+      "clue": "Ruborizar / Cor vermelha"
+    },
+    {
+      "name": "Escopofobia",
+      "clue": "Ser observado"
+    },
+    {
+      "name": "Escotofobia",
+      "clue": "Escuro / Escuridão"
+    },
+    {
+      "name": "Esfecsofobia",
+      "clue": "Vespas"
+    },
+    {
+      "name": "Estaurofobia",
+      "clue": "Cruzes"
+    },
+    {
+      "name": "Fagofobia",
+      "clue": "Engolir"
+    },
+    {
+      "name": "Farmacofobia",
+      "clue": "Medicamentos / Remédios"
+    },
+    {
+      "name": "Febrifobia",
+      "clue": "Febre"
+    },
+    {
+      "name": "Fengofobia",
+      "clue": "Luz do sol"
+    },
+    {
+      "name": "Filemafobia",
+      "clue": "Beijar"
+    },
+    {
+      "name": "Filofobia",
+      "clue": "Amar / Apaixonar-se"
+    },
+    {
+      "name": "Fobofobia",
+      "clue": "Ter medo / Fobias"
+    },
+    {
+      "name": "Fonofobia",
+      "clue": "Sons altos / Barulho"
+    },
+    {
+      "name": "Fotofobia",
+      "clue": "Luz forte"
+    },
+    {
+      "name": "Frigofobia",
+      "clue": "Frio"
+    },
+    {
+      "name": "Gamofobia",
+      "clue": "Casamento"
+    },
+    {
+      "name": "Gefirofobia",
+      "clue": "Atravessar pontes"
+    },
+    {
+      "name": "Geliofobia",
+      "clue": "Riso / Gargalhadas"
+    },
+    {
+      "name": "Genofobia",
+      "clue": "Sexo"
+    },
+    {
+      "name": "Gerascofobia",
+      "clue": "Envelhecer"
+    },
+    {
+      "name": "Gerontofobia",
+      "clue": "Idosos / Envelhecimento"
+    },
+    {
+      "name": "Ginofobia",
+      "clue": "Mulheres"
+    },
+    {
+      "name": "Glossofobia",
+      "clue": "Falar em público"
+    },
+    {
+      "name": "Grafofobia",
+      "clue": "Escrever"
+    },
+    {
+      "name": "Hagiofobia",
+      "clue": "Santos / Coisas sagradas"
+    },
+    {
+      "name": "Hamartofobia",
+      "clue": "Pecar"
+    },
+    {
+      "name": "Haptefobia",
+      "clue": "Ser tocado"
+    },
+    {
+      "name": "Hedonofobia",
+      "clue": "Sentir prazer"
+    },
+    {
+      "name": "Heliofobia",
+      "clue": "Sol / Luz solar"
+    },
+    {
+      "name": "Hematofobia",
+      "clue": "Sangue",
+      "aliases": [
+        "Hemofobia"
+      ]
+    },
+    {
+      "name": "Herpetofobia",
+      "clue": "Répteis / Cobras"
+    },
+    {
+      "name": "Hidrofobia",
+      "clue": "Água"
+    },
+    {
+      "name": "Higrofobia",
+      "clue": "Umidade / Líquidos"
+    },
+    {
+      "name": "Hilefobia",
+      "clue": "Floresta / Matéria"
+    },
+    {
+      "name": "Hilofobia",
+      "clue": "Florestas"
+    },
+    {
+      "name": "Hipengiofobia",
+      "clue": "Responsabilidade"
+    },
+    {
+      "name": "Hipopotomonstrosesquipedaliofobia",
+      "clue": "Palavras longas"
+    },
+    {
+      "name": "Hodofobia",
+      "clue": "Viajar"
+    },
+    {
+      "name": "Homiclofobia",
+      "clue": "Neblina"
+    },
+    {
+      "name": "Iatrofobia",
+      "clue": "Médicos"
+    },
+    {
+      "name": "Ictiofobia",
+      "clue": "Peixes"
+    },
+    {
+      "name": "Ideofobia",
+      "clue": "Ideias"
+    },
+    {
+      "name": "Ilignofobia",
+      "clue": "Vertigem / Tontura"
+    },
+    {
+      "name": "Iofobia",
+      "clue": "Venenos"
+    },
+    {
+      "name": "Isolofobia",
+      "clue": "Isolamento / Solidão"
+    },
+    {
+      "name": "Lactofobia",
+      "clue": "Leite"
+    },
+    {
+      "name": "Laliophobia",
+      "clue": "Falar / Gaguejar"
+    },
+    {
+      "name": "Leprofobia",
+      "clue": "Lepra"
+    },
+    {
+      "name": "Ligirofobia",
+      "clue": "Ruídos altos"
+    },
+    {
+      "name": "Lilapsiofobia",
+      "clue": "Tornados e furacões"
+    },
+    {
+      "name": "Limnofobia",
+      "clue": "Lagos"
+    },
+    {
+      "name": "Linonofobia",
+      "clue": "Barbantes / Fios"
+    },
+    {
+      "name": "Lissofobia",
+      "clue": "Enlouquecer / Raiva"
+    },
+    {
+      "name": "Logofobia",
+      "clue": "Palavras / Falar"
+    },
+    {
+      "name": "Macrofobia",
+      "clue": "Esperar muito tempo"
+    },
+    {
+      "name": "Mageirocofobia",
+      "clue": "Cozinhar"
+    },
+    {
+      "name": "Malaxofobia",
+      "clue": "Preliminares / Amar"
+    },
+    {
+      "name": "Maniafobia",
+      "clue": "Loucura"
+    },
+    {
+      "name": "Mastigofobia",
+      "clue": "Ser punido"
+    },
+    {
+      "name": "Mecanofobia",
+      "clue": "Máquinas"
+    },
+    {
+      "name": "Megalofobia",
+      "clue": "Objetos gigantes"
+    },
+    {
+      "name": "Melanofobia",
+      "clue": "Cor preta"
+    },
+    {
+      "name": "Melissofobia",
+      "clue": "Abelhas"
+    },
+    {
+      "name": "Menofobia",
+      "clue": "Menstruação"
+    },
+    {
+      "name": "Metalofobia",
+      "clue": "Metais"
+    },
+    {
+      "name": "Metatesiofobia",
+      "clue": "Mudanças"
+    },
+    {
+      "name": "Micofobia",
+      "clue": "Fungos / Cogumelos"
+    },
+    {
+      "name": "Microbiofobia",
+      "clue": "Micróbios / Germes"
+    },
+    {
+      "name": "Microfobia",
+      "clue": "Coisas pequenas"
+    },
+    {
+      "name": "Mirmecofobia",
+      "clue": "Formigas"
+    },
+    {
+      "name": "Misofobia",
+      "clue": "Sujeira / Contaminação"
+    },
+    {
+      "name": "Mitofobia",
+      "clue": "Mentiras / Mitos"
+    },
+    {
+      "name": "Mnemofobia",
+      "clue": "Memórias"
+    },
+    {
+      "name": "Monofobia",
+      "clue": "Estar sozinho"
+    },
+    {
+      "name": "Motefobia",
+      "clue": "Mariposas / Borboletas"
+    },
+    {
+      "name": "Musofobia",
+      "clue": "Ratos e camundongos"
+    },
+    {
+      "name": "Necrofobia",
+      "clue": "Morte / Cadáveres"
+    },
+    {
+      "name": "Nefofobia",
+      "clue": "Nuvens"
+    },
+    {
+      "name": "Nelofobia",
+      "clue": "Vidro"
+    },
+    {
+      "name": "Neofobia",
+      "clue": "Novidades / Coisas novas"
+    },
+    {
+      "name": "Nictofobia",
+      "clue": "Noite / Escuro"
+    },
+    {
+      "name": "Nomofobia",
+      "clue": "Ficar sem celular"
+    },
+    {
+      "name": "Nosocomefobia",
+      "clue": "Hospitais"
+    },
+    {
+      "name": "Nosofobia",
+      "clue": "Doenças"
+    },
+    {
+      "name": "Nucleomitufobia",
+      "clue": "Armas nucleares"
+    },
+    {
+      "name": "Obesofobia",
+      "clue": "Engordar"
+    },
+    {
+      "name": "Oclofobia",
+      "clue": "Multidões"
+    },
+    {
+      "name": "Odontofobia",
+      "clue": "Dentistas / Dentes"
+    },
+    {
+      "name": "Ofidiofobia",
+      "clue": "Cobras / Serpentes"
+    },
+    {
+      "name": "Oicofobia",
+      "clue": "Casa / Ambiente doméstico"
+    },
+    {
+      "name": "Olfactofobia",
+      "clue": "Cheiros / Odores"
+    },
+    {
+      "name": "Ombrofobia",
+      "clue": "Chuva"
+    },
+    {
+      "name": "Ommetafobia",
+      "clue": "Olhos"
+    },
+    {
+      "name": "Oneirofobia",
+      "clue": "Sonhos"
+    },
+    {
+      "name": "Onomatofobia",
+      "clue": "Certas palavras ou nomes"
+    },
+    {
+      "name": "Ornitofobia",
+      "clue": "Aves / Pássaros"
+    },
+    {
+      "name": "Osmofobia",
+      "clue": "Cheiros"
+    },
+    {
+      "name": "Ostraconofobia",
+      "clue": "Mariscos / Frutos do mar"
+    },
+    {
+      "name": "Panfobia",
+      "clue": "Tudo / Medo generalizado"
+    },
+    {
+      "name": "Papafobia",
+      "clue": "Papa"
+    },
+    {
+      "name": "Papirofobia",
+      "clue": "Papel"
+    },
+    {
+      "name": "Paraskavedekatriafobia",
+      "clue": "Sexta-feira 13"
+    },
+    {
+      "name": "Partenofobia",
+      "clue": "Virgens / Jovens"
+    },
+    {
+      "name": "Patofobia",
+      "clue": "Doenças"
+    },
+    {
+      "name": "Pediophobia",
+      "clue": "Bonecas"
+    },
+    {
+      "name": "Pedofobia",
+      "clue": "Crianças"
+    },
+    {
+      "name": "Peladofobia",
+      "clue": "Pessoas carecas"
+    },
+    {
+      "name": "Peniafobia",
+      "clue": "Pobreza"
+    },
+    {
+      "name": "Pirofobia",
+      "clue": "Fogo"
+    },
+    {
+      "name": "Placofobia",
+      "clue": "Lápides"
+    },
+    {
+      "name": "Pluviofobia",
+      "clue": "Chuva"
+    },
+    {
+      "name": "Pneumatofobia",
+      "clue": "Espíritos"
+    },
+    {
+      "name": "Pogonofobia",
+      "clue": "Barbas"
+    },
+    {
+      "name": "Poinefobia",
+      "clue": "Punição"
+    },
+    {
+      "name": "Politicofobia",
+      "clue": "Políticos"
+    },
+    {
+      "name": "Ponofobia",
+      "clue": "Esforço excessivo / Dor"
+    },
+    {
+      "name": "Porfirofobia",
+      "clue": "Cor roxa"
+    },
+    {
+      "name": "Vacinofobia",
+      "clue": "Vacinas"
+    },
+    {
+      "name": "Venustrafobia",
+      "clue": "Mulheres bonitas"
+    },
+    {
+      "name": "Verbofobia",
+      "clue": "Palavras"
+    },
+    {
+      "name": "Vermifobia",
+      "clue": "Vermes"
+    },
+    {
+      "name": "Vestifobia",
+      "clue": "Roupas"
+    },
+    {
+      "name": "Vitrofobia",
+      "clue": "Vidro"
+    },
+    {
+      "name": "Xantofobia",
+      "clue": "Cor amarela"
+    },
+    {
+      "name": "Xenofobia",
+      "clue": "Estrangeiros / Desconhecidos"
+    },
+    {
+      "name": "Xerofobia",
+      "clue": "Secura / Desertos"
+    },
+    {
+      "name": "Xilofobia",
+      "clue": "Madeira / Florestas"
+    },
+    {
+      "name": "Zelofobia",
+      "clue": "Ciúmes"
+    },
+    {
+      "name": "Zoofobia",
+      "clue": "Animais"
+    }
+  ]
+}

@@ -1,0 +1,1057 @@
+{
+  "slug": "200-pilotos-de-formula-1",
+  "title": "Pilotos de Fórmula 1",
+  "category": "Esportes",
+  "language": "pt",
+  "clueLabel": "País",
+  "yearsLabel": "Nasc./Falec.",
+  "description": "Campeões mundiais, brasileiros e pilotos históricos da Fórmula 1.",
+  "tags": [
+    "automobilismo",
+    "esportes",
+    "f1",
+    "formula 1",
+    "pilotos"
+  ],
+  "items": [
+    {
+      "name": "Adrian Sutil",
+      "clue": "ALE",
+      "years": "1983"
+    },
+    {
+      "name": "Alain Prost",
+      "clue": "FRA",
+      "years": "1955"
+    },
+    {
+      "name": "Alan Jones",
+      "clue": "AUS",
+      "years": "1946"
+    },
+    {
+      "name": "Alberto Ascari",
+      "clue": "ITA",
+      "years": "1918–1955"
+    },
+    {
+      "name": "Alex Albon",
+      "clue": "TAI",
+      "years": "1996",
+      "aliases": [
+        "Alexander Albon"
+      ]
+    },
+    {
+      "name": "Alex Caffi",
+      "clue": "ITA",
+      "years": "1964"
+    },
+    {
+      "name": "Alex Zanardi",
+      "clue": "ITA",
+      "years": "1966",
+      "aliases": [
+        "Alessandro Zanardi"
+      ]
+    },
+    {
+      "name": "Alexander Wurz",
+      "clue": "AUT",
+      "years": "1974"
+    },
+    {
+      "name": "Andrea de Cesaris",
+      "clue": "ITA",
+      "years": "1959–2014"
+    },
+    {
+      "name": "Andrea Kimi Antonelli",
+      "clue": "ITA",
+      "years": "2006",
+      "aliases": [
+        "Kimi Antonelli"
+      ]
+    },
+    {
+      "name": "Anthony Davidson",
+      "clue": "GBR",
+      "years": "1979"
+    },
+    {
+      "name": "Antonio Giovinazzi",
+      "clue": "ITA",
+      "years": "1993"
+    },
+    {
+      "name": "Antônio Pizzonia",
+      "clue": "BRA",
+      "years": "1980"
+    },
+    {
+      "name": "Ayrton Senna",
+      "clue": "BRA",
+      "years": "1960–1994"
+    },
+    {
+      "name": "Bertrand Gachot",
+      "clue": "BEL",
+      "years": "1962"
+    },
+    {
+      "name": "Bruno Senna",
+      "clue": "BRA",
+      "years": "1983"
+    },
+    {
+      "name": "Carlos Pace",
+      "clue": "BRA",
+      "years": "1944–1977",
+      "aliases": [
+        "José Carlos Pace"
+      ]
+    },
+    {
+      "name": "Carlos Reutemann",
+      "clue": "ARG",
+      "years": "1942–2021"
+    },
+    {
+      "name": "Carlos Sainz Jr.",
+      "clue": "ESP",
+      "years": "1994",
+      "aliases": [
+        "Carlos Sainz"
+      ]
+    },
+    {
+      "name": "Charles Leclerc",
+      "clue": "MON",
+      "years": "1997"
+    },
+    {
+      "name": "Chico Landi",
+      "clue": "BRA",
+      "years": "1907–1989"
+    },
+    {
+      "name": "Chris Amon",
+      "clue": "NZE",
+      "years": "1943–2016"
+    },
+    {
+      "name": "Christian Fittipaldi",
+      "clue": "BRA",
+      "years": "1971"
+    },
+    {
+      "name": "Christian Klien",
+      "clue": "AUT",
+      "years": "1983"
+    },
+    {
+      "name": "Clay Regazzoni",
+      "clue": "SUI",
+      "years": "1939–2006"
+    },
+    {
+      "name": "Cristiano da Matta",
+      "clue": "BRA",
+      "years": "1973"
+    },
+    {
+      "name": "Damon Hill",
+      "clue": "GBR",
+      "years": "1960"
+    },
+    {
+      "name": "Dan Gurney",
+      "clue": "EUA",
+      "years": "1931–2018"
+    },
+    {
+      "name": "Daniil Kvyat",
+      "clue": "RUS",
+      "years": "1994"
+    },
+    {
+      "name": "Daniel Ricciardo",
+      "clue": "AUS",
+      "years": "1989"
+    },
+    {
+      "name": "David Coulthard",
+      "clue": "GBR",
+      "years": "1971"
+    },
+    {
+      "name": "Denny Hulme",
+      "clue": "NZE",
+      "years": "1936–1992"
+    },
+    {
+      "name": "Derek Warwick",
+      "clue": "GBR",
+      "years": "1954"
+    },
+    {
+      "name": "Didier Pironi",
+      "clue": "FRA",
+      "years": "1952–1987"
+    },
+    {
+      "name": "Eddie Cheever",
+      "clue": "EUA",
+      "years": "1958"
+    },
+    {
+      "name": "Eddie Irvine",
+      "clue": "GBR",
+      "years": "1965"
+    },
+    {
+      "name": "Elio de Angelis",
+      "clue": "ITA",
+      "years": "1958–1986"
+    },
+    {
+      "name": "Emerson Fittipaldi",
+      "clue": "BRA",
+      "years": "1946"
+    },
+    {
+      "name": "Enrique Bernoldi",
+      "clue": "BRA",
+      "years": "1978"
+    },
+    {
+      "name": "Esteban Gutiérrez",
+      "clue": "MEX",
+      "years": "1991"
+    },
+    {
+      "name": "Esteban Ocon",
+      "clue": "FRA",
+      "years": "1996"
+    },
+    {
+      "name": "Eugenio Castellotti",
+      "clue": "ITA",
+      "years": "1930–1957"
+    },
+    {
+      "name": "Felipe Massa",
+      "clue": "BRA",
+      "years": "1981"
+    },
+    {
+      "name": "Felipe Nasr",
+      "clue": "BRA",
+      "years": "1992"
+    },
+    {
+      "name": "Fernando Alonso",
+      "clue": "ESP",
+      "years": "1981"
+    },
+    {
+      "name": "Franco Colapinto",
+      "clue": "ARG",
+      "years": "2003"
+    },
+    {
+      "name": "François Cevert",
+      "clue": "FRA",
+      "years": "1944–1973"
+    },
+    {
+      "name": "Froilán González",
+      "clue": "ARG",
+      "years": "1922–2013",
+      "aliases": [
+        "José Froilán González"
+      ]
+    },
+    {
+      "name": "Gabriel Bortoleto",
+      "clue": "BRA",
+      "years": "2004"
+    },
+    {
+      "name": "George Russell",
+      "clue": "GBR",
+      "years": "1998"
+    },
+    {
+      "name": "Gerhard Berger",
+      "clue": "AUT",
+      "years": "1959"
+    },
+    {
+      "name": "Giancarlo Baghetti",
+      "clue": "ITA",
+      "years": "1934–1995"
+    },
+    {
+      "name": "Giancarlo Fisichella",
+      "clue": "ITA",
+      "years": "1973"
+    },
+    {
+      "name": "Gilles Villeneuve",
+      "clue": "CAN",
+      "years": "1950–1982"
+    },
+    {
+      "name": "Giuseppe Farina",
+      "clue": "ITA",
+      "years": "1906–1966",
+      "aliases": [
+        "Nino Farina"
+      ]
+    },
+    {
+      "name": "Graham Hill",
+      "clue": "GBR",
+      "years": "1929–1975"
+    },
+    {
+      "name": "Guanyu Zhou",
+      "clue": "CHN",
+      "years": "1999",
+      "aliases": [
+        "Zhou Guanyu"
+      ]
+    },
+    {
+      "name": "Gunnar Nilsson",
+      "clue": "SUE",
+      "years": "1948–1978"
+    },
+    {
+      "name": "Heikki Kovalainen",
+      "clue": "FIN",
+      "years": "1981"
+    },
+    {
+      "name": "Heinz-Harald Frentzen",
+      "clue": "ALE",
+      "years": "1967"
+    },
+    {
+      "name": "Helmut Marko",
+      "clue": "AUT",
+      "years": "1943"
+    },
+    {
+      "name": "Henri Pescarolo",
+      "clue": "FRA",
+      "years": "1942"
+    },
+    {
+      "name": "Innes Ireland",
+      "clue": "GBR",
+      "years": "1930–1993"
+    },
+    {
+      "name": "Isack Hadjar",
+      "clue": "FRA",
+      "years": "2004"
+    },
+    {
+      "name": "Ivan Capelli",
+      "clue": "ITA",
+      "years": "1963"
+    },
+    {
+      "name": "Jack Brabham",
+      "clue": "AUS",
+      "years": "1926–2014"
+    },
+    {
+      "name": "Jacky Ickx",
+      "clue": "BEL",
+      "years": "1945"
+    },
+    {
+      "name": "Jacques Laffite",
+      "clue": "FRA",
+      "years": "1943"
+    },
+    {
+      "name": "Jacques Villeneuve",
+      "clue": "CAN",
+      "years": "1971"
+    },
+    {
+      "name": "Jaime Alguersuari",
+      "clue": "ESP",
+      "years": "1990"
+    },
+    {
+      "name": "James Hunt",
+      "clue": "GBR",
+      "years": "1947–1993"
+    },
+    {
+      "name": "Jan Magnussen",
+      "clue": "DIN",
+      "years": "1973"
+    },
+    {
+      "name": "Jarno Trulli",
+      "clue": "ITA",
+      "years": "1974"
+    },
+    {
+      "name": "Jean Alesi",
+      "clue": "FRA",
+      "years": "1964"
+    },
+    {
+      "name": "Jean Behra",
+      "clue": "FRA",
+      "years": "1921–1959"
+    },
+    {
+      "name": "Jean-Éric Vergne",
+      "clue": "FRA",
+      "years": "1990"
+    },
+    {
+      "name": "Jean-Pierre Beltoise",
+      "clue": "FRA",
+      "years": "1937–2015"
+    },
+    {
+      "name": "Jean-Pierre Jabouille",
+      "clue": "FRA",
+      "years": "1942–2023"
+    },
+    {
+      "name": "Jenson Button",
+      "clue": "GBR",
+      "years": "1980"
+    },
+    {
+      "name": "Jim Clark",
+      "clue": "GBR",
+      "years": "1936–1968"
+    },
+    {
+      "name": "Jo Bonnier",
+      "clue": "SUE",
+      "years": "1930–1972"
+    },
+    {
+      "name": "Jo Siffert",
+      "clue": "SUI",
+      "years": "1936–1971"
+    },
+    {
+      "name": "Jochen Mass",
+      "clue": "ALE",
+      "years": "1946"
+    },
+    {
+      "name": "Jochen Rindt",
+      "clue": "AUT",
+      "years": "1942–1970"
+    },
+    {
+      "name": "Jody Scheckter",
+      "clue": "AFS",
+      "years": "1950"
+    },
+    {
+      "name": "John Surtees",
+      "clue": "GBR",
+      "years": "1934–2017"
+    },
+    {
+      "name": "John Watson",
+      "clue": "GBR",
+      "years": "1946"
+    },
+    {
+      "name": "Johnny Herbert",
+      "clue": "GBR",
+      "years": "1964"
+    },
+    {
+      "name": "Jolyon Palmer",
+      "clue": "GBR",
+      "years": "1991"
+    },
+    {
+      "name": "Jos Verstappen",
+      "clue": "HOL",
+      "years": "1972"
+    },
+    {
+      "name": "Juan Manuel Fangio",
+      "clue": "ARG",
+      "years": "1911–1995",
+      "aliases": [
+        "Fangio"
+      ]
+    },
+    {
+      "name": "Juan Pablo Montoya",
+      "clue": "COL",
+      "years": "1975"
+    },
+    {
+      "name": "Jules Bianchi",
+      "clue": "FRA",
+      "years": "1989–2015"
+    },
+    {
+      "name": "Kamui Kobayashi",
+      "clue": "JAP",
+      "years": "1986"
+    },
+    {
+      "name": "Karun Chandhok",
+      "clue": "IND",
+      "years": "1984"
+    },
+    {
+      "name": "Kazuki Nakajima",
+      "clue": "JAP",
+      "years": "1985"
+    },
+    {
+      "name": "Keke Rosberg",
+      "clue": "FIN",
+      "years": "1948"
+    },
+    {
+      "name": "Kevin Magnussen",
+      "clue": "DIN",
+      "years": "1992"
+    },
+    {
+      "name": "Kimi Räikkönen",
+      "clue": "FIN",
+      "years": "1979"
+    },
+    {
+      "name": "Lance Stroll",
+      "clue": "CAN",
+      "years": "1998"
+    },
+    {
+      "name": "Lando Norris",
+      "clue": "GBR",
+      "years": "1999"
+    },
+    {
+      "name": "Lewis Hamilton",
+      "clue": "GBR",
+      "years": "1985"
+    },
+    {
+      "name": "Liam Lawson",
+      "clue": "NZE",
+      "years": "2002"
+    },
+    {
+      "name": "Lorenzo Bandini",
+      "clue": "ITA",
+      "years": "1935–1967"
+    },
+    {
+      "name": "Luca Badoer",
+      "clue": "ITA",
+      "years": "1971"
+    },
+    {
+      "name": "Lucas di Grassi",
+      "clue": "BRA",
+      "years": "1984"
+    },
+    {
+      "name": "Luciano Burti",
+      "clue": "BRA",
+      "years": "1975"
+    },
+    {
+      "name": "Luigi Fagioli",
+      "clue": "ITA",
+      "years": "1898–1952"
+    },
+    {
+      "name": "Luigi Musso",
+      "clue": "ITA",
+      "years": "1924–1958"
+    },
+    {
+      "name": "Marc Surer",
+      "clue": "SUI",
+      "years": "1951"
+    },
+    {
+      "name": "Marcus Ericsson",
+      "clue": "SUE",
+      "years": "1990"
+    },
+    {
+      "name": "Mario Andretti",
+      "clue": "EUA",
+      "years": "1940"
+    },
+    {
+      "name": "Mark Blundell",
+      "clue": "GBR",
+      "years": "1966"
+    },
+    {
+      "name": "Mark Webber",
+      "clue": "AUS",
+      "years": "1976"
+    },
+    {
+      "name": "Martin Brundle",
+      "clue": "GBR",
+      "years": "1959"
+    },
+    {
+      "name": "Maurício Gugelmin",
+      "clue": "BRA",
+      "years": "1963"
+    },
+    {
+      "name": "Max Verstappen",
+      "clue": "HOL",
+      "years": "1997"
+    },
+    {
+      "name": "Michael Schumacher",
+      "clue": "ALE",
+      "years": "1969"
+    },
+    {
+      "name": "Michele Alboreto",
+      "clue": "ITA",
+      "years": "1956–2001"
+    },
+    {
+      "name": "Mick Schumacher",
+      "clue": "ALE",
+      "years": "1999"
+    },
+    {
+      "name": "Mika Häkkinen",
+      "clue": "FIN",
+      "years": "1968"
+    },
+    {
+      "name": "Mika Salo",
+      "clue": "FIN",
+      "years": "1966"
+    },
+    {
+      "name": "Mike Hawthorn",
+      "clue": "GBR",
+      "years": "1929–1959"
+    },
+    {
+      "name": "Mike Hailwood",
+      "clue": "GBR",
+      "years": "1940–1981"
+    },
+    {
+      "name": "Nelson Piquet",
+      "clue": "BRA",
+      "years": "1952"
+    },
+    {
+      "name": "Nelsinho Piquet",
+      "clue": "BRA",
+      "years": "1985",
+      "aliases": [
+        "Nelson Piquet Jr."
+      ]
+    },
+    {
+      "name": "Nick Heidfeld",
+      "clue": "ALE",
+      "years": "1977"
+    },
+    {
+      "name": "Nicholas Latifi",
+      "clue": "CAN",
+      "years": "1995"
+    },
+    {
+      "name": "Nico Hülkenberg",
+      "clue": "ALE",
+      "years": "1987"
+    },
+    {
+      "name": "Nico Rosberg",
+      "clue": "ALE",
+      "years": "1985"
+    },
+    {
+      "name": "Nigel Mansell",
+      "clue": "GBR",
+      "years": "1953"
+    },
+    {
+      "name": "Niki Lauda",
+      "clue": "AUT",
+      "years": "1949–2019"
+    },
+    {
+      "name": "Nyck de Vries",
+      "clue": "HOL",
+      "years": "1995"
+    },
+    {
+      "name": "Olivier Panis",
+      "clue": "FRA",
+      "years": "1966"
+    },
+    {
+      "name": "Oliver Bearman",
+      "clue": "GBR",
+      "years": "2005"
+    },
+    {
+      "name": "Oscar Piastri",
+      "clue": "AUS",
+      "years": "2001"
+    },
+    {
+      "name": "Pastor Maldonado",
+      "clue": "VEN",
+      "years": "1985"
+    },
+    {
+      "name": "Patrick Depailler",
+      "clue": "FRA",
+      "years": "1944–1980"
+    },
+    {
+      "name": "Patrick Tambay",
+      "clue": "FRA",
+      "years": "1949–2022"
+    },
+    {
+      "name": "Paul di Resta",
+      "clue": "GBR",
+      "years": "1986"
+    },
+    {
+      "name": "Pedro Diniz",
+      "clue": "BRA",
+      "years": "1970",
+      "aliases": [
+        "Pedro Paulo Diniz"
+      ]
+    },
+    {
+      "name": "Pedro de la Rosa",
+      "clue": "ESP",
+      "years": "1971"
+    },
+    {
+      "name": "Peter Collins",
+      "clue": "GBR",
+      "years": "1931–1958"
+    },
+    {
+      "name": "Peter Gethin",
+      "clue": "GBR",
+      "years": "1940–2011"
+    },
+    {
+      "name": "Peter Revson",
+      "clue": "EUA",
+      "years": "1939–1974"
+    },
+    {
+      "name": "Phil Hill",
+      "clue": "EUA",
+      "years": "1927–2008"
+    },
+    {
+      "name": "Pierluigi Martini",
+      "clue": "ITA",
+      "years": "1961"
+    },
+    {
+      "name": "Pierre Gasly",
+      "clue": "FRA",
+      "years": "1996"
+    },
+    {
+      "name": "Piero Taruffi",
+      "clue": "ITA",
+      "years": "1906–1988"
+    },
+    {
+      "name": "Ralf Schumacher",
+      "clue": "ALE",
+      "years": "1975"
+    },
+    {
+      "name": "Raul Boesel",
+      "clue": "BRA",
+      "years": "1957"
+    },
+    {
+      "name": "René Arnoux",
+      "clue": "FRA",
+      "years": "1948"
+    },
+    {
+      "name": "Riccardo Patrese",
+      "clue": "ITA",
+      "years": "1954"
+    },
+    {
+      "name": "Ricardo Zonta",
+      "clue": "BRA",
+      "years": "1976"
+    },
+    {
+      "name": "Richie Ginther",
+      "clue": "EUA",
+      "years": "1930–1989"
+    },
+    {
+      "name": "Roberto Moreno",
+      "clue": "BRA",
+      "years": "1959"
+    },
+    {
+      "name": "Romain Grosjean",
+      "clue": "FRA",
+      "years": "1986"
+    },
+    {
+      "name": "Ronnie Peterson",
+      "clue": "SUE",
+      "years": "1944–1978"
+    },
+    {
+      "name": "Rubens Barrichello",
+      "clue": "BRA",
+      "years": "1972",
+      "aliases": [
+        "Barrichello"
+      ]
+    },
+    {
+      "name": "Satoru Nakajima",
+      "clue": "JAP",
+      "years": "1953"
+    },
+    {
+      "name": "Sebastian Vettel",
+      "clue": "ALE",
+      "years": "1987"
+    },
+    {
+      "name": "Sébastien Bourdais",
+      "clue": "FRA",
+      "years": "1979"
+    },
+    {
+      "name": "Sébastien Buemi",
+      "clue": "SUI",
+      "years": "1988"
+    },
+    {
+      "name": "Sergio Pérez",
+      "clue": "MEX",
+      "years": "1990",
+      "aliases": [
+        "Checo Pérez"
+      ]
+    },
+    {
+      "name": "Stefan Bellof",
+      "clue": "ALE",
+      "years": "1957–1985"
+    },
+    {
+      "name": "Stefan Johansson",
+      "clue": "SUE",
+      "years": "1956"
+    },
+    {
+      "name": "Stirling Moss",
+      "clue": "GBR",
+      "years": "1929–2020"
+    },
+    {
+      "name": "Stoffel Vandoorne",
+      "clue": "BEL",
+      "years": "1992"
+    },
+    {
+      "name": "Takuma Sato",
+      "clue": "JAP",
+      "years": "1977"
+    },
+    {
+      "name": "Tarso Marques",
+      "clue": "BRA",
+      "years": "1976"
+    },
+    {
+      "name": "Teo Fabi",
+      "clue": "ITA",
+      "years": "1955"
+    },
+    {
+      "name": "Thierry Boutsen",
+      "clue": "BEL",
+      "years": "1957"
+    },
+    {
+      "name": "Timo Glock",
+      "clue": "ALE",
+      "years": "1982"
+    },
+    {
+      "name": "Tom Pryce",
+      "clue": "GBR",
+      "years": "1949–1977"
+    },
+    {
+      "name": "Tony Brooks",
+      "clue": "GBR",
+      "years": "1932–2022"
+    },
+    {
+      "name": "Ukyo Katayama",
+      "clue": "JAP",
+      "years": "1963"
+    },
+    {
+      "name": "Valtteri Bottas",
+      "clue": "FIN",
+      "years": "1989"
+    },
+    {
+      "name": "Vitaly Petrov",
+      "clue": "RUS",
+      "years": "1984"
+    },
+    {
+      "name": "Vitantonio Liuzzi",
+      "clue": "ITA",
+      "years": "1980"
+    },
+    {
+      "name": "Wolfgang von Trips",
+      "clue": "ALE",
+      "years": "1928–1961"
+    },
+    {
+      "name": "Wilson Fittipaldi",
+      "clue": "BRA",
+      "years": "1943–2024"
+    },
+    {
+      "name": "Yuki Tsunoda",
+      "clue": "JAP",
+      "years": "2000"
+    },
+    {
+      "name": "Gabriele Tarquini",
+      "clue": "ITA",
+      "years": "1962"
+    },
+    {
+      "name": "Stefano Modena",
+      "clue": "ITA",
+      "years": "1963"
+    },
+    {
+      "name": "Nicola Larini",
+      "clue": "ITA",
+      "years": "1964"
+    },
+    {
+      "name": "Piercarlo Ghinzani",
+      "clue": "ITA",
+      "years": "1952"
+    },
+    {
+      "name": "Érik Comas",
+      "clue": "FRA",
+      "years": "1963"
+    },
+    {
+      "name": "Philippe Alliot",
+      "clue": "FRA",
+      "years": "1954"
+    },
+    {
+      "name": "Olivier Grouillard",
+      "clue": "FRA",
+      "years": "1958"
+    },
+    {
+      "name": "Yannick Dalmas",
+      "clue": "FRA",
+      "years": "1961"
+    },
+    {
+      "name": "Aguri Suzuki",
+      "clue": "JAP",
+      "years": "1960"
+    },
+    {
+      "name": "Shinji Nakano",
+      "clue": "JAP",
+      "years": "1971"
+    },
+    {
+      "name": "Esteban Tuero",
+      "clue": "ARG",
+      "years": "1978"
+    },
+    {
+      "name": "Gastón Mazzacane",
+      "clue": "ARG",
+      "years": "1975"
+    },
+    {
+      "name": "Norberto Fontana",
+      "clue": "ARG",
+      "years": "1975"
+    },
+    {
+      "name": "Ingo Hoffmann",
+      "clue": "BRA",
+      "years": "1953"
+    },
+    {
+      "name": "Alex Dias Ribeiro",
+      "clue": "BRA",
+      "years": "1948"
+    },
+    {
+      "name": "Mário de Araújo Cabral",
+      "clue": "POR",
+      "years": "1934–2020"
+    },
+    {
+      "name": "Tiago Monteiro",
+      "clue": "POR",
+      "years": "1976"
+    },
+    {
+      "name": "Pedro Lamy",
+      "clue": "POR",
+      "years": "1972"
+    }
+  ]
+}

@@ -32,9 +32,9 @@ test('maskItem reveals first letter of every word without diacritics and counts 
   assert.equal(maskItem('Óculos de sol'), 'O????? D? S?? (11)');
 });
 
-test('loadAllLists loads all 317 lists sorted alphabetically and validates item counts', () => {
+test('loadAllLists loads all 329 lists sorted alphabetically and validates item counts', () => {
   const lists = loadAllLists(LISTS_DIR);
-  assert.equal(lists.length, 317, 'Should load all 317 lists (249 PT + 34 EN + 34 ES)');
+  assert.equal(lists.length, 329, 'Should load all 329 lists (261 PT + 34 EN + 34 ES)');
 
   const expectedSlugs = [
     'paises-da-africa',
@@ -249,6 +249,18 @@ test('loadAllLists loads all 317 lists sorted alphabetically and validates item 
     'remedios',
     'tabela-periodica',
     'especializacoes-medicas',
+    '200-telenovelas-brasileiras',
+    '200-personagens-de-videogame',
+    'racas-de-cachorro',
+    'instrumentos-musicais',
+    '200-pilotos-de-formula-1',
+    '200-artistas-rap-hip-hop',
+    'mitologia-nordica',
+    'grandes-invencoes-da-humanidade',
+    'fobias',
+    'felinos',
+    'canideos',
+    '200-times-do-futebol-brasileiro',
     ...Array.from({ length: 26 }, (_, i) => `cidades-letra-${String.fromCharCode(97 + i)}`)
   ];
 
@@ -870,7 +882,7 @@ test('subcategories organize Cinema and Música and new artist, tech, and surnam
       ['Rock', 9]
     ]
   );
-  assert.equal(musica.ungroupedLists.length, 3);
+  assert.equal(musica.ungroupedLists.length, 5);
 
   const bySlug = new Map(lists.map((l) => [l.slug, l]));
   assert.equal(bySlug.get('discos-da-taylor-swift')?.itemCount, 12);
@@ -1012,7 +1024,7 @@ test('movie eras, landmarks, history, mythology, anime, disney, pixar, pokemon, 
   const catByName = new Map(categories.map((c) => [c.name, c]));
 
   assert.equal(catByName.get('Anime e Mangá')?.count, 10);
-  assert.equal(catByName.get('História e Mitologia')?.count, 4);
+  assert.equal(catByName.get('História e Mitologia')?.count, 5);
 
   const quadrinhos = catByName.get('Quadrinhos');
   assert.ok(quadrinhos);
@@ -1124,7 +1136,7 @@ test('science, ethnicities, reminders subcategories, Harry Potter, Star Wars, BT
   const categories = groupByCategory(lists.filter((l) => l.language === 'pt'));
   const catByName = new Map(categories.map((c) => [c.name, c]));
 
-  assert.equal(catByName.get('Ciência')?.count, 3);
+  assert.equal(catByName.get('Ciência')?.count, 4);
   assert.equal(bySlug.get('astronomia')?.itemCount, 200);
   const constelacoes = bySlug.get('constelacoes');
   assert.equal(constelacoes?.itemCount, 88);
@@ -1298,7 +1310,7 @@ test('actors, MCU, LOTR, tech commands, fashion, cars, sertanejo, regional citie
   const catByName = new Map(categories.map((c) => [c.name, c]));
 
   assert.equal(catByName.get('Moda e Beleza')?.count, 4);
-  assert.equal(catByName.get('Medicina e Saúde')?.count, 2);
+  assert.equal(catByName.get('Medicina e Saúde')?.count, 3);
   assert.equal(catByName.get('Tecnologia')?.count, 3);
 
   const geo = catByName.get('Geografia');
@@ -1350,11 +1362,41 @@ test('actors, MCU, LOTR, tech commands, fashion, cars, sertanejo, regional citie
   }
 });
 
+test('telenovelas, vg characters, dog breeds, instruments, F1, rap, Norse myth, inventions, phobias, felines, canids, and BR clubs validate', () => {
+  const lists = loadAllLists(LISTS_DIR);
+  const bySlug = new Map(lists.map((l) => [l.slug, l]));
+
+  for (const slug of [
+    '200-telenovelas-brasileiras',
+    '200-personagens-de-videogame',
+    '200-pilotos-de-formula-1',
+    '200-artistas-rap-hip-hop',
+    '200-times-do-futebol-brasileiro'
+  ]) {
+    const list = bySlug.get(slug);
+    assert.equal(list?.itemCount, 200, `${slug} must have 200 items`);
+    assert.equal(list.hasClues, true, `${slug} must have clues`);
+  }
+
+  const invencoes = bySlug.get('grandes-invencoes-da-humanidade');
+  assert.ok(invencoes && invencoes.itemCount >= 120);
+  const aviao = invencoes.items.find((i) => i.name === 'Avião');
+  assert.equal(aviao?.clue, 'Santos Dumont');
+
+  assert.ok((bySlug.get('racas-de-cachorro')?.itemCount || 0) >= 150);
+  assert.ok((bySlug.get('instrumentos-musicais')?.itemCount || 0) >= 100);
+  assert.ok((bySlug.get('mitologia-nordica')?.itemCount || 0) >= 110);
+  assert.equal(bySlug.get('fobias')?.itemCount, 200);
+  assert.equal(bySlug.get('fobias')?.clueLabel, 'Medo de...');
+  assert.ok((bySlug.get('felinos')?.itemCount || 0) >= 35);
+  assert.ok((bySlug.get('canideos')?.itemCount || 0) >= 30);
+});
+
 test('buildPages generates static GitHub Pages bundle with API JSONs and relative assets', () => {
   const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'complete-a-lista-pages-'));
   try {
     const result = buildPages({ rootDir: ROOT_DIR, outDir: tempOut });
-    assert.equal(result.totalLists, 317);
+    assert.equal(result.totalLists, 329);
     assert.ok(result.totalCategories >= 23);
     assert.equal(result.totalLanguages, 2);
 
@@ -1373,8 +1415,8 @@ test('buildPages generates static GitHub Pages bundle with API JSONs and relativ
     assert.ok(fs.existsSync(path.join(tempOut, 'app.js')));
 
     const listsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'lists.json'), 'utf8'));
-    assert.equal(listsJson.total, 317);
-    assert.equal(listsJson.lists.length, 317);
+    assert.equal(listsJson.total, 329);
+    assert.equal(listsJson.lists.length, 329);
 
     const catsJson = JSON.parse(fs.readFileSync(path.join(tempOut, 'api', 'categories.json'), 'utf8'));
     assert.equal(catsJson.totalCategories, result.totalCategories);

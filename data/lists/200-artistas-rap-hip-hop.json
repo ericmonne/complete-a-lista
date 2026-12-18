@@ -1,0 +1,857 @@
+{
+  "slug": "200-artistas-rap-hip-hop",
+  "title": "Artistas e grupos de Rap e Hip-Hop",
+  "category": "Música",
+  "language": "pt",
+  "clueLabel": "País",
+  "description": "Grandes MCs, rappers e grupos do rap e hip-hop brasileiro e mundial.",
+  "tags": [
+    "brasil",
+    "hip-hop",
+    "mcs",
+    "musica",
+    "rap"
+  ],
+  "items": [
+    {
+      "name": "21 Savage",
+      "clue": "GBR"
+    },
+    {
+      "name": "2Pac",
+      "clue": "EUA",
+      "aliases": [
+        "Tupac Shakur",
+        "Tupac"
+      ]
+    },
+    {
+      "name": "50 Cent",
+      "clue": "EUA"
+    },
+    {
+      "name": "A Tribe Called Quest",
+      "clue": "EUA"
+    },
+    {
+      "name": "Action Bronson",
+      "clue": "EUA"
+    },
+    {
+      "name": "A$AP Ferg",
+      "clue": "EUA"
+    },
+    {
+      "name": "A$AP Rocky",
+      "clue": "EUA",
+      "aliases": [
+        "ASAP Rocky"
+      ]
+    },
+    {
+      "name": "Anderson .Paak",
+      "clue": "EUA"
+    },
+    {
+      "name": "Baco Exu do Blues",
+      "clue": "BRA"
+    },
+    {
+      "name": "Beastie Boys",
+      "clue": "EUA"
+    },
+    {
+      "name": "Big Boi",
+      "clue": "EUA"
+    },
+    {
+      "name": "Big Daddy Kane",
+      "clue": "EUA"
+    },
+    {
+      "name": "Big L",
+      "clue": "EUA"
+    },
+    {
+      "name": "Big Pun",
+      "clue": "EUA"
+    },
+    {
+      "name": "Big Sean",
+      "clue": "EUA"
+    },
+    {
+      "name": "BK'",
+      "clue": "BRA"
+    },
+    {
+      "name": "Black Alien",
+      "clue": "BRA"
+    },
+    {
+      "name": "Black Eyed Peas",
+      "clue": "EUA"
+    },
+    {
+      "name": "Bone Thugs-n-Harmony",
+      "clue": "EUA"
+    },
+    {
+      "name": "Boogie Down Productions",
+      "clue": "EUA"
+    },
+    {
+      "name": "Busta Rhymes",
+      "clue": "EUA"
+    },
+    {
+      "name": "Cardi B",
+      "clue": "EUA"
+    },
+    {
+      "name": "Central Cee",
+      "clue": "GBR"
+    },
+    {
+      "name": "Chance the Rapper",
+      "clue": "EUA"
+    },
+    {
+      "name": "Chief Keef",
+      "clue": "EUA"
+    },
+    {
+      "name": "Childish Gambino",
+      "clue": "EUA",
+      "aliases": [
+        "Donald Glover"
+      ]
+    },
+    {
+      "name": "Clipse",
+      "clue": "EUA"
+    },
+    {
+      "name": "Common",
+      "clue": "EUA"
+    },
+    {
+      "name": "ConeCrewDiretoria",
+      "clue": "BRA"
+    },
+    {
+      "name": "Cordae",
+      "clue": "EUA"
+    },
+    {
+      "name": "Costa Gold",
+      "clue": "BRA"
+    },
+    {
+      "name": "Criolo",
+      "clue": "BRA"
+    },
+    {
+      "name": "Cypress Hill",
+      "clue": "EUA"
+    },
+    {
+      "name": "DaBaby",
+      "clue": "EUA"
+    },
+    {
+      "name": "Danny Brown",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dave",
+      "clue": "GBR",
+      "aliases": [
+        "Santan Dave"
+      ]
+    },
+    {
+      "name": "De La Soul",
+      "clue": "EUA"
+    },
+    {
+      "name": "Denzel Curry",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dexter",
+      "clue": "BRA"
+    },
+    {
+      "name": "Djonga",
+      "clue": "BRA"
+    },
+    {
+      "name": "DMX",
+      "clue": "EUA"
+    },
+    {
+      "name": "Doja Cat",
+      "clue": "EUA"
+    },
+    {
+      "name": "Don Toliver",
+      "clue": "EUA"
+    },
+    {
+      "name": "Dr. Dre",
+      "clue": "EUA"
+    },
+    {
+      "name": "Drake",
+      "clue": "CAN"
+    },
+    {
+      "name": "Drik Barbosa",
+      "clue": "BRA"
+    },
+    {
+      "name": "E-40",
+      "clue": "EUA"
+    },
+    {
+      "name": "Earl Sweatshirt",
+      "clue": "EUA"
+    },
+    {
+      "name": "Edi Rock",
+      "clue": "BRA"
+    },
+    {
+      "name": "Eminem",
+      "clue": "EUA",
+      "aliases": [
+        "Marshall Mathers",
+        "Slim Shady"
+      ]
+    },
+    {
+      "name": "Emicida",
+      "clue": "BRA"
+    },
+    {
+      "name": "Eric B. & Rakim",
+      "clue": "EUA"
+    },
+    {
+      "name": "Eve",
+      "clue": "EUA"
+    },
+    {
+      "name": "Fabolous",
+      "clue": "EUA"
+    },
+    {
+      "name": "Facção Central",
+      "clue": "BRA"
+    },
+    {
+      "name": "Fat Joe",
+      "clue": "EUA"
+    },
+    {
+      "name": "FBC",
+      "clue": "BRA"
+    },
+    {
+      "name": "Filipe Ret",
+      "clue": "BRA"
+    },
+    {
+      "name": "Flo Rida",
+      "clue": "EUA"
+    },
+    {
+      "name": "Flora Matos",
+      "clue": "BRA"
+    },
+    {
+      "name": "Fugees",
+      "clue": "EUA"
+    },
+    {
+      "name": "Future",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gabriel o Pensador",
+      "clue": "BRA"
+    },
+    {
+      "name": "Gang Starr",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ghostface Killah",
+      "clue": "EUA"
+    },
+    {
+      "name": "GZA",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gucci Mane",
+      "clue": "EUA"
+    },
+    {
+      "name": "Gunna",
+      "clue": "EUA"
+    },
+    {
+      "name": "G-Eazy",
+      "clue": "EUA"
+    },
+    {
+      "name": "Haikaiss",
+      "clue": "BRA"
+    },
+    {
+      "name": "Ice Cube",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ice-T",
+      "clue": "EUA"
+    },
+    {
+      "name": "Iggy Azalea",
+      "clue": "AUS"
+    },
+    {
+      "name": "Immortal Technique",
+      "clue": "EUA"
+    },
+    {
+      "name": "J. Cole",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ja Rule",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jadakiss",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jay-Z",
+      "clue": "EUA"
+    },
+    {
+      "name": "Jeezy",
+      "clue": "EUA"
+    },
+    {
+      "name": "JID",
+      "clue": "EUA"
+    },
+    {
+      "name": "Joey Bada$$",
+      "clue": "EUA"
+    },
+    {
+      "name": "Juice WRLD",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kanye West",
+      "clue": "EUA",
+      "aliases": [
+        "Ye"
+      ]
+    },
+    {
+      "name": "Karol Conká",
+      "clue": "BRA"
+    },
+    {
+      "name": "Kendrick Lamar",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kid Cudi",
+      "clue": "EUA"
+    },
+    {
+      "name": "Killer Mike",
+      "clue": "EUA"
+    },
+    {
+      "name": "Kodak Black",
+      "clue": "EUA"
+    },
+    {
+      "name": "KRS-One",
+      "clue": "EUA"
+    },
+    {
+      "name": "L7NNON",
+      "clue": "BRA"
+    },
+    {
+      "name": "Lauryn Hill",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lil Baby",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lil Durk",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lil Jon",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lil Kim",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lil Nas X",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lil Peep",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lil Pump",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lil Tecca",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lil Uzi Vert",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lil Wayne",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lil Yachty",
+      "clue": "EUA"
+    },
+    {
+      "name": "LL Cool J",
+      "clue": "EUA"
+    },
+    {
+      "name": "Logic",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ludacris",
+      "clue": "EUA"
+    },
+    {
+      "name": "Lupe Fiasco",
+      "clue": "EUA"
+    },
+    {
+      "name": "Mac Miller",
+      "clue": "EUA"
+    },
+    {
+      "name": "Machine Gun Kelly",
+      "clue": "EUA",
+      "aliases": [
+        "MGK"
+      ]
+    },
+    {
+      "name": "Macklemore",
+      "clue": "EUA"
+    },
+    {
+      "name": "Major RD",
+      "clue": "BRA"
+    },
+    {
+      "name": "Mano Brown",
+      "clue": "BRA"
+    },
+    {
+      "name": "Marechal",
+      "clue": "BRA",
+      "aliases": [
+        "MC Marechal"
+      ]
+    },
+    {
+      "name": "Matuê",
+      "clue": "BRA"
+    },
+    {
+      "name": "MC Cabelinho",
+      "clue": "BRA"
+    },
+    {
+      "name": "MC Poze do Rodo",
+      "clue": "BRA"
+    },
+    {
+      "name": "Meek Mill",
+      "clue": "EUA"
+    },
+    {
+      "name": "Megan Thee Stallion",
+      "clue": "EUA"
+    },
+    {
+      "name": "Method Man",
+      "clue": "EUA"
+    },
+    {
+      "name": "MF DOOM",
+      "clue": "GBR"
+    },
+    {
+      "name": "Migos",
+      "clue": "EUA"
+    },
+    {
+      "name": "Missy Elliott",
+      "clue": "EUA"
+    },
+    {
+      "name": "Mobb Deep",
+      "clue": "EUA"
+    },
+    {
+      "name": "Mos Def",
+      "clue": "EUA",
+      "aliases": [
+        "Yasiin Bey"
+      ]
+    },
+    {
+      "name": "MV Bill",
+      "clue": "BRA"
+    },
+    {
+      "name": "N.W.A",
+      "clue": "EUA",
+      "aliases": [
+        "NWA"
+      ]
+    },
+    {
+      "name": "Nas",
+      "clue": "EUA"
+    },
+    {
+      "name": "Nate Dogg",
+      "clue": "EUA"
+    },
+    {
+      "name": "Nelly",
+      "clue": "EUA"
+    },
+    {
+      "name": "NF",
+      "clue": "EUA"
+    },
+    {
+      "name": "Nicki Minaj",
+      "clue": "TRI"
+    },
+    {
+      "name": "Nipsey Hussle",
+      "clue": "EUA"
+    },
+    {
+      "name": "NLE Choppa",
+      "clue": "EUA"
+    },
+    {
+      "name": "Notorious B.I.G.",
+      "clue": "EUA",
+      "aliases": [
+        "Biggie Smalls",
+        "The Notorious B.I.G."
+      ]
+    },
+    {
+      "name": "Offset",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ol' Dirty Bastard",
+      "clue": "EUA"
+    },
+    {
+      "name": "Orochi",
+      "clue": "BRA"
+    },
+    {
+      "name": "OutKast",
+      "clue": "EUA"
+    },
+    {
+      "name": "Pharrell Williams",
+      "clue": "EUA"
+    },
+    {
+      "name": "Pitbull",
+      "clue": "EUA"
+    },
+    {
+      "name": "Playboi Carti",
+      "clue": "EUA"
+    },
+    {
+      "name": "Pop Smoke",
+      "clue": "EUA"
+    },
+    {
+      "name": "Post Malone",
+      "clue": "EUA"
+    },
+    {
+      "name": "Projota",
+      "clue": "BRA"
+    },
+    {
+      "name": "Public Enemy",
+      "clue": "EUA"
+    },
+    {
+      "name": "Pusha T",
+      "clue": "EUA"
+    },
+    {
+      "name": "Quavo",
+      "clue": "EUA"
+    },
+    {
+      "name": "Queen Latifah",
+      "clue": "EUA"
+    },
+    {
+      "name": "Racionais MC's",
+      "clue": "BRA",
+      "aliases": [
+        "Racionais MCs",
+        "Racionais"
+      ]
+    },
+    {
+      "name": "Raekwon",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rakim",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rashid",
+      "clue": "BRA"
+    },
+    {
+      "name": "Rapsody",
+      "clue": "EUA"
+    },
+    {
+      "name": "Redman",
+      "clue": "EUA"
+    },
+    {
+      "name": "Residente",
+      "clue": "PRI"
+    },
+    {
+      "name": "Rick Ross",
+      "clue": "EUA"
+    },
+    {
+      "name": "Rincon Sapiência",
+      "clue": "BRA"
+    },
+    {
+      "name": "Roddy Ricch",
+      "clue": "EUA"
+    },
+    {
+      "name": "Run-DMC",
+      "clue": "EUA"
+    },
+    {
+      "name": "Run the Jewels",
+      "clue": "EUA"
+    },
+    {
+      "name": "Russ",
+      "clue": "EUA"
+    },
+    {
+      "name": "RZO",
+      "clue": "BRA"
+    },
+    {
+      "name": "Sabotage",
+      "clue": "BRA"
+    },
+    {
+      "name": "Salt-N-Pepa",
+      "clue": "EUA"
+    },
+    {
+      "name": "Schoolboy Q",
+      "clue": "EUA"
+    },
+    {
+      "name": "Sean Paul",
+      "clue": "JAM"
+    },
+    {
+      "name": "Skepta",
+      "clue": "GBR"
+    },
+    {
+      "name": "Ski Mask the Slump God",
+      "clue": "EUA"
+    },
+    {
+      "name": "Slick Rick",
+      "clue": "GBR"
+    },
+    {
+      "name": "Snoop Dogg",
+      "clue": "EUA"
+    },
+    {
+      "name": "Soulja Boy",
+      "clue": "EUA"
+    },
+    {
+      "name": "Stormzy",
+      "clue": "GBR"
+    },
+    {
+      "name": "Sugarhill Gang",
+      "clue": "EUA"
+    },
+    {
+      "name": "Swae Lee",
+      "clue": "EUA"
+    },
+    {
+      "name": "T.I.",
+      "clue": "EUA"
+    },
+    {
+      "name": "Takeoff",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tasha & Tracie",
+      "clue": "BRA"
+    },
+    {
+      "name": "Tech N9ne",
+      "clue": "EUA"
+    },
+    {
+      "name": "Thaíde",
+      "clue": "BRA"
+    },
+    {
+      "name": "The Game",
+      "clue": "EUA"
+    },
+    {
+      "name": "The Roots",
+      "clue": "EUA"
+    },
+    {
+      "name": "Three 6 Mafia",
+      "clue": "EUA"
+    },
+    {
+      "name": "Timbaland",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tory Lanez",
+      "clue": "CAN"
+    },
+    {
+      "name": "Travis Scott",
+      "clue": "EUA"
+    },
+    {
+      "name": "Trippie Redd",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tyler, the Creator",
+      "clue": "EUA"
+    },
+    {
+      "name": "Tyga",
+      "clue": "EUA"
+    },
+    {
+      "name": "Vince Staples",
+      "clue": "EUA"
+    },
+    {
+      "name": "Waka Flocka Flame",
+      "clue": "EUA"
+    },
+    {
+      "name": "Warren G",
+      "clue": "EUA"
+    },
+    {
+      "name": "Wiz Khalifa",
+      "clue": "EUA"
+    },
+    {
+      "name": "Wu-Tang Clan",
+      "clue": "EUA"
+    },
+    {
+      "name": "Xamã",
+      "clue": "BRA"
+    },
+    {
+      "name": "XXXTentacion",
+      "clue": "EUA"
+    },
+    {
+      "name": "Xzibit",
+      "clue": "EUA"
+    },
+    {
+      "name": "YG",
+      "clue": "EUA"
+    },
+    {
+      "name": "Ynw Melly",
+      "clue": "EUA"
+    },
+    {
+      "name": "Young Thug",
+      "clue": "EUA"
+    },
+    {
+      "name": "Yung Lean",
+      "clue": "SUE"
+    },
+    {
+      "name": "2 Chainz",
+      "clue": "EUA"
+    }
+  ]
+}

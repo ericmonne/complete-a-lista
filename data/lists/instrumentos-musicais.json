@@ -1,0 +1,487 @@
+{
+  "slug": "instrumentos-musicais",
+  "title": "Instrumentos musicais",
+  "category": "Música",
+  "language": "pt",
+  "clueLabel": "Família",
+  "description": "Instrumentos de cordas, sopro, percussão, teclas e música brasileira e mundial.",
+  "tags": [
+    "instrumentos",
+    "musica",
+    "orquestra",
+    "som"
+  ],
+  "items": [
+    {
+      "name": "Acordeão",
+      "clue": "Teclas / Fole",
+      "aliases": [
+        "Sanfona",
+        "Gaita"
+      ]
+    },
+    {
+      "name": "Agogô",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Alaúde",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Alfaia",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Apito",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Atabaque",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Baglama",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Balalaica",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Bandolim",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Bandoneón",
+      "clue": "Teclas / Fole"
+    },
+    {
+      "name": "Banjo",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Bateria",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Berimbau",
+      "clue": "Cordas / Percussão"
+    },
+    {
+      "name": "Bombo",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Bongô",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Buzina",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Caixa",
+      "clue": "Percussão",
+      "aliases": [
+        "Caixa clara"
+      ]
+    },
+    {
+      "name": "Cajón",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Carrilhão",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Castanholas",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Cavaquinho",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Celesta",
+      "clue": "Teclas"
+    },
+    {
+      "name": "Chocalho",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Címbalo",
+      "clue": "Cordas / Percussão"
+    },
+    {
+      "name": "Cítara",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Clarinete",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Clarone",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Clavicórdio",
+      "clue": "Teclas"
+    },
+    {
+      "name": "Concertina",
+      "clue": "Teclas / Fole"
+    },
+    {
+      "name": "Conga",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Contrabaixo",
+      "clue": "Cordas",
+      "aliases": [
+        "Baixo"
+      ]
+    },
+    {
+      "name": "Corne inglês",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Corneta",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Cravo",
+      "clue": "Teclas"
+    },
+    {
+      "name": "Cuíca",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Didgeridoo",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Djembê",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Dulcimer",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Eufônio",
+      "clue": "Sopro",
+      "aliases": [
+        "Bombardino"
+      ]
+    },
+    {
+      "name": "Fagote",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Flauta doce",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Flauta transversal",
+      "clue": "Sopro",
+      "aliases": [
+        "Flauta"
+      ]
+    },
+    {
+      "name": "Flautim",
+      "clue": "Sopro",
+      "aliases": [
+        "Piccolo"
+      ]
+    },
+    {
+      "name": "Flugelhorn",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Gaita de boca",
+      "clue": "Sopro",
+      "aliases": [
+        "Harmônica"
+      ]
+    },
+    {
+      "name": "Gaita de fole",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Ganzá",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Glockenspiel",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Gongo",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Guitarra elétrica",
+      "clue": "Cordas",
+      "aliases": [
+        "Guitarra"
+      ]
+    },
+    {
+      "name": "Guitarra portuguesa",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Harpa",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Kalimba",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Kazoo",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Keytar",
+      "clue": "Teclas"
+    },
+    {
+      "name": "Koto",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Lira",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Maraca",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Marimba",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Matraca",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Mellotron",
+      "clue": "Teclas"
+    },
+    {
+      "name": "Metalofone",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Oboé",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Ocarina",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Órgão",
+      "clue": "Teclas"
+    },
+    {
+      "name": "Órgão Hammond",
+      "clue": "Teclas"
+    },
+    {
+      "name": "Pandeiro",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Pandeirola",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Piano",
+      "clue": "Teclas"
+    },
+    {
+      "name": "Piano elétrico",
+      "clue": "Teclas"
+    },
+    {
+      "name": "Pífano",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Prato",
+      "clue": "Percussão",
+      "aliases": [
+        "Pratos"
+      ]
+    },
+    {
+      "name": "Rabeca",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Reco-reco",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Repinique",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Requinta",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Saltério",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Saxofone",
+      "clue": "Sopro",
+      "aliases": [
+        "Sax"
+      ]
+    },
+    {
+      "name": "Sino",
+      "clue": "Percussão",
+      "aliases": [
+        "Sinos"
+      ]
+    },
+    {
+      "name": "Sintetizador",
+      "clue": "Teclas / Eletrônico"
+    },
+    {
+      "name": "Sitar",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Sousafone",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Surdo",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Tabla",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Tambor",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Tamborim",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Tantã",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Tarol",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Teclado",
+      "clue": "Teclas"
+    },
+    {
+      "name": "Theremin",
+      "clue": "Eletrônico"
+    },
+    {
+      "name": "Tímpano",
+      "clue": "Percussão",
+      "aliases": [
+        "Tímpanos"
+      ]
+    },
+    {
+      "name": "Triângulo",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Trombone",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Trompa",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Trompete",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Tuba",
+      "clue": "Sopro"
+    },
+    {
+      "name": "Ukulele",
+      "clue": "Cordas",
+      "aliases": [
+        "Ukelele"
+      ]
+    },
+    {
+      "name": "Vibrafone",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Viela de roda",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Viola",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Viola caipira",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Violão",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Violino",
+      "clue": "Cordas"
+    },
+    {
+      "name": "Violoncelo",
+      "clue": "Cordas",
+      "aliases": [
+        "Cello"
+      ]
+    },
+    {
+      "name": "Xilofone",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Zabumba",
+      "clue": "Percussão"
+    },
+    {
+      "name": "Zurna",
+      "clue": "Sopro"
+    }
+  ]
+}

@@ -1,0 +1,801 @@
+{
+  "slug": "grandes-invencoes-da-humanidade",
+  "title": "Grandes invenções da humanidade",
+  "category": "Ciência",
+  "language": "pt",
+  "clueLabel": "Inventor / Origem",
+  "yearsLabel": "Época / Ano",
+  "description": "Invenções e descobertas tecnológicas que transformaram a história humana.",
+  "tags": [
+    "ciencia",
+    "historia",
+    "invencoes",
+    "tecnologia"
+  ],
+  "items": [
+    {
+      "name": "Aço",
+      "clue": "Metalurgia / Antiga",
+      "years": "Século XVIII a.C."
+    },
+    {
+      "name": "Agulha",
+      "clue": "Costura / Pré-história",
+      "years": "Pré-história"
+    },
+    {
+      "name": "Alavanca",
+      "clue": "Arquimedes",
+      "years": "Século III a.C."
+    },
+    {
+      "name": "Alfabeto",
+      "clue": "Fenícios",
+      "years": "Século XI a.C."
+    },
+    {
+      "name": "Algoritmo",
+      "clue": "Ada Lovelace / Al-Khwarizmi",
+      "years": "Século IX"
+    },
+    {
+      "name": "Alto-falante",
+      "clue": "Oliver Lodge / Chester Rice",
+      "years": "1924"
+    },
+    {
+      "name": "Anestesia",
+      "clue": "William Morton / Crawford Long",
+      "years": "1846"
+    },
+    {
+      "name": "Antibiótico",
+      "clue": "Alexander Fleming",
+      "years": "1928",
+      "aliases": [
+        "Penicilina"
+      ]
+    },
+    {
+      "name": "Aqueduto",
+      "clue": "Romanos / Assírios",
+      "years": "Século VII a.C."
+    },
+    {
+      "name": "Ar-condicionado",
+      "clue": "Willis Carrier",
+      "years": "1902"
+    },
+    {
+      "name": "Arado",
+      "clue": "Mesopotâmia",
+      "years": "3500 a.C."
+    },
+    {
+      "name": "Arco e flecha",
+      "clue": "Pré-história",
+      "years": "Pré-história"
+    },
+    {
+      "name": "Aspirador de pó",
+      "clue": "Hubert Cecil Booth",
+      "years": "1901"
+    },
+    {
+      "name": "Aspirina",
+      "clue": "Felix Hoffmann",
+      "years": "1897"
+    },
+    {
+      "name": "Astrolábio",
+      "clue": "Hiparco / Mundo Islâmico",
+      "years": "Século II a.C."
+    },
+    {
+      "name": "Avião",
+      "clue": "Santos Dumont",
+      "years": "1906",
+      "aliases": [
+        "14-Bis"
+      ]
+    },
+    {
+      "name": "Balança",
+      "clue": "Egípcios / Mesopotâmia",
+      "years": "2000 a.C."
+    },
+    {
+      "name": "Balão de ar quente",
+      "clue": "Bartolomeu de Gusmão / Irmãos Montgolfier",
+      "years": "1709"
+    },
+    {
+      "name": "Banco de dados",
+      "clue": "Edgar F. Codd",
+      "years": "1970"
+    },
+    {
+      "name": "Barômetro",
+      "clue": "Evangelista Torricelli",
+      "years": "1643"
+    },
+    {
+      "name": "Bateria elétrica",
+      "clue": "Alessandro Volta",
+      "years": "1800",
+      "aliases": [
+        "Pilha de Volta"
+      ]
+    },
+    {
+      "name": "Bicicleta",
+      "clue": "Karl Drais",
+      "years": "1817"
+    },
+    {
+      "name": "Binóculo",
+      "clue": "Hans Lippershey / Ignazio Porro",
+      "years": "1854"
+    },
+    {
+      "name": "Bluetooth",
+      "clue": "Jaap Haartsen",
+      "years": "1994"
+    },
+    {
+      "name": "Bomba atômica",
+      "clue": "Projeto Manhattan",
+      "years": "1945"
+    },
+    {
+      "name": "Bússola",
+      "clue": "China (Dinastia Han)",
+      "years": "Século II a.C."
+    },
+    {
+      "name": "Cabo submarino",
+      "clue": "Brett / Cyrus Field",
+      "years": "1850"
+    },
+    {
+      "name": "Calculadora",
+      "clue": "Blaise Pascal",
+      "years": "1642",
+      "aliases": [
+        "Pascalina"
+      ]
+    },
+    {
+      "name": "Câmera fotográfica",
+      "clue": "Joseph Nicéphore Niépce / Daguerre",
+      "years": "1826",
+      "aliases": [
+        "Fotografia"
+      ]
+    },
+    {
+      "name": "Caneta esferográfica",
+      "clue": "László Bíró",
+      "years": "1938"
+    },
+    {
+      "name": "Canhão",
+      "clue": "China",
+      "years": "Século XII"
+    },
+    {
+      "name": "Caravela",
+      "clue": "Portugueses",
+      "years": "Século XV"
+    },
+    {
+      "name": "Cartão de crédito",
+      "clue": "Frank McNamara",
+      "years": "1950"
+    },
+    {
+      "name": "Catapulta",
+      "clue": "Gregos (Dionísio I)",
+      "years": "399 a.C."
+    },
+    {
+      "name": "CD (Compact Disc)",
+      "clue": "Sony / Philips",
+      "years": "1982"
+    },
+    {
+      "name": "Célula solar",
+      "clue": "Bell Labs",
+      "years": "1954",
+      "aliases": [
+        "Painel solar"
+      ]
+    },
+    {
+      "name": "Cimento Portland",
+      "clue": "Joseph Aspdin",
+      "years": "1824"
+    },
+    {
+      "name": "Cinema",
+      "clue": "Irmãos Lumière",
+      "years": "1895",
+      "aliases": [
+        "Cinematógrafo"
+      ]
+    },
+    {
+      "name": "Código de barras",
+      "clue": "Norman Joseph Woodland",
+      "years": "1949"
+    },
+    {
+      "name": "Código Morse",
+      "clue": "Samuel Morse",
+      "years": "1837"
+    },
+    {
+      "name": "Colheitadeira",
+      "clue": "Cyrus McCormick / Hiram Moore",
+      "years": "1834"
+    },
+    {
+      "name": "Computador",
+      "clue": "Charles Babbage / Alan Turing",
+      "years": "1936"
+    },
+    {
+      "name": "Concreto",
+      "clue": "Romanos",
+      "years": "Século III a.C."
+    },
+    {
+      "name": "Contraceptivo oral",
+      "clue": "Gregory Pincus",
+      "years": "1960",
+      "aliases": [
+        "Pílula anticoncepcional"
+      ]
+    },
+    {
+      "name": "Criptografia moderna",
+      "clue": "Whitfield Diffie / Martin Hellman",
+      "years": "1976"
+    },
+    {
+      "name": "Cronômetro marinho",
+      "clue": "John Harrison",
+      "years": "1730"
+    },
+    {
+      "name": "Dinamite",
+      "clue": "Alfred Nobel",
+      "years": "1867"
+    },
+    {
+      "name": "Diodo",
+      "clue": "John Ambrose Fleming",
+      "years": "1904"
+    },
+    {
+      "name": "DVD",
+      "clue": "Philips / Sony / Toshiba",
+      "years": "1995"
+    },
+    {
+      "name": "Eletrocardiograma",
+      "clue": "Willem Einthoven",
+      "years": "1903",
+      "aliases": [
+        "ECG"
+      ]
+    },
+    {
+      "name": "Elevador de segurança",
+      "clue": "Elisha Otis",
+      "years": "1852"
+    },
+    {
+      "name": "E-mail",
+      "clue": "Ray Tomlinson",
+      "years": "1971"
+    },
+    {
+      "name": "Energia nuclear",
+      "clue": "Enrico Fermi",
+      "years": "1942"
+    },
+    {
+      "name": "Engrenagem",
+      "clue": "Grécia Antiga",
+      "years": "Século III a.C."
+    },
+    {
+      "name": "Escrita",
+      "clue": "Sumérios (Mesopotâmia)",
+      "years": "3200 a.C.",
+      "aliases": [
+        "Escrita cuneiforme"
+      ]
+    },
+    {
+      "name": "Espelho de vidro",
+      "clue": "Veneza / Justus von Liebig",
+      "years": "1835"
+    },
+    {
+      "name": "Estetoscópio",
+      "clue": "René Laennec",
+      "years": "1816"
+    },
+    {
+      "name": "Extintor de incêndio",
+      "clue": "George William Manby",
+      "years": "1818"
+    },
+    {
+      "name": "Fax",
+      "clue": "Alexander Bain",
+      "years": "1843"
+    },
+    {
+      "name": "Ferrovia",
+      "clue": "Richard Trevithick / George Stephenson",
+      "years": "1804"
+    },
+    {
+      "name": "Fibra óptica",
+      "clue": "Narinder Singh Kapany / Charles Kao",
+      "years": "1966"
+    },
+    {
+      "name": "Fita cassete",
+      "clue": "Philips",
+      "years": "1963"
+    },
+    {
+      "name": "Fogão a gás",
+      "clue": "James Sharp",
+      "years": "1826"
+    },
+    {
+      "name": "Foguete espacial",
+      "clue": "Robert Goddard / Konstantin Tsiolkovsky",
+      "years": "1926"
+    },
+    {
+      "name": "Fonógrafo",
+      "clue": "Thomas Edison",
+      "years": "1877"
+    },
+    {
+      "name": "Fósforo",
+      "clue": "John Walker",
+      "years": "1826"
+    },
+    {
+      "name": "Geladeira",
+      "clue": "Carl von Linde / Oliver Evans",
+      "years": "1834",
+      "aliases": [
+        "Refrigerador"
+      ]
+    },
+    {
+      "name": "GPS",
+      "clue": "Departamento de Defesa dos EUA",
+      "years": "1973"
+    },
+    {
+      "name": "Gramofone",
+      "clue": "Emile Berliner",
+      "years": "1887"
+    },
+    {
+      "name": "Guindaste",
+      "clue": "Grécia Antiga",
+      "years": "Século VI a.C."
+    },
+    {
+      "name": "Helicóptero",
+      "clue": "Igor Sikorsky",
+      "years": "1939"
+    },
+    {
+      "name": "HTML",
+      "clue": "Tim Berners-Lee",
+      "years": "1991"
+    },
+    {
+      "name": "Imprensa",
+      "clue": "Johannes Gutenberg",
+      "years": "1440",
+      "aliases": [
+        "Prensa de tipos móveis"
+      ]
+    },
+    {
+      "name": "Impressora 3D",
+      "clue": "Chuck Hull",
+      "years": "1984"
+    },
+    {
+      "name": "Inteligência Artificial",
+      "clue": "Alan Turing / John McCarthy",
+      "years": "1956"
+    },
+    {
+      "name": "Internet",
+      "clue": "ARPANET / Vint Cerf / Bob Kahn",
+      "years": "1969"
+    },
+    {
+      "name": "Lâmpada incandescente",
+      "clue": "Thomas Edison / Joseph Swan",
+      "years": "1879",
+      "aliases": [
+        "Lâmpada"
+      ]
+    },
+    {
+      "name": "Laser",
+      "clue": "Theodore Maiman",
+      "years": "1960"
+    },
+    {
+      "name": "Lente de contato",
+      "clue": "Adolf Fick",
+      "years": "1888"
+    },
+    {
+      "name": "Liquidificador",
+      "clue": "Stephen Poplawski",
+      "years": "1922"
+    },
+    {
+      "name": "Locomotiva a vapor",
+      "clue": "Richard Trevithick",
+      "years": "1804"
+    },
+    {
+      "name": "Lupa",
+      "clue": "Roger Bacon",
+      "years": "1250"
+    },
+    {
+      "name": "Máquina a vapor",
+      "clue": "Thomas Newcomen / James Watt",
+      "years": "1712"
+    },
+    {
+      "name": "Máquina de costura",
+      "clue": "Elias Howe / Isaac Singer",
+      "years": "1846"
+    },
+    {
+      "name": "Máquina de escrever",
+      "clue": "Christopher Sholes",
+      "years": "1868"
+    },
+    {
+      "name": "Máquina de lavar",
+      "clue": "Alva Fisher",
+      "years": "1908"
+    },
+    {
+      "name": "Marcapasso",
+      "clue": "Wilson Greatbatch / Rune Elmqvist",
+      "years": "1958"
+    },
+    {
+      "name": "Micro-ondas",
+      "clue": "Percy Spencer",
+      "years": "1945",
+      "aliases": [
+        "Forno de micro-ondas"
+      ]
+    },
+    {
+      "name": "Microprocessador",
+      "clue": "Intel (Ted Hoff / Federico Faggin)",
+      "years": "1971"
+    },
+    {
+      "name": "Microscópio",
+      "clue": "Zacharias Janssen / Antonie van Leeuwenhoek",
+      "years": "1590"
+    },
+    {
+      "name": "Moinho de vento",
+      "clue": "Pérsia",
+      "years": "Século IX"
+    },
+    {
+      "name": "Motor a combustão interna",
+      "clue": "Nikolaus Otto / Karl Benz",
+      "years": "1876"
+    },
+    {
+      "name": "Motor elétrico",
+      "clue": "Michael Faraday / Moritz Jacobi",
+      "years": "1821"
+    },
+    {
+      "name": "Navio a vapor",
+      "clue": "Robert Fulton",
+      "years": "1807"
+    },
+    {
+      "name": "Óculos",
+      "clue": "Itália (Salvino D'Armate)",
+      "years": "1286"
+    },
+    {
+      "name": "Ônibus",
+      "clue": "Blaise Pascal / George Shillibeer",
+      "years": "1829"
+    },
+    {
+      "name": "Papel",
+      "clue": "Cai Lun (China)",
+      "years": "105"
+    },
+    {
+      "name": "Papel-moeda",
+      "clue": "China (Dinastia Tang/Song)",
+      "years": "Século VII"
+    },
+    {
+      "name": "Para-raios",
+      "clue": "Benjamin Franklin",
+      "years": "1752"
+    },
+    {
+      "name": "Paraquedas",
+      "clue": "Louis-Sébastien Lenormand",
+      "years": "1783"
+    },
+    {
+      "name": "Pasteurização",
+      "clue": "Louis Pasteur",
+      "years": "1864"
+    },
+    {
+      "name": "Pêndulo",
+      "clue": "Galileu Galilei / Christiaan Huygens",
+      "years": "1656"
+    },
+    {
+      "name": "Pneus",
+      "clue": "John Boyd Dunlop / Charles Goodyear",
+      "years": "1888",
+      "aliases": [
+        "Pneu"
+      ]
+    },
+    {
+      "name": "Pólvora",
+      "clue": "China",
+      "years": "Século IX"
+    },
+    {
+      "name": "Ponte pênsil",
+      "clue": "James Finley",
+      "years": "1801"
+    },
+    {
+      "name": "Porcelana",
+      "clue": "China",
+      "years": "Século VII"
+    },
+    {
+      "name": "Prensa hidráulica",
+      "clue": "Joseph Bramah",
+      "years": "1795"
+    },
+    {
+      "name": "Radar",
+      "clue": "Robert Watson-Watt",
+      "years": "1935"
+    },
+    {
+      "name": "Rádio",
+      "clue": "Guglielmo Marconi / Landell de Moura",
+      "years": "1895"
+    },
+    {
+      "name": "Raio-X",
+      "clue": "Wilhelm Conrad Röntgen",
+      "years": "1895",
+      "aliases": [
+        "Raios X"
+      ]
+    },
+    {
+      "name": "Relógio atômico",
+      "clue": "Louis Essen",
+      "years": "1955"
+    },
+    {
+      "name": "Relógio de pulso",
+      "clue": "Cartier / Santos Dumont",
+      "years": "1904"
+    },
+    {
+      "name": "Relógio mecânico",
+      "clue": "Europa Medieval",
+      "years": "Século XIII"
+    },
+    {
+      "name": "Ressonância magnética",
+      "clue": "Paul Lauterbur / Peter Mansfield",
+      "years": "1973"
+    },
+    {
+      "name": "Roda",
+      "clue": "Mesopotâmia",
+      "years": "3500 a.C."
+    },
+    {
+      "name": "Robô industrial",
+      "clue": "George Devol",
+      "years": "1954"
+    },
+    {
+      "name": "Satélite artificial",
+      "clue": "União Soviética (Sputnik 1)",
+      "years": "1957"
+    },
+    {
+      "name": "Semáforo",
+      "clue": "John Peake Knight / Garrett Morgan",
+      "years": "1868"
+    },
+    {
+      "name": "Sismógrafo",
+      "clue": "Zhang Heng",
+      "years": "132"
+    },
+    {
+      "name": "Smartphone",
+      "clue": "IBM / Apple",
+      "years": "1992"
+    },
+    {
+      "name": "Sonar",
+      "clue": "Paul Langevin",
+      "years": "1917"
+    },
+    {
+      "name": "Submarino",
+      "clue": "Cornelis Drebbel",
+      "years": "1620"
+    },
+    {
+      "name": "Supercondutor",
+      "clue": "Heike Kamerlingh Onnes",
+      "years": "1911"
+    },
+    {
+      "name": "Tabela periódica",
+      "clue": "Dmitri Mendeleiev",
+      "years": "1869"
+    },
+    {
+      "name": "Teclado QWERTY",
+      "clue": "Christopher Sholes",
+      "years": "1873"
+    },
+    {
+      "name": "Telefone",
+      "clue": "Alexander Graham Bell",
+      "years": "1876"
+    },
+    {
+      "name": "Telégrafo",
+      "clue": "Samuel Morse",
+      "years": "1837"
+    },
+    {
+      "name": "Telescópio",
+      "clue": "Hans Lippershey / Galileu Galilei",
+      "years": "1608"
+    },
+    {
+      "name": "Televisão",
+      "clue": "John Logie Baird / Philo Farnsworth",
+      "years": "1927"
+    },
+    {
+      "name": "Termômetro",
+      "clue": "Galileu Galilei / Gabriel Fahrenheit",
+      "years": "1593"
+    },
+    {
+      "name": "Tomografia computadorizada",
+      "clue": "Godfrey Hounsfield",
+      "years": "1971"
+    },
+    {
+      "name": "Transistor",
+      "clue": "John Bardeen / Walter Brattain / William Shockley",
+      "years": "1947"
+    },
+    {
+      "name": "Trem-bala",
+      "clue": "Japão (Shinkansen)",
+      "years": "1964"
+    },
+    {
+      "name": "Turbina a gás",
+      "clue": "John Barber / Frank Whittle",
+      "years": "1791"
+    },
+    {
+      "name": "Ultrassonografia",
+      "clue": "Ian Donald",
+      "years": "1958",
+      "aliases": [
+        "Ultrassom"
+      ]
+    },
+    {
+      "name": "Urna eletrônica",
+      "clue": "Brasil / TSE",
+      "years": "1996"
+    },
+    {
+      "name": "USB",
+      "clue": "Ajay Bhatt (Intel)",
+      "years": "1996"
+    },
+    {
+      "name": "Vacina",
+      "clue": "Edward Jenner",
+      "years": "1796"
+    },
+    {
+      "name": "Vela",
+      "clue": "Romanos / Egípcios",
+      "years": "500 a.C."
+    },
+    {
+      "name": "Ventilador elétrico",
+      "clue": "Schuyler Skaats Wheeler",
+      "years": "1882"
+    },
+    {
+      "name": "Vidro",
+      "clue": "Mesopotâmia / Egito",
+      "years": "2500 a.C."
+    },
+    {
+      "name": "Videogame",
+      "clue": "Ralph Baer / Nolan Bushnell",
+      "years": "1967"
+    },
+    {
+      "name": "Vulcanização da borracha",
+      "clue": "Charles Goodyear",
+      "years": "1839"
+    },
+    {
+      "name": "Wi-Fi",
+      "clue": "John O'Sullivan (CSIRO)",
+      "years": "1997"
+    },
+    {
+      "name": "World Wide Web",
+      "clue": "Tim Berners-Lee",
+      "years": "1989",
+      "aliases": [
+        "WWW"
+      ]
+    },
+    {
+      "name": "Zíper",
+      "clue": "Whitcomb Judson / Gideon Sundback",
+      "years": "1893"
+    }
+  ]
+}

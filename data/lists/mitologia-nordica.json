@@ -1,0 +1,601 @@
+{
+  "slug": "mitologia-nordica",
+  "title": "Mitologia nórdica",
+  "category": "História e Mitologia",
+  "language": "pt",
+  "clueLabel": "Grupo",
+  "description": "Deuses, gigantes, reinos, criaturas, heróis e artefatos da mitologia nórdica.",
+  "tags": [
+    "deuses",
+    "mitologia",
+    "nordica",
+    "vikings"
+  ],
+  "items": [
+    {
+      "name": "Aegir",
+      "clue": "Divindade / Mar"
+    },
+    {
+      "name": "Andhrímnir",
+      "clue": "Deus / Cozinheiro"
+    },
+    {
+      "name": "Andvari",
+      "clue": "Anão"
+    },
+    {
+      "name": "Angrboda",
+      "clue": "Gigante (Jötunn)"
+    },
+    {
+      "name": "Ásgard",
+      "clue": "Reino"
+    },
+    {
+      "name": "Ask",
+      "clue": "Mortal / Primeiro Homem"
+    },
+    {
+      "name": "Audhumla",
+      "clue": "Criatura / Vaca Primordial"
+    },
+    {
+      "name": "Balder",
+      "clue": "Deus Aesir",
+      "aliases": [
+        "Baldr"
+      ]
+    },
+    {
+      "name": "Bergelmir",
+      "clue": "Gigante (Jötunn)"
+    },
+    {
+      "name": "Bestla",
+      "clue": "Gigante (Jötunn)"
+    },
+    {
+      "name": "Bifröst",
+      "clue": "Lugar / Ponte Arco-Íris"
+    },
+    {
+      "name": "Bragi",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Brokkr",
+      "clue": "Anão"
+    },
+    {
+      "name": "Brunhild",
+      "clue": "Valquíria",
+      "aliases": [
+        "Brynhildr"
+      ]
+    },
+    {
+      "name": "Búri",
+      "clue": "Deus Primordial"
+    },
+    {
+      "name": "Byleistr",
+      "clue": "Gigante (Jötunn)"
+    },
+    {
+      "name": "Dáinn",
+      "clue": "Anão"
+    },
+    {
+      "name": "Dellingr",
+      "clue": "Deus"
+    },
+    {
+      "name": "Draupnir",
+      "clue": "Artefato / Anel"
+    },
+    {
+      "name": "Dvalinn",
+      "clue": "Anão"
+    },
+    {
+      "name": "Eikthyrnir",
+      "clue": "Criatura / Cervo"
+    },
+    {
+      "name": "Eir",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Einherjar",
+      "clue": "Guerreiros de Valhalla"
+    },
+    {
+      "name": "Embla",
+      "clue": "Mortal / Primeira Mulher"
+    },
+    {
+      "name": "Fafnir",
+      "clue": "Dragão / Anão"
+    },
+    {
+      "name": "Farbauti",
+      "clue": "Gigante (Jötunn)"
+    },
+    {
+      "name": "Fenrir",
+      "clue": "Criatura / Lobo"
+    },
+    {
+      "name": "Fensalir",
+      "clue": "Lugar / Salão"
+    },
+    {
+      "name": "Fjörgyn",
+      "clue": "Deusa"
+    },
+    {
+      "name": "Fólkvangr",
+      "clue": "Lugar / Campo de Freya"
+    },
+    {
+      "name": "Forseti",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Freya",
+      "clue": "Deusa Vanir",
+      "aliases": [
+        "Freyja"
+      ]
+    },
+    {
+      "name": "Freyr",
+      "clue": "Deus Vanir"
+    },
+    {
+      "name": "Frigg",
+      "clue": "Deusa Aesir",
+      "aliases": [
+        "Frigga"
+      ]
+    },
+    {
+      "name": "Fulla",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Garm",
+      "clue": "Criatura / Cão de Hel",
+      "aliases": [
+        "Garmr"
+      ]
+    },
+    {
+      "name": "Gefjon",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Gerd",
+      "clue": "Gigante (Jötunn)",
+      "aliases": [
+        "Gerðr"
+      ]
+    },
+    {
+      "name": "Ginnungagap",
+      "clue": "Lugar / Abismo Primordial"
+    },
+    {
+      "name": "Gjallarhorn",
+      "clue": "Artefato / Trompa"
+    },
+    {
+      "name": "Gleipnir",
+      "clue": "Artefato / Corrente"
+    },
+    {
+      "name": "Glitnir",
+      "clue": "Lugar / Salão"
+    },
+    {
+      "name": "Gna",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Gullinbursti",
+      "clue": "Criatura / Javali"
+    },
+    {
+      "name": "Gungnir",
+      "clue": "Artefato / Lança de Odin"
+    },
+    {
+      "name": "Gymir",
+      "clue": "Gigante (Jötunn)"
+    },
+    {
+      "name": "Heimdall",
+      "clue": "Deus Aesir",
+      "aliases": [
+        "Heimdallr"
+      ]
+    },
+    {
+      "name": "Hel",
+      "clue": "Deusa / Senhora de Helheim",
+      "aliases": [
+        "Hela"
+      ]
+    },
+    {
+      "name": "Helheim",
+      "clue": "Reino"
+    },
+    {
+      "name": "Hermóðr",
+      "clue": "Deus Aesir",
+      "aliases": [
+        "Hermod"
+      ]
+    },
+    {
+      "name": "Hlidskjálf",
+      "clue": "Lugar / Trono de Odin"
+    },
+    {
+      "name": "Hodr",
+      "clue": "Deus Aesir",
+      "aliases": [
+        "Höðr",
+        "Hod"
+      ]
+    },
+    {
+      "name": "Hoenir",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Hraesvelgr",
+      "clue": "Gigante / Águia"
+    },
+    {
+      "name": "Huginn",
+      "clue": "Criatura / Corvo de Odin"
+    },
+    {
+      "name": "Hvergelmir",
+      "clue": "Lugar / Fonte"
+    },
+    {
+      "name": "Hymir",
+      "clue": "Gigante (Jötunn)"
+    },
+    {
+      "name": "Hyndla",
+      "clue": "Gigante / Vidente"
+    },
+    {
+      "name": "Hyrrokkin",
+      "clue": "Gigante (Jötunn)"
+    },
+    {
+      "name": "Idunn",
+      "clue": "Deusa Aesir",
+      "aliases": [
+        "Iðunn"
+      ]
+    },
+    {
+      "name": "Jörmungandr",
+      "clue": "Criatura / Serpente de Midgard",
+      "aliases": [
+        "Jormungand"
+      ]
+    },
+    {
+      "name": "Jötunheim",
+      "clue": "Reino"
+    },
+    {
+      "name": "Kvasir",
+      "clue": "Deus / Sábio"
+    },
+    {
+      "name": "Laufey",
+      "clue": "Gigante (Jötunn)"
+    },
+    {
+      "name": "Líf",
+      "clue": "Mortal / Sobrevivente do Ragnarök"
+    },
+    {
+      "name": "Lífthrasir",
+      "clue": "Mortal / Sobrevivente do Ragnarök"
+    },
+    {
+      "name": "Loki",
+      "clue": "Deus / Trapaceiro"
+    },
+    {
+      "name": "Magni",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Máni",
+      "clue": "Deus / Lua"
+    },
+    {
+      "name": "Meili",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Midgard",
+      "clue": "Reino",
+      "aliases": [
+        "Miðgarðr"
+      ]
+    },
+    {
+      "name": "Mímir",
+      "clue": "Deus / Guardião da Sabedoria"
+    },
+    {
+      "name": "Mjölnir",
+      "clue": "Artefato / Martelo de Thor"
+    },
+    {
+      "name": "Modi",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Muninn",
+      "clue": "Criatura / Corvo de Odin"
+    },
+    {
+      "name": "Muspelheim",
+      "clue": "Reino"
+    },
+    {
+      "name": "Naglfar",
+      "clue": "Artefato / Navio dos Mortos"
+    },
+    {
+      "name": "Nanna",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Narfi",
+      "clue": "Filho de Loki"
+    },
+    {
+      "name": "Nidhogg",
+      "clue": "Criatura / Dragão",
+      "aliases": [
+        "Níðhöggr"
+      ]
+    },
+    {
+      "name": "Niflheim",
+      "clue": "Reino"
+    },
+    {
+      "name": "Njörðr",
+      "clue": "Deus Vanir",
+      "aliases": [
+        "Njord"
+      ]
+    },
+    {
+      "name": "Nornas",
+      "clue": "Divindades do Destino"
+    },
+    {
+      "name": "Nótt",
+      "clue": "Personificação / Noite"
+    },
+    {
+      "name": "Odin",
+      "clue": "Deus Aesir",
+      "aliases": [
+        "Wotan"
+      ]
+    },
+    {
+      "name": "Óðr",
+      "clue": "Deus"
+    },
+    {
+      "name": "Ragnarök",
+      "clue": "Evento / Fim do Mundo"
+    },
+    {
+      "name": "Ran",
+      "clue": "Divindade / Mar"
+    },
+    {
+      "name": "Ratatoskr",
+      "clue": "Criatura / Esquilo"
+    },
+    {
+      "name": "Rindr",
+      "clue": "Gigante / Deusa"
+    },
+    {
+      "name": "Sæhrímnir",
+      "clue": "Criatura / Javali"
+    },
+    {
+      "name": "Saga",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Sif",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Sigurd",
+      "clue": "Herói",
+      "aliases": [
+        "Siegfried"
+      ]
+    },
+    {
+      "name": "Sigyn",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Sindri",
+      "clue": "Anão",
+      "aliases": [
+        "Eitri"
+      ]
+    },
+    {
+      "name": "Sjofn",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Skadi",
+      "clue": "Gigante / Deusa",
+      "aliases": [
+        "Skaði"
+      ]
+    },
+    {
+      "name": "Skidbladnir",
+      "clue": "Artefato / Navio de Freyr"
+    },
+    {
+      "name": "Sköll",
+      "clue": "Criatura / Lobo"
+    },
+    {
+      "name": "Sleipnir",
+      "clue": "Criatura / Cavalo de 8 patas"
+    },
+    {
+      "name": "Snotra",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Sól",
+      "clue": "Deusa / Sol"
+    },
+    {
+      "name": "Surtur",
+      "clue": "Gigante de Fogo",
+      "aliases": [
+        "Surtr"
+      ]
+    },
+    {
+      "name": "Svartálfaheim",
+      "clue": "Reino"
+    },
+    {
+      "name": "Syn",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Tanngnjóstr",
+      "clue": "Criatura / Bode de Thor"
+    },
+    {
+      "name": "Tanngrisnir",
+      "clue": "Criatura / Bode de Thor"
+    },
+    {
+      "name": "Thiazi",
+      "clue": "Gigante (Jötunn)",
+      "aliases": [
+        "Þjazi"
+      ]
+    },
+    {
+      "name": "Thor",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Thrud",
+      "clue": "Valquíria / Filha de Thor"
+    },
+    {
+      "name": "Thrym",
+      "clue": "Gigante (Jötunn)",
+      "aliases": [
+        "Þrymr"
+      ]
+    },
+    {
+      "name": "Tyr",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Ullr",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Urd",
+      "clue": "Norna",
+      "aliases": [
+        "Urðr"
+      ]
+    },
+    {
+      "name": "Utgard-Loki",
+      "clue": "Gigante (Jötunn)"
+    },
+    {
+      "name": "Vali",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Valhalla",
+      "clue": "Lugar / Salão dos Mortos"
+    },
+    {
+      "name": "Valquírias",
+      "clue": "Divindades / Guerreiras"
+    },
+    {
+      "name": "Vanaheim",
+      "clue": "Reino"
+    },
+    {
+      "name": "Vár",
+      "clue": "Deusa Aesir"
+    },
+    {
+      "name": "Ve",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Verdandi",
+      "clue": "Norna"
+    },
+    {
+      "name": "Víðarr",
+      "clue": "Deus Aesir",
+      "aliases": [
+        "Vidar"
+      ]
+    },
+    {
+      "name": "Vili",
+      "clue": "Deus Aesir"
+    },
+    {
+      "name": "Völuspá",
+      "clue": "Poema / Profecia"
+    },
+    {
+      "name": "Yggdrasil",
+      "clue": "Árvore do Mundo"
+    },
+    {
+      "name": "Ymir",
+      "clue": "Gigante Primordial"
+    }
+  ]
+}

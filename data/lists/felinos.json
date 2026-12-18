@@ -1,0 +1,242 @@
+{
+  "slug": "felinos",
+  "title": "Felinos",
+  "category": "Natureza",
+  "language": "pt",
+  "clueLabel": "Região / Habitat",
+  "description": "Espécies da família Felidae: grandes felinos, gatos selvagens e gato doméstico.",
+  "tags": [
+    "animais",
+    "felinos",
+    "gatos",
+    "mamiferos",
+    "natureza"
+  ],
+  "items": [
+    {
+      "name": "Caracal",
+      "clue": "África / Oriente Médio / Ásia"
+    },
+    {
+      "name": "Chita",
+      "clue": "África / Irã",
+      "aliases": [
+        "Guepardo"
+      ]
+    },
+    {
+      "name": "Gato-andino",
+      "clue": "Andes (América do Sul)"
+    },
+    {
+      "name": "Gato-baio-de-bornéu",
+      "clue": "Bornéu (Ásia)"
+    },
+    {
+      "name": "Gato-bravo-europeu",
+      "clue": "Europa / Cáucaso",
+      "aliases": [
+        "Gato-selvagem-europeu"
+      ]
+    },
+    {
+      "name": "Gato-cabeça-chata",
+      "clue": "Sudeste Asiático"
+    },
+    {
+      "name": "Gato-da-areia",
+      "clue": "Desertos da África e Ásia",
+      "aliases": [
+        "Gato-do-deserto"
+      ]
+    },
+    {
+      "name": "Gato-da-selva",
+      "clue": "Ásia / Egito",
+      "aliases": [
+        "Gato-dos-pântanos"
+      ]
+    },
+    {
+      "name": "Gato-de-bengo",
+      "clue": "Ásia",
+      "aliases": [
+        "Gato-leopardo"
+      ]
+    },
+    {
+      "name": "Gato-de-pallas",
+      "clue": "Ásia Central",
+      "aliases": [
+        "Manul"
+      ]
+    },
+    {
+      "name": "Gato-de-patas-negras",
+      "clue": "África Austral"
+    },
+    {
+      "name": "Gato-do-mato-grande",
+      "clue": "América do Sul",
+      "aliases": [
+        "Gato-de-geoffroy"
+      ]
+    },
+    {
+      "name": "Gato-do-mato-pequeno",
+      "clue": "América do Sul e Central",
+      "aliases": [
+        "Gato-tigre-pequeno"
+      ]
+    },
+    {
+      "name": "Gato-doméstico",
+      "clue": "Doméstico (Mundial)",
+      "aliases": [
+        "Gato"
+      ]
+    },
+    {
+      "name": "Gato-dourado-africano",
+      "clue": "África Central e Ocidental"
+    },
+    {
+      "name": "Gato-dourado-asiático",
+      "clue": "Sudeste Asiático",
+      "aliases": [
+        "Gato-de-temminck"
+      ]
+    },
+    {
+      "name": "Gato-ferrugem",
+      "clue": "Índia / Sri Lanka"
+    },
+    {
+      "name": "Gato-maracajá",
+      "clue": "América do Sul e Central",
+      "aliases": [
+        "Maracajá"
+      ]
+    },
+    {
+      "name": "Gato-marmoreado",
+      "clue": "Sudeste Asiático"
+    },
+    {
+      "name": "Gato-mourisco",
+      "clue": "Américas",
+      "aliases": [
+        "Jaguarundi"
+      ]
+    },
+    {
+      "name": "Gato-palheiro",
+      "clue": "América do Sul",
+      "aliases": [
+        "Gato-dos-pampas"
+      ]
+    },
+    {
+      "name": "Gato-pescador",
+      "clue": "Sul e Sudeste Asiático"
+    },
+    {
+      "name": "Gato-selvagem-africano",
+      "clue": "África"
+    },
+    {
+      "name": "Gato-selvagem-chinês",
+      "clue": "China"
+    },
+    {
+      "name": "Gato-tigre-do-sul",
+      "clue": "América do Sul",
+      "aliases": [
+        "Gato-do-mato-do-sul"
+      ]
+    },
+    {
+      "name": "Kodkod",
+      "clue": "Chile / Argentina",
+      "aliases": [
+        "Guiña"
+      ]
+    },
+    {
+      "name": "Leão",
+      "clue": "África / Índia"
+    },
+    {
+      "name": "Leopardo",
+      "clue": "África / Ásia",
+      "aliases": [
+        "Pantera"
+      ]
+    },
+    {
+      "name": "Leopardo-das-neves",
+      "clue": "Ásia Central / Himalaia",
+      "aliases": [
+        "Irbis"
+      ]
+    },
+    {
+      "name": "Leopardo-nebuloso",
+      "clue": "Sudeste Asiático / Himalaia"
+    },
+    {
+      "name": "Leopardo-nebuloso-de-bornéu",
+      "clue": "Bornéu / Sumatra"
+    },
+    {
+      "name": "Lince-canadense",
+      "clue": "América do Norte"
+    },
+    {
+      "name": "Lince-euroasiático",
+      "clue": "Europa / Ásia"
+    },
+    {
+      "name": "Lince-ibérico",
+      "clue": "Península Ibérica"
+    },
+    {
+      "name": "Lince-pardo",
+      "clue": "América do Norte",
+      "aliases": [
+        "Bobcat",
+        "Lince-ruivo"
+      ]
+    },
+    {
+      "name": "Ocelote",
+      "clue": "Américas",
+      "aliases": [
+        "Jaguatirica"
+      ]
+    },
+    {
+      "name": "Onça-pintada",
+      "clue": "Américas",
+      "aliases": [
+        "Jaguar"
+      ]
+    },
+    {
+      "name": "Puma",
+      "clue": "Américas",
+      "aliases": [
+        "Onça-parda",
+        "Suçuarana"
+      ]
+    },
+    {
+      "name": "Serval",
+      "clue": "África"
+    },
+    {
+      "name": "Tigre",
+      "clue": "Ásia"
+    }
+  ]
+}
