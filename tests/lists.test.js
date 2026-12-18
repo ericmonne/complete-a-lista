@@ -276,7 +276,11 @@ test('loadAllLists loads all 317 lists sorted alphabetically and validates item 
       `${list.slug} title should not contain "mais famosos/famosas": ${list.title}`
     );
     assert.ok(list.items.length > 0, `${list.slug} should have items`);
-    if (list.slug === '200-clubes-de-futebol-do-mundo' || list.slug === '200-personagens-quadrinhos-super-heroi-eua') {
+    if (
+      list.slug === '200-clubes-de-futebol-do-mundo' ||
+      list.slug === '200-personagens-quadrinhos-super-heroi-eua' ||
+      list.slug === '200-animes'
+    ) {
       assert.ok(list.items.length > 200, `${list.slug} should allow more than 200 items`);
     } else if (list.slug.startsWith('200-')) {
       assert.equal(list.items.length, 200, `${list.slug} should have exactly 200 items`);
@@ -1210,10 +1214,12 @@ test('anime, shonen anime, Marvel sagas, and DC sagas lists validate', () => {
 
   const animes = bySlug.get('200-animes');
   assert.equal(animes?.category, 'Anime e Mangá');
-  assert.equal(animes?.itemCount, 200);
+  assert.equal(animes?.itemCount, 201);
   assert.equal(animes?.yearsLabel, 'Ano');
   assert.ok(animes.items.some((i) => i.name === 'Dragon Ball'));
   assert.ok(animes.items.some((i) => i.name === 'Dragon Ball Z'));
+  assert.ok(animes.items.some((i) => i.name === 'Aggretsuko'));
+  assert.ok(animes.items.some((i) => i.name === 'Wind Breaker'));
   assert.equal(animes.items.some((i) => i.clue === 'Filme'), false, '200-animes must contain only series');
   for (const item of animes.items) {
     assert.ok(item.clue.length > 0);
